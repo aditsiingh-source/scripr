@@ -246,29 +246,7 @@ export function StoryDossierClient({
                   </div>
                 </div>
               </div>
-
-              {/* Desktop inline price + sector */}
-              <div className="hidden md:block shrink-0 text-right">
-                <p className="font-display hero-tight text-5xl font-semibold text-[var(--text-primary)] tabular-nums">
-                  {fmtPrice(stock.market.current_price)}
-                </p>
-                <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--text-secondary)]">
-                  {stock.meta.nse_industry}
-                </p>
-              </div>
             </div>
-          </div>
-        </div>
-
-        {/* LOWER BAND: Mobile price + sector row only below the hairline divider */}
-        <div className="md:hidden border-t border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-4 py-4">
-          <div className="flex items-baseline justify-between gap-3">
-            <p className="font-display hero-tight text-[26px] font-semibold text-[var(--text-primary)] tabular-nums shrink-0">
-              {fmtPrice(stock.market.current_price)}
-            </p>
-            <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--text-secondary)] truncate text-right">
-              {stock.meta.nse_industry}
-            </p>
           </div>
         </div>
       </section>
