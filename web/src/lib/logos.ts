@@ -95,6 +95,11 @@ export const STOCK_LOGOS: Record<string, string> = {
   "VAML": "/logos/VAML.png",
   "VEDL": "/logos/VEDL.png",
   "ZYDUSLIFE": "/logos/ZYDUSLIFE.png",
+  "HAL": "/logos/HAL.svg",
+  "AMBUJACEM": "/logos/AMBUJACEM.svg",
+  "CHOLAFIN": "/logos/CHOLAFIN.svg",
+  "IRFC": "/logos/IRFC.svg",
+  "MAZDOCK": "/logos/MAZDOCK.svg",
 };
 
 export function getStockLogo(symbol: string): string | null {
