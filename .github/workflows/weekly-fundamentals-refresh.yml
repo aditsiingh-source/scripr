@@ -1,0 +1,70 @@
+name: Weekly Fundamentals & Ratios Refresh
+
+on:
+  schedule:
+    # Every Saturday at 04:30 UTC (10:00 AM IST)
+    - cron: "30 4 * * 6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-fundamentals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Install Python dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Refresh all fundamentals, quarterly/annual statements & ratios
+        run: python scripts/fetch_nifty50.py --delay 0.7
+
+      - name: Sync refreshed JSON into web/data
+        run: |
+          mkdir -p web/data/nifty50
+          cp -f data/nifty50_index.json web/data/nifty50_index.json
+          cp -f data/nifty50/*.json web/data/nifty50/
+
+      - name: Report any stale annual or quarterly stocks
+        run: |
+          python -c "
+          import json, glob
+          files = sorted(glob.glob('data/nifty50/*.json'))
+          stale_q, stale_cf = [], []
+          for f in files:
+              d = json.load(open(f, encoding='utf-8'))
+              sym = d['meta']['symbol']
+              fin = d.get('financials', {})
+              q = fin.get('quarterly_income_cr', [])
+              cf = fin.get('annual_cashflow_cr', [])
+              if not q or q[-1]['period'] < '2026-09-01':
+                  stale_q.append((sym, q[-1]['period'] if q else 'NONE'))
+              if not cf or cf[-1]['period'] < '2026-01-01':
+                  stale_cf.append((sym, cf[-1]['period'] if cf else 'NONE'))
+          print(f'Stale quarterly (<2026-09): {len(stale_q)}/50', stale_q)
+          print(f'Stale cashflow (<2026-01): {len(stale_cf)}/50', stale_cf)
+          "
+
+      - name: Commit & push updated snapshots
+        run: |
+          git config user.name "scripr-bot"
+          git config user.email "bot@scripr.in"
+          git add data/nifty50_index.json data/nifty50/*.json web/data/nifty50_index.json web/data/nifty50/*.json
+          if git diff --cached --quiet; then
+            echo "No fundamental changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(data): weekly Nifty 50 fundamentals & ratios update ($(date -u +'%Y-%m-%d'))"
+          git push
