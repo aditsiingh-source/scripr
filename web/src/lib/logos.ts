@@ -19,7 +19,7 @@ export const STOCK_LOGOS: Record<string, string> = {
   "GRASIM": "/logos/GRASIM.webp",
   "HCLTECH": "/logos/HCLTECH.webp",
   "HDFCBANK": "/logos/HDFCBANK.svg",
-  "HDFCLIFE": "/logos/HDFCLIFE.webp",
+  "HDFCLIFE": "/logos/HDFCLIFE.png?v=2",
   "HINDALCO": "/logos/HINDALCO.webp",
   "HINDUNILVR": "/logos/HINDUNILVR.webp",
   "ICICIBANK": "/logos/ICICIBANK.webp",
