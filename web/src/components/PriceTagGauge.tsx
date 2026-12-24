@@ -263,7 +263,7 @@ export function PriceTagGauge({
                     key={mk}
                     type="button"
                     onClick={() => setMetric(mk)}
-                    className={`rounded-[6px] px-2.5 sm:px-3 py-1.5 font-mono text-xs font-medium transition-colors cursor-pointer ${
+                    className={`rounded-[6px] px-2.5 sm:px-3 py-1.5 font-display text-xs font-semibold tracking-[-0.01em] transition-colors cursor-pointer ${
                       metric === mk
                         ? "bg-[var(--lavender)] text-[var(--lavender-ink)]"
                         : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
