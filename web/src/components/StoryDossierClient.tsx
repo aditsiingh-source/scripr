@@ -442,8 +442,8 @@ export function StoryDossierClient({
 
           {/* 52 Weeks Range Graph — exact min/max/current pinned on right axis, zero text below */}
           {week52Series.length >= 2 && (
-            <div className="min-w-0 space-y-3 border-t border-[var(--border-subtle)] pt-6 lg:border-t-0 lg:border-l lg:border-[var(--border-subtle)] lg:pl-8 lg:pt-0">
-            <div className="flex items-center justify-between gap-3">
+            <div className="min-w-0 space-y-3 lg:space-y-0 border-t border-[var(--border-subtle)] pt-6 lg:border-t-0 lg:border-l lg:border-[var(--border-subtle)] lg:pl-8 lg:pt-0">
+            <div className="flex items-center justify-between gap-3 lg:h-[34px]">
               <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--text-muted)]">
                 52 Weeks Range
               </span>
@@ -456,7 +456,7 @@ export function StoryDossierClient({
               </span>
             </div>
 
-            <div className="h-[195px] sm:h-[225px] lg:h-[290px] w-full pointer-events-none select-none">
+            <div className="h-[195px] sm:h-[225px] lg:mt-6 lg:h-[310px] w-full pointer-events-none select-none">
               <ResponsiveContainer width="100%" height="100%">
                 <AreaChart data={week52Series} margin={{ top: 14, right: 64, left: 0, bottom: 8 }}>
                   <defs>
