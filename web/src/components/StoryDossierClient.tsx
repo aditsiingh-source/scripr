@@ -421,7 +421,87 @@ export function StoryDossierClient({
 
       </section>
 
-      {/* SECTION: PRICE */}
+      {/* SECTION: RATIO (Recent Quarterly Momentum sits right below Income vs. Profit, fat divider below it) */}
+      <section id="ratio" className="scroll-mt-28 mt-10 sm:mt-14 space-y-6 sm:space-y-8">
+        {/* Recent Quarterly Momentum grouped BarChart */}
+        {recentQuarters.length >= 2 && (
+          <div className="border-t border-[var(--border-subtle)] pt-6 space-y-3">
+            <div className="flex items-start justify-between gap-3">
+              <p className="text-sm font-medium text-[var(--text-primary)]">
+                Recent Quarterly Momentum
+              </p>
+              <div className="flex items-center gap-3 text-[11px] font-mono text-[var(--text-muted)] shrink-0 tabular-nums">
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-[2px] bg-[var(--signal-info)]" />
+                  {stock.meta.is_financial ? "Income" : "Sales"}{" "}
+                  <span className="text-[var(--text-primary)]">
+                    {fmtCompactCroreAxis(recentQuarters[recentQuarters.length - 1].revenue)}
+                  </span>
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-[2px] bg-[var(--signal-bull)]" />
+                  Profit{" "}
+                  <span className="text-[var(--text-primary)]">
+                    {fmtCompactCroreAxis(recentQuarters[recentQuarters.length - 1].profit)}
+                  </span>
+                </span>
+              </div>
+            </div>
+
+            <div className="h-[200px] min-h-[200px] w-full pointer-events-none select-none">
+              <ResponsiveContainer width="100%" height={200}>
+                <BarChart data={recentQuarters} barGap={8} barCategoryGap="20%" margin={{ top: 8, right: 4, left: 0, bottom: 0 }}>
+                  <CartesianGrid stroke="var(--chart-grid)" strokeDasharray="3 3" vertical={false} />
+                  <XAxis
+                    dataKey="period"
+                    axisLine={false}
+                    tickLine={false}
+                    tick={{ fill: "var(--chart-axis)", fontSize: 11 }}
+                  />
+                  <YAxis
+                    orientation="right"
+                    axisLine={false}
+                    tickLine={false}
+                    tickFormatter={fmtCompactCroreAxis}
+                    tick={{ fill: "var(--chart-axis)", fontSize: 11 }}
+                    width={46}
+                    tickCount={4}
+                  />
+                  <Bar
+                    dataKey="revenue"
+                    fill="var(--signal-info)"
+                    fillOpacity={0.78}
+                    radius={[5, 5, 0, 0]}
+                    maxBarSize={88}
+                    isAnimationActive={false}
+                  />
+                  <Bar
+                    dataKey="profit"
+                    fill="var(--signal-bull)"
+                    radius={[5, 5, 0, 0]}
+                    maxBarSize={88}
+                    isAnimationActive={false}
+                  />
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+        )}
+
+        {/* Fat divider sits RIGHT BEFORE "Where does today's price tag sit?" */}
+        <div id="ratio-heading" className="scroll-mt-28 border-t-[6px] border-white/15 pt-8 sm:pt-10 space-y-6 sm:space-y-8">
+          <header>
+            <h2 className="font-display heading-quiet text-2xl font-medium">
+              Where does today’s price tag sit?
+            </h2>
+          </header>
+
+          <PriceTagGauge stock={stock} verdict={priceTag} />
+        </div>
+
+      </section>
+
+      {/* SECTION: PRICE (above "Both sides of the story") */}
       <section id="price" className="scroll-mt-28 mt-12 sm:mt-16 border-t-[6px] border-white/15 pt-8 sm:pt-10 space-y-6 sm:space-y-8">
         <header>
           <h2 className="font-display heading-quiet text-2xl font-medium">
@@ -543,86 +623,6 @@ export function StoryDossierClient({
             </div>
           </div>
           )}
-        </div>
-
-      </section>
-
-      {/* SECTION: RATIO (Quarterly bar graph sits above the fat divider!) */}
-      <section id="ratio" className="scroll-mt-28 mt-10 sm:mt-14 space-y-6 sm:space-y-8">
-        {/* Recent Quarterly Momentum grouped BarChart (no fat divider above it) */}
-        {recentQuarters.length >= 2 && (
-          <div className="border-t border-[var(--border-subtle)] pt-6 space-y-3">
-            <div className="flex items-start justify-between gap-3">
-              <p className="text-sm font-medium text-[var(--text-primary)]">
-                Recent Quarterly Momentum
-              </p>
-              <div className="flex items-center gap-3 text-[11px] font-mono text-[var(--text-muted)] shrink-0 tabular-nums">
-                <span className="inline-flex items-center gap-1.5">
-                  <span className="h-2 w-2 rounded-[2px] bg-[var(--signal-info)]" />
-                  {stock.meta.is_financial ? "Income" : "Sales"}{" "}
-                  <span className="text-[var(--text-primary)]">
-                    {fmtCompactCroreAxis(recentQuarters[recentQuarters.length - 1].revenue)}
-                  </span>
-                </span>
-                <span className="inline-flex items-center gap-1.5">
-                  <span className="h-2 w-2 rounded-[2px] bg-[var(--signal-bull)]" />
-                  Profit{" "}
-                  <span className="text-[var(--text-primary)]">
-                    {fmtCompactCroreAxis(recentQuarters[recentQuarters.length - 1].profit)}
-                  </span>
-                </span>
-              </div>
-            </div>
-
-            <div className="h-[200px] min-h-[200px] w-full pointer-events-none select-none">
-              <ResponsiveContainer width="100%" height={200}>
-                <BarChart data={recentQuarters} barGap={8} barCategoryGap="20%" margin={{ top: 8, right: 4, left: 0, bottom: 0 }}>
-                  <CartesianGrid stroke="var(--chart-grid)" strokeDasharray="3 3" vertical={false} />
-                  <XAxis
-                    dataKey="period"
-                    axisLine={false}
-                    tickLine={false}
-                    tick={{ fill: "var(--chart-axis)", fontSize: 11 }}
-                  />
-                  <YAxis
-                    orientation="right"
-                    axisLine={false}
-                    tickLine={false}
-                    tickFormatter={fmtCompactCroreAxis}
-                    tick={{ fill: "var(--chart-axis)", fontSize: 11 }}
-                    width={46}
-                    tickCount={4}
-                  />
-                  <Bar
-                    dataKey="revenue"
-                    fill="var(--signal-info)"
-                    fillOpacity={0.78}
-                    radius={[5, 5, 0, 0]}
-                    maxBarSize={88}
-                    isAnimationActive={false}
-                  />
-                  <Bar
-                    dataKey="profit"
-                    fill="var(--signal-bull)"
-                    radius={[5, 5, 0, 0]}
-                    maxBarSize={88}
-                    isAnimationActive={false}
-                  />
-                </BarChart>
-              </ResponsiveContainer>
-            </div>
-          </div>
-        )}
-
-        {/* Fat divider sits RIGHT BEFORE "Where does today's price tag sit?" */}
-        <div id="ratio-heading" className="scroll-mt-28 border-t-[6px] border-white/15 pt-8 sm:pt-10 space-y-6 sm:space-y-8">
-          <header>
-            <h2 className="font-display heading-quiet text-2xl font-medium">
-              Where does today’s price tag sit?
-            </h2>
-          </header>
-
-          <PriceTagGauge stock={stock} verdict={priceTag} />
         </div>
 
       </section>
