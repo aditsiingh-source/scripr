@@ -610,47 +610,6 @@ export function StoryDossierClient({
           </div>
         )}
 
-        {/* Bulleted aligned key ratios (Label | = | Value), divider sits BELOW them */}
-        <ul className="border-t border-[var(--border-subtle)] pt-6 space-y-3">
-          {[
-            {
-              label: "Return on Equity",
-              value: stock.health.roe_pct !== null ? fmtPct(stock.health.roe_pct, false, 1) : "—",
-            },
-            {
-              label: "Net Profit Margin",
-              value:
-                stock.health.profit_margin_pct !== null
-                  ? fmtPct(stock.health.profit_margin_pct, false, 1)
-                  : "—",
-            },
-            {
-              label: stock.meta.is_financial ? "Return on Asset" : "Debt to Equity",
-              value: stock.meta.is_financial
-                ? stock.health.roa_pct !== null
-                  ? fmtPct(stock.health.roa_pct, false, 2)
-                  : "—"
-                : stock.health.debt_to_equity !== null
-                ? `${(stock.health.debt_to_equity / 100).toFixed(2)}x`
-                : "—",
-            },
-          ].map((row) => (
-            <li
-              key={row.label}
-              className="grid grid-cols-[minmax(0,1fr)_auto_auto] items-baseline gap-4 font-display text-[20px] sm:text-[26px] font-semibold tracking-[-0.03em] leading-tight text-[var(--text-primary)]"
-            >
-              <span className="flex items-center gap-2.5 min-w-0">
-                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--text-primary)]" />
-                <span className="truncate">{row.label}</span>
-              </span>
-              <span className="text-[var(--text-muted)] font-normal">=</span>
-              <span className="tabular-nums text-right min-w-[76px] sm:min-w-[92px]">
-                {row.value}
-              </span>
-            </li>
-          ))}
-        </ul>
-
         {/* Fat divider sits RIGHT BEFORE "Where does today's price tag sit?" */}
         <div id="ratio-heading" className="scroll-mt-28 border-t-[6px] border-white/15 pt-8 sm:pt-10 space-y-6 sm:space-y-8">
           <header>
