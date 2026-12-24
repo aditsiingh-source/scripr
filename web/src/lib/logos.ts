@@ -99,7 +99,7 @@ export const STOCK_LOGOS: Record<string, string> = {
   "AMBUJACEM": "/logos/AMBUJACEM.svg",
   "CHOLAFIN": "/logos/CHOLAFIN.svg",
   "IRFC": "/logos/IRFC.svg",
-  "MAZDOCK": "/logos/MAZDOCK.svg",
+  "MAZDOCK": "/logos/MAZDOCK.png",
 };
 
 export function getStockLogo(symbol: string): string | null {
