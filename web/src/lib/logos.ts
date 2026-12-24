@@ -84,6 +84,17 @@ export const STOCK_LOGOS: Record<string, string> = {
   "UNIONBANK": "/logos/UNIONBANK.svg",
   "VBL": "/logos/VBL.png",
   "WIPRO": "/logos/WIPRO.svg",
+  "ADANIENSOL": "/logos/ADANIENSOL.png",
+  "ADANIGREEN": "/logos/ADANIGREEN.png",
+  "BANKBARODA": "/logos/BANKBARODA.png",
+  "BPCL": "/logos/BPCL.png",
+  "BRITANNIA": "/logos/BRITANNIA.png",
+  "SOLARINDS": "/logos/SOLARINDS.png",
+  "TORNTPHARM": "/logos/TORNTPHARM.png",
+  "TVSMOTOR": "/logos/TVSMOTOR.png",
+  "VAML": "/logos/VAML.png",
+  "VEDL": "/logos/VEDL.png",
+  "ZYDUSLIFE": "/logos/ZYDUSLIFE.png",
 };
 
 export function getStockLogo(symbol: string): string | null {
