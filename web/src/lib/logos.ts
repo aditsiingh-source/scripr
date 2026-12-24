@@ -96,7 +96,7 @@ export const STOCK_LOGOS: Record<string, string> = {
   "VEDL": "/logos/VEDL.png",
   "ZYDUSLIFE": "/logos/ZYDUSLIFE.png",
   "HAL": "/logos/HAL.svg",
-  "AMBUJACEM": "/logos/AMBUJACEM.svg",
+  "AMBUJACEM": "/logos/AMBUJACEM.png",
   "CHOLAFIN": "/logos/CHOLAFIN.svg",
   "IRFC": "/logos/IRFC.svg",
   "MAZDOCK": "/logos/MAZDOCK.png",
