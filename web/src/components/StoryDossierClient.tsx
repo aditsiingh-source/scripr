@@ -429,8 +429,8 @@ export function StoryDossierClient({
           </h2>
         </header>
 
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-10 lg:items-start">
-          <div className="min-w-0">
+        <div className="grid grid-cols-1 gap-8 border-t border-[var(--border-subtle)] pt-6 lg:grid-cols-2 lg:gap-0 lg:items-start">
+          <div className="min-w-0 lg:pr-8">
             <StoryPriceChart
               symbol={sym}
               companyName={shortName}
@@ -442,7 +442,7 @@ export function StoryDossierClient({
 
           {/* 52 Weeks Range Graph — exact min/max/current pinned on right axis, zero text below */}
           {week52Series.length >= 2 && (
-            <div className="min-w-0 space-y-3 border-t border-[var(--border-subtle)] pt-6 lg:border-l lg:pl-8">
+            <div className="min-w-0 space-y-3 border-t border-[var(--border-subtle)] pt-6 lg:border-t-0 lg:border-l lg:border-[var(--border-subtle)] lg:pl-8 lg:pt-0">
             <div className="flex items-center justify-between gap-3">
               <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--text-muted)]">
                 52 Weeks Range
@@ -456,7 +456,7 @@ export function StoryDossierClient({
               </span>
             </div>
 
-            <div className="h-[195px] sm:h-[225px] w-full pointer-events-none select-none">
+            <div className="h-[195px] sm:h-[225px] lg:h-[290px] w-full pointer-events-none select-none">
               <ResponsiveContainer width="100%" height="100%">
                 <AreaChart data={week52Series} margin={{ top: 14, right: 64, left: 0, bottom: 8 }}>
                   <defs>

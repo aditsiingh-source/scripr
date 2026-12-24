@@ -170,7 +170,7 @@ export function StoryPriceChart({
   return (
     <div className="space-y-8">
       {/* Main Open Editorial Chart Panel — vs. Nifty 50 */}
-      <div className="border-t border-b border-[var(--border-subtle)] py-6 sm:py-8">
+      <div className="border-b border-[var(--border-subtle)] pb-6 sm:pb-8 lg:border-b-0 lg:pb-0">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-reader text-[15px] text-[var(--text-secondary)]">
             {companyName ?? symbol} returns compared against Nifty 50.
