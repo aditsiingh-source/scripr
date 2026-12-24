@@ -31,6 +31,9 @@ jobs:
       - name: Fetch latest Nifty 50 closing prices & fundamentals
         run: python scripts/fetch_nifty50.py --delay 0.5
 
+      - name: Patch any lagging quarterly/cashflow data from Screener.in
+        run: python scripts/patch_from_screener.py
+
       - name: Sync refreshed JSON into web/data
         run: |
           mkdir -p web/data/nifty50
