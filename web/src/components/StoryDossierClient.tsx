@@ -238,11 +238,6 @@ export function StoryDossierClient({
                     <h1 className="font-display hero-tight text-[30px] sm:text-6xl lg:text-[4.5rem] font-semibold text-[var(--text-primary)] leading-[0.98] break-words">
                       {shortName}
                     </h1>
-                    {stock.market.market_cap_cr !== null && (
-                      <p className="mt-1 font-mono text-[11px] sm:text-xs text-[var(--text-secondary)] tabular-nums">
-                        Mcap {fmtCroreCompact(stock.market.market_cap_cr)}
-                      </p>
-                    )}
                   </div>
                 </div>
               </div>
@@ -303,6 +298,9 @@ export function StoryDossierClient({
           <div className="lg:col-span-6 lg:col-start-1 lg:row-start-1">
             <p className="font-reader text-[15.5px] sm:text-[16px] leading-[1.6] text-[var(--text-primary)]/90">
               {overview.paragraph}
+              {stock.market.market_cap_cr !== null
+                ? ` It currently carries a market cap of ${fmtCroreCompact(stock.market.market_cap_cr)}.`
+                : ""}
             </p>
           </div>
 
