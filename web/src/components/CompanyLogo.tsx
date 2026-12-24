@@ -25,21 +25,7 @@ const SIZE_CLASSES: Record<
 };
 
 /* Only genuinely dark-ink / monochrome marks that need bone-white inversion on obsidian */
-const DARK_INK_LOGOS = new Set([
-  "TRENT",
-  "TITAN",
-  "BAJAJ-AUTO",
-  "COALINDIA",
-  "ITC",
-  "POWERINDIA",
-  "BOSCHLTD",
-  "SHRIRAMFIN",
-  "IOC",
-  "TECHM",
-  "HYUNDAI",
-  "BAJAJHLDNG",
-  "APOLLOHOSP",
-]);
+const DARK_INK_LOGOS = new Set<string>([]);
 
 function getMonogram(symbol: string, companyName: string): string {
   const cleanSym = symbol.replace(/[^A-Za-z0-9]/g, "").toUpperCase();
@@ -95,7 +81,7 @@ export function CompanyLogo({
           loading="eager"
           decoding="async"
           onError={() => setFailed(true)}
-          className={`h-full w-full object-contain ${isDarkInk ? "company-logo-dark-ink" : "company-logo-brand"}`}
+          className={`h-full w-full object-contain ${"company-logo-brand"}`}
         />
       ) : (
         <span className={`font-mono font-semibold text-[var(--text-primary)] ${spec.text}`}>
