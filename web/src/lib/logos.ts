@@ -67,7 +67,7 @@ export const STOCK_LOGOS: Record<string, string> = {
   "HINDZINC": "/logos/HINDZINC.png",
   "HYUNDAI": "/logos/HYUNDAI.svg",
   "IDEA": "/logos/IDEA.png",
-  "IOC": "/logos/IOC.svg",
+  "IOC": "/logos/IOC.png",
   "JINDALSTEL": "/logos/JINDALSTEL.png",
   "LTM": "/logos/LTM.svg",
   "MOTHERSON": "/logos/MOTHERSON.png",
