@@ -245,10 +245,6 @@ export function StoryDossierClient({
                     )}
                   </div>
                 </div>
-
-                <p className="font-reader italic text-[14.5px] sm:text-[1.45rem] leading-[1.42] text-[var(--text-primary)]/90 max-w-xl">
-                  {hook}
-                </p>
               </div>
 
               {/* Desktop inline price + sector */}
