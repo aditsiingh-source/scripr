@@ -87,7 +87,7 @@ export const STOCK_LOGOS: Record<string, string> = {
   "ADANIENSOL": "/logos/ADANIENSOL.svg",
   "ADANIGREEN": "/logos/ADANIGREEN.svg",
   "BANKBARODA": "/logos/BANKBARODA.png",
-  "BPCL": "/logos/BPCL.png",
+  "BPCL": "/logos/BPCL.png?v=3",
   "BRITANNIA": "/logos/BRITANNIA.png",
   "SOLARINDS": "/logos/SOLARINDS.svg",
   "TORNTPHARM": "/logos/TORNTPHARM.png",
