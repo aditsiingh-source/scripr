@@ -1,0 +1,888 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-inter-tight), "Inter Tight", sans-serif;
+  --font-sans: var(--font-libre-franklin), "Libre Franklin", system-ui, sans-serif;
+  --font-reader: var(--font-newsreader), "Newsreader", Charter, Georgia, serif;
+  --font-serif: var(--font-newsreader), "Newsreader", Charter, Georgia, serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", monospace;
+}
+
+.brand-mark {
+  filter: none;
+}
+
+.thinker-art {
+  mix-blend-mode: lighten;
+}
+
+/* ==========================================================================
+   StoicStock — True-Dark Obsidian Studio System (Dark Only)
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  /* Pure Obsidian Surface Ramp (95% monochrome architecture) */
+  --bg-canvas: #09090a;
+  --bg-surface: #121214;
+  --bg-elevated: #1b1b1e;
+  --bg-input: #141417;
+  --bg-glass: rgba(14, 14, 16, 0.88);
+  --bg-sidebar: #121214;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.17);
+
+  --text-primary: #f5f5f7;
+  --text-secondary: #98989d;
+  --text-muted: #636366;
+
+  /* Studio Monochrome Primary Accent (Bone White on Obsidian) */
+  --accent: #f5f5f7;
+  --accent-hover: #e5e5ea;
+  --accent-soft: rgba(255, 255, 255, 0.08);
+  --accent-text: #f5f5f7;
+  --accent-contrast: #09090a;
+
+  /* Remapped to Crisp Monochrome Bone-White (zero neon/pastel clutter) */
+  --lavender: #f5f5f7;
+  --lavender-ink: #09090a;
+  --mark-bg: rgba(255, 255, 255, 0.14);
+
+  /* Refined Apple iOS Dark-Mode Semantic Tones (desaturated, never neon) */
+  --signal-bull: #5ac87b;
+  --signal-info: #78b9e6;
+  --signal-warn: #e2be5b;
+  --signal-bear: #e66d67;
+
+  /* Compatibility Aliases */
+  --teal: var(--signal-bull);
+  --indigo: var(--signal-info);
+  --ochre: var(--signal-warn);
+  --crimson: var(--signal-bear);
+
+  --teal-soft: rgba(90, 200, 123, 0.11);
+  --indigo-soft: rgba(120, 185, 230, 0.11);
+  --ochre-soft: rgba(226, 190, 91, 0.11);
+  --crimson-soft: rgba(230, 109, 103, 0.11);
+
+  /* Charts & Subtle Texture */
+  --chart-grid: rgba(255, 255, 255, 0.055);
+  --chart-axis: #636366;
+  --sheen-top: rgba(255, 255, 255, 0.032);
+  --modal-scrim: rgba(0, 0, 0, 0.78);
+
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 18px 44px -24px rgba(0, 0, 0, 0.92);
+  --shadow-float: 0 20px 48px -16px rgba(0, 0, 0, 0.88), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --card-border: rgba(255, 255, 255, 0.12);
+  --card-border-hover: rgba(255, 255, 255, 0.24);
+  --pill-bg: rgba(255, 255, 255, 0.06);
+  --pill-border: rgba(255, 255, 255, 0.25);
+  --pill-bg-hover: rgba(255, 255, 255, 0.14);
+  --pill-border-hover: rgba(255, 255, 255, 0.42);
+  --dot-active: #f5f5f7;
+  --dot-inactive: rgba(255, 255, 255, 0.24);
+}
+
+/* ==========================================================================
+   scripr.in — Light Edition (Warm Gallery Porcelain)
+   ========================================================================== */
+[data-theme="light"] {
+  color-scheme: light;
+  --bg-canvas: #f7f7f5;
+  --bg-surface: #ffffff;
+  --bg-elevated: #efefe9;
+  --bg-input: #ffffff;
+  --bg-glass: rgba(250, 250, 248, 0.88);
+  --bg-sidebar: #f2f2ee;
+
+  --border-subtle: rgba(17, 17, 19, 0.09);
+  --border-strong: rgba(17, 17, 19, 0.18);
+
+  --text-primary: #111113;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+
+  --accent: #111113;
+  --accent-hover: #27272a;
+  --accent-soft: rgba(17, 17, 19, 0.07);
+  --accent-text: #111113;
+  --accent-contrast: #ffffff;
+
+  --lavender: #111113;
+  --lavender-ink: #ffffff;
+  --mark-bg: rgba(17, 17, 19, 0.10);
+
+  --signal-bull: #1f8a4c;
+  --signal-info: #2271a8;
+  --signal-warn: #b88414;
+  --signal-bear: #c73e3a;
+
+  --teal-soft: rgba(31, 138, 76, 0.11);
+  --indigo-soft: rgba(34, 113, 168, 0.10);
+  --ochre-soft: rgba(184, 132, 20, 0.11);
+  --crimson-soft: rgba(199, 62, 58, 0.10);
+
+  --chart-grid: rgba(17, 17, 19, 0.07);
+  --chart-axis: #52525b;
+  --sheen-top: rgba(255, 255, 255, 0.65);
+  --modal-scrim: rgba(17, 17, 19, 0.42);
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 14px 36px -22px rgba(0, 0, 0, 0.16);
+  --shadow-float: 0 16px 40px -14px rgba(0, 0, 0, 0.16), 0 0 0 1px rgba(17, 17, 19, 0.07);
+  --card-border: rgba(17, 17, 19, 0.12);
+  --card-border-hover: rgba(17, 17, 19, 0.26);
+  --pill-bg: rgba(17, 17, 19, 0.05);
+  --pill-border: rgba(17, 17, 19, 0.22);
+  --pill-bg-hover: rgba(17, 17, 19, 0.10);
+  --pill-border-hover: rgba(17, 17, 19, 0.36);
+  --dot-active: #111113;
+  --dot-inactive: rgba(17, 17, 19, 0.22);
+}
+
+/* Atomic single-frame theme switch guard — kills ALL lagging color transitions */
+.theme-switching,
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after {
+  transition: none !important;
+}
+
+/* Hero gallery dual-theme switching (Dark Obsidian ↔ White Porcelain Museum Gallery) */
+.hero-cliff-dark { display: block; }
+.hero-cliff-light { display: none; }
+.hero-thinker-dark { display: block; }
+.hero-thinker-light { display: none; }
+[data-theme="light"] .hero-gallery.obsidian-spotlight {
+  background: radial-gradient(62% 52% at 50% 42%, #ffffff 0%, #f7f7f5 100%) !important;
+}
+[data-theme="light"] .hero-cliff-dark { display: none; }
+[data-theme="light"] .hero-cliff-light { display: block; }
+[data-theme="light"] .hero-thinker-dark { display: none; }
+[data-theme="light"] .hero-thinker-light { display: block; }
+[data-theme="light"] .hero-gallery input {
+  color: #111113;
+}
+[data-theme="light"] .hero-gallery .fluid-popover {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  border-color: rgba(17, 17, 19, 0.12) !important;
+  box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.18) !important;
+}
+.hero-dark-lock {
+  color-scheme: dark;
+  background-color: #09090a;
+  --bg-canvas: #09090a;
+  --bg-surface: #121214;
+  --bg-elevated: #1b1b1e;
+  --bg-input: #141417;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.17);
+  --text-primary: #f5f5f7;
+  --text-secondary: #98989d;
+  --text-muted: #636366;
+  color: #f5f5f7;
+}
+
+/* Refined Light Mode overrides for legacy hardcoded dark utility classes */
+[data-theme="light"] .obsidian-plate {
+  background: var(--bg-canvas);
+  border-color: rgba(17, 17, 19, 0.11);
+  box-shadow: none;
+}
+[data-theme="light"] .obsidian-plate:hover {
+  border-color: rgba(17, 17, 19, 0.24);
+}
+[data-theme="light"] .studio-card {
+  background: var(--bg-canvas);
+  border-color: rgba(17, 17, 19, 0.11);
+  box-shadow: none;
+}
+[data-theme="light"] .dossier-enter-hero {
+  background-color: var(--bg-canvas);
+  border-color: rgba(17, 17, 19, 0.11);
+  box-shadow: none;
+}
+[data-theme="light"] .dossier-enter-hero [class*="bg-[#0B0B0D]"] {
+  background-color: var(--bg-canvas);
+}
+[data-theme="light"] .dossier-enter-hero [class*="bg-[#141416]"] {
+  background-color: rgba(17, 17, 19, 0.06);
+  border-color: rgba(17, 17, 19, 0.12);
+}
+[data-theme="light"] .dossier-enter-pill > div {
+  background-color: rgba(255, 255, 255, 0.94);
+  border-color: rgba(17, 17, 19, 0.12);
+  box-shadow: 0 14px 34px -16px rgba(0, 0, 0, 0.18);
+}
+[data-theme="light"] .border-white\/15 {
+  border-color: rgba(17, 17, 19, 0.14);
+}
+[data-theme="light"] .border-white\/12,
+[data-theme="light"] .border-white\/10 {
+  border-color: rgba(17, 17, 19, 0.10);
+}
+[data-theme="light"] .text-white {
+  color: #111113;
+}
+[data-theme="light"] .hero-dark-lock .text-white {
+  color: #f5f5f7;
+}
+[data-theme="light"] .text-zinc-300 {
+  color: #52525b;
+}
+[data-theme="light"] .hero-chrome-primary {
+  background: linear-gradient(180deg, #111113 0%, #3f3f46 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+[data-theme="light"] .hero-dark-lock .hero-chrome-primary {
+  background: linear-gradient(180deg, #ffffff 0%, #d4d4d8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+[data-theme="light"] .bg-white.text-\[\#09090A\] {
+  background-color: #111113;
+  color: #ffffff;
+}
+[data-theme="light"] svg g[stroke*="255,255,255"] {
+  stroke: rgba(17, 17, 19, 0.35);
+}
+
+/* Theme-aware India footprint map hierarchy */
+.map-zone-primary { fill: #d4d4da; }
+.map-zone-secondary { fill: #4b4b55; }
+.map-zone-none { fill: #121216; }
+.map-swatch-primary { background-color: #d4d4da; }
+.map-swatch-secondary { background-color: #4b4b55; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2); }
+.map-swatch-none { background-color: #121216; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.15); }
+
+[data-theme="light"] .map-zone-primary { fill: #1f2024; stroke: rgba(255, 255, 255, 0.55); }
+[data-theme="light"] .map-zone-secondary { fill: #8e8e96; stroke: rgba(255, 255, 255, 0.7); }
+[data-theme="light"] .map-zone-none { fill: #f1f1ee; stroke: rgba(17, 17, 19, 0.14); }
+[data-theme="light"] .map-swatch-primary { background-color: #1f2024; }
+[data-theme="light"] .map-swatch-secondary { background-color: #8e8e96; box-shadow: inset 0 0 0 1px rgba(17, 17, 19, 0.12); }
+[data-theme="light"] .map-swatch-none { background-color: #f1f1ee; box-shadow: inset 0 0 0 1px rgba(17, 17, 19, 0.18); }
+
+/* Theme-aware CompanyLogo filters (no dark drop-shadow or white inversion on light mode) */
+.company-logo-dark-ink {
+  filter: brightness(0) invert(0.95) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+}
+.company-logo-brand {
+  filter: brightness(1.08) contrast(1.05) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+}
+[data-theme="light"] .company-logo-dark-ink {
+  filter: none;
+}
+[data-theme="light"] .company-logo-brand {
+  filter: none;
+}
+[data-theme="light"] .hero-dark-lock .company-logo-dark-ink {
+  filter: brightness(0) invert(0.95) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+}
+[data-theme="light"] .hero-dark-lock .company-logo-brand {
+  filter: brightness(1.08) contrast(1.05) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+}
+
+/* ==========================================================================
+   15 Photorealistic Obsidian & Gold Card Backgrounds (Dark + White Editions)
+   ========================================================================== */
+/* Match card surface fill seamlessly to page canvas while keeping crisp hairline border */
+.obsidian-plate {
+  background: var(--bg-canvas) !important;
+  border-color: var(--card-border) !important;
+  box-shadow: none !important;
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+.obsidian-plate:hover {
+  border-color: var(--card-border-hover) !important;
+}
+.read-data-pill {
+  background-color: var(--pill-bg);
+  border-color: var(--pill-border);
+  color: var(--text-primary);
+  transition: transform 160ms ease;
+}
+.group:hover .read-data-pill {
+  background-color: var(--pill-bg-hover);
+  border-color: var(--pill-border-hover);
+  transform: translateX(2px);
+}
+/* Instant <1ms swap between pre-baked Dark & Light obsidian JPEGs (zero GPU filter/blur lag) */
+.obs-photo-dark {
+  display: block;
+  opacity: 0.78;
+}
+.obs-photo-light {
+  display: none;
+  opacity: 0.72;
+}
+[data-theme="light"] .obs-photo-dark {
+  display: none;
+}
+[data-theme="light"] .obs-photo-light {
+  display: block;
+}
+.obs-scrim {
+  background:
+    linear-gradient(100deg, rgba(9, 9, 10, 0.90) 0%, rgba(9, 9, 10, 0.46) 46%, rgba(9, 9, 10, 0.02) 100%),
+    linear-gradient(180deg, rgba(9, 9, 10, 0.12) 0%, rgba(9, 9, 10, 0.0) 52%, rgba(9, 9, 10, 0.70) 100%);
+}
+[data-theme="light"] .obs-scrim {
+  background:
+    linear-gradient(100deg, rgba(247, 247, 245, 0.92) 0%, rgba(247, 247, 245, 0.50) 46%, rgba(247, 247, 245, 0.02) 100%),
+    linear-gradient(180deg, rgba(247, 247, 245, 0.12) 0%, rgba(247, 247, 245, 0.0) 52%, rgba(247, 247, 245, 0.62) 100%);
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: var(--lavender);
+  color: var(--lavender-ink);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* GoDiverge-inspired typographic utilities */
+.hero-tight {
+  font-family: var(--font-display);
+  letter-spacing: -0.055em;
+  line-height: 0.91;
+}
+
+.heading-quiet {
+  font-family: var(--font-display);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: var(--text-secondary);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-reader {
+  font-family: var(--font-reader);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Subtle inline editorial highlighter */
+mark.atlas-mark {
+  background: var(--mark-bg);
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 0.2em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* 3-layer tactile fanned card stack */
+.fanned-stack {
+  position: relative;
+  isolation: isolate;
+}
+
+.fanned-stack .fanned-layer,
+.fanned-stack > :nth-child(1),
+.fanned-stack > :nth-child(2),
+.fanned-stack > :nth-child(3) {
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 260ms ease,
+    box-shadow 320ms ease,
+    opacity 260ms ease;
+  transform-origin: center 75%;
+}
+
+.fanned-stack > .fanned-back,
+.fanned-stack > [data-fan="back"] {
+  transform: translate(-1.5%, 1%) rotate(-1.2deg);
+}
+
+.fanned-stack > .fanned-mid,
+.fanned-stack > [data-fan="mid"] {
+  transform: translate(1.5%, -0.5%) rotate(1.1deg);
+}
+
+.fanned-stack:hover > .fanned-back,
+.fanned-stack:hover > [data-fan="back"],
+.group:hover .fanned-stack > .fanned-back,
+.group:hover .fanned-stack > [data-fan="back"] {
+  transform: translate(-5%, 3%) rotate(-4deg);
+}
+
+.fanned-stack:hover > .fanned-mid,
+.fanned-stack:hover > [data-fan="mid"],
+.group:hover .fanned-stack > .fanned-mid,
+.group:hover .fanned-stack > [data-fan="mid"] {
+  transform: translate(5%, -2%) rotate(3.5deg);
+}
+
+.fanned-stack:hover > .fanned-front,
+.fanned-stack:hover > [data-fan="front"],
+.group:hover .fanned-stack > .fanned-front,
+.group:hover .fanned-stack > [data-fan="front"] {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+}
+
+/* Fallback spread when 3 unnamed siblings sit inside .fanned-stack */
+.fanned-stack:not(:has([data-fan])):not(:has(.fanned-back)):hover > :nth-child(1) {
+  transform: translate(-5%, 3%) rotate(-4deg);
+}
+
+.fanned-stack:not(:has([data-fan])):not(:has(.fanned-mid)):hover > :nth-child(2) {
+  transform: translate(5%, -2%) rotate(3.5deg);
+}
+
+.fanned-stack:not(:has([data-fan])):not(:has(.fanned-front)):hover > :nth-child(3) {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fanned-stack .fanned-layer,
+  .fanned-stack > :nth-child(1),
+  .fanned-stack > :nth-child(2),
+  .fanned-stack > :nth-child(3) {
+    transition: none;
+  }
+}
+
+/* Top-lit True-Dark Studio card sheen */
+.studio-card {
+  background-color: var(--bg-surface);
+  background-image: linear-gradient(180deg, var(--sheen-top) 0%, transparent 45%);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  transition: border-color 200ms ease, background-color 200ms ease,
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease;
+}
+
+.studio-card-hover:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+/* Legacy alias used by secondary routes (/compare, ValuationSandbox, etc.) */
+.surface-card {
+  background-color: var(--bg-surface);
+  background-image: linear-gradient(180deg, var(--sheen-top) 0%, transparent 45%);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.elevated-pill {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.glass-chrome {
+  background-color: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-float);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+.text-secondary {
+  color: var(--text-secondary);
+}
+.text-muted {
+  color: var(--text-muted);
+}
+
+/* Hairline rule */
+.editorial-rule {
+  height: 1px;
+  background-color: var(--border-subtle);
+}
+
+/* Hide scrollbars cleanly on horizontal rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Minimal studio range input (used by ValuationSandbox in secondary drawer & /compare) */
+input[type="range"].sutra-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--border-strong);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].sutra-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: var(--accent);
+  border: 2.5px solid var(--bg-surface);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  transition: transform 140ms ease, background-color 140ms ease;
+}
+
+input[type="range"].sutra-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.14);
+  background: var(--accent-hover);
+}
+
+input[type="range"].sutra-slider::-moz-range-thumb {
+  width: 15px;
+  height: 15px;
+  border-radius: 999px;
+  background: var(--accent);
+  border: 2.5px solid var(--bg-surface);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  transition: transform 140ms ease, background-color 140ms ease;
+}
+
+/* Tactile stamp press animation */
+@keyframes sutra-stamp-pop {
+  0% {
+    transform: scale(0.92);
+  }
+  55% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.stamp-pop {
+  animation: sutra-stamp-pop 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Tactile Apple-grade press physics */
+.pressable {
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 180ms ease,
+    background-color 180ms ease,
+    color 180ms ease,
+    opacity 180ms ease;
+}
+
+.pressable:active {
+  transform: scale(0.975);
+}
+
+/* Seamless infinite calm marquee for the 50-stock strip (right-to-left) */
+@keyframes marquee-rtl {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 0.75rem;
+  animation: marquee-rtl 155s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+/* Museum gallery overhead obsidian spotlight (pure monochrome depth, zero neon) */
+.obsidian-spotlight {
+  background-image: radial-gradient(
+    ellipse 72% 52% at 50% 18%,
+    rgba(255, 255, 255, 0.055) 0%,
+    rgba(255, 255, 255, 0.018) 44%,
+    transparent 74%
+  );
+}
+
+/* Chiaroscuro vertical gallery light beam illuminating bronze sculpture */
+.stoic-beam {
+  background: radial-gradient(
+      ellipse 34% 62% at 50% 0%,
+      rgba(245, 245, 247, 0.11) 0%,
+      rgba(245, 245, 247, 0.04) 42%,
+      transparent 76%
+    ),
+    radial-gradient(
+      ellipse 78% 50% at 50% 24%,
+      rgba(255, 255, 255, 0.045) 0%,
+      transparent 72%
+    );
+}
+
+/* Subtle museum matte film grain overlay */
+.stoic-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  opacity: 0.032;
+  mix-blend-mode: overlay;
+}
+
+@keyframes stoic-line-pulse {
+  0%,
+  100% {
+    opacity: 0.28;
+    transform: scaleY(0.85);
+  }
+  50% {
+    opacity: 0.78;
+    transform: scaleY(1);
+  }
+}
+
+.stoic-scroll-line {
+  transform-origin: top center;
+  animation: stoic-line-pulse 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Luxury physical obsidian plate with crisp 1px top specular highlight */
+.obsidian-plate {
+  background: linear-gradient(180deg, #161619 0%, #101012 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.09),
+    0 24px 64px -28px rgba(0, 0, 0, 0.92);
+}
+
+/* Architectural metallic silver-white headline finish (extra vertical padding prevents descender clipping on g/y/p) */
+.hero-chrome-primary {
+  background: linear-gradient(180deg, #ffffff 10%, #d4d4d8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 0.16em;
+}
+
+.hero-chrome-secondary {
+  background: linear-gradient(180deg, #a6a6ac 0%, #636368 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 0.16em;
+  margin-top: -0.02em;
+}
+
+/* Velvety inline dropdown reveal */
+@keyframes drawer-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.drawer-reveal {
+  animation: drawer-reveal 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Fluid 60fps bi-directional accordion / drawer collapse (smooth open AND close) */
+.fluid-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transform: translateY(-10px) scale(0.992);
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    grid-template-rows 360ms cubic-bezier(0.32, 0.72, 0, 1),
+    opacity 260ms cubic-bezier(0.32, 0.72, 0, 1),
+    transform 360ms cubic-bezier(0.32, 0.72, 0, 1),
+    visibility 0s linear 360ms;
+}
+
+.fluid-collapse[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    grid-template-rows 460ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 460ms cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s linear 0s;
+}
+
+.fluid-collapse-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+/* Smooth spring floating popover (search autocomplete, menus) */
+.fluid-popover {
+  transform-origin: top center;
+  opacity: 0;
+  transform: translateY(-8px) scale(0.98);
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 180ms cubic-bezier(0.32, 0.72, 0, 1),
+    transform 220ms cubic-bezier(0.32, 0.72, 0, 1),
+    visibility 0s linear 220ms;
+}
+
+.fluid-popover[data-open="true"] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    opacity 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0s linear 0s;
+}
+
+/* Smooth spring modal backdrop & command dialog */
+.fluid-modal-backdrop {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 200ms cubic-bezier(0.32, 0.72, 0, 1),
+    visibility 0s linear 200ms;
+}
+
+.fluid-modal-backdrop[data-open="true"] {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    opacity 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0s linear 0s;
+}
+
+.fluid-modal-panel {
+  opacity: 0;
+  transform: translateY(-14px) scale(0.965);
+  transition:
+    opacity 180ms cubic-bezier(0.32, 0.72, 0, 1),
+    transform 220ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+.fluid-modal-backdrop[data-open="true"] .fluid-modal-panel {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition:
+    opacity 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 300ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Gentle staggered card entrance inside expanded drawers */
+@keyframes card-cascade {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.card-cascade {
+  animation: card-cascade 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Weighted museum-grade entrance choreography for stock dossiers */
+@keyframes dossier-settle {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes dossier-art-reveal {
+  from {
+    opacity: 0;
+    transform: scale(1.045);
+  }
+  to {
+    opacity: var(--art-opacity, 0.92);
+    transform: scale(1);
+  }
+}
+
+.dossier-enter-hero {
+  animation: dossier-settle 460ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.dossier-enter-art {
+  animation: dossier-art-reveal 620ms cubic-bezier(0.16, 1, 0.3, 1) 40ms both;
+}
+
+.dossier-enter-pill {
+  animation: dossier-settle 420ms cubic-bezier(0.16, 1, 0.3, 1) 120ms both;
+}
+
+.dossier-enter-body {
+  animation: dossier-settle 480ms cubic-bezier(0.16, 1, 0.3, 1) 170ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dossier-enter-hero,
+  .dossier-enter-art,
+  .dossier-enter-pill,
+  .dossier-enter-body {
+    animation: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fluid-collapse,
+  .fluid-popover,
+  .fluid-modal-backdrop,
+  .fluid-modal-panel,
+  .card-cascade {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  body {
+    padding-bottom: 88px;
+  }
+}

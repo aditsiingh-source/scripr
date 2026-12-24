@@ -1,0 +1,2680 @@
+{
+  "meta": {
+    "symbol": "RELIANCE",
+    "yahoo_ticker": "RELIANCE.NS",
+    "company_name": "Reliance Industries Ltd.",
+    "nse_industry": "Oil Gas & Consumable Fuels",
+    "series": "EQ",
+    "isin": "INE002A01018",
+    "sector": "Energy",
+    "industry": "Oil & Gas Refining & Marketing",
+    "is_financial": false,
+    "currency": "INR",
+    "units": "INR Crore (except per-share ratios & prices)",
+    "website": "https://www.ril.com",
+    "employees": 419911,
+    "business_summary": "Reliance Industries Limited engages in hydrocarbon exploration and production, petroleum refining and marketing, petrochemicals, advanced materials and composites, renewable, financial services, retail, and digital services worldwide. It operates through the Oil to Chemicals, Oil and Gas, Retail, Digital Services, and Others segments. The company is involved in refining and marketing products, including liquefied petroleum gas, propylene, naphtha, gasoline, jet/aviation turbine fuel, kerosine oil, diesel, sulfur, and petroleum coke. It also provides polymers comprising high-density and low-density polyethylene (PE), linear low-density PE, homopolymer, random and impact copolymer, and polyvinyl chloride; fiber intermediates that include purified terephthalic acid, and ethylene glycols and oxide; aromatics, such as paraxylene, ortho xylene, benzene, and linear alkyl benzene and paraffin; and textiles that consist of fabrics, apparel, and auto furnishings. In addition, the company offers elastomers, such as polybutadiene rubber, styrene butadiene rubber, and butyl rubber; fiber and yarn polyesters; and bioenergy solutions, including compressed biogas, and pellets and briquettes. Further, it engages in oil and gas exploration and production activities; operation of various stores comprising supermarkets, hypermarket, wholesale cash and carry, specialty, and online stores; operation of media and entertainment platforms, and Network18 and television channels; and publishing of magazines. Additionally, the company provides highway hospitality and fleet management services, as well as digital services, such as connectivity, fiber, mobile devices, apps, business, and other digital solutions. Reliance Industries Limited was founded in 1957 and is based in Mumbai, India.",
+    "fetched_at": "2026-12-22T08:49:45.044162+00:00",
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 list"
+  },
+  "market": {
+    "current_price": 1222.9,
+    "previous_close": 1235.5,
+    "market_cap_cr": 1654894.21,
+    "enterprise_value_cr": 2101830.33,
+    "shares_outstanding_cr": 1353.25,
+    "fifty_two_week_high": 1611.8,
+    "fifty_two_week_low": 1152.2,
+    "pct_from_52w_high": -24.13,
+    "pct_from_52w_low": 6.14,
+    "beta": 0.15,
+    "trailing_pe": 20.15,
+    "forward_pe": 16.87,
+    "price_to_book": 1.75,
+    "price_to_sales": 1.38,
+    "ev_to_ebitda": 11.25,
+    "ev_to_revenue": 1.75,
+    "dividend_yield_pct": 0.48,
+    "payout_ratio_pct": 9.89,
+    "trailing_eps": 60.68,
+    "forward_eps": 72.49,
+    "book_value_per_share": 697.92,
+    "analyst_target_mean": 1609.79,
+    "analyst_target_high": 1890.0,
+    "analyst_target_low": 1280.0,
+    "analyst_recommendation": "strong_buy",
+    "analyst_count": 28
+  },
+  "health": {
+    "revenue_ttm_cr": 1199033.02,
+    "revenue_growth_yoy_pct": 29.8,
+    "earnings_growth_yoy_pct": 40.7,
+    "gross_margin_pct": 32.0,
+    "ebitda_margin_pct": 15.59,
+    "operating_margin_pct": 11.22,
+    "profit_margin_pct": 6.85,
+    "roe_pct": 8.76,
+    "roa_pct": 3.9,
+    "total_cash_cr": 260314.0,
+    "total_debt_cr": 502049.01,
+    "debt_to_equity": 44.33,
+    "current_ratio": 1.14,
+    "quick_ratio": 0.57,
+    "free_cashflow_cr": 11866.13,
+    "operating_cashflow_cr": 186058.0
+  },
+  "stage_analysis": {
+    "lifecycle": {
+      "stage": "Capital Return",
+      "phase_number": 4,
+      "recommended_focus": [
+        "FCF yield",
+        "Dividend & buyback durability",
+        "P/E or P/B vs. ROE"
+      ],
+      "metrics_used": {
+        "revenue_cagr_pct": 6.47,
+        "revenue_growth_yoy_pct": 29.8,
+        "earnings_growth_yoy_pct": 40.7,
+        "operating_margin_pct": 11.22,
+        "profit_margin_pct": 6.85,
+        "dividend_yield_pct": 0.48,
+        "payout_ratio_pct": 9.89,
+        "is_financial": false,
+        "positive_fcf": true,
+        "margin_expanding": false
+      },
+      "reasoning": [
+        "Mature, profitable franchise (growth 6.47%, net margin 6.85%)."
+      ]
+    },
+    "weinstein": {
+      "stage": "Stage 4: Declining",
+      "stage_number": 4,
+      "sub_stage": "Deep Downtrend",
+      "ma_period_primary": "30-week",
+      "price": 1222.9,
+      "ma30w": 1281.17,
+      "ma30w_pct_diff": -4.55,
+      "ma30w_slope_4w_pct": -0.91,
+      "ma50d": 1281.4,
+      "ma50d_pct_diff": -4.57,
+      "ma200d": 1310.57,
+      "ma200d_pct_diff": -6.69,
+      "rsi14": 29.1,
+      "cross_status": "Death Cross",
+      "cross_since": "2026-03-06",
+      "fifty_two_week_high": 1611.8,
+      "fifty_two_week_low": 1152.2,
+      "pct_from_52w_high": -24.13,
+      "pct_from_52w_low": 6.14,
+      "rs_3m_vs_nifty_pct": -9.84,
+      "rs_6m_vs_nifty_pct": -12.64,
+      "rs_12m_vs_nifty_pct": -18.95,
+      "volume_ratio_20w": 0.94,
+      "breakout_level": 1611.8,
+      "support_level": 1310.57,
+      "reasoning": [
+        "Price is -4.5% below a falling 30-week MA (-0.91% 4-wk slope).",
+        "6M relative return is -12.6% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 29.1 (oversold).",
+        "Death Cross active since 2026-03-06."
+      ]
+    }
+  },
+  "pros_and_cons": {
+    "pros": [
+      "Healthy top-line momentum (+29.8% YoY revenue growth).",
+      "Strong earnings growth (+40.7% YoY).",
+      "Positive trailing free cash flow (₹11,866 Cr).",
+      "Analyst consensus mean target implies +31.6% upside."
+    ],
+    "cons": [
+      "Muted capital efficiency (ROE 8.8%).",
+      "Thin net profit margin (6.8%).",
+      "Weak technical structure (Stage 4: Declining; -4.5% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-12.6% relative).",
+      "Trailed Nifty 50 over 12M (-18.9% relative)."
+    ]
+  },
+  "valuation_bands": {
+    "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
+    "pe": {
+      "label": "Trailing P/E",
+      "current": 20.15,
+      "denominator": 60.68,
+      "zone": "Fair",
+      "q10": 18.44,
+      "q30": 19.75,
+      "q50": 21.05,
+      "q70": 22.74,
+      "q90": 24.37,
+      "price_at_q10": 1118.94,
+      "price_at_q30": 1198.43,
+      "price_at_q50": 1277.31,
+      "price_at_q70": 1379.86,
+      "price_at_q90": 1478.77
+    },
+    "pb": {
+      "label": "Price / Book",
+      "current": 1.75,
+      "denominator": 697.92,
+      "zone": "Fair",
+      "q10": 1.6,
+      "q30": 1.72,
+      "q50": 1.83,
+      "q70": 1.98,
+      "q90": 2.12,
+      "price_at_q10": 1116.67,
+      "price_at_q30": 1200.42,
+      "price_at_q50": 1277.19,
+      "price_at_q70": 1381.88,
+      "price_at_q90": 1479.59
+    },
+    "ps": {
+      "label": "Price / Sales",
+      "current": 1.38,
+      "denominator": 886.09,
+      "zone": "Fair",
+      "q10": 1.26,
+      "q30": 1.35,
+      "q50": 1.44,
+      "q70": 1.56,
+      "q90": 1.67,
+      "price_at_q10": 1116.47,
+      "price_at_q30": 1196.22,
+      "price_at_q50": 1275.97,
+      "price_at_q70": 1382.3,
+      "price_at_q90": 1479.77
+    },
+    "series": [
+      {
+        "date": "2021-12-24",
+        "close": 1095.05
+      },
+      {
+        "date": "2022-01-07",
+        "close": 1124.21
+      },
+      {
+        "date": "2022-01-21",
+        "close": 1143.53
+      },
+      {
+        "date": "2022-02-04",
+        "close": 1075.89
+      },
+      {
+        "date": "2022-02-18",
+        "close": 1118.86
+      },
+      {
+        "date": "2022-03-04",
+        "close": 1073.24
+      },
+      {
+        "date": "2022-03-18",
+        "close": 1145.3
+      },
+      {
+        "date": "2022-04-01",
+        "close": 1225.67
+      },
+      {
+        "date": "2022-04-15",
+        "close": 1177.59
+      },
+      {
+        "date": "2022-04-29",
+        "close": 1287.7
+      },
+      {
+        "date": "2022-05-13",
+        "close": 1119.88
+      },
+      {
+        "date": "2022-05-27",
+        "close": 1188.41
+      },
+      {
+        "date": "2022-06-10",
+        "close": 1252.63
+      },
+      {
+        "date": "2022-06-24",
+        "close": 1153.77
+      },
+      {
+        "date": "2022-07-08",
+        "close": 1103.63
+      },
+      {
+        "date": "2022-07-22",
+        "close": 1155.18
+      },
+      {
+        "date": "2022-08-05",
+        "close": 1169.44
+      },
+      {
+        "date": "2022-08-19",
+        "close": 1206.29
+      },
+      {
+        "date": "2022-09-02",
+        "close": 1167.83
+      },
+      {
+        "date": "2022-09-16",
+        "close": 1153.38
+      },
+      {
+        "date": "2022-09-30",
+        "close": 1097.33
+      },
+      {
+        "date": "2022-10-14",
+        "close": 1094.08
+      },
+      {
+        "date": "2022-10-28",
+        "close": 1165.82
+      },
+      {
+        "date": "2022-11-11",
+        "close": 1214.58
+      },
+      {
+        "date": "2022-11-25",
+        "close": 1208.02
+      },
+      {
+        "date": "2022-12-09",
+        "close": 1204.1
+      },
+      {
+        "date": "2022-12-23",
+        "close": 1154.76
+      },
+      {
+        "date": "2023-01-06",
+        "close": 1170.78
+      },
+      {
+        "date": "2023-01-20",
+        "close": 1127.28
+      },
+      {
+        "date": "2023-02-03",
+        "close": 1074.83
+      },
+      {
+        "date": "2023-02-17",
+        "close": 1126.15
+      },
+      {
+        "date": "2023-03-03",
+        "close": 1100.86
+      },
+      {
+        "date": "2023-03-17",
+        "close": 1025.96
+      },
+      {
+        "date": "2023-03-31",
+        "close": 1075.78
+      },
+      {
+        "date": "2023-04-14",
+        "close": 1087.06
+      },
+      {
+        "date": "2023-04-28",
+        "close": 1117.06
+      },
+      {
+        "date": "2023-05-12",
+        "close": 1146.53
+      },
+      {
+        "date": "2023-05-26",
+        "close": 1156.75
+      },
+      {
+        "date": "2023-06-09",
+        "close": 1145.42
+      },
+      {
+        "date": "2023-06-23",
+        "close": 1160.56
+      },
+      {
+        "date": "2023-07-07",
+        "close": 1215.41
+      },
+      {
+        "date": "2023-07-21",
+        "close": 1269.38
+      },
+      {
+        "date": "2023-08-04",
+        "close": 1254.78
+      },
+      {
+        "date": "2023-08-18",
+        "close": 1278.4
+      },
+      {
+        "date": "2023-09-01",
+        "close": 1206.32
+      },
+      {
+        "date": "2023-09-15",
+        "close": 1228.93
+      },
+      {
+        "date": "2023-09-29",
+        "close": 1172.5
+      },
+      {
+        "date": "2023-10-13",
+        "close": 1174.65
+      },
+      {
+        "date": "2023-10-27",
+        "close": 1132.9
+      },
+      {
+        "date": "2023-11-10",
+        "close": 1157.45
+      },
+      {
+        "date": "2023-11-24",
+        "close": 1196.95
+      },
+      {
+        "date": "2023-12-08",
+        "close": 1227.88
+      },
+      {
+        "date": "2023-12-22",
+        "close": 1282.53
+      },
+      {
+        "date": "2024-01-05",
+        "close": 1303.85
+      },
+      {
+        "date": "2024-01-19",
+        "close": 1367.45
+      },
+      {
+        "date": "2024-02-02",
+        "close": 1457.7
+      },
+      {
+        "date": "2024-02-16",
+        "close": 1460.57
+      },
+      {
+        "date": "2024-03-01",
+        "close": 1492.12
+      },
+      {
+        "date": "2024-03-15",
+        "close": 1418.22
+      },
+      {
+        "date": "2024-03-29",
+        "close": 1485.85
+      },
+      {
+        "date": "2024-04-12",
+        "close": 1467.15
+      },
+      {
+        "date": "2024-04-26",
+        "close": 1452.55
+      },
+      {
+        "date": "2024-05-10",
+        "close": 1407.43
+      },
+      {
+        "date": "2024-05-24",
+        "close": 1480.25
+      },
+      {
+        "date": "2024-06-07",
+        "close": 1469.95
+      },
+      {
+        "date": "2024-06-21",
+        "close": 1454.2
+      },
+      {
+        "date": "2024-07-05",
+        "close": 1588.62
+      },
+      {
+        "date": "2024-07-19",
+        "close": 1555.15
+      },
+      {
+        "date": "2024-08-02",
+        "close": 1499.32
+      },
+      {
+        "date": "2024-08-16",
+        "close": 1478.2
+      },
+      {
+        "date": "2024-08-30",
+        "close": 1509.62
+      },
+      {
+        "date": "2024-09-13",
+        "close": 1472.62
+      },
+      {
+        "date": "2024-09-27",
+        "close": 1526.18
+      },
+      {
+        "date": "2024-10-11",
+        "close": 1372.1
+      },
+      {
+        "date": "2024-10-25",
+        "close": 1327.85
+      },
+      {
+        "date": "2024-11-08",
+        "close": 1283.75
+      },
+      {
+        "date": "2024-11-22",
+        "close": 1265.4
+      },
+      {
+        "date": "2024-12-06",
+        "close": 1311.55
+      },
+      {
+        "date": "2024-12-20",
+        "close": 1205.3
+      },
+      {
+        "date": "2025-01-03",
+        "close": 1251.15
+      },
+      {
+        "date": "2025-01-17",
+        "close": 1302.35
+      },
+      {
+        "date": "2025-01-31",
+        "close": 1265.1
+      },
+      {
+        "date": "2025-02-14",
+        "close": 1217.25
+      },
+      {
+        "date": "2025-02-28",
+        "close": 1200.1
+      },
+      {
+        "date": "2025-03-14",
+        "close": 1247.9
+      },
+      {
+        "date": "2025-03-28",
+        "close": 1275.1
+      },
+      {
+        "date": "2025-04-11",
+        "close": 1218.95
+      },
+      {
+        "date": "2025-04-25",
+        "close": 1300.4
+      },
+      {
+        "date": "2025-05-09",
+        "close": 1377.2
+      },
+      {
+        "date": "2025-05-23",
+        "close": 1426.8
+      },
+      {
+        "date": "2025-06-06",
+        "close": 1443.5
+      },
+      {
+        "date": "2025-06-20",
+        "close": 1466.2
+      },
+      {
+        "date": "2025-07-04",
+        "close": 1527.3
+      },
+      {
+        "date": "2025-07-18",
+        "close": 1476.0
+      },
+      {
+        "date": "2025-08-01",
+        "close": 1393.7
+      },
+      {
+        "date": "2025-08-15",
+        "close": 1373.8
+      },
+      {
+        "date": "2025-08-29",
+        "close": 1357.2
+      },
+      {
+        "date": "2025-09-12",
+        "close": 1395.0
+      },
+      {
+        "date": "2025-09-26",
+        "close": 1377.6
+      },
+      {
+        "date": "2025-10-10",
+        "close": 1381.7
+      },
+      {
+        "date": "2025-10-24",
+        "close": 1451.6
+      },
+      {
+        "date": "2025-11-07",
+        "close": 1478.0
+      },
+      {
+        "date": "2025-11-21",
+        "close": 1546.6
+      },
+      {
+        "date": "2025-12-05",
+        "close": 1540.6
+      },
+      {
+        "date": "2025-12-19",
+        "close": 1565.1
+      },
+      {
+        "date": "2026-01-02",
+        "close": 1592.3
+      },
+      {
+        "date": "2026-01-16",
+        "close": 1457.9
+      },
+      {
+        "date": "2026-01-30",
+        "close": 1395.4
+      },
+      {
+        "date": "2026-02-13",
+        "close": 1419.6
+      },
+      {
+        "date": "2026-02-27",
+        "close": 1393.9
+      },
+      {
+        "date": "2026-03-13",
+        "close": 1380.7
+      },
+      {
+        "date": "2026-03-27",
+        "close": 1348.1
+      },
+      {
+        "date": "2026-04-10",
+        "close": 1350.2
+      },
+      {
+        "date": "2026-04-24",
+        "close": 1327.8
+      },
+      {
+        "date": "2026-05-08",
+        "close": 1435.2
+      },
+      {
+        "date": "2026-05-22",
+        "close": 1354.5
+      },
+      {
+        "date": "2026-06-05",
+        "close": 1291.0
+      },
+      {
+        "date": "2026-06-19",
+        "close": 1309.5
+      },
+      {
+        "date": "2026-07-03",
+        "close": 1304.0
+      },
+      {
+        "date": "2026-07-17",
+        "close": 1327.2
+      },
+      {
+        "date": "2026-07-31",
+        "close": 1307.8
+      },
+      {
+        "date": "2026-08-14",
+        "close": 1310.0
+      },
+      {
+        "date": "2026-08-28",
+        "close": 1287.0
+      },
+      {
+        "date": "2026-09-11",
+        "close": 1257.5
+      },
+      {
+        "date": "2026-09-25",
+        "close": 1226.0
+      },
+      {
+        "date": "2026-10-09",
+        "close": 1170.3
+      },
+      {
+        "date": "2026-10-23",
+        "close": 1190.0
+      },
+      {
+        "date": "2026-11-06",
+        "close": 1320.0
+      },
+      {
+        "date": "2026-11-20",
+        "close": 1377.5
+      },
+      {
+        "date": "2026-12-04",
+        "close": 1341.6
+      },
+      {
+        "date": "2026-12-18",
+        "close": 1246.0
+      },
+      {
+        "date": "2026-12-25",
+        "close": 1222.9
+      }
+    ]
+  },
+  "dividends": {
+    "has_dividends": true,
+    "current_yield_pct": 0.48,
+    "payout_ratio_pct": 9.89,
+    "streak_years": 10,
+    "cagr_3y_pct": 10.1,
+    "cagr_5y_pct": 11.4,
+    "latest_hike_pct": 9.1,
+    "status_label": "Dividend Grower",
+    "annual_dps": [
+      {
+        "year": 2017,
+        "dps": 2.72,
+        "payout_pct": null
+      },
+      {
+        "year": 2018,
+        "dps": 2.97,
+        "payout_pct": null
+      },
+      {
+        "year": 2019,
+        "dps": 3.22,
+        "payout_pct": null
+      },
+      {
+        "year": 2020,
+        "dps": 3.25,
+        "payout_pct": null
+      },
+      {
+        "year": 2021,
+        "dps": 3.5,
+        "payout_pct": null
+      },
+      {
+        "year": 2022,
+        "dps": 4.0,
+        "payout_pct": null
+      },
+      {
+        "year": 2023,
+        "dps": 4.5,
+        "payout_pct": 9.1
+      },
+      {
+        "year": 2024,
+        "dps": 5.0,
+        "payout_pct": 9.7
+      },
+      {
+        "year": 2025,
+        "dps": 5.5,
+        "payout_pct": 10.7
+      },
+      {
+        "year": 2026,
+        "dps": 6.0,
+        "payout_pct": 10.1
+      }
+    ]
+  },
+  "officers": [
+    {
+      "name": "Mr. Mukesh Dhirubhai Ambani",
+      "title": "Chairman & MD",
+      "age": 68,
+      "total_pay_cr": null
+    },
+    {
+      "name": "Mr. Nikhil Rasiklal Meswani",
+      "title": "Executive Director",
+      "age": 59,
+      "total_pay_cr": 25.0
+    },
+    {
+      "name": "Mr. Hital Rasiklal Meswani",
+      "title": "Executive Director",
+      "age": 57,
+      "total_pay_cr": 25.0
+    },
+    {
+      "name": "Mr. Panda Madhusudana Siva Prasad",
+      "title": "Executive Director",
+      "age": 73,
+      "total_pay_cr": 20.58
+    },
+    {
+      "name": "Mr. Anant Mukesh Ambani",
+      "title": "Whole-Time Director",
+      "age": 30,
+      "total_pay_cr": 12.39
+    },
+    {
+      "name": "Ms. Parul  Sharma",
+      "title": "Group President",
+      "age": null,
+      "total_pay_cr": null
+    },
+    {
+      "name": "Mr. Srikanth  Venkatachari",
+      "title": "Chief Financial Officer",
+      "age": 59,
+      "total_pay_cr": null
+    },
+    {
+      "name": "Mr. Mahesh  Marve",
+      "title": "Head of Research & Technology",
+      "age": null,
+      "total_pay_cr": null
+    }
+  ],
+  "financials": {
+    "annual_income_cr": [
+      {
+        "period": "2023-03-31",
+        "revenue": 891311.0,
+        "gross_profit": 205937.0,
+        "operating_income": 102015.0,
+        "ebitda": 154765.0,
+        "net_income": 66702.0,
+        "diluted_eps": 49.3
+      },
+      {
+        "period": "2024-03-31",
+        "revenue": 914472.0,
+        "gross_profit": 226465.0,
+        "operating_income": 111666.0,
+        "ebitda": 175288.0,
+        "net_income": 69621.0,
+        "diluted_eps": 51.45
+      },
+      {
+        "period": "2025-03-31",
+        "revenue": 980136.0,
+        "gross_profit": 242006.0,
+        "operating_income": 112462.0,
+        "ebitda": 179871.0,
+        "net_income": 69648.0,
+        "diluted_eps": 51.47
+      },
+      {
+        "period": "2026-03-31",
+        "revenue": 1075675.0,
+        "gross_profit": 270395.0,
+        "operating_income": 121377.0,
+        "ebitda": 202076.0,
+        "net_income": 80775.0,
+        "diluted_eps": 59.69
+      }
+    ],
+    "annual_balance_cr": [
+      {
+        "period": "2023-03-31",
+        "total_assets": 1607431.0,
+        "total_liabilities": 778550.0,
+        "total_equity": 715872.0,
+        "total_debt": 334392.0,
+        "cash_and_equivalents": 34156.0
+      },
+      {
+        "period": "2024-03-31",
+        "total_assets": 1755986.0,
+        "total_liabilities": 830198.0,
+        "total_equity": 793481.0,
+        "total_debt": 346142.0,
+        "cash_and_equivalents": 93540.0
+      },
+      {
+        "period": "2025-03-31",
+        "total_assets": 1950121.0,
+        "total_liabilities": 940495.0,
+        "total_equity": 843200.0,
+        "total_debt": 369575.0,
+        "cash_and_equivalents": 100645.0
+      },
+      {
+        "period": "2026-03-31",
+        "total_assets": 2178140.0,
+        "total_liabilities": 1092274.0,
+        "total_equity": 904030.0,
+        "total_debt": 398000.0,
+        "cash_and_equivalents": 137327.0
+      }
+    ],
+    "annual_cashflow_cr": [
+      {
+        "period": "2023-03-31",
+        "operating_cash_flow": 115032.0,
+        "capex": -140988.0,
+        "free_cash_flow": -25956.0,
+        "dividends_paid": -5083.0,
+        "stock_repurchases": null
+      },
+      {
+        "period": "2024-03-31",
+        "operating_cash_flow": 158788.0,
+        "capex": -152883.0,
+        "free_cash_flow": 5905.0,
+        "dividends_paid": -6089.0,
+        "stock_repurchases": null
+      },
+      {
+        "period": "2025-03-31",
+        "operating_cash_flow": 178703.0,
+        "capex": -139967.0,
+        "free_cash_flow": 38736.0,
+        "dividends_paid": -6766.0,
+        "stock_repurchases": null
+      },
+      {
+        "period": "2026-03-31",
+        "operating_cash_flow": 192113.0,
+        "capex": -122916.0,
+        "free_cash_flow": 69197.0,
+        "dividends_paid": -7443.0,
+        "stock_repurchases": null
+      }
+    ],
+    "quarterly_income_cr": [
+      {
+        "period": "2025-09-30",
+        "revenue": 258898.0,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": 13.42
+      },
+      {
+        "period": "2025-12-31",
+        "revenue": 269496.0,
+        "gross_profit": 78655.0,
+        "operating_income": 31396.0,
+        "ebitda": 36310.0,
+        "net_income": 18645.0,
+        "diluted_eps": 13.78
+      },
+      {
+        "period": "2026-03-31",
+        "revenue": 298621.0,
+        "gross_profit": 78209.0,
+        "operating_income": 29333.0,
+        "ebitda": 33780.0,
+        "net_income": 16971.0,
+        "diluted_eps": 12.54
+      },
+      {
+        "period": "2026-06-30",
+        "revenue": 311850.0,
+        "gross_profit": 83004.0,
+        "operating_income": 32417.0,
+        "ebitda": 38967.0,
+        "net_income": 20946.0,
+        "diluted_eps": 15.48
+      },
+      {
+        "period": "2026-09-30",
+        "revenue": 332861.0,
+        "gross_profit": 89603.0,
+        "operating_income": 41301.0,
+        "ebitda": 47094.0,
+        "net_income": 25548.0,
+        "diluted_eps": 18.88
+      }
+    ]
+  },
+  "price_history_weekly": [
+    {
+      "date": "2024-07-05",
+      "open": 1562.53,
+      "high": 1598.5,
+      "low": 1542.78,
+      "close": 1588.62,
+      "volume": 43630058,
+      "ma30w": 1433.8,
+      "ma50d": 1463.51,
+      "ma200d": 1350.94,
+      "nifty_close": 24323.85,
+      "rs_norm": 125.31
+    },
+    {
+      "date": "2024-07-12",
+      "open": 1589.0,
+      "high": 1608.8,
+      "low": 1563.15,
+      "close": 1596.72,
+      "volume": 48461116,
+      "ma30w": 1445.43,
+      "ma50d": 1476.68,
+      "ma200d": 1360.04,
+      "nifty_close": 24502.15,
+      "rs_norm": 125.03
+    },
+    {
+      "date": "2024-07-19",
+      "open": 1604.45,
+      "high": 1605.85,
+      "low": 1552.8,
+      "close": 1555.15,
+      "volume": 40155290,
+      "ma30w": 1454.52,
+      "ma50d": 1488.55,
+      "ma200d": 1367.51,
+      "nifty_close": 24530.9,
+      "rs_norm": 121.63
+    },
+    {
+      "date": "2024-07-26",
+      "open": 1537.25,
+      "high": 1537.5,
+      "low": 1463.0,
+      "close": 1509.03,
+      "volume": 72019598,
+      "ma30w": 1461.74,
+      "ma50d": 1497.41,
+      "ma200d": 1375.59,
+      "nifty_close": 24834.85,
+      "rs_norm": 116.58
+    },
+    {
+      "date": "2024-08-02",
+      "open": 1511.95,
+      "high": 1527.5,
+      "low": 1493.28,
+      "close": 1499.32,
+      "volume": 46856574,
+      "ma30w": 1468.26,
+      "ma50d": 1504.99,
+      "ma200d": 1384.33,
+      "nifty_close": 24717.7,
+      "rs_norm": 116.38
+    },
+    {
+      "date": "2024-08-09",
+      "open": 1480.0,
+      "high": 1483.9,
+      "low": 1433.25,
+      "close": 1474.3,
+      "volume": 54094426,
+      "ma30w": 1471.71,
+      "ma50d": 1504.23,
+      "ma200d": 1391.66,
+      "nifty_close": 24367.5,
+      "rs_norm": 116.08
+    },
+    {
+      "date": "2024-08-16",
+      "open": 1470.0,
+      "high": 1480.4,
+      "low": 1453.7,
+      "close": 1478.2,
+      "volume": 30134016,
+      "ma30w": 1475.4,
+      "ma50d": 1506.26,
+      "ma200d": 1397.66,
+      "nifty_close": 24541.15,
+      "rs_norm": 115.56
+    },
+    {
+      "date": "2024-08-23",
+      "open": 1482.5,
+      "high": 1511.32,
+      "low": 1480.5,
+      "close": 1499.97,
+      "volume": 49674982,
+      "ma30w": 1480.3,
+      "ma50d": 1510.88,
+      "ma200d": 1406.78,
+      "nifty_close": 24823.15,
+      "rs_norm": 115.94
+    },
+    {
+      "date": "2024-08-30",
+      "open": 1506.97,
+      "high": 1539.72,
+      "low": 1493.0,
+      "close": 1509.62,
+      "volume": 104633644,
+      "ma30w": 1482.03,
+      "ma50d": 1514.8,
+      "ma200d": 1415.65,
+      "nifty_close": 25235.9,
+      "rs_norm": 114.77
+    },
+    {
+      "date": "2024-09-06",
+      "open": 1510.88,
+      "high": 1526.8,
+      "low": 1461.62,
+      "close": 1464.82,
+      "volume": 69806352,
+      "ma30w": 1482.16,
+      "ma50d": 1518.0,
+      "ma200d": 1424.08,
+      "nifty_close": 24852.15,
+      "rs_norm": 113.09
+    },
+    {
+      "date": "2024-09-13",
+      "open": 1466.5,
+      "high": 1486.0,
+      "low": 1445.88,
+      "close": 1472.62,
+      "volume": 60599464,
+      "ma30w": 1482.57,
+      "ma50d": 1509.09,
+      "ma200d": 1431.37,
+      "nifty_close": 25356.5,
+      "rs_norm": 111.43
+    },
+    {
+      "date": "2024-09-20",
+      "open": 1477.55,
+      "high": 1495.0,
+      "low": 1455.55,
+      "close": 1485.93,
+      "volume": 67845038,
+      "ma30w": 1482.31,
+      "ma50d": 1497.98,
+      "ma200d": 1438.31,
+      "nifty_close": 25790.95,
+      "rs_norm": 110.54
+    },
+    {
+      "date": "2024-09-27",
+      "open": 1491.0,
+      "high": 1533.47,
+      "low": 1480.2,
+      "close": 1526.18,
+      "volume": 72455236,
+      "ma30w": 1483.44,
+      "ma50d": 1489.25,
+      "ma200d": 1445.74,
+      "nifty_close": 26178.95,
+      "rs_norm": 111.85
+    },
+    {
+      "date": "2024-10-04",
+      "open": 1519.4,
+      "high": 1524.97,
+      "low": 1381.78,
+      "close": 1386.53,
+      "volume": 118270626,
+      "ma30w": 1480.36,
+      "ma50d": 1483.15,
+      "ma200d": 1449.83,
+      "nifty_close": 25014.6,
+      "rs_norm": 106.35
+    },
+    {
+      "date": "2024-10-11",
+      "open": 1393.5,
+      "high": 1401.0,
+      "low": 1361.38,
+      "close": 1372.1,
+      "volume": 83851526,
+      "ma30w": 1478.83,
+      "ma50d": 1470.07,
+      "ma200d": 1453.41,
+      "nifty_close": 24964.25,
+      "rs_norm": 105.45
+    },
+    {
+      "date": "2024-10-18",
+      "open": 1379.45,
+      "high": 1380.07,
+      "low": 1337.62,
+      "close": 1359.3,
+      "volume": 93644776,
+      "ma30w": 1475.64,
+      "ma50d": 1458.14,
+      "ma200d": 1455.37,
+      "nifty_close": 24854.05,
+      "rs_norm": 104.93
+    },
+    {
+      "date": "2024-10-25",
+      "open": 1367.12,
+      "high": 1376.0,
+      "low": 1322.0,
+      "close": 1327.85,
+      "volume": 87867540,
+      "ma30w": 1470.37,
+      "ma50d": 1446.32,
+      "ma200d": 1456.51,
+      "nifty_close": 24180.8,
+      "rs_norm": 105.36
+    },
+    {
+      "date": "2024-11-01",
+      "open": 1337.0,
+      "high": 1353.0,
+      "low": 1320.3,
+      "close": 1338.65,
+      "volume": 46276119,
+      "ma30w": 1466.32,
+      "ma50d": 1430.92,
+      "ma200d": 1457.57,
+      "nifty_close": 24304.35,
+      "rs_norm": 105.67
+    },
+    {
+      "date": "2024-11-08",
+      "open": 1337.85,
+      "high": 1340.0,
+      "low": 1275.0,
+      "close": 1283.75,
+      "volume": 87115958,
+      "ma30w": 1460.21,
+      "ma50d": 1410.71,
+      "ma200d": 1456.06,
+      "nifty_close": 24148.2,
+      "rs_norm": 102.0
+    },
+    {
+      "date": "2024-11-15",
+      "open": 1278.95,
+      "high": 1289.3,
+      "low": 1249.5,
+      "close": 1267.6,
+      "volume": 46973909,
+      "ma30w": 1453.46,
+      "ma50d": 1391.06,
+      "ma200d": 1454.26,
+      "nifty_close": 23532.7,
+      "rs_norm": 103.35
+    },
+    {
+      "date": "2024-11-22",
+      "open": 1267.6,
+      "high": 1281.5,
+      "low": 1217.25,
+      "close": 1265.4,
+      "volume": 67710157,
+      "ma30w": 1447.22,
+      "ma50d": 1373.24,
+      "ma200d": 1451.45,
+      "nifty_close": 23907.25,
+      "rs_norm": 101.55
+    },
+    {
+      "date": "2024-11-29",
+      "open": 1290.0,
+      "high": 1304.45,
+      "low": 1269.05,
+      "close": 1292.2,
+      "volume": 75973363,
+      "ma30w": 1442.49,
+      "ma50d": 1355.06,
+      "ma200d": 1447.76,
+      "nifty_close": 24131.1,
+      "rs_norm": 102.74
+    },
+    {
+      "date": "2024-12-06",
+      "open": 1288.0,
+      "high": 1329.95,
+      "low": 1277.05,
+      "close": 1311.55,
+      "volume": 73398411,
+      "ma30w": 1439.3,
+      "ma50d": 1338.53,
+      "ma200d": 1444.28,
+      "nifty_close": 24677.8,
+      "rs_norm": 101.97
+    },
+    {
+      "date": "2024-12-13",
+      "open": 1303.0,
+      "high": 1315.0,
+      "low": 1239.6,
+      "close": 1272.85,
+      "volume": 91955139,
+      "ma30w": 1433.87,
+      "ma50d": 1317.22,
+      "ma200d": 1439.46,
+      "nifty_close": 24768.3,
+      "rs_norm": 98.6
+    },
+    {
+      "date": "2024-12-20",
+      "open": 1275.0,
+      "high": 1281.0,
+      "low": 1201.5,
+      "close": 1205.3,
+      "volume": 74177300,
+      "ma30w": 1424.7,
+      "ma50d": 1302.54,
+      "ma200d": 1433.4,
+      "nifty_close": 23587.5,
+      "rs_norm": 98.04
+    },
+    {
+      "date": "2024-12-27",
+      "open": 1215.0,
+      "high": 1233.55,
+      "low": 1213.2,
+      "close": 1221.05,
+      "volume": 33804316,
+      "ma30w": 1417.72,
+      "ma50d": 1291.0,
+      "ma200d": 1428.23,
+      "nifty_close": 23813.4,
+      "rs_norm": 98.38
+    },
+    {
+      "date": "2025-01-03",
+      "open": 1216.4,
+      "high": 1262.05,
+      "low": 1206.15,
+      "close": 1251.15,
+      "volume": 52124209,
+      "ma30w": 1410.43,
+      "ma50d": 1278.16,
+      "ma200d": 1421.81,
+      "nifty_close": 24004.75,
+      "rs_norm": 100.0
+    },
+    {
+      "date": "2025-01-10",
+      "open": 1253.95,
+      "high": 1271.05,
+      "low": 1215.0,
+      "close": 1241.9,
+      "volume": 65148886,
+      "ma30w": 1402.58,
+      "ma50d": 1268.97,
+      "ma200d": 1417.18,
+      "nifty_close": 23431.5,
+      "rs_norm": 101.69
+    },
+    {
+      "date": "2025-01-17",
+      "open": 1230.0,
+      "high": 1326.0,
+      "low": 1226.4,
+      "close": 1302.35,
+      "volume": 79922863,
+      "ma30w": 1397.51,
+      "ma50d": 1262.52,
+      "ma200d": 1412.26,
+      "nifty_close": 23203.2,
+      "rs_norm": 107.69
+    },
+    {
+      "date": "2025-01-24",
+      "open": 1316.0,
+      "high": 1316.0,
+      "low": 1243.5,
+      "close": 1246.3,
+      "volume": 61833462,
+      "ma30w": 1386.88,
+      "ma50d": 1260.61,
+      "ma200d": 1407.13,
+      "nifty_close": 23092.2,
+      "rs_norm": 103.55
+    },
+    {
+      "date": "2025-01-31",
+      "open": 1239.1,
+      "high": 1267.0,
+      "low": 1218.5,
+      "close": 1265.1,
+      "volume": 41886071,
+      "ma30w": 1376.09,
+      "ma50d": 1260.06,
+      "ma200d": 1401.44,
+      "nifty_close": 23508.4,
+      "rs_norm": 103.25
+    },
+    {
+      "date": "2025-02-07",
+      "open": 1265.1,
+      "high": 1290.5,
+      "low": 1237.55,
+      "close": 1266.7,
+      "volume": 61894179,
+      "ma30w": 1365.09,
+      "ma50d": 1258.42,
+      "ma200d": 1395.53,
+      "nifty_close": 23559.95,
+      "rs_norm": 103.15
+    },
+    {
+      "date": "2025-02-14",
+      "open": 1264.5,
+      "high": 1266.5,
+      "low": 1193.35,
+      "close": 1217.25,
+      "volume": 55771701,
+      "ma30w": 1353.83,
+      "ma50d": 1249.69,
+      "ma200d": 1389.74,
+      "nifty_close": 22929.25,
+      "rs_norm": 101.85
+    },
+    {
+      "date": "2025-02-21",
+      "open": 1211.1,
+      "high": 1240.0,
+      "low": 1204.5,
+      "close": 1228.15,
+      "volume": 35756878,
+      "ma30w": 1344.47,
+      "ma50d": 1244.59,
+      "ma200d": 1384.74,
+      "nifty_close": 22795.9,
+      "rs_norm": 103.37
+    },
+    {
+      "date": "2025-02-28",
+      "open": 1216.55,
+      "high": 1223.25,
+      "low": 1193.3,
+      "close": 1200.1,
+      "volume": 53241193,
+      "ma30w": 1334.49,
+      "ma50d": 1241.15,
+      "ma200d": 1380.74,
+      "nifty_close": 22124.7,
+      "rs_norm": 104.07
+    },
+    {
+      "date": "2025-03-07",
+      "open": 1204.0,
+      "high": 1254.8,
+      "low": 1156.0,
+      "close": 1249.8,
+      "volume": 68929385,
+      "ma30w": 1327.01,
+      "ma50d": 1238.76,
+      "ma200d": 1374.71,
+      "nifty_close": 22552.5,
+      "rs_norm": 106.32
+    },
+    {
+      "date": "2025-03-14",
+      "open": 1245.0,
+      "high": 1264.15,
+      "low": 1229.75,
+      "close": 1247.9,
+      "volume": 43503714,
+      "ma30w": 1319.33,
+      "ma50d": 1240.79,
+      "ma200d": 1370.22,
+      "nifty_close": 22397.2,
+      "rs_norm": 106.9
+    },
+    {
+      "date": "2025-03-21",
+      "open": 1242.15,
+      "high": 1281.0,
+      "low": 1233.1,
+      "close": 1276.35,
+      "volume": 70555562,
+      "ma30w": 1311.88,
+      "ma50d": 1241.59,
+      "ma200d": 1365.56,
+      "nifty_close": 23350.4,
+      "rs_norm": 104.87
+    },
+    {
+      "date": "2025-03-28",
+      "open": 1291.0,
+      "high": 1307.7,
+      "low": 1268.75,
+      "close": 1275.1,
+      "volume": 79263150,
+      "ma30w": 1304.06,
+      "ma50d": 1245.08,
+      "ma200d": 1361.38,
+      "nifty_close": 23519.35,
+      "rs_norm": 104.02
+    },
+    {
+      "date": "2025-04-04",
+      "open": 1264.6,
+      "high": 1277.9,
+      "low": 1193.15,
+      "close": 1204.7,
+      "volume": 47585256,
+      "ma30w": 1295.39,
+      "ma50d": 1241.06,
+      "ma200d": 1356.73,
+      "nifty_close": 22904.45,
+      "rs_norm": 100.91
+    },
+    {
+      "date": "2025-04-11",
+      "open": 1132.2,
+      "high": 1222.65,
+      "low": 1114.85,
+      "close": 1218.95,
+      "volume": 63158492,
+      "ma30w": 1286.93,
+      "ma50d": 1236.62,
+      "ma200d": 1351.35,
+      "nifty_close": 22828.55,
+      "rs_norm": 102.45
+    },
+    {
+      "date": "2025-04-18",
+      "open": 1251.0,
+      "high": 1280.2,
+      "low": 1227.6,
+      "close": 1274.5,
+      "volume": 37025400,
+      "ma30w": 1279.89,
+      "ma50d": 1236.63,
+      "ma200d": 1347.62,
+      "nifty_close": 23851.65,
+      "rs_norm": 102.52
+    },
+    {
+      "date": "2025-04-25",
+      "open": 1270.0,
+      "high": 1325.2,
+      "low": 1267.0,
+      "close": 1300.4,
+      "volume": 58862511,
+      "ma30w": 1272.36,
+      "ma50d": 1239.29,
+      "ma200d": 1341.08,
+      "nifty_close": 24039.35,
+      "rs_norm": 103.79
+    },
+    {
+      "date": "2025-05-02",
+      "open": 1340.0,
+      "high": 1426.7,
+      "low": 1320.2,
+      "close": 1419.8,
+      "volume": 102132052,
+      "ma30w": 1273.47,
+      "ma50d": 1251.73,
+      "ma200d": 1337.23,
+      "nifty_close": 24346.7,
+      "rs_norm": 111.89
+    },
+    {
+      "date": "2025-05-09",
+      "open": 1431.0,
+      "high": 1439.5,
+      "low": 1374.5,
+      "close": 1377.2,
+      "volume": 69985014,
+      "ma30w": 1273.64,
+      "ma50d": 1270.35,
+      "ma200d": 1332.75,
+      "nifty_close": 24008.0,
+      "rs_norm": 110.06
+    },
+    {
+      "date": "2025-05-16",
+      "open": 1400.0,
+      "high": 1461.4,
+      "low": 1400.0,
+      "close": 1456.4,
+      "volume": 56866043,
+      "ma30w": 1276.88,
+      "ma50d": 1292.36,
+      "ma200d": 1331.03,
+      "nifty_close": 25019.8,
+      "rs_norm": 111.68
+    },
+    {
+      "date": "2025-05-23",
+      "open": 1452.1,
+      "high": 1454.6,
+      "low": 1396.9,
+      "close": 1426.8,
+      "volume": 42212064,
+      "ma30w": 1280.18,
+      "ma50d": 1316.61,
+      "ma200d": 1328.87,
+      "nifty_close": 24853.15,
+      "rs_norm": 110.15
+    },
+    {
+      "date": "2025-05-30",
+      "open": 1432.0,
+      "high": 1441.0,
+      "low": 1408.6,
+      "close": 1420.9,
+      "volume": 50988370,
+      "ma30w": 1282.92,
+      "ma50d": 1333.97,
+      "ma200d": 1327.83,
+      "nifty_close": 24750.7,
+      "rs_norm": 110.14
+    },
+    {
+      "date": "2025-06-06",
+      "open": 1412.1,
+      "high": 1454.7,
+      "low": 1395.6,
+      "close": 1443.5,
+      "volume": 49377099,
+      "ma30w": 1288.24,
+      "ma50d": 1351.13,
+      "ma200d": 1326.78,
+      "nifty_close": 25003.05,
+      "rs_norm": 110.77
+    },
+    {
+      "date": "2025-06-13",
+      "open": 1457.0,
+      "high": 1468.6,
+      "low": 1414.3,
+      "close": 1427.9,
+      "volume": 42579396,
+      "ma30w": 1293.59,
+      "ma50d": 1366.97,
+      "ma200d": 1325.4,
+      "nifty_close": 24718.6,
+      "rs_norm": 110.83
+    },
+    {
+      "date": "2025-06-20",
+      "open": 1426.9,
+      "high": 1471.0,
+      "low": 1424.4,
+      "close": 1466.2,
+      "volume": 64524292,
+      "ma30w": 1300.28,
+      "ma50d": 1388.48,
+      "ma200d": 1323.68,
+      "nifty_close": 25112.4,
+      "rs_norm": 112.02
+    },
+    {
+      "date": "2025-06-27",
+      "open": 1453.0,
+      "high": 1522.0,
+      "low": 1442.0,
+      "close": 1515.4,
+      "volume": 55692618,
+      "ma30w": 1307.72,
+      "ma50d": 1414.88,
+      "ma200d": 1323.12,
+      "nifty_close": 25637.8,
+      "rs_norm": 113.41
+    },
+    {
+      "date": "2025-07-04",
+      "open": 1513.8,
+      "high": 1531.9,
+      "low": 1496.0,
+      "close": 1527.3,
+      "volume": 43025844,
+      "ma30w": 1314.91,
+      "ma50d": 1437.48,
+      "ma200d": 1324.45,
+      "nifty_close": 25461.0,
+      "rs_norm": 115.09
+    },
+    {
+      "date": "2025-07-11",
+      "open": 1526.6,
+      "high": 1551.0,
+      "low": 1490.3,
+      "close": 1495.2,
+      "volume": 40575115,
+      "ma30w": 1322.32,
+      "ma50d": 1451.82,
+      "ma200d": 1325.69,
+      "nifty_close": 25149.85,
+      "rs_norm": 114.06
+    },
+    {
+      "date": "2025-07-18",
+      "open": 1492.2,
+      "high": 1500.0,
+      "low": 1469.1,
+      "close": 1476.0,
+      "volume": 51005214,
+      "ma30w": 1331.35,
+      "ma50d": 1459.11,
+      "ma200d": 1325.22,
+      "nifty_close": 24968.4,
+      "rs_norm": 113.42
+    },
+    {
+      "date": "2025-07-25",
+      "open": 1465.0,
+      "high": 1476.0,
+      "low": 1384.1,
+      "close": 1391.7,
+      "volume": 77788889,
+      "ma30w": 1337.03,
+      "ma50d": 1456.58,
+      "ma200d": 1324.99,
+      "nifty_close": 24837.0,
+      "rs_norm": 107.51
+    },
+    {
+      "date": "2025-08-01",
+      "open": 1392.3,
+      "high": 1423.3,
+      "low": 1382.2,
+      "close": 1393.7,
+      "volume": 53095280,
+      "ma30w": 1341.78,
+      "ma50d": 1453.94,
+      "ma200d": 1325.55,
+      "nifty_close": 24565.35,
+      "rs_norm": 108.85
+    },
+    {
+      "date": "2025-08-08",
+      "open": 1395.1,
+      "high": 1416.1,
+      "low": 1365.0,
+      "close": 1367.8,
+      "volume": 40233415,
+      "ma30w": 1345.98,
+      "ma50d": 1450.83,
+      "ma200d": 1326.4,
+      "nifty_close": 24363.3,
+      "rs_norm": 107.71
+    },
+    {
+      "date": "2025-08-15",
+      "open": 1370.0,
+      "high": 1401.9,
+      "low": 1361.2,
+      "close": 1373.8,
+      "volume": 36825299,
+      "ma30w": 1348.36,
+      "ma50d": 1447.59,
+      "ma200d": 1327.27,
+      "nifty_close": 24631.3,
+      "rs_norm": 107.01
+    },
+    {
+      "date": "2025-08-22",
+      "open": 1390.0,
+      "high": 1431.9,
+      "low": 1377.0,
+      "close": 1409.2,
+      "volume": 51735660,
+      "ma30w": 1353.79,
+      "ma50d": 1444.14,
+      "ma200d": 1329.06,
+      "nifty_close": 24870.1,
+      "rs_norm": 108.71
+    },
+    {
+      "date": "2025-08-29",
+      "open": 1414.7,
+      "high": 1419.5,
+      "low": 1350.0,
+      "close": 1357.2,
+      "volume": 50045321,
+      "ma30w": 1356.86,
+      "ma50d": 1440.41,
+      "ma200d": 1330.58,
+      "nifty_close": 24426.85,
+      "rs_norm": 106.6
+    },
+    {
+      "date": "2025-09-05",
+      "open": 1356.0,
+      "high": 1384.5,
+      "low": 1340.6,
+      "close": 1375.0,
+      "volume": 49597559,
+      "ma30w": 1360.47,
+      "ma50d": 1431.47,
+      "ma200d": 1332.96,
+      "nifty_close": 24741.0,
+      "rs_norm": 106.63
+    },
+    {
+      "date": "2025-09-12",
+      "open": 1380.0,
+      "high": 1396.3,
+      "low": 1368.7,
+      "close": 1395.0,
+      "volume": 41701427,
+      "ma30w": 1366.4,
+      "ma50d": 1418.5,
+      "ma200d": 1336.12,
+      "nifty_close": 25114.0,
+      "rs_norm": 106.57
+    },
+    {
+      "date": "2025-09-19",
+      "open": 1393.0,
+      "high": 1422.0,
+      "low": 1388.6,
+      "close": 1407.4,
+      "volume": 44397090,
+      "ma30w": 1372.37,
+      "ma50d": 1406.45,
+      "ma200d": 1339.02,
+      "nifty_close": 25327.05,
+      "rs_norm": 106.62
+    },
+    {
+      "date": "2025-09-26",
+      "open": 1403.9,
+      "high": 1410.7,
+      "low": 1366.0,
+      "close": 1377.6,
+      "volume": 48985683,
+      "ma30w": 1378.29,
+      "ma50d": 1395.38,
+      "ma200d": 1340.78,
+      "nifty_close": 24654.7,
+      "rs_norm": 107.2
+    },
+    {
+      "date": "2025-10-03",
+      "open": 1381.6,
+      "high": 1389.0,
+      "low": 1356.9,
+      "close": 1363.4,
+      "volume": 53724946,
+      "ma30w": 1382.08,
+      "ma50d": 1388.88,
+      "ma200d": 1342.63,
+      "nifty_close": 24894.25,
+      "rs_norm": 105.08
+    },
+    {
+      "date": "2025-10-10",
+      "open": 1360.0,
+      "high": 1395.9,
+      "low": 1359.0,
+      "close": 1381.7,
+      "volume": 47365418,
+      "ma30w": 1386.54,
+      "ma50d": 1386.13,
+      "ma200d": 1346.05,
+      "nifty_close": 25285.35,
+      "rs_norm": 104.84
+    },
+    {
+      "date": "2025-10-17",
+      "open": 1376.9,
+      "high": 1423.3,
+      "low": 1367.8,
+      "close": 1416.8,
+      "volume": 59903092,
+      "ma30w": 1391.22,
+      "ma50d": 1385.0,
+      "ma200d": 1350.29,
+      "nifty_close": 25709.85,
+      "rs_norm": 105.73
+    },
+    {
+      "date": "2025-10-24",
+      "open": 1440.0,
+      "high": 1482.9,
+      "low": 1433.3,
+      "close": 1451.6,
+      "volume": 55196074,
+      "ma30w": 1397.1,
+      "ma50d": 1390.91,
+      "ma200d": 1354.8,
+      "nifty_close": 25795.15,
+      "rs_norm": 107.97
+    },
+    {
+      "date": "2025-10-31",
+      "open": 1463.0,
+      "high": 1508.3,
+      "low": 1458.0,
+      "close": 1486.4,
+      "volume": 61706905,
+      "ma30w": 1406.49,
+      "ma50d": 1401.14,
+      "ma200d": 1360.95,
+      "nifty_close": 25722.1,
+      "rs_norm": 110.87
+    },
+    {
+      "date": "2025-11-07",
+      "open": 1486.0,
+      "high": 1501.6,
+      "low": 1470.1,
+      "close": 1478.0,
+      "volume": 43054334,
+      "ma30w": 1415.13,
+      "ma50d": 1406.59,
+      "ma200d": 1365.62,
+      "nifty_close": 25492.3,
+      "rs_norm": 111.24
+    },
+    {
+      "date": "2025-11-14",
+      "open": 1477.9,
+      "high": 1524.7,
+      "low": 1475.5,
+      "close": 1518.9,
+      "volume": 41459669,
+      "ma30w": 1423.27,
+      "ma50d": 1420.1,
+      "ma200d": 1371.13,
+      "nifty_close": 25910.05,
+      "rs_norm": 112.47
+    },
+    {
+      "date": "2025-11-21",
+      "open": 1520.9,
+      "high": 1557.8,
+      "low": 1510.5,
+      "close": 1546.6,
+      "volume": 50395819,
+      "ma30w": 1431.48,
+      "ma50d": 1435.91,
+      "ma200d": 1378.4,
+      "nifty_close": 26068.15,
+      "rs_norm": 113.83
+    },
+    {
+      "date": "2025-11-28",
+      "open": 1550.0,
+      "high": 1581.3,
+      "low": 1525.1,
+      "close": 1567.5,
+      "volume": 66275883,
+      "ma30w": 1436.4,
+      "ma50d": 1452.24,
+      "ma200d": 1385.58,
+      "nifty_close": 26202.95,
+      "rs_norm": 114.77
+    },
+    {
+      "date": "2025-12-05",
+      "open": 1575.0,
+      "high": 1577.5,
+      "low": 1517.6,
+      "close": 1540.6,
+      "volume": 48451462,
+      "ma30w": 1441.85,
+      "ma50d": 1466.46,
+      "ma200d": 1392.95,
+      "nifty_close": 26186.45,
+      "rs_norm": 112.88
+    },
+    {
+      "date": "2025-12-12",
+      "open": 1539.2,
+      "high": 1559.8,
+      "low": 1520.1,
+      "close": 1556.5,
+      "volume": 40609943,
+      "ma30w": 1445.19,
+      "ma50d": 1483.28,
+      "ma200d": 1400.95,
+      "nifty_close": 26046.95,
+      "rs_norm": 114.65
+    },
+    {
+      "date": "2025-12-19",
+      "open": 1551.2,
+      "high": 1574.2,
+      "low": 1535.2,
+      "close": 1565.1,
+      "volume": 45141152,
+      "ma30w": 1449.8,
+      "ma50d": 1501.14,
+      "ma200d": 1409.28,
+      "nifty_close": 25966.4,
+      "rs_norm": 115.64
+    },
+    {
+      "date": "2025-12-26",
+      "open": 1573.5,
+      "high": 1580.9,
+      "low": 1553.6,
+      "close": 1559.2,
+      "volume": 28818656,
+      "ma30w": 1454.41,
+      "ma50d": 1516.2,
+      "ma200d": 1417.05,
+      "nifty_close": 26042.3,
+      "rs_norm": 114.87
+    },
+    {
+      "date": "2026-01-02",
+      "open": 1554.9,
+      "high": 1594.6,
+      "low": 1537.8,
+      "close": 1592.3,
+      "volume": 33570177,
+      "ma30w": 1459.37,
+      "ma50d": 1530.25,
+      "ma200d": 1425.16,
+      "nifty_close": 26328.55,
+      "rs_norm": 116.03
+    },
+    {
+      "date": "2026-01-09",
+      "open": 1593.0,
+      "high": 1611.8,
+      "low": 1465.0,
+      "close": 1475.3,
+      "volume": 72175433,
+      "ma30w": 1460.95,
+      "ma50d": 1533.46,
+      "ma200d": 1431.63,
+      "nifty_close": 25683.3,
+      "rs_norm": 110.21
+    },
+    {
+      "date": "2026-01-16",
+      "open": 1475.3,
+      "high": 1485.8,
+      "low": 1440.2,
+      "close": 1457.9,
+      "volume": 47872430,
+      "ma30w": 1460.67,
+      "ma50d": 1531.12,
+      "ma200d": 1436.11,
+      "nifty_close": 25694.35,
+      "rs_norm": 108.86
+    },
+    {
+      "date": "2026-01-23",
+      "open": 1450.6,
+      "high": 1450.6,
+      "low": 1373.0,
+      "close": 1386.1,
+      "volume": 76494478,
+      "ma30w": 1456.36,
+      "ma50d": 1521.47,
+      "ma200d": 1439.95,
+      "nifty_close": 25048.65,
+      "rs_norm": 106.17
+    },
+    {
+      "date": "2026-01-30",
+      "open": 1380.0,
+      "high": 1409.9,
+      "low": 1368.0,
+      "close": 1395.4,
+      "volume": 69510571,
+      "ma30w": 1451.96,
+      "ma50d": 1511.23,
+      "ma200d": 1444.01,
+      "nifty_close": 25320.65,
+      "rs_norm": 105.73
+    },
+    {
+      "date": "2026-02-06",
+      "open": 1340.0,
+      "high": 1489.5,
+      "low": 1335.5,
+      "close": 1450.8,
+      "volume": 69541685,
+      "ma30w": 1450.48,
+      "ma50d": 1499.98,
+      "ma200d": 1448.2,
+      "nifty_close": 25693.7,
+      "rs_norm": 108.33
+    },
+    {
+      "date": "2026-02-13",
+      "open": 1458.0,
+      "high": 1473.0,
+      "low": 1416.3,
+      "close": 1419.6,
+      "volume": 45033463,
+      "ma30w": 1448.6,
+      "ma50d": 1489.48,
+      "ma200d": 1451.14,
+      "nifty_close": 25471.1,
+      "rs_norm": 106.93
+    },
+    {
+      "date": "2026-02-20",
+      "open": 1420.1,
+      "high": 1443.0,
+      "low": 1400.0,
+      "close": 1419.4,
+      "volume": 42211574,
+      "ma30w": 1449.53,
+      "ma50d": 1478.38,
+      "ma200d": 1451.37,
+      "nifty_close": 25571.25,
+      "rs_norm": 106.5
+    },
+    {
+      "date": "2026-02-27",
+      "open": 1425.0,
+      "high": 1440.5,
+      "low": 1388.1,
+      "close": 1393.9,
+      "volume": 59732355,
+      "ma30w": 1449.53,
+      "ma50d": 1464.61,
+      "ma200d": 1451.35,
+      "nifty_close": 25178.65,
+      "rs_norm": 106.22
+    },
+    {
+      "date": "2026-03-06",
+      "open": 1375.5,
+      "high": 1424.3,
+      "low": 1307.0,
+      "close": 1404.8,
+      "volume": 101493232,
+      "ma30w": 1450.77,
+      "ma50d": 1449.44,
+      "ma200d": 1449.95,
+      "nifty_close": 24450.45,
+      "rs_norm": 110.23
+    },
+    {
+      "date": "2026-03-13",
+      "open": 1375.0,
+      "high": 1434.0,
+      "low": 1370.0,
+      "close": 1380.7,
+      "volume": 102995217,
+      "ma30w": 1451.0,
+      "ma50d": 1433.9,
+      "ma200d": 1449.32,
+      "nifty_close": 23151.1,
+      "rs_norm": 114.42
+    },
+    {
+      "date": "2026-03-20",
+      "open": 1380.0,
+      "high": 1430.0,
+      "low": 1363.5,
+      "close": 1414.4,
+      "volume": 90898164,
+      "ma30w": 1451.17,
+      "ma50d": 1418.74,
+      "ma200d": 1448.97,
+      "nifty_close": 23114.5,
+      "rs_norm": 117.4
+    },
+    {
+      "date": "2026-03-27",
+      "open": 1400.0,
+      "high": 1430.5,
+      "low": 1345.0,
+      "close": 1348.1,
+      "volume": 79908295,
+      "ma30w": 1450.87,
+      "ma50d": 1412.72,
+      "ma200d": 1448.08,
+      "nifty_close": 22819.6,
+      "rs_norm": 113.34
+    },
+    {
+      "date": "2026-04-03",
+      "open": 1335.0,
+      "high": 1384.4,
+      "low": 1328.0,
+      "close": 1350.5,
+      "volume": 60078531,
+      "ma30w": 1450.05,
+      "ma50d": 1406.48,
+      "ma200d": 1446.75,
+      "nifty_close": 22713.1,
+      "rs_norm": 114.08
+    },
+    {
+      "date": "2026-04-10",
+      "open": 1359.0,
+      "high": 1359.0,
+      "low": 1290.0,
+      "close": 1350.2,
+      "volume": 119571197,
+      "ma30w": 1448.56,
+      "ma50d": 1399.21,
+      "ma200d": 1444.14,
+      "nifty_close": 24050.6,
+      "rs_norm": 107.71
+    },
+    {
+      "date": "2026-04-17",
+      "open": 1321.2,
+      "high": 1368.4,
+      "low": 1310.0,
+      "close": 1365.0,
+      "volume": 88147165,
+      "ma30w": 1447.14,
+      "ma50d": 1395.29,
+      "ma200d": 1441.77,
+      "nifty_close": 24353.55,
+      "rs_norm": 107.54
+    },
+    {
+      "date": "2026-04-24",
+      "open": 1363.2,
+      "high": 1373.0,
+      "low": 1325.0,
+      "close": 1327.8,
+      "volume": 78564196,
+      "ma30w": 1445.48,
+      "ma50d": 1386.72,
+      "ma200d": 1437.73,
+      "nifty_close": 23897.95,
+      "rs_norm": 106.6
+    },
+    {
+      "date": "2026-05-01",
+      "open": 1313.0,
+      "high": 1437.0,
+      "low": 1311.0,
+      "close": 1430.8,
+      "volume": 127200821,
+      "ma30w": 1447.73,
+      "ma50d": 1382.18,
+      "ma200d": 1435.16,
+      "nifty_close": 23997.55,
+      "rs_norm": 114.39
+    },
+    {
+      "date": "2026-05-08",
+      "open": 1433.4,
+      "high": 1473.4,
+      "low": 1417.5,
+      "close": 1435.2,
+      "volume": 90280835,
+      "ma30w": 1449.51,
+      "ma50d": 1384.29,
+      "ma200d": 1433.84,
+      "nifty_close": 24176.15,
+      "rs_norm": 113.9
+    },
+    {
+      "date": "2026-05-15",
+      "open": 1420.0,
+      "high": 1428.0,
+      "low": 1329.2,
+      "close": 1336.4,
+      "volume": 90696527,
+      "ma30w": 1446.83,
+      "ma50d": 1378.84,
+      "ma200d": 1431.49,
+      "nifty_close": 23643.5,
+      "rs_norm": 108.45
+    },
+    {
+      "date": "2026-05-22",
+      "open": 1334.0,
+      "high": 1370.9,
+      "low": 1312.6,
+      "close": 1354.5,
+      "volume": 72192932,
+      "ma30w": 1443.6,
+      "ma50d": 1375.47,
+      "ma200d": 1429.98,
+      "nifty_close": 23719.3,
+      "rs_norm": 109.56
+    },
+    {
+      "date": "2026-05-29",
+      "open": 1366.8,
+      "high": 1371.1,
+      "low": 1317.0,
+      "close": 1321.2,
+      "volume": 76369203,
+      "ma30w": 1438.09,
+      "ma50d": 1371.07,
+      "ma200d": 1428.93,
+      "nifty_close": 23547.75,
+      "rs_norm": 107.65
+    },
+    {
+      "date": "2026-06-05",
+      "open": 1332.5,
+      "high": 1335.5,
+      "low": 1288.0,
+      "close": 1291.0,
+      "volume": 95275231,
+      "ma30w": 1431.86,
+      "ma50d": 1362.59,
+      "ma200d": 1427.0,
+      "nifty_close": 23366.7,
+      "rs_norm": 106.0
+    },
+    {
+      "date": "2026-06-12",
+      "open": 1277.0,
+      "high": 1300.5,
+      "low": 1253.2,
+      "close": 1293.0,
+      "volume": 86234040,
+      "ma30w": 1424.33,
+      "ma50d": 1349.63,
+      "ma200d": 1424.04,
+      "nifty_close": 23622.9,
+      "rs_norm": 105.02
+    },
+    {
+      "date": "2026-06-19",
+      "open": 1315.3,
+      "high": 1338.2,
+      "low": 1303.3,
+      "close": 1309.5,
+      "volume": 87557297,
+      "ma30w": 1416.42,
+      "ma50d": 1348.3,
+      "ma200d": 1421.85,
+      "nifty_close": 24013.1,
+      "rs_norm": 104.63
+    },
+    {
+      "date": "2026-06-26",
+      "open": 1316.7,
+      "high": 1344.9,
+      "low": 1297.5,
+      "close": 1318.1,
+      "volume": 52056676,
+      "ma30w": 1408.11,
+      "ma50d": 1346.79,
+      "ma200d": 1420.87,
+      "nifty_close": 24056.0,
+      "rs_norm": 105.13
+    },
+    {
+      "date": "2026-07-03",
+      "open": 1308.0,
+      "high": 1313.7,
+      "low": 1290.0,
+      "close": 1304.0,
+      "volume": 62088894,
+      "ma30w": 1400.22,
+      "ma50d": 1341.62,
+      "ma200d": 1419.12,
+      "nifty_close": 24270.85,
+      "rs_norm": 103.08
+    },
+    {
+      "date": "2026-07-10",
+      "open": 1304.0,
+      "high": 1328.0,
+      "low": 1271.6,
+      "close": 1307.8,
+      "volume": 64971631,
+      "ma30w": 1391.93,
+      "ma50d": 1335.72,
+      "ma200d": 1416.78,
+      "nifty_close": 24206.9,
+      "rs_norm": 103.65
+    },
+    {
+      "date": "2026-07-17",
+      "open": 1300.0,
+      "high": 1330.3,
+      "low": 1286.9,
+      "close": 1327.2,
+      "volume": 66510865,
+      "ma30w": 1384.0,
+      "ma50d": 1321.49,
+      "ma200d": 1414.25,
+      "nifty_close": 24334.3,
+      "rs_norm": 104.64
+    },
+    {
+      "date": "2026-07-24",
+      "open": 1317.2,
+      "high": 1345.9,
+      "low": 1249.8,
+      "close": 1278.0,
+      "volume": 60297378,
+      "ma30w": 1374.63,
+      "ma50d": 1311.15,
+      "ma200d": 1412.23,
+      "nifty_close": 23767.45,
+      "rs_norm": 103.17
+    },
+    {
+      "date": "2026-07-31",
+      "open": 1288.2,
+      "high": 1309.7,
+      "low": 1265.9,
+      "close": 1307.8,
+      "volume": 46707070,
+      "ma30w": 1365.15,
+      "ma50d": 1305.31,
+      "ma200d": 1410.05,
+      "nifty_close": 24383.6,
+      "rs_norm": 102.9
+    },
+    {
+      "date": "2026-08-07",
+      "open": 1315.2,
+      "high": 1337.0,
+      "low": 1270.1,
+      "close": 1334.8,
+      "volume": 73316286,
+      "ma30w": 1360.46,
+      "ma50d": 1300.74,
+      "ma200d": 1408.38,
+      "nifty_close": 24570.65,
+      "rs_norm": 104.23
+    },
+    {
+      "date": "2026-08-14",
+      "open": 1330.1,
+      "high": 1332.9,
+      "low": 1301.5,
+      "close": 1310.0,
+      "volume": 45955897,
+      "ma30w": 1355.53,
+      "ma50d": 1301.43,
+      "ma200d": 1405.43,
+      "nifty_close": 24366.0,
+      "rs_norm": 103.15
+    },
+    {
+      "date": "2026-08-21",
+      "open": 1314.0,
+      "high": 1328.6,
+      "low": 1298.1,
+      "close": 1316.0,
+      "volume": 42034897,
+      "ma30w": 1353.2,
+      "ma50d": 1306.09,
+      "ma200d": 1401.25,
+      "nifty_close": 24252.0,
+      "rs_norm": 104.11
+    },
+    {
+      "date": "2026-08-28",
+      "open": 1316.6,
+      "high": 1320.0,
+      "low": 1280.0,
+      "close": 1287.0,
+      "volume": 38238721,
+      "ma30w": 1349.58,
+      "ma50d": 1304.18,
+      "ma200d": 1396.63,
+      "nifty_close": 24175.65,
+      "rs_norm": 102.14
+    },
+    {
+      "date": "2026-09-04",
+      "open": 1278.7,
+      "high": 1333.0,
+      "low": 1271.0,
+      "close": 1322.0,
+      "volume": 83739494,
+      "ma30w": 1345.29,
+      "ma50d": 1303.11,
+      "ma200d": 1391.63,
+      "nifty_close": 23897.7,
+      "rs_norm": 106.14
+    },
+    {
+      "date": "2026-09-11",
+      "open": 1323.1,
+      "high": 1324.2,
+      "low": 1253.0,
+      "close": 1257.5,
+      "volume": 50236684,
+      "ma30w": 1339.89,
+      "ma50d": 1301.2,
+      "ma200d": 1385.44,
+      "nifty_close": 23398.1,
+      "rs_norm": 103.11
+    },
+    {
+      "date": "2026-09-18",
+      "open": 1252.5,
+      "high": 1259.4,
+      "low": 1226.4,
+      "close": 1226.4,
+      "volume": 46653983,
+      "ma30w": 1333.45,
+      "ma50d": 1296.4,
+      "ma200d": 1379.12,
+      "nifty_close": 23346.4,
+      "rs_norm": 100.79
+    },
+    {
+      "date": "2026-09-25",
+      "open": 1234.1,
+      "high": 1252.8,
+      "low": 1210.5,
+      "close": 1226.0,
+      "volume": 56106172,
+      "ma30w": 1327.86,
+      "ma50d": 1290.23,
+      "ma200d": 1371.26,
+      "nifty_close": 23140.5,
+      "rs_norm": 101.65
+    },
+    {
+      "date": "2026-10-02",
+      "open": 1218.0,
+      "high": 1219.7,
+      "low": 1160.8,
+      "close": 1167.7,
+      "volume": 70941775,
+      "ma30w": 1319.95,
+      "ma50d": 1280.06,
+      "ma200d": 1364.18,
+      "nifty_close": 22421.95,
+      "rs_norm": 99.92
+    },
+    {
+      "date": "2026-10-09",
+      "open": 1171.2,
+      "high": 1220.8,
+      "low": 1160.2,
+      "close": 1170.3,
+      "volume": 70190966,
+      "ma30w": 1312.94,
+      "ma50d": 1271.79,
+      "ma200d": 1355.26,
+      "nifty_close": 22520.45,
+      "rs_norm": 99.7
+    },
+    {
+      "date": "2026-10-16",
+      "open": 1180.3,
+      "high": 1218.8,
+      "low": 1152.2,
+      "close": 1211.2,
+      "volume": 73946512,
+      "ma30w": 1306.17,
+      "ma50d": 1260.51,
+      "ma200d": 1345.82,
+      "nifty_close": 23146.15,
+      "rs_norm": 100.4
+    },
+    {
+      "date": "2026-10-23",
+      "open": 1212.0,
+      "high": 1234.3,
+      "low": 1163.1,
+      "close": 1190.0,
+      "volume": 63043060,
+      "ma30w": 1300.9,
+      "ma50d": 1250.0,
+      "ma200d": 1338.67,
+      "nifty_close": 22600.0,
+      "rs_norm": 101.02
+    },
+    {
+      "date": "2026-10-30",
+      "open": 1186.1,
+      "high": 1204.5,
+      "low": 1152.5,
+      "close": 1164.9,
+      "volume": 78118173,
+      "ma30w": 1294.71,
+      "ma50d": 1235.88,
+      "ma200d": 1329.33,
+      "nifty_close": 23053.1,
+      "rs_norm": 96.95
+    },
+    {
+      "date": "2026-11-06",
+      "open": 1228.1,
+      "high": 1325.0,
+      "low": 1214.2,
+      "close": 1320.0,
+      "volume": 192140338,
+      "ma30w": 1293.7,
+      "ma50d": 1235.59,
+      "ma200d": 1325.38,
+      "nifty_close": 25030.35,
+      "rs_norm": 101.18
+    },
+    {
+      "date": "2026-11-13",
+      "open": 1317.0,
+      "high": 1350.7,
+      "low": 1305.5,
+      "close": 1339.7,
+      "volume": 64852631,
+      "ma30w": 1292.86,
+      "ma50d": 1239.49,
+      "ma200d": 1323.46,
+      "nifty_close": 25144.3,
+      "rs_norm": 102.22
+    },
+    {
+      "date": "2026-11-20",
+      "open": 1339.7,
+      "high": 1383.0,
+      "low": 1333.8,
+      "close": 1377.5,
+      "volume": 69442392,
+      "ma30w": 1294.52,
+      "ma50d": 1244.93,
+      "ma200d": 1322.75,
+      "nifty_close": 25800.6,
+      "rs_norm": 102.44
+    },
+    {
+      "date": "2026-11-27",
+      "open": 1381.0,
+      "high": 1401.7,
+      "low": 1346.9,
+      "close": 1382.6,
+      "volume": 66376280,
+      "ma30w": 1292.91,
+      "ma50d": 1252.89,
+      "ma200d": 1322.19,
+      "nifty_close": 25607.2,
+      "rs_norm": 103.59
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1389.0,
+      "high": 1391.0,
+      "low": 1322.6,
+      "close": 1341.6,
+      "volume": 92599115,
+      "ma30w": 1289.79,
+      "ma50d": 1264.61,
+      "ma200d": 1319.73,
+      "nifty_close": 25698.9,
+      "rs_norm": 100.16
+    },
+    {
+      "date": "2026-12-11",
+      "open": 1337.2,
+      "high": 1348.8,
+      "low": 1269.0,
+      "close": 1284.7,
+      "volume": 98520529,
+      "ma30w": 1288.07,
+      "ma50d": 1273.08,
+      "ma200d": 1316.52,
+      "nifty_close": 25921.8,
+      "rs_norm": 95.09
+    },
+    {
+      "date": "2026-12-18",
+      "open": 1285.5,
+      "high": 1294.1,
+      "low": 1227.3,
+      "close": 1246.0,
+      "volume": 67624447,
+      "ma30w": 1284.45,
+      "ma50d": 1279.95,
+      "ma200d": 1312.31,
+      "nifty_close": 25728.55,
+      "rs_norm": 92.92
+    },
+    {
+      "date": "2026-12-25",
+      "open": 1244.6,
+      "high": 1247.6,
+      "low": 1219.2,
+      "close": 1222.9,
+      "volume": 17114333,
+      "ma30w": 1281.17,
+      "ma50d": 1281.4,
+      "ma200d": 1310.57,
+      "nifty_close": 25359.35,
+      "rs_norm": 92.52
+    }
+  ]
+}
