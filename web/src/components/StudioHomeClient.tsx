@@ -354,6 +354,30 @@ export function StudioHomeClient({
 
   // Inline All-50 directory state (Sector · Stage · Phase)
   const [galleryOpen, setGalleryOpen] = useState(false);
+
+  // Restore expanded directory & exact scroll position on browser Back
+  useEffect(() => {
+    try {
+      const savedOpen = sessionStorage.getItem("scripr_gallery_open") === "1";
+      const savedScroll = Number(sessionStorage.getItem("scripr_home_scroll_y") || "0");
+      if (savedOpen) {
+        setGalleryOpen(true);
+      }
+      if (savedScroll > 0) {
+        const timer = setTimeout(() => {
+          window.scrollTo({ top: savedScroll, behavior: "instant" as ScrollBehavior });
+          sessionStorage.removeItem("scripr_home_scroll_y");
+        }, 60);
+        return () => clearTimeout(timer);
+      }
+    } catch {}
+  }, []);
+
+  useEffect(() => {
+    try {
+      sessionStorage.setItem("scripr_gallery_open", galleryOpen ? "1" : "0");
+    } catch {}
+  }, [galleryOpen]);
   const [selectedSector, setSelectedSector] = useState<string>("All");
   const [selectedStage, setSelectedStage] = useState<string>("All");
   const [selectedPhase, setSelectedPhase] = useState<string>("All");
@@ -1078,6 +1102,12 @@ export function StudioHomeClient({
                         <Link
                           key={stock.symbol}
                           href={`/stock/${stock.symbol}`}
+                          onClick={() => {
+                            try {
+                              sessionStorage.setItem("scripr_gallery_open", "1");
+                              sessionStorage.setItem("scripr_home_scroll_y", String(window.scrollY));
+                            } catch {}
+                          }}
                           tabIndex={galleryOpen ? 0 : -1}
                           style={
                             galleryOpen
