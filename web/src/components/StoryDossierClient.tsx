@@ -392,9 +392,7 @@ export function StoryDossierClient({
                   {stock.meta.is_financial ? "Income Growth (YoY)" : "Sales Growth (YoY)"}
                 </p>
                 <p
-                  className={`mt-1 font-mono text-[15px] font-semibold tabular-nums ${
-                    (stock.health.revenue_growth_yoy_pct ?? 0) >= 0 ? TONE_COLOR.bull : TONE_COLOR.bear
-                  }`}
+                  className="mt-1 font-mono text-[15px] font-semibold tabular-nums text-[var(--signal-info)]"
                 >
                   {stock.health.revenue_growth_yoy_pct !== null
                     ? fmtPct(stock.health.revenue_growth_yoy_pct, true, 1)
