@@ -421,9 +421,19 @@ export function StoryDossierClient({
 
       </section>
 
-      {/* SECTION: RATIO (Recent Quarterly Momentum sits right below Income vs. Profit, fat divider below it) */}
-      <section id="ratio" className="scroll-mt-28 mt-10 sm:mt-14 space-y-6 sm:space-y-8">
-        {/* Recent Quarterly Momentum grouped BarChart */}
+      {/* SECTION: RATIO */}
+      <section id="ratio" className="scroll-mt-28 mt-12 sm:mt-16 border-t-[6px] border-white/15 pt-8 sm:pt-10 space-y-6 sm:space-y-8">
+        <div id="ratio-heading" className="scroll-mt-28 space-y-6 sm:space-y-8">
+          <header>
+            <h2 className="font-display heading-quiet text-2xl font-medium">
+              Where does today’s price tag sit?
+            </h2>
+          </header>
+
+          <PriceTagGauge stock={stock} verdict={priceTag} />
+        </div>
+
+        {/* Recent Quarterly Momentum grouped BarChart — below Historical Valuation Corridor */}
         {recentQuarters.length >= 2 && (
           <div className="border-t border-[var(--border-subtle)] pt-6 space-y-3">
             <div className="flex items-start justify-between gap-3">
@@ -448,7 +458,7 @@ export function StoryDossierClient({
               </div>
             </div>
 
-            <div className="h-[200px] min-h-[200px] w-full pointer-events-none select-none opacity-55">
+            <div className="h-[200px] min-h-[200px] w-full pointer-events-none select-none">
               <ResponsiveContainer width="100%" height={200}>
                 <BarChart data={recentQuarters} barGap={8} barCategoryGap="20%" margin={{ top: 8, right: 4, left: 0, bottom: 0 }}>
                   <CartesianGrid stroke="var(--chart-grid)" strokeDasharray="3 3" vertical={false} />
@@ -487,17 +497,6 @@ export function StoryDossierClient({
             </div>
           </div>
         )}
-
-        {/* Fat divider sits RIGHT BEFORE "Where does today's price tag sit?" */}
-        <div id="ratio-heading" className="scroll-mt-28 border-t-[6px] border-white/15 pt-8 sm:pt-10 space-y-6 sm:space-y-8">
-          <header>
-            <h2 className="font-display heading-quiet text-2xl font-medium">
-              Where does today’s price tag sit?
-            </h2>
-          </header>
-
-          <PriceTagGauge stock={stock} verdict={priceTag} />
-        </div>
 
       </section>
 
