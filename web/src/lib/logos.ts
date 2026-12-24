@@ -60,7 +60,7 @@ export const STOCK_LOGOS: Record<string, string> = {
   "DIVISLAB": "/logos/DIVISLAB.png",
   "DLF": "/logos/DLF.png",
   "DMART": "/logos/DMART.png",
-  "ENRIN": "/logos/ENRIN.svg",
+  "ENRIN": "/logos/ENRIN.png",
   "GAIL": "/logos/GAIL.svg",
   "GODREJCP": "/logos/GODREJCP.png",
   "HDFCAMC": "/logos/HDFCAMC.png",
