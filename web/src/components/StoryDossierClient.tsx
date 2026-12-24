@@ -687,9 +687,22 @@ export function StoryDossierClient({
         </div>
 
         {/* Dividend Check (left) + Who Runs It (right on laptop, below on mobile) */}
-        {(stock.dividends?.has_dividends || officers.length > 0) && (
+        {(true || officers.length > 0) && (
           <div className="grid grid-cols-1 gap-8 border-t border-[var(--border-subtle)] pt-6 lg:grid-cols-12">
-            {stock.dividends?.has_dividends && (
+            {!stock.dividends?.has_dividends ? (
+              <div
+                className={`${
+                  officers.length > 0 ? "lg:col-span-5" : "lg:col-span-12"
+                } flex flex-col justify-center`}
+              >
+                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--text-muted)]">
+                  Dividend Check
+                </p>
+                <p className={`mt-2 font-display hero-tight text-2xl font-semibold ${TONE_COLOR.bear}`}>
+                  No dividend provided
+                </p>
+              </div>
+            ) : (
               <div
                 className={`${
                   officers.length > 0 ? "lg:col-span-5" : "lg:col-span-12"
@@ -770,7 +783,7 @@ export function StoryDossierClient({
             {officers.length > 0 && (
               <div
                 className={`${
-                  stock.dividends?.has_dividends
+                  true
                     ? "border-t border-[var(--border-subtle)] pt-6 lg:col-span-7 lg:border-t-0 lg:border-l lg:border-[var(--border-subtle)] lg:pl-8 lg:pt-0"
                     : "lg:col-span-12"
                 } space-y-4`}
