@@ -196,7 +196,7 @@ export function StoryDossierClient({
   return (
     <div key={sym} className="mx-auto max-w-5xl overflow-x-clip px-3 sm:px-6 pb-28 pt-3 sm:pt-20">
       {/* Obsidian Gallery Hero — bronze statue framed cleanly above the price divider on all 50 stocks */}
-      <section className="dossier-enter-hero relative overflow-hidden rounded-[18px] sm:rounded-[22px] border border-white/10 bg-[var(--bg-canvas)]">
+      <section className="dossier-enter-hero relative overflow-hidden bg-[var(--bg-canvas)]">
         {/* UPPER BAND: Dual-theme Obsidian & Gold kintsugi hero */}
         <div className="relative overflow-hidden p-4 pb-5 sm:p-10 sm:pb-8 lg:p-12 lg:pb-10">
           <ObsidianVeinBg variant={getObsidianVariant(sym)} />
