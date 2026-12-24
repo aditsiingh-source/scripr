@@ -98,7 +98,7 @@ export const STOCK_LOGOS: Record<string, string> = {
   "HAL": "/logos/HAL.svg",
   "AMBUJACEM": "/logos/AMBUJACEM.png",
   "CHOLAFIN": "/logos/CHOLAFIN.svg",
-  "IRFC": "/logos/IRFC.svg",
+  "IRFC": "/logos/IRFC.png",
   "MAZDOCK": "/logos/MAZDOCK.png",
 };
 
