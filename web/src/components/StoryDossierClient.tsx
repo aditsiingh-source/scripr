@@ -430,17 +430,20 @@ export function StoryDossierClient({
           </h2>
         </header>
 
-        <StoryPriceChart
-          symbol={sym}
-          companyName={shortName}
-          history={stock.price_history_weekly}
-          weinstein={stock.stage_analysis.weinstein}
-          trendMood={trendMood}
-        />
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-10 lg:items-start">
+          <div className="min-w-0">
+            <StoryPriceChart
+              symbol={sym}
+              companyName={shortName}
+              history={stock.price_history_weekly}
+              weinstein={stock.stage_analysis.weinstein}
+              trendMood={trendMood}
+            />
+          </div>
 
-        {/* 52 Weeks Range Graph — exact min/max/current pinned on right axis, zero text below */}
-        {week52Series.length >= 2 && (
-          <div className="space-y-3 border-t border-[var(--border-subtle)] pt-6">
+          {/* 52 Weeks Range Graph — exact min/max/current pinned on right axis, zero text below */}
+          {week52Series.length >= 2 && (
+            <div className="min-w-0 space-y-3 border-t border-[var(--border-subtle)] pt-6 lg:border-t-0 lg:border-l lg:border-[var(--border-subtle)] lg:pl-8 lg:pt-0">
             <div className="flex items-center justify-between gap-3">
               <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--text-muted)]">
                 52 Weeks Range
@@ -540,7 +543,8 @@ export function StoryDossierClient({
               </ResponsiveContainer>
             </div>
           </div>
-        )}
+          )}
+        </div>
 
       </section>
 
