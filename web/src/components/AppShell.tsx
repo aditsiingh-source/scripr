@@ -208,19 +208,6 @@ export function AppShell({
           <div className="pointer-events-auto flex items-center gap-1.5">
             <button
               type="button"
-              onClick={openSearch}
-              className="inline-flex h-8 items-center gap-2 rounded-[6px] border border-[var(--border-subtle)] bg-[var(--bg-glass)] px-3 text-[12px] font-medium text-[var(--text-secondary)] backdrop-blur-md transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)] cursor-pointer"
-              aria-label="Search 50 Nifty stocks"
-            >
-              <Search className="h-3.5 w-3.5 text-[var(--text-muted)]" />
-              <span>search</span>
-              <kbd className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-1.5 py-0.5 font-mono text-[10px] leading-none text-[var(--text-muted)]">
-                ⌘K
-              </kbd>
-            </button>
-
-            <button
-              type="button"
               onClick={toggleTheme}
               aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
               title={theme === "dark" ? "Light mode" : "Dark mode"}
@@ -242,15 +229,6 @@ export function AppShell({
           <BrandWordmark className="text-[17px]" />
         </Link>
         <div className="flex items-center gap-1.5">
-          <button
-            type="button"
-            onClick={openSearch}
-            className="pressable inline-flex h-7 items-center gap-1.5 rounded-[6px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2.5 text-[11px] font-medium text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)] cursor-pointer"
-            aria-label="Search Nifty 50 stocks"
-          >
-            <Search className="h-3 w-3" />
-            <span>search</span>
-          </button>
           <button
             type="button"
             onClick={toggleTheme}
