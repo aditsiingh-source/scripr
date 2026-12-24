@@ -45,7 +45,7 @@ export const STOCK_LOGOS: Record<string, string> = {
   "TATACONSUM": "/logos/TATACONSUM.webp",
   "TATASTEEL": "/logos/TATASTEEL.webp",
   "TCS": "/logos/TCS.webp",
-  "TECHM": "/logos/TECHM.svg",
+  "TECHM": "/logos/TECHM.png",
   "TITAN": "/logos/TITAN.png",
   "TMPV": "/logos/TMPV.webp",
   "TRENT": "/logos/TRENT.svg",
