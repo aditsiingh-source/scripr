@@ -40,7 +40,7 @@ export const STOCK_LOGOS: Record<string, string> = {
   "RELIANCE": "/logos/RELIANCE.webp",
   "SBILIFE": "/logos/SBILIFE.svg",
   "SBIN": "/logos/SBIN.svg",
-  "SHRIRAMFIN": "/logos/SHRIRAMFIN.webp",
+  "SHRIRAMFIN": "/logos/SHRIRAMFIN.png",
   "SUNPHARMA": "/logos/SUNPHARMA.png",
   "TATACONSUM": "/logos/TATACONSUM.webp",
   "TATASTEEL": "/logos/TATASTEEL.webp",
