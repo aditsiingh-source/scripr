@@ -31,6 +31,14 @@ const DARK_INK_LOGOS = new Set([
   "BAJAJ-AUTO",
   "COALINDIA",
   "ITC",
+  "POWERINDIA",
+  "BOSCHLTD",
+  "SHRIRAMFIN",
+  "IOC",
+  "TECHM",
+  "HYUNDAI",
+  "BAJAJHLDNG",
+  "APOLLOHOSP",
 ]);
 
 function getMonogram(symbol: string, companyName: string): string {
