@@ -238,6 +238,9 @@ export function StoryDossierClient({
                     <h1 className="font-display hero-tight text-[30px] sm:text-6xl lg:text-[4.5rem] font-semibold text-[var(--text-primary)] leading-[0.98] break-words">
                       {shortName}
                     </h1>
+                    <p className="mt-1 font-mono text-[11px] sm:text-xs text-[var(--text-secondary)]">
+                      {sym}
+                    </p>
                   </div>
                 </div>
               </div>
