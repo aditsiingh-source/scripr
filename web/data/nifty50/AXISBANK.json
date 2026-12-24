@@ -14,29 +14,29 @@
     "website": "https://www.axis.bank.in",
     "employees": 101337,
     "business_summary": "Axis Bank Limited provides various financial products and services in India and internationally. The company operates through four segments: Treasury, Retail Banking, Corporate/Wholesale Banking, and Other Banking Business. It provides fixed, recurring, and safe deposits; and saving, salary, current, safe custody, pension disbursement, and demat and trading accounts. The company also offers home, personal, car, two-wheeler, business, commercial vehicle construction equipment, education, gold loans, as well as loans against securities, fixed deposits, properties, and credit cards. In addition, it provides credit and debit cards; mutual funds; governmental investment products, such as public provident fund, floating rate saving bonds, and national pension system; digital gold and sovereign gold bonds; alternate investment products; insurance services, such as life, general, and health insurance; and various forex products and services. The company was formerly known as UTI Bank Limited and changed its name to Axis Bank Limited in July 2007. Axis Bank Limited was incorporated in 1993 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-22T08:48:19.838573+00:00",
+    "fetched_at": "2026-12-24T10:59:35.181347+00:00",
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 list"
   },
   "market": {
-    "current_price": 1394.9,
-    "previous_close": 1392.5,
-    "market_cap_cr": 434676.8,
-    "enterprise_value_cr": 625316.62,
+    "current_price": 1393.3,
+    "previous_close": 1401.1,
+    "market_cap_cr": 434178.23,
+    "enterprise_value_cr": 627992.69,
     "shares_outstanding_cr": 311.62,
     "fifty_two_week_high": 1481.0,
     "fifty_two_week_low": 1150.3,
-    "pct_from_52w_high": -5.81,
-    "pct_from_52w_low": 21.26,
+    "pct_from_52w_high": -5.92,
+    "pct_from_52w_low": 21.12,
     "beta": 0.35,
-    "trailing_pe": 14.94,
-    "forward_pe": 11.92,
+    "trailing_pe": 14.54,
+    "forward_pe": 11.91,
     "price_to_book": 1.88,
     "price_to_sales": 5.37,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 7.73,
+    "ev_to_revenue": 7.76,
     "dividend_yield_pct": 0.07,
     "payout_ratio_pct": 1.04,
-    "trailing_eps": 93.34,
+    "trailing_eps": 95.83,
     "forward_eps": 116.99,
     "book_value_per_share": 742.91,
     "analyst_target_mean": 1608.83,
@@ -65,12 +65,12 @@
   },
   "stage_analysis": {
     "lifecycle": {
-      "stage": "Capital Return",
-      "phase_number": 4,
+      "stage": "Operating Leverage",
+      "phase_number": 3,
       "recommended_focus": [
-        "FCF yield",
-        "Dividend & buyback durability",
-        "P/E or P/B vs. ROE"
+        "Operating/net margin expansion",
+        "FCF conversion",
+        "ROIC / ROE"
       ],
       "metrics_used": {
         "revenue_cagr_pct": 12.16,
@@ -85,8 +85,8 @@
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~7.00% yield) with steady growth (12.16%).",
-        "Payout ratio sits near ~1.0% of earnings."
+        "Healthy compounding growth (+12.2%) with positive profitability.",
+        "Net margins expanded across the multi-year filing window."
       ]
     },
     "weinstein": {
@@ -94,31 +94,31 @@
       "stage_number": 2,
       "sub_stage": "Early / Breakout",
       "ma_period_primary": "30-week",
-      "price": 1394.9,
-      "ma30w": 1305.7,
-      "ma30w_pct_diff": 6.83,
+      "price": 1393.3,
+      "ma30w": 1305.64,
+      "ma30w_pct_diff": 6.71,
       "ma30w_slope_4w_pct": 1.62,
-      "ma50d": 1338.32,
-      "ma50d_pct_diff": 4.23,
-      "ma200d": 1291.88,
-      "ma200d_pct_diff": 7.97,
-      "rsi14": 49.5,
+      "ma50d": 1343.97,
+      "ma50d_pct_diff": 3.67,
+      "ma200d": 1292.07,
+      "ma200d_pct_diff": 7.83,
+      "rsi14": 49.0,
       "cross_status": "Golden Cross",
       "cross_since": "2026-12-04",
       "fifty_two_week_high": 1481.0,
       "fifty_two_week_low": 1150.3,
-      "pct_from_52w_high": -5.81,
-      "pct_from_52w_low": 21.26,
-      "rs_3m_vs_nifty_pct": 4.52,
-      "rs_6m_vs_nifty_pct": -4.13,
-      "rs_12m_vs_nifty_pct": 16.19,
+      "pct_from_52w_high": -5.92,
+      "pct_from_52w_low": 21.12,
+      "rs_3m_vs_nifty_pct": 4.73,
+      "rs_6m_vs_nifty_pct": -3.92,
+      "rs_12m_vs_nifty_pct": 16.37,
       "volume_ratio_20w": 0.9,
       "breakout_level": 1481.0,
-      "support_level": 1305.7,
+      "support_level": 1305.64,
       "reasoning": [
-        "Price is +6.8% above a rising 30-week MA (+1.62% 4-wk slope).",
-        "6M relative return is -4.1% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 49.5 (neutral).",
+        "Price is +6.7% above a rising 30-week MA (+1.62% 4-wk slope).",
+        "6M relative return is -3.9% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 49.0 (neutral).",
         "Golden Cross active since 2026-12-04."
       ]
     }
@@ -128,7 +128,8 @@
       "Healthy top-line momentum (+21.1% YoY total income growth).",
       "Strong earnings growth (+39.0% YoY).",
       "High net profitability (37.0% net margin).",
-      "Constructive technical trend (Stage 2: Advancing; +6.8% vs. 30-wk MA)."
+      "Constructive technical trend (Stage 2: Advancing; +6.7% vs. 30-wk MA).",
+      "Analyst consensus mean target implies +15.5% upside."
     ],
     "cons": [
       "No major quantitative red flags triggered; review qualitative filings & governance manually."
@@ -138,19 +139,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 14.94,
-      "denominator": 93.34,
+      "current": 14.54,
+      "denominator": 95.83,
       "zone": "Expensive",
-      "q10": 8.04,
-      "q30": 10.17,
-      "q50": 11.58,
-      "q70": 12.77,
-      "q90": 13.82,
-      "price_at_q10": 750.45,
-      "price_at_q30": 949.27,
-      "price_at_q50": 1080.88,
-      "price_at_q70": 1191.95,
-      "price_at_q90": 1289.96
+      "q10": 7.83,
+      "q30": 9.9,
+      "q50": 11.28,
+      "q70": 12.44,
+      "q90": 13.46,
+      "price_at_q10": 750.35,
+      "price_at_q30": 948.72,
+      "price_at_q50": 1080.96,
+      "price_at_q70": 1192.13,
+      "price_at_q90": 1289.87
     },
     "pb": {
       "label": "Price / Book",
@@ -170,7 +171,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 5.36,
+      "current": 5.35,
       "denominator": 260.31,
       "zone": "Expensive",
       "q10": 2.88,
@@ -711,7 +712,7 @@
       },
       {
         "date": "2026-12-25",
-        "close": 1394.9
+        "close": 1393.3
       }
     ]
   },
@@ -723,7 +724,7 @@
     "cagr_3y_pct": 0.0,
     "cagr_5y_pct": 0.0,
     "latest_hike_pct": 0.0,
-    "status_label": "Income Payer",
+    "status_label": "Consistent Payer",
     "annual_dps": [
       {
         "year": 2014,
@@ -2663,15 +2664,15 @@
     {
       "date": "2026-12-25",
       "open": 1400.0,
-      "high": 1405.4,
+      "high": 1409.5,
       "low": 1375.0,
-      "close": 1394.9,
-      "volume": 5923693,
-      "ma30w": 1305.7,
-      "ma50d": 1338.32,
-      "ma200d": 1291.88,
-      "nifty_close": 25359.35,
-      "rs_norm": 121.71
+      "close": 1393.3,
+      "volume": 17207196,
+      "ma30w": 1305.64,
+      "ma50d": 1343.97,
+      "ma200d": 1292.07,
+      "nifty_close": 25280.4,
+      "rs_norm": 121.95
     }
   ]
 }
