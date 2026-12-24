@@ -77,7 +77,7 @@ export const STOCK_LOGOS: Record<string, string> = {
   "PNB": "/logos/PNB.svg",
   "POLYCAB": "/logos/POLYCAB.png",
   "POWERINDIA": "/logos/POWERINDIA.png",
-  "SIEMENS": "/logos/SIEMENS.png",
+  "SIEMENS": "/logos/SIEMENS.svg",
   "TATACAP": "/logos/TATACAP.svg",
   "TATAPOWER": "/logos/TATAPOWER.png",
   "TMCV": "/logos/TMCV.svg",
