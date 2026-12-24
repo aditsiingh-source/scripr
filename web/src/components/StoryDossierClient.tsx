@@ -425,7 +425,7 @@ export function StoryDossierClient({
       <section id="ratio" className="scroll-mt-28 mt-10 sm:mt-14 space-y-6 sm:space-y-8">
         {/* Recent Quarterly Momentum grouped BarChart */}
         {recentQuarters.length >= 2 && (
-          <div className="border-t border-[var(--border-subtle)] pt-6 space-y-3">
+          <div className="border-t border-[var(--border-subtle)] pt-6 space-y-3 opacity-55">
             <div className="flex items-start justify-between gap-3">
               <p className="text-sm font-medium text-[var(--text-primary)]">
                 Recent Quarterly Momentum

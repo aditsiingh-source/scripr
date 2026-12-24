@@ -16,16 +16,16 @@ export const OBSIDIAN_VARIANTS: readonly ObsidianPhotoVariant[] = [
   { srcDark: "/art/obsidian-side-right.jpg", srcLight: "/art/obsidian-side-right-light.jpg", objectPosition: "right center", transform: "scale(1.08)" },
   { srcDark: "/art/obsidian-side-left.jpg", srcLight: "/art/obsidian-side-left-light.jpg", objectPosition: "left center", transform: "scaleX(-1) scale(1.08)" },
   { srcDark: "/art/obsidian-card-1.jpg", srcLight: "/art/obsidian-card-1-light.jpg", objectPosition: "right top", transform: "scaleY(-1) scale(1.12)" },
-  { srcDark: "/art/obsidian-card-2.jpg", srcLight: "/art/obsidian-card-2-light.jpg", objectPosition: "80% 70%", transform: "scale(1.24) rotate(-8deg)" },
+  { srcDark: "/art/obsidian-card-2.jpg", srcLight: "/art/obsidian-card-2-light.jpg", objectPosition: "80% 70%", transform: "scale(1.24)" },
   { srcDark: "/art/obsidian-side-right.jpg", srcLight: "/art/obsidian-side-right-light.jpg", objectPosition: "right top", transform: "scaleY(-1) scale(1.14)" },
-  { srcDark: "/art/obsidian-card-1.jpg", srcLight: "/art/obsidian-card-1-light.jpg", objectPosition: "88% 82%", transform: "scale(1.30) rotate(6deg)" },
+  { srcDark: "/art/obsidian-card-1.jpg", srcLight: "/art/obsidian-card-1-light.jpg", objectPosition: "88% 82%", transform: "scale(1.30)" },
   { srcDark: "/art/obsidian-side-left.jpg", srcLight: "/art/obsidian-side-left-light.jpg", objectPosition: "left bottom", transform: "scale(-1, -1) scale(1.16)" },
   { srcDark: "/art/obsidian-card-2.jpg", srcLight: "/art/obsidian-card-2-light.jpg", objectPosition: "right center", transform: "scaleY(-1) scale(1.14)" },
-  { srcDark: "/art/obsidian-side-right.jpg", srcLight: "/art/obsidian-side-right-light.jpg", objectPosition: "85% 60%", transform: "scale(1.26) rotate(-10deg)" },
-  { srcDark: "/art/obsidian-card-1.jpg", srcLight: "/art/obsidian-card-1-light.jpg", objectPosition: "75% 40%", transform: "scale(1.22) rotate(-12deg)" },
-  { srcDark: "/art/obsidian-card-2.jpg", srcLight: "/art/obsidian-card-2-light.jpg", objectPosition: "95% 90%", transform: "scale(1.34) rotate(8deg)" },
-  { srcDark: "/art/obsidian-side-left.jpg", srcLight: "/art/obsidian-side-left-light.jpg", objectPosition: "20% 35%", transform: "scaleX(-1) scale(1.28) rotate(10deg)" },
-  { srcDark: "/art/obsidian-side-right.jpg", srcLight: "/art/obsidian-side-right-light.jpg", objectPosition: "90% 25%", transform: "scale(1.28) rotate(12deg)" },
+  { srcDark: "/art/obsidian-side-right.jpg", srcLight: "/art/obsidian-side-right-light.jpg", objectPosition: "85% 60%", transform: "scale(1.26)" },
+  { srcDark: "/art/obsidian-card-1.jpg", srcLight: "/art/obsidian-card-1-light.jpg", objectPosition: "75% 40%", transform: "scale(1.22)" },
+  { srcDark: "/art/obsidian-card-2.jpg", srcLight: "/art/obsidian-card-2-light.jpg", objectPosition: "95% 90%", transform: "scale(1.34)" },
+  { srcDark: "/art/obsidian-side-left.jpg", srcLight: "/art/obsidian-side-left-light.jpg", objectPosition: "20% 35%", transform: "scaleX(-1) scale(1.28)" },
+  { srcDark: "/art/obsidian-side-right.jpg", srcLight: "/art/obsidian-side-right-light.jpg", objectPosition: "90% 25%", transform: "scale(1.28)" },
 ];
 
 export function getObsidianVariant(symbol: string): number {
