@@ -25,7 +25,10 @@ import pandas as pd
 import yfinance as yf
 
 ROOT = Path(__file__).resolve().parent.parent
-CSV_PATH = ROOT / "data" / "ind_nifty50list.csv"
+CSV_SOURCES = [
+    (ROOT / "data" / "ind_nifty50list.csv", "NIFTY50"),
+    (ROOT / "data" / "ind_niftynext50list.csv", "NIFTYNEXT50"),
+]
 OUT_DIR = ROOT / "data" / "nifty50"
 INDEX_PATH = ROOT / "data" / "nifty50_index.json"
 
@@ -58,6 +61,28 @@ def pct_diff(a: float | None, b: float | None) -> float | None:
     if a is None or b is None or b == 0:
         return None
     return round(((a - b) / b) * 100.0, 2)
+
+
+_FX_CACHE: dict[str, float] = {}
+
+
+def fx_to_inr(ccy: str | None) -> float:
+    """Latest spot rate for converting a reporting currency to INR (1.0 for INR / unknown)."""
+    if not ccy or ccy.upper() == "INR":
+        return 1.0
+    ccy = ccy.upper()
+    if ccy not in _FX_CACHE:
+        rate = None
+        try:
+            h = yf.Ticker(f"{ccy}INR=X").history(period="5d")
+            if not h.empty:
+                rate = float(h["Close"].dropna().iloc[-1])
+        except Exception:
+            rate = None
+        if not rate or rate <= 0:
+            raise RuntimeError(f"Cannot resolve {ccy}->INR FX rate; refusing to publish mixed-currency numbers")
+        _FX_CACHE[ccy] = rate
+    return _FX_CACHE[ccy]
 
 
 def to_crore(val: float | None) -> float | None:
@@ -394,6 +419,7 @@ def compute_dividends(
     annual_income: list[dict[str, Any]],
     current_yield: float | None,
     current_payout: float | None,
+    price: float | None = None,
 ) -> dict[str, Any]:
     try:
         divs = t.dividends
@@ -417,6 +443,12 @@ def compute_dividends(
     if s.index.tz is not None:
         s.index = s.index.tz_localize(None)
     by_year = s.groupby(s.index.year).sum()
+
+    # True trailing-12-month yield (includes special dividends): TTM cash DPS / current price
+    cutoff = pd.Timestamp.now() - pd.Timedelta(days=365)
+    ttm_dps = float(s[s.index >= cutoff].sum())
+    if price and price > 0:
+        current_yield = round(ttm_dps / price * 100.0, 2)
 
     # Keep up to 10 most recent complete-or-current years
     eps_by_year: dict[int, float] = {}
@@ -459,19 +491,26 @@ def compute_dividends(
     if len(annual_dps) >= 2 and annual_dps[-2]["dps"] > 0:
         latest_hike = round(((annual_dps[-1]["dps"] - annual_dps[-2]["dps"]) / annual_dps[-2]["dps"]) * 100.0, 1)
 
+    # A streak only counts if the company is still paying (latest payout in current or previous calendar year)
+    paying_now = annual_dps[-1]["dps"] > 0 and annual_dps[-1]["year"] >= datetime.now().year - 1
+    if not paying_now:
+        streak = 0
+
     cagr_3y = cagr(3)
     cagr_5y = cagr(5)
     if streak >= 5 and (cagr_5y or 0) > 2:
         status_label = "Dividend Grower"
     elif (current_yield or 0) >= 2.5:
         status_label = "Income Payer"
+    elif not paying_now:
+        status_label = "No Recent Dividend"
     elif annual_dps[-1]["dps"] > 0:
         status_label = "Consistent Payer"
     else:
         status_label = "Irregular"
 
     return {
-        "has_dividends": any(r["dps"] > 0 for r in annual_dps),
+        "has_dividends": paying_now,
         "current_yield_pct": current_yield,
         "payout_ratio_pct": current_payout,
         "streak_years": streak,
@@ -747,6 +786,21 @@ def fetch_stock(row: dict[str, str], nifty_5y_close: pd.Series) -> dict[str, Any
         "stock_repurchases": ["Repurchase Of Capital Stock", "Common Stock Payments"],
     }
 
+    # ---- Reporting-currency guard (Yahoo reports some filers, e.g. Infosys / HCLTech, in USD) ----
+    fin_ccy = (info.get("financialCurrency") or "INR").upper()
+    fx = fx_to_inr(fin_ccy)
+    info_fx = fx  # info.* monetary fields (totalRevenue, cash, debt, cashflow) are in the financial currency
+    stmt_fx = 1.0
+    if fin_ccy != "INR":
+        _rev_row = extract_row(inc_a, inc_map["revenue"])
+        _stmt_rev = None
+        if _rev_row is not None and not _rev_row.dropna().empty:
+            _stmt_rev = float(_rev_row.dropna().iloc[0])
+        _info_rev = safe_float(info.get("totalRevenue"), 0)
+        # Same magnitude as info.totalRevenue => statements are in the foreign currency too; otherwise already INR
+        if _stmt_rev and _info_rev and 0.4 < _stmt_rev / _info_rev < 2.5:
+            stmt_fx = fx
+
     def stmt_to_cr(rows: list[dict[str, Any]], skip_keys: set[str]) -> list[dict[str, Any]]:
         out = []
         for r in rows:
@@ -754,7 +808,12 @@ def fetch_stock(row: dict[str, str], nifty_5y_close: pd.Series) -> dict[str, Any
             for k, v in r.items():
                 if k == "period":
                     continue
-                nr[k] = v if k in skip_keys else to_crore(v)
+                if v is None:
+                    nr[k] = None
+                elif k in skip_keys:
+                    nr[k] = round(v * stmt_fx, 2) if stmt_fx != 1.0 else v
+                else:
+                    nr[k] = to_crore(v * stmt_fx)
             out.append(nr)
         return out
 
@@ -766,6 +825,8 @@ def fetch_stock(row: dict[str, str], nifty_5y_close: pd.Series) -> dict[str, Any
     trailing_eps = safe_float(info.get("trailingEps"), 2)
     bvps = safe_float(info.get("bookValue"), 2)
     rev_per_share = safe_float(info.get("revenuePerShare"), 2)
+    if rev_per_share is not None:
+        rev_per_share = round(rev_per_share * info_fx, 2)
 
     weinstein, price_history_weekly, valuation_bands = compute_technicals_and_weekly(
         daily_5y, nifty_5y_close, trailing_eps, bvps, rev_per_share
@@ -782,7 +843,9 @@ def fetch_stock(row: dict[str, str], nifty_5y_close: pd.Series) -> dict[str, Any
 
     div_yield = normalize_div_yield(info.get("dividendYield"))
     payout = pct(info.get("payoutRatio"))
-    dividends = compute_dividends(t, annual_income_cr, div_yield, payout)
+    px_for_yield = safe_float(info.get("currentPrice") or info.get("regularMarketPrice") or weinstein.get("price"), 2)
+    dividends = compute_dividends(t, annual_income_cr, div_yield, payout, px_for_yield)
+    div_yield = dividends.get("current_yield_pct") if dividends.get("current_yield_pct") is not None else div_yield
     officers = extract_officers(info)
 
     current_price = safe_float(info.get("currentPrice") or info.get("regularMarketPrice") or weinstein.get("price"), 2)
@@ -816,7 +879,7 @@ def fetch_stock(row: dict[str, str], nifty_5y_close: pd.Series) -> dict[str, Any
     }
 
     health = {
-        "revenue_ttm_cr": to_crore(safe_float(info.get("totalRevenue"), 0)),
+        "revenue_ttm_cr": to_crore((safe_float(info.get("totalRevenue"), 0) or 0) * info_fx or None),
         "revenue_growth_yoy_pct": pct(info.get("revenueGrowth")),
         "earnings_growth_yoy_pct": pct(info.get("earningsGrowth")),
         "gross_margin_pct": None if is_financial else pct(info.get("grossMargins")),
@@ -825,14 +888,39 @@ def fetch_stock(row: dict[str, str], nifty_5y_close: pd.Series) -> dict[str, Any
         "profit_margin_pct": pct(info.get("profitMargins")),
         "roe_pct": pct(info.get("returnOnEquity")),
         "roa_pct": pct(info.get("returnOnAssets")),
-        "total_cash_cr": to_crore(safe_float(info.get("totalCash"), 0)),
-        "total_debt_cr": to_crore(safe_float(info.get("totalDebt"), 0)),
+        "total_cash_cr": to_crore((safe_float(info.get("totalCash"), 0) or 0) * info_fx or None),
+        "total_debt_cr": to_crore((safe_float(info.get("totalDebt"), 0) or 0) * info_fx or None),
         "debt_to_equity": None if is_financial else safe_float(info.get("debtToEquity"), 2),
         "current_ratio": None if is_financial else safe_float(info.get("currentRatio"), 2),
         "quick_ratio": None if is_financial else safe_float(info.get("quickRatio"), 2),
-        "free_cashflow_cr": None if is_financial else to_crore(safe_float(info.get("freeCashflow"), 0)),
-        "operating_cashflow_cr": None if is_financial else to_crore(safe_float(info.get("operatingCashflow"), 0)),
+        "free_cashflow_cr": None if is_financial else to_crore((safe_float(info.get("freeCashflow"), 0) or 0) * info_fx or None),
+        "operating_cashflow_cr": None if is_financial else to_crore((safe_float(info.get("operatingCashflow"), 0) or 0) * info_fx or None),
     }
+
+    _q4 = [r.get("revenue") for r in quarterly_income_cr[-4:]]
+    if len(_q4) == 4 and all(x is not None for x in _q4):
+        health["revenue_ttm_cr"] = round(sum(_q4), 2)
+    _ttm = health.get("revenue_ttm_cr")
+    _mcap = market.get("market_cap_cr")
+    if _ttm and _ttm > 0 and _mcap:
+        market["price_to_sales"] = round(_mcap / _ttm, 2)
+    if fin_ccy != "INR":
+        _debt, _cash = health.get("total_debt_cr"), health.get("total_cash_cr")
+        if _mcap and _debt is not None and _cash is not None:
+            market["enterprise_value_cr"] = round(_mcap + _debt - _cash, 2)
+            if _ttm and _ttm > 0:
+                market["ev_to_revenue"] = round(market["enterprise_value_cr"] / _ttm, 2)
+            _ebitda = safe_float(info.get("ebitda"), 0)
+            market["ev_to_ebitda"] = (
+                round(market["enterprise_value_cr"] / ((_ebitda * info_fx) / 1e7), 2) if _ebitda and _ebitda > 0 else None
+            )
+
+    if len(annual_income_cr) >= 2:
+        _prev, _curr = annual_income_cr[-2], annual_income_cr[-1]
+        if _prev.get("revenue") and _curr.get("revenue") and _prev["revenue"] > 0:
+            health["revenue_growth_yoy_pct"] = round((_curr["revenue"] / _prev["revenue"] - 1.0) * 100.0, 1)
+        if _prev.get("net_income") and _curr.get("net_income") is not None and _prev["net_income"] > 0:
+            health["earnings_growth_yoy_pct"] = round((_curr["net_income"] / _prev["net_income"] - 1.0) * 100.0, 1)
 
     lifecycle = compute_lifecycle_stage(info, annual_income_cr, annual_cashflow_cr, is_financial)
     pros_and_cons = build_pros_and_cons(market, health, weinstein, lifecycle, is_financial)
@@ -854,7 +942,10 @@ def fetch_stock(row: dict[str, str], nifty_5y_close: pd.Series) -> dict[str, Any
             "employees": safe_int(info.get("fullTimeEmployees")),
             "business_summary": info.get("longBusinessSummary"),
             "fetched_at": datetime.now(timezone.utc).isoformat(),
-            "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 list",
+            "universe": row.get("_universe") or "NIFTY50",
+            "financial_currency": fin_ccy,
+            "fx_to_inr_applied": round(stmt_fx, 4) if stmt_fx != 1.0 else None,
+            "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
         },
         "market": market,
         "health": health,
@@ -883,8 +974,16 @@ def main() -> None:
     args = parser.parse_args()
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    with CSV_PATH.open("r", encoding="utf-8-sig", newline="") as f:
-        constituents = list(csv.DictReader(f))
+    constituents: list[dict[str, str]] = []
+    for csv_path, universe in CSV_SOURCES:
+        if not csv_path.exists():
+            continue
+        with csv_path.open("r", encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                if not (r.get("Symbol") or "").strip():
+                    continue
+                r["_universe"] = universe
+                constituents.append(r)
 
     if args.symbols:
         wanted = {s.upper().strip() for s in args.symbols}
@@ -916,6 +1015,7 @@ def main() -> None:
                 "company_name": data["meta"]["company_name"],
                 "nse_industry": data["meta"]["nse_industry"],
                 "is_financial": data["meta"]["is_financial"],
+                "universe": data["meta"].get("universe"),
                 "current_price": m["current_price"],
                 "market_cap_cr": m["market_cap_cr"],
                 "trailing_pe": m["trailing_pe"],
@@ -950,7 +1050,12 @@ def main() -> None:
         if args.delay > 0 and i < len(constituents):
             time.sleep(args.delay)
 
-    if not args.symbols:
+    if args.symbols and INDEX_PATH.exists():
+        existing = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
+        fresh = {r["symbol"] for r in summary_rows}
+        summary_rows = [r for r in existing.get("stocks", []) if r["symbol"] not in fresh] + summary_rows
+        errors = []
+    if summary_rows:
         summary_rows.sort(key=lambda r: (r["market_cap_cr"] or 0), reverse=True)
         index_payload = {
             "generated_at": datetime.now(timezone.utc).isoformat(),

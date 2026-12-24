@@ -357,6 +357,7 @@ export function StudioHomeClient({
   const [selectedSector, setSelectedSector] = useState<string>("All");
   const [selectedStage, setSelectedStage] = useState<string>("All");
   const [selectedPhase, setSelectedPhase] = useState<string>("All");
+  const [selectedIndex, setSelectedIndex] = useState<string>("All");
   const [galleryQuery, setGalleryQuery] = useState("");
 
   useEffect(() => {
@@ -512,6 +513,9 @@ export function StudioHomeClient({
       ) {
         return false;
       }
+      if (selectedIndex !== "All" && (s.universe ?? "NIFTY50") !== selectedIndex) {
+        return false;
+      }
       if (selectedPhase !== "All" && s.lifecycle_stage !== selectedPhase) {
         return false;
       }
@@ -520,7 +524,7 @@ export function StudioHomeClient({
         .toLowerCase()
         .includes(q);
     });
-  }, [payload.stocks, selectedSector, selectedStage, selectedPhase, galleryQuery]);
+  }, [payload.stocks, selectedSector, selectedStage, selectedPhase, selectedIndex, galleryQuery]);
 
   return (
     <div className="w-full overflow-x-clip bg-transparent text-[var(--text-primary)]">
@@ -626,8 +630,8 @@ export function StudioHomeClient({
                   setSearchFocused(true);
                 }}
                 onKeyDown={handleSearchKeyDown}
-                placeholder="Search from Nifty 50"
-                aria-label="Search any Nifty 50 company"
+                placeholder="Search from Nifty 100"
+                aria-label="Search any Nifty 100 company"
                 className="w-full min-w-0 bg-transparent text-[14.5px] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
               />
               {heroQuery ? (
@@ -954,7 +958,7 @@ export function StudioHomeClient({
               className="pressable inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[var(--accent)] px-6 py-3.5 sm:py-3 text-[14px] font-semibold text-[var(--accent-contrast)] shadow-[0_12px_32px_-12px_rgba(255,255,255,0.3)] hover:-translate-y-0.5 hover:opacity-95 cursor-pointer"
             >
               <span>
-                {galleryOpen ? "Hide all 50 companies" : "All 50 companies"}
+                {galleryOpen ? `Hide all ${payload.stocks.length} companies` : `All ${payload.stocks.length} companies`}
               </span>
               <ChevronDown
                 className={`h-4 w-4 transition-transform duration-300 ${
@@ -981,7 +985,7 @@ export function StudioHomeClient({
                       value={galleryQuery}
                       onChange={(e) => setGalleryQuery(e.target.value)}
                       placeholder="Search"
-                      aria-label="Filter Nifty 50 directory"
+                      aria-label="Filter Nifty 100 directory"
                       className="obsidian-plate w-full rounded-[10px] py-2.5 pl-9 pr-8 text-[13.5px] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-white/25 focus:outline-none"
                     />
                     {galleryQuery && (
@@ -999,6 +1003,17 @@ export function StudioHomeClient({
 
                   {/* Single sleek row of custom obsidian filter pills */}
                   <div className="flex items-center gap-2">
+                    <FilterMenu
+                      label="Index"
+                      value={selectedIndex}
+                      disabled={!galleryOpen}
+                      onChange={setSelectedIndex}
+                      options={[
+                        { key: "All", label: "Nifty 100" },
+                        { key: "NIFTY50", label: "Nifty 50" },
+                        { key: "NIFTYNEXT50", label: "Nifty Next 50" },
+                      ]}
+                    />
                     <FilterMenu
                       label="Sector"
                       value={selectedSector}
@@ -1029,6 +1044,7 @@ export function StudioHomeClient({
                 {(selectedSector !== "All" ||
                   selectedStage !== "All" ||
                   selectedPhase !== "All" ||
+                  selectedIndex !== "All" ||
                   galleryQuery.trim() !== "") && (
                   <div className="flex justify-end">
                     <button
@@ -1038,6 +1054,7 @@ export function StudioHomeClient({
                         setSelectedSector("All");
                         setSelectedStage("All");
                         setSelectedPhase("All");
+                        setSelectedIndex("All");
                         setGalleryQuery("");
                       }}
                       className="pressable font-mono text-[10.5px] uppercase tracking-[0.12em] text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"

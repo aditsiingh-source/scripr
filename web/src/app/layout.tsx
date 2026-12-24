@@ -36,7 +36,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "scripr.in",
   description:
-    "Numbers are free everywhere. Understanding any Nifty 50 business in five calm minutes — business, trend, price tag, and honest balance — starts here.",
+    "Numbers are free everywhere. Understanding any Nifty 100 business in five calm minutes — business, trend, price tag, and honest balance — starts here.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

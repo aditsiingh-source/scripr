@@ -1,4 +1,4 @@
-name: Weekly Fundamentals & Ratios Refresh
+﻿name: Weekly Fundamentals & Ratios Refresh
 
 on:
   schedule:
@@ -12,7 +12,7 @@ permissions:
 jobs:
   refresh-fundamentals:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
@@ -33,6 +33,9 @@ jobs:
 
       - name: Patch any lagging quarterly/cashflow data from Screener.in
         run: python scripts/patch_from_screener.py
+
+      - name: Validate all 100 snapshots (blocks publishing bad data)
+        run: python scripts/validate_data.py
 
       - name: Sync refreshed JSON into web/data
         run: |

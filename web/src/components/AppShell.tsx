@@ -278,7 +278,7 @@ export function AppShell({
           type="button"
           onClick={openSearch}
           className="flex items-center gap-1.5 rounded-full bg-[var(--lavender)] px-4 py-2.5 text-xs font-semibold text-[var(--lavender-ink)] shadow-lg active:scale-95 transition-transform mx-1 cursor-pointer"
-          aria-label="Search 50 Nifty stocks"
+          aria-label="Search Nifty 100 stocks"
         >
           <Search className="h-3.5 w-3.5" />
           <span>Search</span>
@@ -294,7 +294,7 @@ export function AppShell({
         onClick={closeSearch}
         role="dialog"
         aria-modal="true"
-        aria-label="Search Nifty 50 stocks"
+        aria-label="Search Nifty 100 stocks"
       >
         <div
           className="fluid-modal-panel w-full max-w-xl overflow-hidden rounded-xl studio-card border-[var(--border-strong)] shadow-2xl"
@@ -341,7 +341,7 @@ export function AppShell({
 
               {matches.length === 0 ? (
                 <div className="px-4 py-8 text-center text-sm text-[var(--text-muted)]">
-                  No Nifty 50 company matched &ldquo;{query}&rdquo;.
+                  No Nifty 100 company matched &ldquo;{query}&rdquo;.
                 </div>
               ) : (
                 matches.map((t, idx) => {

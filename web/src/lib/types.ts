@@ -10,6 +10,7 @@ export interface IndexStockSummary {
   company_name: string;
   nse_industry: string;
   is_financial: boolean;
+  universe?: "NIFTY50" | "NIFTYNEXT50" | null;
   current_price: number | null;
   market_cap_cr: number | null;
   trailing_pe: number | null;

@@ -180,7 +180,7 @@ function buildFallbackHook(opts: {
   if (pricePhrase) {
     return `${opts.nseIndustry} franchise in ${opts.lifecycleStage.toLowerCase()} mode, ${pricePhrase}.`;
   }
-  return `One of India's flagship ${sector} businesses tracked inside the Nifty 50.`;
+  return `One of India's flagship ${sector} businesses tracked inside the Nifty 100.`;
 }
 
 export function getStockHook(
@@ -233,7 +233,7 @@ export interface CompanyOverview {
 export function extractCompanyOverview(summary: string | null): CompanyOverview {
   if (!summary || !summary.trim()) {
     return {
-      paragraph: "Core Nifty 50 operating business serving customers across India.",
+      paragraph: "Core Nifty 100 operating business serving customers across India.",
       foundedYear: null,
       branches: null,
     };
@@ -272,7 +272,7 @@ export function extractCompanyOverview(summary: string | null): CompanyOverview 
   let paragraph = picked.join(" ").trim();
   if (paragraph && !/[.!?]$/.test(paragraph)) paragraph += ".";
   if (!paragraph) {
-    paragraph = "Core Nifty 50 operating business serving customers across India.";
+    paragraph = "Core Nifty 100 operating business serving customers across India.";
   }
 
   return { paragraph, foundedYear, branches };
@@ -281,7 +281,7 @@ export function extractCompanyOverview(summary: string | null): CompanyOverview 
 export function extractBusinessHighlights(summary: string | null): string[] {
   if (!summary || !summary.trim()) {
     return [
-      "Core Nifty 50 operating business with established market presence across India.",
+      "Core Nifty 100 operating business with established market presence across India.",
       "Financial disclosures are tracked from local audited annual and quarterly snapshots.",
       "Review the revenue trend and margin history below to gauge business consistency.",
     ];

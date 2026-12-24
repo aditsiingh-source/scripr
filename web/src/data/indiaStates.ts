@@ -66,4 +66,8 @@ export const INDIA_HQ_CITIES: Record<string, readonly [number, number]> = {
   "Hyderabad": [152.3, 299.4],
   "Kolkata": [284.4, 224.5],
   "Jamshedpur": [255.5, 221.2],
+  "Vadodara": [81.5, 228.1],
+  "Udaipur": [88.5, 195.3],
+  "Kochi": [122.8, 406.9],
+  "Nagpur": [160.5, 244.9],
 };

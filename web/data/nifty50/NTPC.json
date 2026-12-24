@@ -14,29 +14,30 @@
     "website": "https://www.ntpc.co.in",
     "employees": 16785,
     "business_summary": "NTPC Limited operates as an integrated power company in India and Mauritius. It operates through two segments: Generation and Others. The company generates power from fossil fuels, hydro, solar, wind, nuclear, and renewable energy sources. It also engages in the coal mining and energy trading business. NTPC Limited was incorporated in 1975 and is based in New Delhi, India.",
-    "fetched_at": "2026-12-24T11:00:17.001628+00:00",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 list"
+    "fetched_at": "2026-12-24T16:39:24.425415+00:00",
+    "universe": "NIFTY50",
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 316.2,
     "previous_close": 319.4,
     "market_cap_cr": 306608.6,
-    "enterprise_value_cr": 589777.08,
+    "enterprise_value_cr": 586674.34,
     "shares_outstanding_cr": 969.67,
     "fifty_two_week_high": 414.4,
     "fifty_two_week_low": 292.05,
     "pct_from_52w_high": -23.7,
     "pct_from_52w_low": 8.27,
     "beta": 0.34,
-    "trailing_pe": 10.52,
+    "trailing_pe": 10.32,
     "forward_pe": 11.18,
     "price_to_book": 1.44,
     "price_to_sales": 1.53,
-    "ev_to_ebitda": 9.07,
-    "ev_to_revenue": 2.94,
+    "ev_to_ebitda": 9.03,
+    "ev_to_revenue": 2.92,
     "dividend_yield_pct": 2.93,
     "payout_ratio_pct": 29.35,
-    "trailing_eps": 30.07,
+    "trailing_eps": 30.65,
     "forward_eps": 28.28,
     "book_value_per_share": 220.17,
     "analyst_target_mean": 418.0,
@@ -125,36 +126,35 @@
   },
   "pros_and_cons": {
     "pros": [
-      "Healthy top-line momentum (+21.2% YoY revenue growth).",
-      "Strong earnings growth (+38.6% YoY).",
-      "Meaningful dividend yield (2.90%).",
+      "Strong earnings growth (+15.5% YoY).",
+      "Meaningful dividend yield (2.93%).",
       "Analyst consensus mean target implies +32.2% upside."
     ],
     "cons": [
+      "Sluggish revenue growth (-0.4% YoY).",
       "High leverage (Debt/Equity 126.0%).",
       "Negative trailing free cash flow (₹-16,406 Cr).",
       "Weak technical structure (Stage 4: Declining; -4.7% vs. 30-wk MA).",
-      "Lagging Nifty 50 over 6M (-15.3% relative).",
-      "Trading 23.7% below its 52-week high (overhead supply)."
+      "Lagging Nifty 50 over 6M (-15.3% relative)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 10.52,
-      "denominator": 30.07,
+      "current": 10.32,
+      "denominator": 30.65,
       "zone": "Fair",
-      "q10": 5.12,
-      "q30": 6.24,
-      "q50": 10.76,
-      "q70": 11.38,
-      "q90": 12.66,
-      "price_at_q10": 153.96,
-      "price_at_q30": 187.64,
-      "price_at_q50": 323.55,
-      "price_at_q70": 342.2,
-      "price_at_q90": 380.69
+      "q10": 5.03,
+      "q30": 6.12,
+      "q50": 10.56,
+      "q70": 11.16,
+      "q90": 12.42,
+      "price_at_q10": 154.17,
+      "price_at_q30": 187.58,
+      "price_at_q50": 323.66,
+      "price_at_q70": 342.05,
+      "price_at_q90": 380.67
     },
     "pb": {
       "label": "Price / Book",
@@ -727,7 +727,7 @@
     "cagr_3y_pct": -0.9,
     "cagr_5y_pct": 8.5,
     "latest_hike_pct": 7.6,
-    "status_label": "Income Payer",
+    "status_label": "Dividend Grower",
     "annual_dps": [
       {
         "year": 2017,

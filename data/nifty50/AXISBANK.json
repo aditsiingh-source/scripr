@@ -14,29 +14,30 @@
     "website": "https://www.axis.bank.in",
     "employees": 101337,
     "business_summary": "Axis Bank Limited provides various financial products and services in India and internationally. The company operates through four segments: Treasury, Retail Banking, Corporate/Wholesale Banking, and Other Banking Business. It provides fixed, recurring, and safe deposits; and saving, salary, current, safe custody, pension disbursement, and demat and trading accounts. The company also offers home, personal, car, two-wheeler, business, commercial vehicle construction equipment, education, gold loans, as well as loans against securities, fixed deposits, properties, and credit cards. In addition, it provides credit and debit cards; mutual funds; governmental investment products, such as public provident fund, floating rate saving bonds, and national pension system; digital gold and sovereign gold bonds; alternate investment products; insurance services, such as life, general, and health insurance; and various forex products and services. The company was formerly known as UTI Bank Limited and changed its name to Axis Bank Limited in July 2007. Axis Bank Limited was incorporated in 1993 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-24T10:59:35.181347+00:00",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 list"
+    "fetched_at": "2026-12-24T16:38:10.549602+00:00",
+    "universe": "NIFTY50",
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1393.3,
     "previous_close": 1401.1,
     "market_cap_cr": 434178.23,
-    "enterprise_value_cr": 627992.69,
+    "enterprise_value_cr": 625565.55,
     "shares_outstanding_cr": 311.62,
     "fifty_two_week_high": 1481.0,
     "fifty_two_week_low": 1150.3,
     "pct_from_52w_high": -5.92,
     "pct_from_52w_low": 21.12,
     "beta": 0.35,
-    "trailing_pe": 14.54,
+    "trailing_pe": 14.93,
     "forward_pe": 11.91,
     "price_to_book": 1.88,
     "price_to_sales": 5.37,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 7.76,
+    "ev_to_revenue": 7.73,
     "dividend_yield_pct": 0.07,
     "payout_ratio_pct": 1.04,
-    "trailing_eps": 95.83,
+    "trailing_eps": 93.34,
     "forward_eps": 116.99,
     "book_value_per_share": 742.91,
     "analyst_target_mean": 1608.83,
@@ -125,33 +126,32 @@
   },
   "pros_and_cons": {
     "pros": [
-      "Healthy top-line momentum (+21.1% YoY total income growth).",
-      "Strong earnings growth (+39.0% YoY).",
       "High net profitability (37.0% net margin).",
       "Constructive technical trend (Stage 2: Advancing; +6.7% vs. 30-wk MA).",
       "Analyst consensus mean target implies +15.5% upside."
     ],
     "cons": [
-      "No major quantitative red flags triggered; review qualitative filings & governance manually."
+      "Sluggish revenue growth (+4.0% YoY).",
+      "Contracting earnings (-6.0% YoY)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 14.54,
-      "denominator": 95.83,
+      "current": 14.93,
+      "denominator": 93.34,
       "zone": "Expensive",
-      "q10": 7.83,
-      "q30": 9.9,
-      "q50": 11.28,
-      "q70": 12.44,
-      "q90": 13.46,
-      "price_at_q10": 750.35,
-      "price_at_q30": 948.72,
-      "price_at_q50": 1080.96,
-      "price_at_q70": 1192.13,
-      "price_at_q90": 1289.87
+      "q10": 8.04,
+      "q30": 10.17,
+      "q50": 11.58,
+      "q70": 12.77,
+      "q90": 13.82,
+      "price_at_q10": 750.45,
+      "price_at_q30": 949.27,
+      "price_at_q50": 1080.88,
+      "price_at_q70": 1191.95,
+      "price_at_q90": 1289.96
     },
     "pb": {
       "label": "Price / Book",

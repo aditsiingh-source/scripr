@@ -14,14 +14,17 @@
     "website": "https://www.infosys.com",
     "employees": 328594,
     "business_summary": "Infosys Limited provides consulting, technology, outsourcing, and digital services worldwide. The company offers insight services, such as applied and generative AI, sustainability services, and Infosys Topaz, an AI-first set of services, solutions, and platforms; blockchain, Internet of Things, and engineering services; cybersecurity and quality engineering services; and enterprise agile DevOps, API economy and microservices, application modernization, and digital process automation. It also provides digital supply chain, Microsoft business application services, Microsoft cloud business, Oracle, SAP, service experience transformation, Salesforce, energy transition, network transformation services, infrastructure services, global capability center, and Infosys Cobalt, a suite of services, solutions, and platforms. In addition, the company offers experience services, including digital marketing, digital commerce, digital interactions, digital workplace services, digital experience, metaverse, and Infosys Aster, a marketing suite; and EdgeVerve, Infosys Finacle, Infosys Live Enterprise Suite, Infosys Cortex, Infosys Meridian, Panaya, Infosys Equinox, Infosys Topaz Fabric, Infosys Wingspan, Infosys Helix, and Infosys Polycloud platforms. It serves aerospace and defense, agriculture, automotive, chemical manufacturing, communication services, consumer packaged goods, education, engineering procurement and construction, financial services, oil and gas, private equity, professional services, public sector, healthcare, high technology, industrial manufacturing, information services and publishing, insurance, life sciences, logistics and distribution, media, entertainment, mining, retail, semiconductor, travel and hospitality, utilities, and waste management industries. The company was formerly known as Infosys Technologies Limited and changed its name to Infosys Limited in June 2011. Infosys Limited was incorporated in 1981 and is headquartered in Bengaluru, India.",
-    "fetched_at": "2026-12-24T11:00:04.097259+00:00",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 list"
+    "fetched_at": "2026-12-24T16:45:23.350834+00:00",
+    "universe": "NIFTY50",
+    "financial_currency": "USD",
+    "fx_to_inr_applied": 92.827,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1083.5,
     "previous_close": 1106.0,
     "market_cap_cr": 438889.01,
-    "enterprise_value_cr": 447666.82,
+    "enterprise_value_cr": 410233.31,
     "shares_outstanding_cr": 405.07,
     "fifty_two_week_high": 1728.0,
     "fifty_two_week_low": 980.4,
@@ -29,15 +32,15 @@
     "pct_from_52w_low": 10.52,
     "beta": 0.02,
     "trailing_pe": 14.43,
-    "forward_pe": 13.59,
+    "forward_pe": 13.6,
     "price_to_book": 4.5,
-    "price_to_sales": 215.49,
-    "ev_to_ebitda": 913.98,
-    "ev_to_revenue": 219.8,
+    "price_to_sales": 2.32,
+    "ev_to_ebitda": 9.02,
+    "ev_to_revenue": 2.17,
     "dividend_yield_pct": 4.71,
     "payout_ratio_pct": 67.78,
     "trailing_eps": 75.1,
-    "forward_eps": 79.74,
+    "forward_eps": 79.66,
     "book_value_per_share": 240.59,
     "analyst_target_mean": 1193.85,
     "analyst_target_high": 1627.0,
@@ -46,7 +49,7 @@
     "analyst_count": 41
   },
   "health": {
-    "revenue_ttm_cr": 2036.7,
+    "revenue_ttm_cr": 189051.47,
     "revenue_growth_yoy_pct": 4.6,
     "earnings_growth_yoy_pct": 4.9,
     "gross_margin_pct": 29.75,
@@ -55,13 +58,13 @@
     "profit_margin_pct": 16.22,
     "roe_pct": 29.95,
     "roa_pct": 16.15,
-    "total_cash_cr": 397.7,
-    "total_debt_cr": 89.0,
+    "total_cash_cr": 36917.3,
+    "total_debt_cr": 8261.6,
     "debt_to_equity": 8.57,
     "current_ratio": 1.97,
     "quick_ratio": 1.72,
-    "free_cashflow_cr": 330.06,
-    "operating_cashflow_cr": 394.9
+    "free_cashflow_cr": 30638.71,
+    "operating_cashflow_cr": 36657.38
   },
   "stage_analysis": {
     "lifecycle": {
@@ -126,12 +129,12 @@
   "pros_and_cons": {
     "pros": [
       "Strong return on equity (ROE 29.9%).",
-      "Positive trailing free cash flow (₹330 Cr).",
+      "Positive trailing free cash flow (₹30,639 Cr).",
       "Low leverage (Debt/Equity 8.6%).",
-      "Meaningful dividend yield (4.70%)."
+      "Meaningful dividend yield (4.71%)."
     ],
     "cons": [
-      "Sluggish revenue growth (+1.4% YoY).",
+      "Sluggish revenue growth (+4.6% YoY).",
       "Trailed Nifty 50 over 12M (-31.6% relative).",
       "Trading 37.3% below its 52-week high (overhead supply)."
     ]
@@ -172,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 216.27,
-      "denominator": 5.01,
+      "current": 2.33,
+      "denominator": 465.06,
       "zone": "Cheap",
-      "q10": 233.42,
-      "q30": 283.64,
-      "q50": 300.47,
-      "q70": 319.6,
-      "q90": 371.6,
-      "price_at_q10": 1169.43,
-      "price_at_q30": 1421.04,
-      "price_at_q50": 1505.35,
-      "price_at_q70": 1601.2,
-      "price_at_q90": 1861.72
+      "q10": 2.51,
+      "q30": 3.06,
+      "q50": 3.24,
+      "q70": 3.44,
+      "q90": 4.0,
+      "price_at_q10": 1167.3,
+      "price_at_q30": 1423.08,
+      "price_at_q50": 1506.79,
+      "price_at_q70": 1599.81,
+      "price_at_q90": 1860.24
     },
     "series": [
       {
@@ -725,7 +728,7 @@
     "cagr_3y_pct": 12.8,
     "cagr_5y_pct": 11.2,
     "latest_hike_pct": 13.3,
-    "status_label": "Income Payer",
+    "status_label": "Dividend Grower",
     "annual_dps": [
       {
         "year": 2017,
@@ -760,22 +763,22 @@
       {
         "year": 2023,
         "dps": 35.5,
-        "payout_pct": 5000.0
+        "payout_pct": 53.9
       },
       {
         "year": 2024,
         "dps": 49.0,
-        "payout_pct": 6447.4
+        "payout_pct": 69.5
       },
       {
         "year": 2025,
         "dps": 45.0,
-        "payout_pct": 5921.1
+        "payout_pct": 63.8
       },
       {
         "year": 2026,
         "dps": 51.0,
-        "payout_pct": 6375.0
+        "payout_pct": 68.7
       }
     ]
   },
@@ -833,73 +836,73 @@
     "annual_income_cr": [
       {
         "period": "2023-03-31",
-        "revenue": 1821.2,
-        "gross_profit": 550.3,
-        "operating_income": 382.5,
-        "ebitda": 461.5,
-        "net_income": 298.1,
-        "diluted_eps": 0.71
+        "revenue": 169056.54,
+        "gross_profit": 51082.7,
+        "operating_income": 35506.33,
+        "ebitda": 42839.66,
+        "net_income": 27671.73,
+        "diluted_eps": 65.91
       },
       {
         "period": "2024-03-31",
-        "revenue": 1856.2,
-        "gross_profit": 558.7,
-        "operating_income": 384.9,
-        "ebitda": 492.5,
-        "net_income": 316.7,
-        "diluted_eps": 0.76
+        "revenue": 172305.48,
+        "gross_profit": 51862.45,
+        "operating_income": 35729.11,
+        "ebitda": 45717.3,
+        "net_income": 29398.31,
+        "diluted_eps": 70.55
       },
       {
         "period": "2025-03-31",
-        "revenue": 1927.7,
-        "gross_profit": 587.2,
-        "operating_income": 407.7,
-        "ebitda": 500.6,
-        "net_income": 315.8,
-        "diluted_eps": 0.76
+        "revenue": 178942.61,
+        "gross_profit": 54508.02,
+        "operating_income": 37845.57,
+        "ebitda": 46469.2,
+        "net_income": 29314.77,
+        "diluted_eps": 70.55
       },
       {
         "period": "2026-03-31",
-        "revenue": 2015.8,
-        "gross_profit": 607.9,
-        "operating_income": 408.9,
-        "ebitda": 500.9,
-        "net_income": 331.3,
-        "diluted_eps": 0.8
+        "revenue": 187120.67,
+        "gross_profit": 56429.54,
+        "operating_income": 37956.96,
+        "ebitda": 46497.05,
+        "net_income": 30753.59,
+        "diluted_eps": 74.26
       }
     ],
     "annual_balance_cr": [
       {
         "period": "2023-03-31",
-        "total_assets": 1531.2,
-        "total_liabilities": 608.8,
-        "total_equity": 917.2,
-        "total_debt": 101.0,
-        "cash_and_equivalents": 148.1
+        "total_assets": 142136.71,
+        "total_liabilities": 56513.08,
+        "total_equity": 85140.93,
+        "total_debt": 9375.53,
+        "cash_and_equivalents": 13747.68
       },
       {
         "period": "2024-03-31",
-        "total_assets": 1652.3,
-        "total_liabilities": 591.8,
-        "total_equity": 1055.9,
-        "total_debt": 100.2,
-        "cash_and_equivalents": 177.3
+        "total_assets": 153378.06,
+        "total_liabilities": 54935.02,
+        "total_equity": 98016.03,
+        "total_debt": 9301.27,
+        "cash_and_equivalents": 16458.23
       },
       {
         "period": "2025-03-31",
-        "total_assets": 1741.9,
-        "total_liabilities": 616.4,
-        "total_equity": 1120.5,
-        "total_debt": 96.2,
-        "cash_and_equivalents": 286.1
+        "total_assets": 161695.36,
+        "total_liabilities": 57218.56,
+        "total_equity": 104012.66,
+        "total_debt": 8929.96,
+        "cash_and_equivalents": 26557.81
       },
       {
         "period": "2026-03-31",
-        "total_assets": 1644.6,
-        "total_liabilities": 660.6,
-        "total_equity": 978.6,
-        "total_debt": 96.7,
-        "cash_and_equivalents": 234.1
+        "total_assets": 152663.29,
+        "total_liabilities": 61321.52,
+        "total_equity": 90840.51,
+        "total_debt": 8976.37,
+        "cash_and_equivalents": 21730.8
       }
     ],
     "annual_cashflow_cr": [
@@ -908,87 +911,87 @@
         "operating_cash_flow": null,
         "capex": null,
         "free_cash_flow": null,
-        "dividends_paid": -170.3,
+        "dividends_paid": -15808.44,
         "stock_repurchases": null
       },
       {
         "period": "2023-03-31",
-        "operating_cash_flow": 285.3,
-        "capex": -31.9,
-        "free_cash_flow": 253.4,
-        "dividends_paid": -169.7,
-        "stock_repurchases": -139.8
+        "operating_cash_flow": 26483.54,
+        "capex": -2961.18,
+        "free_cash_flow": 23522.36,
+        "dividends_paid": -15752.74,
+        "stock_repurchases": -12977.22
       },
       {
         "period": "2024-03-31",
-        "operating_cash_flow": 314.8,
-        "capex": -26.6,
-        "free_cash_flow": 288.2,
+        "operating_cash_flow": 29221.94,
+        "capex": -2469.2,
+        "free_cash_flow": 26752.74,
         "dividends_paid": null,
         "stock_repurchases": 0.0
       },
       {
         "period": "2025-03-31",
-        "operating_cash_flow": 435.1,
-        "capex": -26.3,
-        "free_cash_flow": 408.8,
+        "operating_cash_flow": 40389.03,
+        "capex": -2441.35,
+        "free_cash_flow": 37947.68,
         "dividends_paid": null,
         "stock_repurchases": 0.0
       },
       {
         "period": "2026-03-31",
-        "operating_cash_flow": 403.9,
-        "capex": -30.6,
-        "free_cash_flow": 373.3,
+        "operating_cash_flow": 37492.83,
+        "capex": -2840.51,
+        "free_cash_flow": 34652.32,
         "dividends_paid": null,
-        "stock_repurchases": -200.6
+        "stock_repurchases": -18621.1
       }
     ],
     "quarterly_income_cr": [
       {
         "period": "2025-09-30",
-        "revenue": 507.6,
-        "gross_profit": 156.0,
-        "operating_income": 106.5,
-        "ebitda": 128.6,
-        "net_income": 83.9,
-        "diluted_eps": 0.2
+        "revenue": 47118.99,
+        "gross_profit": 14481.01,
+        "operating_income": 9886.08,
+        "ebitda": 11937.55,
+        "net_income": 7788.19,
+        "diluted_eps": 18.57
       },
       {
         "period": "2025-12-31",
-        "revenue": 509.9,
-        "gross_profit": 143.9,
-        "operating_income": 93.7,
-        "ebitda": 114.6,
-        "net_income": 74.7,
-        "diluted_eps": 0.18
+        "revenue": 47332.49,
+        "gross_profit": 13357.81,
+        "operating_income": 8697.89,
+        "ebitda": 10637.97,
+        "net_income": 6934.18,
+        "diluted_eps": 16.71
       },
       {
         "period": "2026-03-31",
-        "revenue": 504.0,
-        "gross_profit": 155.5,
-        "operating_income": 105.5,
-        "ebitda": 133.4,
-        "net_income": 91.9,
-        "diluted_eps": 0.23
+        "revenue": 46784.81,
+        "gross_profit": 14434.6,
+        "operating_income": 9793.25,
+        "ebitda": 12383.12,
+        "net_income": 8530.8,
+        "diluted_eps": 21.35
       },
       {
         "period": "2026-06-30",
-        "revenue": 508.2,
-        "gross_profit": 160.0,
-        "operating_income": 107.2,
-        "ebitda": 128.2,
-        "net_income": 81.9,
-        "diluted_eps": 0.2
+        "revenue": 47174.68,
+        "gross_profit": 14852.32,
+        "operating_income": 9951.05,
+        "ebitda": 11900.42,
+        "net_income": 7602.53,
+        "diluted_eps": 18.57
       },
       {
         "period": "2026-09-30",
-        "revenue": 514.5,
-        "gross_profit": 159.8,
-        "operating_income": 107.9,
-        "ebitda": 115.2,
-        "net_income": 81.7,
-        "diluted_eps": 0.2
+        "revenue": 47759.49,
+        "gross_profit": 14833.76,
+        "operating_income": 10016.03,
+        "ebitda": 10693.67,
+        "net_income": 7583.97,
+        "diluted_eps": 18.57
       }
     ]
   },

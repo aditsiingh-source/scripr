@@ -14,14 +14,17 @@
     "website": "https://www.hcltech.com",
     "employees": null,
     "business_summary": "HCL Technologies Limited provides IT and business services, engineering, research and development services, software products, and IP-led offerings. It operates through IT and Business Services, Engineering and R&D Services, and HCL Software segments. The company provides application development, management, modernization, and testing services, as well as commercial applications; automation services, including digital integration, business process management, robotic process automation for intelligent automation, and low and no-code services; digital process operations; and data and AI services that consist of strategy and advisory, modernize data, simplify insights, and scale AI. It also offers commercial applications for sales, accounting, finance, HR, inventory, and manufacturing operations; cybersecurity services; systems engineering, simulation process and data management, manufacturing engineering, supplier collaboration, and digital thread and twin; HCLTech Career Shaper, a learning and assessment platform; and HCLTech Pulse, a unit focused on helping enterprise for AI transformation. In addition, the company provides cloud engineering, digital platform engineering, digital commerce and manufacturing, silicon platform solutions, 5G engineering, SemiCloud, and AITech services; and IT enablement and service desk, unified communication and collaboration, workplace assessment and automation, mobility, and cloud office services. Further, it offers intelligent operations, internet of things, marketing services, operational technology, product engineering, supply chain, unified service management, and enterprise network solutions. The company has a strategic partnership with Cisco Systems, Inc. to launch a Fluid Contact Center solution that features AI and cloud-enabled capabilities to help enterprises transform customer engagement; and Cohere to build and deliver sovereign AI solutions. The company was founded in 1976 and is headquartered in Noida, India.",
-    "fetched_at": "2026-12-24T10:59:53.918472+00:00",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 list"
+    "fetched_at": "2026-12-24T16:45:20.741020+00:00",
+    "universe": "NIFTY50",
+    "financial_currency": "USD",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1394.0,
     "previous_close": 1425.0,
     "market_cap_cr": 377303.6,
-    "enterprise_value_cr": 385513.53,
+    "enterprise_value_cr": 360511.2,
     "shares_outstanding_cr": 270.66,
     "fifty_two_week_high": 1780.1,
     "fifty_two_week_low": 1030.0,
@@ -31,9 +34,9 @@
     "trailing_pe": 20.62,
     "forward_pe": 17.4,
     "price_to_book": 5.04,
-    "price_to_sales": 254.09,
-    "ev_to_ebitda": 1376.83,
-    "ev_to_revenue": 259.62,
+    "price_to_sales": 2.73,
+    "ev_to_ebitda": 13.87,
+    "ev_to_revenue": 2.61,
     "dividend_yield_pct": 4.3,
     "payout_ratio_pct": 88.8,
     "trailing_eps": 67.59,
@@ -46,7 +49,7 @@
     "analyst_count": 39
   },
   "health": {
-    "revenue_ttm_cr": 1484.9,
+    "revenue_ttm_cr": 138052.0,
     "revenue_growth_yoy_pct": 11.2,
     "earnings_growth_yoy_pct": -4.3,
     "gross_margin_pct": 34.07,
@@ -55,13 +58,13 @@
     "profit_margin_pct": 13.25,
     "roe_pct": 24.65,
     "roa_pct": 13.13,
-    "total_cash_cr": 243.7,
-    "total_debt_cr": 62.8,
+    "total_cash_cr": 22621.94,
+    "total_debt_cr": 5829.54,
     "debt_to_equity": 7.91,
     "current_ratio": 1.98,
     "quick_ratio": 1.63,
-    "free_cashflow_cr": 168.5,
-    "operating_cashflow_cr": 195.5
+    "free_cashflow_cr": 15641.35,
+    "operating_cashflow_cr": 18147.68
   },
   "stage_analysis": {
     "lifecycle": {
@@ -126,13 +129,13 @@
   "pros_and_cons": {
     "pros": [
       "Strong return on equity (ROE 24.6%).",
-      "Positive trailing free cash flow (₹168 Cr).",
+      "Positive trailing free cash flow (₹15,641 Cr).",
       "Low leverage (Debt/Equity 7.9%).",
-      "Meaningful dividend yield (3.37%).",
+      "Meaningful dividend yield (4.30%).",
       "Constructive technical trend (Stage 2: Advancing; +7.1% vs. 30-wk MA)."
     ],
     "cons": [
-      "Sluggish revenue growth (+2.2% YoY).",
+      "Contracting earnings (-4.3% YoY).",
       "Trailed Nifty 50 over 12M (-13.1% relative).",
       "Trading 21.7% below its 52-week high (overhead supply).",
       "Trading above analyst consensus mean target (-5.8%)."
@@ -174,19 +177,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 253.92,
-      "denominator": 5.49,
+      "current": 2.74,
+      "denominator": 509.62,
       "zone": "Fair",
-      "q10": 188.24,
-      "q30": 212.0,
-      "q50": 245.18,
-      "q70": 278.96,
-      "q90": 313.68,
-      "price_at_q10": 1033.44,
-      "price_at_q30": 1163.88,
-      "price_at_q50": 1346.04,
-      "price_at_q70": 1531.49,
-      "price_at_q90": 1722.1
+      "q10": 2.03,
+      "q30": 2.28,
+      "q50": 2.64,
+      "q70": 3.01,
+      "q90": 3.38,
+      "price_at_q10": 1034.53,
+      "price_at_q30": 1161.93,
+      "price_at_q50": 1345.4,
+      "price_at_q70": 1533.96,
+      "price_at_q90": 1722.52
     },
     "series": [
       {

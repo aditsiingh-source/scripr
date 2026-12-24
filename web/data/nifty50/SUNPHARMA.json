@@ -14,29 +14,30 @@
     "website": "https://sunpharma.com",
     "employees": 47000,
     "business_summary": "Sun Pharmaceutical Industries Limited, a generic pharmaceutical company, develops, manufactures, and markets branded and generic formulations, and active pharmaceutical ingredients (APIs) in India, the United States, and internationally. The company offers formulations in various therapeutic areas, including neuropsychiatry, cardiology, diabetes, gastroenterology, pain/analgesics, gynecology, ophthalmology, urology, dermatology, respiratory, anti-infectives, oncology, psychiatry, neurology, orthopaedic, nephrology, dental, and nutritionals. It also provides generic medications, such as tablets, capsules, injectables, inhalers, ointments, creams, and liquids; specialty medications; antiretrovirals medications; and over-the-counter products, such as vitamins, analgesics, digestives, and lifestyle. In addition, the company offers generics and APIs for anti-cancers, peptides, steroids, sex hormones, immunosuppressant drugs, and controlled substances. Sun Pharmaceutical Industries Limited was founded in 1983 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-24T11:00:28.604244+00:00",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 list"
+    "fetched_at": "2026-12-24T16:39:45.690922+00:00",
+    "universe": "NIFTY50",
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2130.5,
     "previous_close": 2154.0,
     "market_cap_cr": 511178.28,
-    "enterprise_value_cr": 486014.5,
+    "enterprise_value_cr": 480384.33,
     "shares_outstanding_cr": 239.93,
     "fifty_two_week_high": 2182.2,
     "fifty_two_week_low": 1583.7,
     "pct_from_52w_high": -2.37,
     "pct_from_52w_low": 34.53,
     "beta": 0.11,
-    "trailing_pe": 46.83,
+    "trailing_pe": 46.62,
     "forward_pe": 25.11,
     "price_to_book": 5.72,
     "price_to_sales": 8.29,
-    "ev_to_ebitda": 28.41,
-    "ev_to_revenue": 7.89,
+    "ev_to_ebitda": 28.08,
+    "ev_to_revenue": 7.79,
     "dividend_yield_pct": 0.75,
     "payout_ratio_pct": 35.01,
-    "trailing_eps": 45.49,
+    "trailing_eps": 45.7,
     "forward_eps": 84.85,
     "book_value_per_share": 372.65,
     "analyst_target_mean": 2119.0,
@@ -131,27 +132,26 @@
       "Outperforming Nifty 50 over 6M (+9.3% relative)."
     ],
     "cons": [
-      "Contracting earnings (-36.2% YoY).",
-      "Rich trailing valuation (46.8x P/E) leaves less margin of safety."
+      "Rich trailing valuation (46.6x P/E) leaves less margin of safety."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 46.83,
-      "denominator": 45.49,
+      "current": 46.62,
+      "denominator": 45.7,
       "zone": "Expensive",
-      "q10": 19.83,
-      "q30": 22.88,
-      "q50": 34.78,
-      "q70": 38.14,
-      "q90": 40.88,
-      "price_at_q10": 902.07,
-      "price_at_q30": 1040.81,
-      "price_at_q50": 1582.14,
-      "price_at_q70": 1734.99,
-      "price_at_q90": 1859.63
+      "q10": 19.74,
+      "q30": 22.78,
+      "q50": 34.62,
+      "q70": 37.96,
+      "q90": 40.7,
+      "price_at_q10": 902.12,
+      "price_at_q30": 1041.05,
+      "price_at_q50": 1582.13,
+      "price_at_q70": 1734.77,
+      "price_at_q90": 1859.99
     },
     "pb": {
       "label": "Price / Book",
