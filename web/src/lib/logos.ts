@@ -55,7 +55,6 @@ export const STOCK_LOGOS: Record<string, string> = {
   "BAJAJHLDNG": "/logos/BAJAJHLDNG.png",
   "BOSCHLTD": "/logos/BOSCHLTD.png",
   "CANBK": "/logos/CANBK.png",
-  "CGPOWER": "/logos/CGPOWER.png",
   "CUMMINSIND": "/logos/CUMMINSIND.svg",
   "DIVISLAB": "/logos/DIVISLAB.png",
   "DLF": "/logos/DLF.png",
