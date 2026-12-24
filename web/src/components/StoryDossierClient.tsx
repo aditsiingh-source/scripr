@@ -179,15 +179,14 @@ export function StoryDossierClient({
   );
   const { week52Min, week52Max, week52Curr } = useMemo(() => {
     const vals = week52Series.map((b) => b.close);
-    if (!vals.length) {
-      return { week52Min: 0, week52Max: 100, week52Curr: null as number | null };
-    }
+    const fallbackMin = vals.length ? Math.min(...vals) : 0;
+    const fallbackMax = vals.length ? Math.max(...vals) : 100;
     return {
-      week52Min: Math.min(...vals),
-      week52Max: Math.max(...vals),
-      week52Curr: vals[vals.length - 1],
+      week52Min: stock.market.fifty_two_week_low ?? fallbackMin,
+      week52Max: stock.market.fifty_two_week_high ?? fallbackMax,
+      week52Curr: stock.market.current_price ?? (vals.length ? vals[vals.length - 1] : null),
     };
-  }, [week52Series]);
+  }, [week52Series, stock.market.fifty_two_week_low, stock.market.fifty_two_week_high, stock.market.current_price]);
   const week52Domain = useMemo(() => {
     const span = week52Max - week52Min || week52Max * 0.08 || 1;
     return [Math.max(0, week52Min - span * 0.08), week52Max + span * 0.08] as const;

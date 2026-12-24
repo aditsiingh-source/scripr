@@ -433,11 +433,11 @@ def compute_dividends(
         payout = round((dps / eps) * 100.0, 1) if (eps and eps > 0 and dps >= 0) else None
         annual_dps.append({"year": y, "dps": dps, "payout_pct": payout})
 
-    # Compute streak (consecutive years with non-decreasing or positive dividend)
+    # Compute streak: consecutive calendar years with positive dividend paid (no missing year gap)
     streak = 0
     for i in range(len(annual_dps) - 1, -1, -1):
         if annual_dps[i]["dps"] > 0:
-            if i == len(annual_dps) - 1 or annual_dps[i]["dps"] <= annual_dps[i + 1]["dps"] * 1.02:
+            if i == len(annual_dps) - 1 or annual_dps[i]["year"] == annual_dps[i + 1]["year"] - 1:
                 streak += 1
             else:
                 break

@@ -249,28 +249,27 @@ export function extractCompanyOverview(summary: string | null): CompanyOverview 
   const branchMatch = text.match(/(\d[\d,]*)\s+(?:retail\s+|domestic\s+)?branches/i);
   const branches = branchMatch ? branchMatch[1] : null;
 
-  // Build concise single paragraph (max ~60 words)
+  // Build concise single paragraph using ONLY complete sentences (never cut mid-sentence)
   const sentences = text
     .split(/(?<=[.!?])\s+(?=[A-Z0-9])/)
     .map((s) => s.trim())
     .filter((s) => s.length >= 20)
     .filter((s) => !/^the company was (formerly|incorporated|founded)/i.test(s));
 
-  const words: string[] = [];
-  for (const s of sentences.slice(0, 2)) {
+  const picked: string[] = [];
+  let wordCount = 0;
+  for (const s of sentences) {
     const tokens = s.split(/\s+/);
-    if (words.length + tokens.length <= 58) {
-      words.push(...tokens);
+    if (picked.length === 0 || wordCount + tokens.length <= 72) {
+      picked.push(s);
+      wordCount += tokens.length;
     } else {
-      const remaining = 58 - words.length;
-      if (remaining > 6) {
-        words.push(...tokens.slice(0, remaining));
-      }
       break;
     }
+    if (picked.length >= 2 && wordCount >= 35) break;
   }
 
-  let paragraph = words.join(" ").replace(/[,;:\s]+$/, "");
+  let paragraph = picked.join(" ").trim();
   if (paragraph && !/[.!?]$/.test(paragraph)) paragraph += ".";
   if (!paragraph) {
     paragraph = "Core Nifty 50 operating business serving customers across India.";
