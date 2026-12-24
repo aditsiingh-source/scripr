@@ -358,20 +358,45 @@ export function StudioHomeClient({
   // Restore expanded directory & exact scroll position on browser Back
   useEffect(() => {
     try {
-      const savedOpen = sessionStorage.getItem("scripr_gallery_open") === "1";
-      const savedScroll = Number(sessionStorage.getItem("scripr_home_scroll_y") || "0");
-      if (savedOpen) {
+      if (sessionStorage.getItem("scripr_gallery_open") === "1") {
         setGalleryOpen(true);
-      }
-      if (savedScroll > 0) {
-        const timer = setTimeout(() => {
-          window.scrollTo({ top: savedScroll, behavior: "instant" as ScrollBehavior });
-          sessionStorage.removeItem("scripr_home_scroll_y");
-        }, 60);
-        return () => clearTimeout(timer);
       }
     } catch {}
   }, []);
+
+  useEffect(() => {
+    if (!galleryOpen) return;
+    try {
+      const lastSym = sessionStorage.getItem("scripr_last_stock");
+      const savedScroll = Number(sessionStorage.getItem("scripr_home_scroll_y") || "0");
+      if (!lastSym && savedScroll <= 0) return;
+
+      // Poll briefly until the 100-card grid has actually rendered its full height
+      let attempts = 0;
+      const timer = setInterval(() => {
+        attempts += 1;
+        if (lastSym) {
+          const el = document.querySelector(`[data-stock-card="${lastSym}"]`);
+          if (el) {
+            el.scrollIntoView({ block: "center", behavior: "instant" as ScrollBehavior });
+            sessionStorage.removeItem("scripr_last_stock");
+            sessionStorage.removeItem("scripr_home_scroll_y");
+            clearInterval(timer);
+            return;
+          }
+        }
+        if (savedScroll > 0 && document.documentElement.scrollHeight >= savedScroll + 200) {
+          window.scrollTo({ top: savedScroll, behavior: "instant" as ScrollBehavior });
+          sessionStorage.removeItem("scripr_last_stock");
+          sessionStorage.removeItem("scripr_home_scroll_y");
+          clearInterval(timer);
+          return;
+        }
+        if (attempts >= 20) clearInterval(timer);
+      }, 50);
+      return () => clearInterval(timer);
+    } catch {}
+  }, [galleryOpen]);
 
   useEffect(() => {
     try {
@@ -1101,10 +1126,12 @@ export function StudioHomeClient({
                       return (
                         <Link
                           key={stock.symbol}
+                          data-stock-card={stock.symbol}
                           href={`/stock/${stock.symbol}`}
                           onClick={() => {
                             try {
                               sessionStorage.setItem("scripr_gallery_open", "1");
+                              sessionStorage.setItem("scripr_last_stock", stock.symbol);
                               sessionStorage.setItem("scripr_home_scroll_y", String(window.scrollY));
                             } catch {}
                           }}
