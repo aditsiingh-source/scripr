@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -39,12 +39,19 @@ export interface StudioStockExtra {
 const FEATURED_SYMBOLS = [
   "HDFCBANK",
   "RELIANCE",
-  "ITC",
   "BHARTIARTL",
+  "ICICIBANK",
   "TCS",
+  "ITC",
+  "SBIN",
+  "LT",
+  "SUNPHARMA",
+  "KOTAKBANK",
+  "HINDUNILVR",
+  "INFY",
 ] as const;
 
-const FEATURED_ART: Record<(typeof FEATURED_SYMBOLS)[number], string> = {
+const FEATURED_ART: Record<string, string> = {
   HDFCBANK: "/art/statue-finance.jpg",
   TCS: "/art/statue-tech.jpg",
   RELIANCE: "/art/statue-energy.jpg",
@@ -352,51 +359,69 @@ export function StudioHomeClient({
     setMarqueeStocks(arr);
   }, [payload.stocks]);
 
-  // Inline All-50 directory state (Sector · Stage · Phase)
-  const [galleryOpen, setGalleryOpen] = useState(false);
+  // Inline All-100 directory state (always open, starts directly at Search bar)
+  const [galleryOpen, setGalleryOpen] = useState(true);
 
-  // Restore expanded directory & exact scroll position on browser Back
-  useEffect(() => {
+  // Orionedits-style pinned inline-logo fly-in refs (100% zero-reflow GPU compositor engine)
+  const posterRunwayRef = useRef<HTMLDivElement>(null);
+  const textRunwayRef = useRef<HTMLDivElement>(null);
+  const stickyStageRef = useRef<HTMLDivElement>(null);
+  const heroStageRef = useRef<HTMLElement>(null);
+  const inlineWordRefs = useRef<(HTMLSpanElement | null)[]>([]);
+  const inlineSlotRefs = useRef<(HTMLSpanElement | null)[]>([]);
+  const inlineFlyRefs = useRef<(HTMLAnchorElement | null)[]>([]);
+  const cardLogoSlotRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const underlineBarRef = useRef<HTMLSpanElement | null>(null);
+  const marchBandRef = useRef<HTMLDivElement | null>(null);
+  const outroTitleWrapRef = useRef<HTMLDivElement | null>(null);
+  const dockCardRef = useRef<HTMLDivElement | null>(null);
+  const searchRowRef = useRef<HTMLDivElement | null>(null);
+  const gallerySearchInputRef = useRef<HTMLInputElement | null>(null);
+  const all50Ref = useRef<HTMLElement>(null);
+  const hasAutoOpenedRef = useRef(false);
+
+  const [isRestoringScroll, setIsRestoringScroll] = useState(false);
+
+  // Restore expanded directory, search query & exact clicked-card scroll position BEFORE paint
+  // so there is zero visible top-to-card jump flash on browser Back.
+  useLayoutEffect(() => {
     try {
+      if ("scrollRestoration" in window.history) {
+        window.history.scrollRestoration = "manual";
+      }
+      const lastSym = sessionStorage.getItem("scripr_last_stock");
+      const savedScroll = Number(sessionStorage.getItem("scripr_home_scroll_y") || "0");
       if (sessionStorage.getItem("scripr_gallery_open") === "1") {
         setGalleryOpen(true);
       }
-    } catch {}
-  }, []);
-
-  useEffect(() => {
-    if (!galleryOpen) return;
-    try {
-      const lastSym = sessionStorage.getItem("scripr_last_stock");
-      const savedScroll = Number(sessionStorage.getItem("scripr_home_scroll_y") || "0");
+      const savedQuery = sessionStorage.getItem("scripr_gallery_query");
+      if (savedQuery) {
+        setGalleryQuery(savedQuery);
+      }
       if (!lastSym && savedScroll <= 0) return;
 
-      // Poll briefly until the 100-card grid has actually rendered its full height
-      let attempts = 0;
-      const timer = setInterval(() => {
-        attempts += 1;
-        if (lastSym) {
-          const el = document.querySelector(`[data-stock-card="${lastSym}"]`);
-          if (el) {
-            el.scrollIntoView({ block: "center", behavior: "instant" as ScrollBehavior });
-            sessionStorage.removeItem("scripr_last_stock");
-            sessionStorage.removeItem("scripr_home_scroll_y");
-            clearInterval(timer);
-            return;
-          }
-        }
-        if (savedScroll > 0 && document.documentElement.scrollHeight >= savedScroll + 200) {
+      setIsRestoringScroll(true);
+      if (savedScroll > 0) {
+        window.scrollTo({ top: savedScroll, behavior: "instant" as ScrollBehavior });
+      }
+      window.requestAnimationFrame(() => {
+        const el = lastSym
+          ? document.querySelector(`[data-stock-card="${CSS.escape(lastSym)}"]`)
+          : null;
+        if (el) {
+          el.scrollIntoView({ block: "center", behavior: "instant" as ScrollBehavior });
+        } else if (savedScroll > 0) {
           window.scrollTo({ top: savedScroll, behavior: "instant" as ScrollBehavior });
-          sessionStorage.removeItem("scripr_last_stock");
-          sessionStorage.removeItem("scripr_home_scroll_y");
-          clearInterval(timer);
-          return;
         }
-        if (attempts >= 20) clearInterval(timer);
-      }, 50);
-      return () => clearInterval(timer);
-    } catch {}
-  }, [galleryOpen]);
+        sessionStorage.removeItem("scripr_last_stock");
+        sessionStorage.removeItem("scripr_home_scroll_y");
+        sessionStorage.removeItem("scripr_gallery_query");
+        setIsRestoringScroll(false);
+      });
+    } catch {
+      setIsRestoringScroll(false);
+    }
+  }, []);
 
   useEffect(() => {
     try {
@@ -409,36 +434,99 @@ export function StudioHomeClient({
   const [selectedIndex, setSelectedIndex] = useState<string>("All");
   const [galleryQuery, setGalleryQuery] = useState("");
 
-  useEffect(() => {
-    const el = posterRailRef.current;
-    if (!el) return;
-    const total = FEATURED_SYMBOLS.length;
-    const sync = () => {
-      const stride = Math.max(240, el.scrollWidth / total);
-      setPosterActive(Math.min(total - 1, Math.max(0, Math.round(el.scrollLeft / stride))));
-      setPosterCanLeft(el.scrollLeft > 4);
-      setPosterCanRight(el.scrollLeft + el.clientWidth < el.scrollWidth - 4);
-    };
-    sync();
-    el.addEventListener("scroll", sync, { passive: true });
-    window.addEventListener("resize", sync);
-    return () => {
-      el.removeEventListener("scroll", sync);
-      window.removeEventListener("resize", sync);
-    };
+  // 5 rows × 10 unique stocks = 50 marching logos between "Every stock" and "explained simple."
+  const MARCH_ROWS = useMemo(() => {
+    const bySym = new Map<string, IndexStockSummary>();
+    for (const s of payload.stocks) bySym.set(s.symbol, s);
+    const priority = [
+      "HDFCBANK", "RELIANCE", "TCS", "BHARTIARTL", "ITC",
+      "ICICIBANK", "SBIN", "SUNPHARMA", "HCLTECH",
+    ];
+    const picked: { symbol: string; name: string }[] = [];
+    const seen = new Set<string>();
+    for (const sym of priority) {
+      const s = bySym.get(sym);
+      if (s && !seen.has(sym)) {
+        seen.add(sym);
+        picked.push({ symbol: s.symbol, name: s.company_name });
+      }
+    }
+    for (const s of payload.stocks) {
+      if (picked.length >= 50) break;
+      if (!seen.has(s.symbol)) {
+        seen.add(s.symbol);
+        picked.push({ symbol: s.symbol, name: s.company_name });
+      }
+    }
+    const rows: { symbol: string; name: string }[][] = [];
+    for (let r = 0; r < 5; r++) {
+      rows.push(picked.slice(r * 10, r * 10 + 10));
+    }
+    return rows.filter((row) => row.length > 0);
+  }, [payload.stocks]);
+
+  // Orionedits-style pinned editorial sentence (120fps pure GPU)
+  const STORY_ITEMS = useMemo(() => {
+    const items: (
+      | { kind: "word"; text: string; breakBefore?: boolean; underline?: boolean }
+      | { kind: "logo"; symbol: string; name: string; breakBefore?: boolean }
+    )[] = [
+      { kind: "word", text: "every" },
+      { kind: "word", text: "stock" },
+      { kind: "word", text: "explained", breakBefore: true },
+      { kind: "word", text: "simple.", underline: true },
+    ];
+    return items;
   }, []);
 
-  function scrollPosterRail(dir: -1 | 1) {
-    posterRailRef.current?.scrollBy({ left: dir * 360, behavior: "smooth" });
-  }
+  // Static page scroll handler: ONLY blooms the marching logo ribbon from dull -> vivid color
+  // as it enters view, and fades in the nav bar once past the hero. Zero sticky/fade/pause rules.
+  useEffect(() => {
+    const uBar = underlineBarRef.current;
+    if (!uBar) return;
+    if (typeof IntersectionObserver === "undefined") {
+      uBar.style.transform = "scaleX(1)";
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          uBar.style.transform = "scaleX(1)";
+          io.disconnect();
+        }
+      },
+      { threshold: 0.5, rootMargin: "0px 0px -15% 0px" }
+    );
+    io.observe(uBar);
+    return () => io.disconnect();
+  }, []);
 
-  function jumpToPoster(idx: number) {
-    const el = posterRailRef.current;
-    if (!el) return;
-    const child = el.children[idx] as HTMLElement | undefined;
-    child?.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
-    setPosterActive(idx);
-  }
+  useEffect(() => {
+    const band = marchBandRef.current;
+    if (!band) return;
+
+    let bloomed: boolean | null = null;
+    const apply = () => {
+      const rect = band.getBoundingClientRect();
+      const vh = window.innerHeight || 800;
+      const inView = rect.top < vh * 0.92 && rect.bottom > vh * 0.08;
+      const shouldBloom = window.scrollY > 30 && inView;
+      if (shouldBloom === bloomed) return;
+      bloomed = shouldBloom;
+      band.style.filter = shouldBloom
+        ? "grayscale(0) saturate(1.05) brightness(1)"
+        : "grayscale(1) saturate(0.15) brightness(0.45)";
+      band.style.opacity = shouldBloom ? "1" : "0.5";
+    };
+
+    apply();
+    window.addEventListener("scroll", apply, { passive: true });
+    window.addEventListener("resize", apply, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", apply);
+      window.removeEventListener("resize", apply);
+    };
+  }, []);
 
   const stockMap = useMemo(() => {
     const map = new Map<string, IndexStockSummary>();
@@ -552,7 +640,7 @@ export function StudioHomeClient({
 
   const galleryStocks = useMemo(() => {
     const q = galleryQuery.trim().toLowerCase();
-    return payload.stocks.filter((s) => {
+    const filtered = payload.stocks.filter((s) => {
       if (selectedSector !== "All" && s.nse_industry !== selectedSector) {
         return false;
       }
@@ -573,12 +661,35 @@ export function StudioHomeClient({
         .toLowerCase()
         .includes(q);
     });
+    if (q || selectedSector !== "All" || selectedStage !== "All" || selectedPhase !== "All" || selectedIndex !== "All") {
+      return filtered;
+    }
+    // Default homepage: show 12 top stocks (even rows on 2/3/4-col grids),
+    // with the top 5 pinned first.
+    const topOrder = ["HDFCBANK", "RELIANCE", "TCS", "BHARTIARTL", "ITC"];
+    const bySym = new Map<string, IndexStockSummary>();
+    const rest: IndexStockSummary[] = [];
+    for (const s of filtered) {
+      if (topOrder.includes(s.symbol)) bySym.set(s.symbol, s);
+      else rest.push(s);
+    }
+    const topFive = topOrder
+      .map((sym) => bySym.get(sym))
+      .filter((s): s is IndexStockSummary => Boolean(s));
+    return [...topFive, ...rest].slice(0, 12);
   }, [payload.stocks, selectedSector, selectedStage, selectedPhase, selectedIndex, galleryQuery]);
 
   return (
-    <div className="w-full overflow-x-clip bg-transparent text-[var(--text-primary)]">
-      {/* ─── SECTION 1: CINEMA POSTER HERO (Dual Dark Obsidian ↔ White Porcelain Gallery) ─── */}
-      <section className={`hero-gallery obsidian-spotlight relative flex min-h-[78svh] sm:min-h-[86svh] w-full flex-col items-center justify-center bg-[var(--bg-canvas)] px-4 pt-16 pb-12 sm:px-6 sm:pt-24 sm:pb-20 ${searchFocused ? "z-50" : "z-20"}`}>
+    <div
+      className={`w-full overflow-x-clip bg-transparent text-[var(--text-primary)] ${
+        isRestoringScroll ? "opacity-0" : "opacity-100 transition-opacity duration-75"
+      }`}
+    >
+      {/* ─── SECTION 1: CINEMA POSTER HERO (Static, zero fading) ─── */}
+      <section
+        ref={heroStageRef}
+        className={`hero-gallery obsidian-spotlight relative flex min-h-[68svh] sm:min-h-[74svh] w-full flex-col items-center justify-center bg-[var(--bg-canvas)] px-4 pt-14 pb-4 sm:px-6 sm:pt-16 sm:pb-6 ${searchFocused ? "z-50" : "z-20"}`}
+      >
         {/* Asymmetric volcanic obsidian formations emerging from left & right edges */}
         <div
           aria-hidden="true"
@@ -587,48 +698,50 @@ export function StudioHomeClient({
           {/* Left obsidian cliff — Dark mode PNG */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/art/obsidian-side-left.png"
+            src="/art/obsidian-side-left.webp"
             alt=""
             loading="eager"
-            decoding="sync"
+            decoding="async"
             className="hero-cliff-dark absolute left-0 top-1/2 -translate-y-1/2 h-[78%] sm:h-[94%] w-auto max-w-none opacity-[0.82] sm:opacity-[0.95]"
           />
-          {/* Right obsidian cliff — Dark mode PNG */}
+          {/* Right obsidian cliff — Dark mode WebP */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/art/obsidian-side-right.png"
+            src="/art/obsidian-side-right.webp"
             alt=""
             loading="eager"
-            decoding="sync"
+            decoding="async"
             className="hero-cliff-dark absolute right-0 top-1/2 -translate-y-1/2 h-[78%] sm:h-[94%] w-auto max-w-none opacity-[0.82] sm:opacity-[0.95]"
           />
           {/* Left white obsidian cliff — Exact 1:1 RGBA alpha match */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/art/obsidian-side-left-light.png"
+            src="/art/obsidian-side-left-light.webp"
             alt=""
-            loading="eager"
-            decoding="sync"
+            loading="lazy"
+            decoding="async"
             className="hero-cliff-light absolute left-0 top-1/2 -translate-y-1/2 h-[78%] sm:h-[94%] w-auto max-w-none opacity-[0.88] sm:opacity-[0.95]"
           />
           {/* Right white obsidian cliff — Exact 1:1 RGBA alpha match */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/art/obsidian-side-right-light.png"
+            src="/art/obsidian-side-right-light.webp"
             alt=""
-            loading="eager"
-            decoding="sync"
+            loading="lazy"
+            decoding="async"
             className="hero-cliff-light absolute right-0 top-1/2 -translate-y-1/2 h-[78%] sm:h-[94%] w-auto max-w-none opacity-[0.88] sm:opacity-[0.95]"
           />
         </div>
 
         <div className="relative z-10 mx-auto flex w-full max-w-[920px] flex-col items-center text-center">
           {/* Metallic flagship headline + subheader grouped above The Thinker */}
-          <h1 className="font-display hero-tight relative z-20 text-center text-[clamp(50px,9.4vw,112px)] font-semibold tracking-[-0.06em] leading-[1.0]">
+          <h1 className="font-display hero-tight relative z-20 -mt-4 sm:-mt-6 text-center text-[clamp(56px,11.7vw,124px)] font-semibold tracking-[-0.06em] leading-[0.98]">
             <span className="hero-chrome-primary block">scripr.in</span>
           </h1>
           <p className="relative z-20 mt-2 sm:mt-2.5 max-w-[320px] sm:max-w-none text-balance text-center font-sans text-[15px] sm:text-[20px] font-normal tracking-[0.01em] text-[var(--text-secondary)]">
-            A stock screener that doesn&apos;t throw numbers at you.
+            Fundamental analysis made
+            <br />
+            for the clarity of your mind
           </p>
 
           {/* Seamless dark bronze The Thinker statue filling the hero center */}
@@ -639,479 +752,160 @@ export function StudioHomeClient({
             <div className="relative aspect-[16/9] w-full">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/art/the-thinker.png"
+                src="/art/the-thinker.webp"
                 alt="The Thinker statue"
                 loading="eager"
-                decoding="sync"
+                fetchPriority="high"
+                decoding="async"
                 className="hero-thinker-dark h-full w-full object-contain object-center"
               />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/art/the-thinker-light.png"
+                src="/art/the-thinker-light.webp"
                 alt="The Thinker statue"
-                loading="eager"
-                decoding="sync"
+                loading="lazy"
+                decoding="async"
                 className="hero-thinker-light h-full w-full object-contain object-center"
               />
-            </div>
-          </div>
-
-          {/* Centered borderless compact Search */}
-          <div
-            ref={searchBoxRef}
-            className="relative z-30 mx-auto mt-7 sm:mt-9 w-full max-w-[340px] sm:max-w-[380px] text-left"
-          >
-            <div
-              className={`group flex items-center gap-3 rounded-[12px] border bg-[var(--bg-surface)] px-4 py-3.5 ${
-                searchFocused
-                  ? "border-[var(--border-strong)]"
-                  : "border-[var(--border-subtle)] hover:border-[var(--border-strong)]"
-              }`}
-            >
-              <Search className="h-4 w-4 shrink-0 text-[var(--text-muted)] transition-colors group-focus-within:text-[var(--text-primary)]" />
-              <input
-                ref={inputRef}
-                type="text"
-                value={heroQuery}
-                onFocus={() => setSearchFocused(true)}
-                onChange={(e) => {
-                  setHeroQuery(e.target.value);
-                  setSearchFocused(true);
-                }}
-                onKeyDown={handleSearchKeyDown}
-                placeholder="Search from Nifty 100"
-                aria-label="Search any Nifty 100 company"
-                className="w-full min-w-0 bg-transparent text-[14.5px] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
-              />
-              {heroQuery ? (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setHeroQuery("");
-                    inputRef.current?.focus();
-                  }}
-                  aria-label="Clear search"
-                  className="shrink-0 rounded-md p-1 text-[var(--text-muted)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] transition-colors cursor-pointer"
-                >
-                  <X className="h-3.5 w-3.5" />
-                </button>
-              ) : (
-                <kbd className="hidden sm:inline-flex shrink-0 items-center rounded-[5px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-1.5 py-0.5 font-mono text-[10px] text-[var(--text-muted)]">
-                  ⌘K
-                </kbd>
-              )}
-            </div>
-
-            {/* Fluid spring autocomplete popover */}
-            <div
-              role="listbox"
-              aria-label="Company search results"
-              aria-hidden={!searchFocused}
-              data-open={searchFocused}
-              className="fluid-popover absolute inset-x-0 top-[calc(100%+8px)] z-50 overflow-hidden rounded-[14px] border border-[var(--border-strong)] bg-[var(--bg-surface)] shadow-[var(--shadow-float)]"
-            >
-              <div className="flex items-center justify-between border-b border-[var(--border-subtle)] px-4 py-2">
-                <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--text-muted)]">
-                  {heroQuery.trim()
-                    ? `${searchResults.length} match${searchResults.length === 1 ? "" : "es"}`
-                    : "popular"}
-                </span>
-                <span className="hidden sm:inline font-mono text-[10px] text-[var(--text-muted)]">
-                  ↑↓ · Enter
-                </span>
-              </div>
-
-              {searchResults.length === 0 ? (
-                <div className="px-5 py-7 text-center text-[13.5px] text-[var(--text-secondary)]">
-                  No match for{" "}
-                  <span className="font-medium text-[var(--text-primary)]">
-                    &ldquo;{heroQuery}&rdquo;
-                  </span>
-                  .
-                </div>
-              ) : (
-                <ul className="max-h-[268px] sm:max-h-[300px] divide-y divide-[var(--border-subtle)] overflow-y-auto">
-                  {searchResults.map((s, idx) => {
-                    const mood = getTrendMoodFromStage(s.weinstein_stage_number);
-                    const isActive = idx === activeIndex;
-                    return (
-                      <li key={s.symbol}>
-                        <button
-                          type="button"
-                          tabIndex={searchFocused ? 0 : -1}
-                          onMouseEnter={() => setActiveIndex(idx)}
-                          onClick={() => navigateToStock(s.symbol)}
-                          className={`flex w-full items-center gap-3 px-4 py-2.5 text-left transition-colors cursor-pointer ${
-                            isActive
-                              ? "bg-[var(--bg-elevated)]"
-                              : "hover:bg-[var(--bg-elevated)]/60"
-                          }`}
-                        >
-                          <CompanyLogo
-                            symbol={s.symbol}
-                            companyName={s.company_name}
-                            size="sm"
-                          />
-                          <div className="min-w-0 flex-1">
-                            <div className="flex items-baseline gap-2">
-                              <span className="font-mono text-[12.5px] font-semibold text-[var(--text-primary)]">
-                                {s.symbol}
-                              </span>
-                              <span className="truncate text-[12.5px] text-[var(--text-secondary)]">
-                                {shortCompanyName(s.company_name)}
-                              </span>
-                            </div>
-                          </div>
-                          <div className="shrink-0 text-right">
-                            <div className="text-[11px] text-[var(--text-muted)]">
-                              Read Data →
-                            </div>
-                          </div>
-                        </button>
-                      </li>
-                    );
-                  })}
-                </ul>
-              )}
             </div>
           </div>
         </div>
       </section>
 
-      {/* ─── SECTION 2: TALL 4:5 BRONZE STATUE POSTERS ─── */}
-      <div className="mx-auto w-full max-w-[1140px] px-4 sm:px-6 lg:px-8 pb-20 sm:pb-28">
-        <section className="border-t border-[var(--border-subtle)] pt-12 sm:pt-20 pb-14 sm:pb-20">
-          <div className="mb-6 flex items-end justify-between gap-4 sm:mb-10">
-            <div>
-              <h2 className="font-display text-[22px] sm:text-[32px] font-semibold tracking-[-0.04em] text-[var(--text-primary)]">
-                start with any company.
-              </h2>
-              <p className="mt-1 text-[13px] sm:text-[15px] text-[var(--text-secondary)]">
-                Read deeply. Decide calmly.
-              </p>
-            </div>
-            <div className="flex items-center gap-3 shrink-0">
-              <div className="hidden sm:flex items-center gap-1.5">
-                <span className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-[var(--text-muted)] mr-1">
-                  scroll
-                </span>
-                <button
-                  type="button"
-                  onClick={() => scrollPosterRail(-1)}
-                  disabled={!posterCanLeft}
-                  aria-label="Scroll featured posters left"
-                  className="pressable inline-flex h-8 w-8 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-primary)] disabled:opacity-25 cursor-pointer disabled:cursor-default hover:border-white/25"
-                >
-                  <ChevronLeft className="h-4 w-4" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => scrollPosterRail(1)}
-                  disabled={!posterCanRight}
-                  aria-label="Scroll featured posters right"
-                  className="pressable inline-flex h-8 w-8 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-primary)] disabled:opacity-25 cursor-pointer disabled:cursor-default hover:border-white/25"
-                >
-                  <ChevronRight className="h-4 w-4" />
-                </button>
-              </div>
-            </div>
-          </div>
-
-          {/* Swipeable 5-poster bronze statue gallery rail */}
-          <div className="relative">
-            <div
-              aria-hidden="true"
-              className={`pointer-events-none absolute inset-y-0 -right-4 sm:right-0 z-10 w-10 sm:w-14 bg-gradient-to-l from-[var(--bg-canvas)] to-transparent transition-opacity ${
-                posterCanRight ? "opacity-100" : "opacity-0"
-              }`}
-            />
-            <div
-              ref={posterRailRef}
-              className="no-scrollbar -mx-4 flex snap-x snap-mandatory scroll-px-4 gap-3.5 overflow-x-auto px-4 pb-2 sm:mx-0 sm:gap-5 sm:px-0 sm:scroll-px-0"
+      {/* ─── SECTION 2: STATIC SHOWCASE (Every stock → 5x10 marching logos blooming on scroll → explained simple.) ─── */}
+      <div className="mx-auto w-full max-w-[1140px] px-4 sm:px-6 lg:px-8 pb-12 sm:pb-20">
+        {(() => {
+          return (
+            <section
+              ref={posterRunwayRef}
+              className="home-poster-runway pointer-events-none relative pt-0 pb-10 sm:pt-2 sm:pb-14 z-10"
             >
-              {featured.map(({ stock, extra, art }) => {
-                const ret = getPctChange(extra.sparkline);
-                const up = getSparklineDirection(extra.sparkline);
-                return (
-                  <Link
-                    key={stock.symbol}
-                    href={`/stock/${stock.symbol}`}
-                    className="obsidian-plate pressable group relative flex w-[78vw] max-w-[310px] shrink-0 snap-center sm:snap-start flex-col justify-between overflow-hidden rounded-[20px] aspect-[4/5] p-5 sm:w-[340px] sm:max-w-none hover:border-white/25"
-                  >
-                    {/* Dual-theme Obsidian & Gold background (unique pattern per card) */}
-                    <ObsidianVeinBg variant={getObsidianVariant(stock.symbol)} />
-
-                    <div className="relative z-10 flex items-center justify-start">
-                      <CompanyLogo
-                        symbol={stock.symbol}
-                        companyName={stock.company_name}
-                        size={
-                          stock.symbol === "BHARTIARTL" || stock.symbol === "ITC"
-                            ? "md"
-                            : "lg"
-                        }
-                      />
-                    </div>
-
-                    <div className="relative z-10 space-y-2.5">
-                      <div>
-                        <h3 className="font-display text-[22px] sm:text-[25px] font-semibold tracking-[-0.03em] leading-tight text-white">
-                          {shortCompanyName(stock.company_name)}
-                        </h3>
-                        <p className="mt-1 font-reader italic line-clamp-2 text-[13px] sm:text-[13.5px] leading-snug text-zinc-300">
-                          {extra.hook}
-                        </p>
-                      </div>
-
-                      <div className="flex items-end justify-between gap-3 border-t border-[var(--border-subtle)] pt-3">
-                        <div>
-                          <div className="font-mono text-[15.5px] font-semibold tabular-nums text-white">
-                            {fmtPrice(stock.current_price)}
-                          </div>
-                          {ret !== null && (
-                            <div
-                              className="font-mono text-[10px] tabular-nums"
-                              style={{
-                                color: ret >= 0 ? "var(--signal-bull)" : "var(--signal-bear)",
-                              }}
-                            >
-                              {ret >= 0 ? "+" : ""}
-                              {ret.toFixed(1)}% · 6m
-                            </div>
-                          )}
-                        </div>
-
-                        <div className="flex flex-col items-end gap-1.5">
-                          <div className="h-[20px] w-[58px]">
-                            <Sparkline
-                              values={extra.sparkline}
-                              width={58}
-                              height={20}
-                              positive={up}
-                              className="h-full w-full"
-                            />
-                          </div>
-                          <span className="read-data-pill inline-flex items-center rounded-full border px-3 py-1 text-[10.5px] font-medium">
-                            Read Data
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* Mobile pagination pill dots (theme-aware contrast) */}
-          <div className="mt-3.5 flex items-center justify-center gap-2 sm:hidden">
-            {featured.map(({ stock }, idx) => (
-              <button
-                key={stock.symbol}
-                type="button"
-                onClick={() => jumpToPoster(idx)}
-                aria-label={`View ${stock.symbol}`}
-                style={{
-                  backgroundColor:
-                    idx === posterActive ? "var(--dot-active)" : "var(--dot-inactive)",
-                }}
-                className={`h-1.5 rounded-full transition-[width] duration-200 cursor-pointer ${
-                  idx === posterActive ? "w-6" : "w-1.5"
-                }`}
-              />
-            ))}
-          </div>
-
-          {/* Auto-sliding random 50-stock strip (no title, no dot, no scroll buttons) */}
-          <div className="marquee-wrap relative mt-12 sm:mt-16 overflow-hidden -mx-4 px-4 sm:mx-0 sm:px-0">
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-16 bg-gradient-to-r from-[var(--bg-canvas)] to-transparent"
-            />
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-16 bg-gradient-to-l from-[var(--bg-canvas)] to-transparent"
-            />
-
-            <div className="marquee-track py-1">
-              {[...marqueeStocks, ...marqueeStocks].map((stock, idx) => {
-                const extra = extras[stock.symbol];
-                const spark = extra?.sparkline ?? [];
-                const pct = getPctChange(spark);
-                const isDup = idx >= marqueeStocks.length;
-                return (
-                  <Link
-                    key={`${stock.symbol}-${idx}`}
-                    href={`/stock/${stock.symbol}`}
-                    tabIndex={isDup ? -1 : 0}
-                    aria-hidden={isDup ? true : undefined}
-                    className="obsidian-plate group flex w-[216px] shrink-0 flex-col justify-between gap-3 rounded-[14px] border p-3.5 hover:-translate-y-0.5"
-                  >
-                    <div className="flex items-center gap-2.5 min-w-0">
-                      <CompanyLogo
-                        symbol={stock.symbol}
-                        companyName={stock.company_name}
-                        size="sm"
-                      />
-                      <div className="min-w-0">
-                        <div className="font-mono text-[10.5px] font-semibold text-[var(--text-primary)] truncate">
-                          {stock.symbol}
-                        </div>
-                        <div className="truncate text-[10px] text-[var(--text-muted)]">
-                          {stock.nse_industry}
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="flex items-end justify-between gap-2 border-t border-[var(--border-subtle)] pt-2.5">
-                      <div>
-                        <div className="font-mono text-[12px] font-semibold tabular-nums text-[var(--text-primary)]">
-                          {fmtPrice(stock.current_price)}
-                        </div>
-                        {pct !== null && (
-                          <div
-                            className="font-mono text-[10px] tabular-nums"
-                            style={{
-                              color: pct >= 0 ? "var(--signal-bull)" : "var(--signal-bear)",
-                            }}
-                          >
-                            {pct >= 0 ? "+" : ""}
-                            {pct.toFixed(1)}% · 6m
-                          </div>
-                        )}
-                      </div>
-                      <div className="h-[20px] w-[54px] shrink-0">
-                        <Sparkline
-                          values={spark}
-                          width={54}
-                          height={20}
-                          positive={getSparklineDirection(spark)}
-                        />
-                      </div>
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-
-        {/* ─── SECTION 3: INLINE ALL-50 DIRECTORY (Sector · Stage · Phase) ─── */}
-        <section id="all-50" className="scroll-mt-20 border-t border-[var(--border-subtle)] pt-12 sm:pt-16">
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-3">
-            <button
-              type="button"
-              onClick={() => setGalleryOpen((prev) => !prev)}
-              aria-expanded={galleryOpen}
-              aria-controls="inline-all-50-directory"
-              className="pressable inline-flex items-center justify-center gap-2.5 rounded-[12px] bg-[var(--accent)] px-6 py-3.5 sm:py-3 text-[14px] font-semibold text-[var(--accent-contrast)] shadow-[0_12px_32px_-12px_rgba(255,255,255,0.3)] hover:-translate-y-0.5 hover:opacity-95 cursor-pointer"
-            >
-              <span>
-                {galleryOpen ? `Hide all ${payload.stocks.length} companies` : `All ${payload.stocks.length} companies`}
-              </span>
-              <ChevronDown
-                className={`h-4 w-4 transition-transform duration-300 ${
-                  galleryOpen ? "rotate-180" : ""
-                }`}
-              />
-            </button>
-          </div>
-
-          <div
-            id="inline-all-50-directory"
-            aria-hidden={!galleryOpen}
-            data-open={galleryOpen}
-            className="fluid-collapse"
-          >
-            <div className="fluid-collapse-inner">
-              <div className="mt-8 space-y-3 border-t border-[var(--border-subtle)] pt-6 pb-2">
-                <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
-                  <div className="relative w-full sm:max-w-[260px]">
-                    <Search className="pointer-events-none absolute left-3.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[var(--text-muted)]" />
-                    <input
-                      type="text"
-                      tabIndex={galleryOpen ? 0 : -1}
-                      value={galleryQuery}
-                      onChange={(e) => setGalleryQuery(e.target.value)}
-                      placeholder="Search"
-                      aria-label="Filter Nifty 100 directory"
-                      className="obsidian-plate w-full rounded-[10px] py-2.5 pl-9 pr-8 text-[13.5px] text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-white/25 focus:outline-none"
-                    />
-                    {galleryQuery && (
-                      <button
-                        type="button"
-                        tabIndex={galleryOpen ? 0 : -1}
-                        onClick={() => setGalleryQuery("")}
-                        aria-label="Clear filter"
-                        className="absolute right-2.5 top-1/2 -translate-y-1/2 text-[var(--text-muted)] hover:text-[var(--text-primary)] cursor-pointer"
+              <div className="flex flex-col items-center justify-center px-1 sm:px-6">
+                <div className="font-display text-center text-balance text-[clamp(30px,8.2vw,38px)] sm:text-[clamp(36px,4.5vw,56px)] font-semibold tracking-[-0.03em] leading-[1.3] sm:leading-[1.36] text-[var(--text-primary)] max-w-full sm:max-w-[1020px]">
+                  {STORY_ITEMS.slice(0, 2).map((item, idx) => {
+                    if (item.kind !== "word") return null;
+                    return (
+                      <span
+                        key={`tw-top-${idx}`}
+                        style={{ marginRight: idx === 1 ? 0 : "0.26em" }}
+                        className="inline-block"
                       >
-                        <X className="h-3.5 w-3.5" />
-                      </button>
-                    )}
-                  </div>
-
-                  {/* Single sleek row of custom obsidian filter pills */}
-                  <div className="flex items-center gap-2">
-                    <FilterMenu
-                      label="Index"
-                      value={selectedIndex}
-                      disabled={!galleryOpen}
-                      onChange={setSelectedIndex}
-                      options={[
-                        { key: "All", label: "Nifty 100" },
-                        { key: "NIFTY50", label: "Nifty 50" },
-                        { key: "NIFTYNEXT50", label: "Nifty Next 50" },
-                      ]}
-                    />
-                    <FilterMenu
-                      label="Sector"
-                      value={selectedSector}
-                      disabled={!galleryOpen}
-                      onChange={setSelectedSector}
-                      options={[
-                        { key: "All", label: "All Sectors" },
-                        ...sectors.map((sec) => ({ key: sec, label: sec })),
-                      ]}
-                    />
-                    <FilterMenu
-                      label="Stage"
-                      value={selectedStage}
-                      disabled={!galleryOpen}
-                      onChange={setSelectedStage}
-                      options={STAGE_FILTERS}
-                    />
-                    <FilterMenu
-                      label="Phase"
-                      value={selectedPhase}
-                      disabled={!galleryOpen}
-                      onChange={setSelectedPhase}
-                      options={PHASE_FILTERS}
-                    />
-                  </div>
+                        {item.text}
+                      </span>
+                    );
+                  })}
                 </div>
 
-                {(selectedSector !== "All" ||
-                  selectedStage !== "All" ||
-                  selectedPhase !== "All" ||
-                  selectedIndex !== "All" ||
-                  galleryQuery.trim() !== "") && (
-                  <div className="flex justify-end">
-                    <button
-                      type="button"
-                      tabIndex={galleryOpen ? 0 : -1}
-                      onClick={() => {
-                        setSelectedSector("All");
-                        setSelectedStage("All");
-                        setSelectedPhase("All");
-                        setSelectedIndex("All");
-                        setGalleryQuery("");
-                      }}
-                      className="pressable font-mono text-[10.5px] uppercase tracking-[0.12em] text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
-                    >
-                      Clear all filters
-                    </button>
+                  {/* 5 rows × 10 stocks marching right → left infinitely (zero-seam padding loop) */}
+                  <div
+                    ref={marchBandRef}
+                    aria-hidden="true"
+                    style={{
+                      opacity: 0.5,
+                      filter: "grayscale(1) saturate(0.15) brightness(0.45)",
+                      transition: "filter 550ms ease, opacity 550ms ease",
+                    }}
+                    className="stock-march-mask relative my-6 sm:my-8 w-full overflow-hidden flex flex-col gap-5 sm:gap-6"
+                  >
+                    {MARCH_ROWS.map((row, rIdx) => {
+                      const offsets = ["0s", "-14s", "-7s", "-21s", "-11s"];
+                      const direction = rIdx % 2 === 1 ? "reverse" : "normal";
+                      return (
+                        <div key={`march-row-${rIdx}`} className="w-full overflow-hidden">
+                          <div
+                            style={{
+                              animationDelay: offsets[rIdx % offsets.length],
+                              animationDirection: direction,
+                            }}
+                            className="stock-march-track items-center"
+                          >
+                            {[...row, ...row].map((stock, sIdx) => (
+                              <div
+                                key={`${stock.symbol}-${sIdx}`}
+                                className="w-[88px] sm:w-[112px] shrink-0 flex items-center justify-center"
+                              >
+                                <div className="flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center">
+                                  <CompanyLogo
+                                    symbol={stock.symbol}
+                                    companyName={stock.name}
+                                    size="md"
+                                    className="!h-full !w-full"
+                                  />
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      );
+                    })}
                   </div>
-                )}
+
+                <div className="font-display text-center text-balance text-[clamp(30px,8.2vw,38px)] sm:text-[clamp(36px,4.5vw,56px)] font-semibold tracking-[-0.03em] leading-[1.3] sm:leading-[1.36] text-[var(--text-primary)] max-w-full sm:max-w-[1020px]">
+                  {STORY_ITEMS.slice(2).map((item, idx) => {
+                    if (item.kind !== "word") return null;
+                    const isLast = idx === 1;
+                    return (
+                      <span
+                        key={`tw-bot-${idx}`}
+                        style={{ marginRight: isLast ? 0 : "0.26em" }}
+                        className="inline-block"
+                      >
+                        {item.underline ? (
+                          <>
+                            <span className="relative inline-block font-extrabold">
+                              {item.text.replace(/\.$/, "")}
+                              <span
+                                ref={underlineBarRef}
+                                aria-hidden="true"
+                                style={{
+                                  transform: "scaleX(0)",
+                                  transformOrigin: "left center",
+                                  transition: "transform 950ms cubic-bezier(0.22, 1, 0.36, 1)",
+                                  willChange: "transform",
+                                }}
+                                className="pointer-events-none absolute left-0 right-0 -bottom-[0.06em] h-[0.075em] min-h-[2px] rounded-full bg-current"
+                              />
+                            </span>
+                            {item.text.endsWith(".") ? "." : ""}
+                          </>
+                        ) : (
+                          item.text
+                        )}
+                      </span>
+                    );
+                  })}
+                </div>
+              </div>
+            </section>
+          );
+        })()}
+
+        {/* ─── SECTION 3: INLINE ALL-100 DIRECTORY ("start with any company") ─── */}
+        <section ref={all50Ref} id="all-50" className="home-all50-section relative z-10 scroll-mt-20 mt-16 sm:mt-24 pt-0">
+          <h2 className="font-display text-center text-[clamp(36px,9.6vw,50px)] sm:text-[clamp(48px,5.8vw,74px)] font-semibold tracking-[-0.04em] leading-[1.1] text-[var(--text-primary)] mb-7 sm:mb-9">
+            start with any company
+          </h2>
+          <div
+            ref={searchRowRef}
+            id="inline-all-50-directory"
+            aria-hidden={false}
+            data-open={true}
+            style={{ opacity: 1, transform: "translate3d(0, 0, 0)" }}
+            className="fluid-collapse border-t border-[var(--border-subtle)] pt-6 sm:pt-8"
+          >
+            <div className="fluid-collapse-inner">
+              <div className="space-y-4 px-[2px] pt-[2px] pb-2">
+                {/* Theme-matched search link that redirects straight to /search */}
+                <div className="relative mx-auto w-full max-w-xl">
+                  <Link
+                    href="/search?focus=1"
+                    aria-label="Search any company"
+                    className="home-search-input flex h-11 w-full items-center gap-3 rounded-[4px] border px-4 text-[14px] shadow-sm transition-[transform,border-color,opacity] duration-150 hover:border-[var(--text-secondary)] active:scale-[0.99] active:opacity-85 focus:outline-none focus-visible:ring-1 focus-visible:ring-[var(--border-strong)]"
+                  >
+                    <Search className="home-search-icon h-4 w-4 shrink-0" />
+                    <span className="opacity-65">Search any company...</span>
+                  </Link>
+                </div>
 
                 {galleryStocks.length === 0 ? (
                   <div className="obsidian-plate rounded-[14px] px-6 py-12 text-center text-[14px] text-[var(--text-secondary)]">
@@ -1128,30 +922,41 @@ export function StudioHomeClient({
                           key={stock.symbol}
                           data-stock-card={stock.symbol}
                           href={`/stock/${stock.symbol}`}
+                          prefetch={false}
                           onClick={() => {
                             try {
                               sessionStorage.setItem("scripr_gallery_open", "1");
                               sessionStorage.setItem("scripr_last_stock", stock.symbol);
                               sessionStorage.setItem("scripr_home_scroll_y", String(window.scrollY));
+                              if (galleryQuery.trim()) {
+                                sessionStorage.setItem("scripr_gallery_query", galleryQuery);
+                              } else {
+                                sessionStorage.removeItem("scripr_gallery_query");
+                              }
                             } catch {}
                           }}
                           tabIndex={galleryOpen ? 0 : -1}
-                          style={
-                            galleryOpen
-                              ? { animationDelay: `${Math.min(idx, 11) * 22}ms` }
-                              : undefined
-                          }
-                          className={`obsidian-plate pressable group flex flex-col justify-between gap-2.5 sm:gap-3.5 rounded-[12px] sm:rounded-[14px] p-3 sm:p-4 hover:-translate-y-0.5 hover:border-white/22 ${
-                            galleryOpen ? "card-cascade" : ""
-                          }`}
+                          className="obsidian-plate pressable group flex flex-col justify-between gap-2.5 sm:gap-3.5 rounded-[4px] p-3 sm:p-4 hover:-translate-y-0.5 hover:border-white/22"
                         >
                           <div className="flex min-w-0 items-center gap-2 sm:gap-3">
-                            <CompanyLogo
-                              symbol={stock.symbol}
-                              companyName={stock.company_name}
-                              size="sm"
-                              className="sm:h-10 sm:w-10"
-                            />
+                            <div
+                              ref={(el) => {
+                                const storyIdx = ["HDFCBANK", "RELIANCE", "TCS", "BHARTIARTL", "ITC"].indexOf(
+                                  stock.symbol
+                                );
+                                if (storyIdx !== -1) {
+                                  cardLogoSlotRefs.current[storyIdx] = el;
+                                }
+                              }}
+                              className="shrink-0"
+                            >
+                              <CompanyLogo
+                                symbol={stock.symbol}
+                                companyName={stock.company_name}
+                                size="sm"
+                                className="sm:h-10 sm:w-10"
+                              />
+                            </div>
                             <div className="min-w-0">
                               <div className="truncate text-[11.5px] sm:text-[13.5px] font-medium text-[var(--text-primary)]">
                                 {shortCompanyName(stock.company_name)}
@@ -1182,6 +987,17 @@ export function StudioHomeClient({
                       );
                     })}
                   </div>
+                )}
+
+                {(payload.count ?? payload.stocks.length) > galleryStocks.length && (
+                  <Link
+                    href="/search"
+                    className="pressable mt-4 flex w-full items-center justify-center rounded-[4px] bg-[var(--accent)] px-4 py-3.5 text-[var(--accent-contrast)] transition-[transform,opacity] duration-150 hover:opacity-92 active:scale-[0.99]"
+                  >
+                    <span className="font-display text-[17px] font-semibold tracking-[-0.055em] leading-none">
+                      More Stocks
+                    </span>
+                  </Link>
                 )}
               </div>
             </div>

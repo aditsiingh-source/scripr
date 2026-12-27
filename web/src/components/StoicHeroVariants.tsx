@@ -178,7 +178,7 @@ function HeroSearchInput({
               inputRef.current?.focus();
             }}
             aria-label="Clear search"
-            className="shrink-0 rounded-md p-1 text-[var(--text-muted)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] transition-colors cursor-pointer"
+            className="shrink-0 rounded-[4px] p-1 text-[var(--text-muted)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] transition-colors cursor-pointer"
           >
             <X className="h-3.5 w-3.5" />
           </button>

@@ -98,7 +98,7 @@ export function ValuationSandbox({
     `${Math.max(0, Math.min(100, ((v - minBar) / (maxBar - minBar)) * 100))}%`;
 
   return (
-    <section className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 space-y-5">
+    <section className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 space-y-5">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <p className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">
@@ -131,7 +131,7 @@ export function ValuationSandbox({
 
       {canModel ? (
         <>
-          <div className="grid gap-5 sm:grid-cols-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-4">
+          <div className="grid gap-5 sm:grid-cols-2 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-4">
             <div className="space-y-2.5">
               <div className="flex items-center justify-between text-xs">
                 <label className="font-medium text-[var(--text-secondary)]">
@@ -189,7 +189,7 @@ export function ValuationSandbox({
               return (
                 <div
                   key={sc.label}
-                  className={`rounded-xl border border-[var(--border-subtle)] border-t-[3px] p-4 ${sc.accentBorder} ${sc.cardBg}`}
+                  className={`rounded-[4px] border border-[var(--border-subtle)] border-t-[3px] p-4 ${sc.accentBorder} ${sc.cardBg}`}
                 >
                   <div className="flex items-center justify-between gap-2">
                     <span
@@ -224,7 +224,7 @@ export function ValuationSandbox({
         </>
       ) : (
         <div
-          className="rounded-xl border p-4 text-xs"
+          className="rounded-[4px] border p-4 text-xs"
           style={{
             borderColor: "color-mix(in srgb, var(--ochre, #B47B1E) 35%, transparent)",
             backgroundColor: "color-mix(in srgb, var(--ochre, #B47B1E) 8%, transparent)",

@@ -6,9 +6,10 @@ import type { StudioStockExtra } from "@/components/StudioHomeClient";
 import { HeroVariantsClient } from "@/components/HeroVariantsClient";
 
 export const metadata: Metadata = {
-  title: "Stoic Hero Variants — StoicStock",
+  title: "Hero Variants — scripr.in",
   description:
-    "Three stoic white-and-black Thinker hero variants built for Halo Effect and low cognitive load.",
+    "Three white-and-black Thinker hero variants.",
+  robots: { index: false, follow: false },
 };
 
 export default function HeroVariantsPage() {

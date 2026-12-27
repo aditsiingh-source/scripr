@@ -1,11 +1,50 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
 @theme {
   --font-display: var(--font-inter-tight), "Inter Tight", sans-serif;
   --font-sans: var(--font-libre-franklin), "Libre Franklin", system-ui, sans-serif;
   --font-reader: var(--font-newsreader), "Newsreader", Charter, Georgia, serif;
   --font-serif: var(--font-newsreader), "Newsreader", Charter, Georgia, serif;
   --font-mono: var(--font-jetbrains), "JetBrains Mono", monospace;
+}
+
+/* Pixel-exact seamless 5-row logo ribbon — locked px/s on every single refresh */
+@keyframes march-rtl-sm {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-880px, 0, 0);
+  }
+}
+@keyframes march-rtl-lg {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-1120px, 0, 0);
+  }
+}
+.stock-march-mask {
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  contain: layout style paint;
+}
+.stock-march-track {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 1760px;
+  will-change: transform;
+  backface-visibility: hidden;
+  animation: march-rtl-sm 42s linear infinite;
+}
+@media (min-width: 640px) {
+  .stock-march-track {
+    width: 2240px;
+    animation-name: march-rtl-lg;
+  }
 }
 
 .brand-mark {
@@ -55,6 +94,9 @@
   --signal-info: #78b9e6;
   --signal-warn: #e2be5b;
   --signal-bear: #e66d67;
+  --bar-rev-drop: #e4e4e7;
+  --bar-q-sales: #f5f5f7;
+  --bar-q-profit: #5ac87b;
 
   /* Compatibility Aliases */
   --teal: var(--signal-bull);
@@ -118,6 +160,9 @@
   --signal-info: #2271a8;
   --signal-warn: #b88414;
   --signal-bear: #c73e3a;
+  --bar-rev-drop: #111113;
+  --bar-q-sales: #3f3f46;
+  --bar-q-profit: #1f8a4c;
 
   --teal-soft: rgba(31, 138, 76, 0.11);
   --indigo-soft: rgba(34, 113, 168, 0.10);
@@ -145,7 +190,11 @@
 .theme-switching,
 .theme-switching *,
 .theme-switching *::before,
-.theme-switching *::after {
+.theme-switching *::after,
+html[data-theme-reveal],
+html[data-theme-reveal] *,
+html[data-theme-reveal] *::before,
+html[data-theme-reveal] *::after {
   transition: none !important;
 }
 
@@ -270,10 +319,16 @@
 .company-logo-dark-ink {
   filter: brightness(0) invert(0.95) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
 }
+.company-logo-invert-detail {
+  filter: invert(0.93) contrast(1.08) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+}
 .company-logo-brand {
   filter: brightness(1.08) contrast(1.05) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
 }
 [data-theme="light"] .company-logo-dark-ink {
+  filter: none;
+}
+[data-theme="light"] .company-logo-invert-detail {
   filter: none;
 }
 [data-theme="light"] .company-logo-brand {
@@ -282,8 +337,83 @@
 [data-theme="light"] .hero-dark-lock .company-logo-dark-ink {
   filter: brightness(0) invert(0.95) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
 }
+[data-theme="light"] .hero-dark-lock .company-logo-invert-detail {
+  filter: invert(0.93) contrast(1.08) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+}
 [data-theme="light"] .hero-dark-lock .company-logo-brand {
   filter: brightness(1.08) contrast(1.05) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+}
+
+/* ==========================================================================
+   Flagship Scroll Runway — Studio Spotlight & Rangefinder Reticle
+   ========================================================================== */
+.runway-spotlight {
+  background: radial-gradient(
+    ellipse 46% 58% at 50% 52%,
+    rgba(255, 255, 255, 0.055) 0%,
+    rgba(255, 255, 255, 0.015) 45%,
+    transparent 76%
+  );
+}
+[data-theme="light"] .runway-spotlight {
+  background: radial-gradient(
+    ellipse 46% 58% at 50% 52%,
+    rgba(17, 17, 19, 0.045) 0%,
+    rgba(17, 17, 19, 0.012) 45%,
+    transparent 76%
+  );
+}
+.runway-horizon {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--border-subtle) 18%,
+    var(--border-strong) 50%,
+    var(--border-subtle) 82%,
+    transparent 100%
+  );
+}
+
+/* Pure GPU-compositor 120fps infinite logo runway (zero JS layout thrashing) */
+@keyframes runway-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.runway-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: runway-marquee 52s linear infinite;
+}
+/* Center-stage focus mask: center stays vivid 100%, edges softly recede */
+.runway-focus-mask {
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.25) 14%,
+    #000 38%,
+    #000 62%,
+    rgba(0, 0, 0, 0.25) 86%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.25) 14%,
+    #000 38%,
+    #000 62%,
+    rgba(0, 0, 0, 0.25) 86%,
+    transparent 100%
+  );
+}
+@media (prefers-reduced-motion: reduce) {
+  .runway-marquee-track {
+    animation: none;
+  }
 }
 
 /* ==========================================================================
@@ -319,11 +449,108 @@
   display: none;
   opacity: 0.72;
 }
+/* Inverted top stock hero card: white porcelain in dark mode, black obsidian in light mode */
+.hero-theme-invert {
+  color-scheme: light;
+  background-color: #f7f7f5;
+  --bg-canvas: #f7f7f5;
+  --bg-surface: #ffffff;
+  --bg-elevated: #efefe9;
+  --border-subtle: rgba(17, 17, 19, 0.10);
+  --border-strong: rgba(17, 17, 19, 0.20);
+  --text-primary: #111113;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+}
+.hero-theme-invert .obsidian-vein-wrap {
+  -webkit-mask-image: linear-gradient(to left, #000 42%, transparent 100%);
+  mask-image: linear-gradient(to left, #000 42%, transparent 100%);
+}
+.hero-theme-invert .obs-photo-dark { display: none; }
+.hero-theme-invert .obs-photo-light {
+  display: block;
+  opacity: 0.92;
+  filter: contrast(1.08) saturate(1.2);
+}
+.hero-theme-invert .obs-scrim {
+  background: none;
+}
+.hero-theme-invert .company-logo-dark-ink {
+  filter: none;
+}
+.hero-theme-invert .company-logo-invert-detail {
+  filter: none;
+}
+.hero-theme-invert .company-logo-brand {
+  filter: none;
+}
+
+[data-theme="light"] .hero-theme-invert {
+  color-scheme: dark;
+  background-color: #09090a;
+  --bg-canvas: #09090a;
+  --bg-surface: #121214;
+  --bg-elevated: #1b1b1e;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.17);
+  --text-primary: #f5f5f7;
+  --text-secondary: #98989d;
+  --text-muted: #636366;
+}
+[data-theme="light"] .hero-theme-invert .obs-photo-dark {
+  display: block;
+  opacity: 0.94;
+  filter: contrast(1.08) saturate(1.2);
+}
+[data-theme="light"] .hero-theme-invert .obs-photo-light { display: none; }
+[data-theme="light"] .hero-theme-invert .obs-scrim {
+  background: none;
+}
+[data-theme="light"] .hero-theme-invert .company-logo-dark-ink {
+  filter: brightness(0) invert(0.95) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+}
+[data-theme="light"] .hero-theme-invert .company-logo-invert-detail {
+  filter: invert(0.93) contrast(1.08) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+}
+[data-theme="light"] .hero-theme-invert .company-logo-brand {
+  filter: brightness(1.08) contrast(1.05) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+}
+
 [data-theme="light"] .obs-photo-dark {
   display: none;
 }
 [data-theme="light"] .obs-photo-light {
   display: block;
+}
+
+.phase-card-soft {
+  color-scheme: light;
+  background-color: #e6e6e9;
+  --bg-canvas: #e6e6e9;
+  --bg-surface: #ececef;
+  --bg-elevated: #dcdce0;
+  --border-subtle: rgba(17, 17, 19, 0.12);
+  --border-strong: rgba(17, 17, 19, 0.22);
+  --text-primary: #111113;
+  --text-secondary: #3f3f46;
+  --text-muted: #52525b;
+  --signal-bull: #1f8a4c;
+  --signal-info: #2563eb;
+}
+
+[data-theme="light"] .phase-card-soft {
+  color-scheme: dark;
+  background-color: #18181b;
+  --bg-canvas: #18181b;
+  --bg-surface: #1f1f23;
+  --bg-elevated: #27272c;
+  --border-subtle: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.20);
+  --text-primary: #f5f5f7;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --signal-bull: #5ac87b;
+  --signal-info: #60a5fa;
 }
 .obs-scrim {
   background:
@@ -585,7 +812,14 @@ input[type="range"].sutra-slider::-moz-range-thumb {
   animation: sutra-stamp-pop 220ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Tactile Apple-grade press physics */
+/* Tactile Apple-grade press physics & instant zero-delay mobile tap handling */
+button,
+a,
+[role="button"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
 .pressable {
   transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
     border-color 180ms ease,
@@ -885,4 +1119,70 @@ input[type="range"].sutra-slider::-moz-range-thumb {
   body {
     padding-bottom: 88px;
   }
+}
+
+/* Anti-theme directory search bar (white in dark mode, dark in light mode) */
+.home-search-input {
+  background-color: var(--text-primary);
+  color: var(--bg-canvas);
+  caret-color: var(--bg-canvas);
+  border-color: var(--text-primary);
+}
+.home-search-input::placeholder {
+  color: color-mix(in srgb, var(--bg-canvas) 55%, transparent);
+}
+.home-search-icon,
+.home-search-clear {
+  color: color-mix(in srgb, var(--bg-canvas) 72%, transparent);
+}
+.home-search-clear:hover {
+  background-color: color-mix(in srgb, var(--bg-canvas) 14%, transparent);
+  color: var(--bg-canvas);
+}
+/* Hide native browser search clear icon so only our custom X renders */
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration {
+  display: none;
+  -webkit-appearance: none;
+}
+
+/* iOS continuous squircle corners (mirrors SwiftUI .continuous / CALayerCornerCurve.continuous).
+   Uses a higher radius because a squircle pulls visually tighter than a circular arc. */
+[class*="rounded-[4px]"] {
+  border-radius: 12px;
+}
+
+@supports (corner-shape: squircle) {
+  [class*="rounded-[4px]"] {
+    border-radius: 23px;
+    corner-shape: squircle;
+  }
+}
+
+@keyframes save-pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(0.86); }
+  70% { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}
+
+@keyframes save-ring {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+.animate-save-pop {
+  animation: save-pop 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-save-ring {
+  animation: save-ring 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }

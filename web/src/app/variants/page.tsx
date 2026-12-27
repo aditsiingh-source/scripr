@@ -9,9 +9,10 @@ import type { StudioStockExtra } from "@/components/StudioHomeClient";
 import { HomeVariantsClient } from "@/components/HomeVariantsClient";
 
 export const metadata: Metadata = {
-  title: "Homepage Variants — StoicStock",
+  title: "Homepage Variants — scripr.in",
   description:
-    "Compare three live mobile-first obsidian homepage directions for StoicStock.",
+    "Compare three live mobile-first obsidian homepage directions.",
+  robots: { index: false, follow: false },
 };
 
 export default function VariantsPage() {

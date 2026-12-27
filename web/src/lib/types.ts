@@ -52,6 +52,14 @@ export interface IncomeRow {
   ebitda: number | null;
   net_income: number | null;
   diluted_eps: number | null;
+  interest_expense?: number | null;
+  tax_provision?: number | null;
+  depreciation?: number | null;
+  salaries_wages?: number | null;
+  insurance_claims?: number | null;
+  other_ga?: number | null;
+  occupancy_equip?: number | null;
+  minority_interests?: number | null;
 }
 
 export interface BalanceRow {
@@ -83,6 +91,7 @@ export interface WeeklyBar {
   ma50d?: number | null;
   ma200d?: number | null;
   nifty_close?: number | null;
+  nifty500_close?: number | null;
   rs_norm: number | null;
 }
 
@@ -134,6 +143,16 @@ export interface Officer {
   title: string;
   age: number | null;
   total_pay_cr: number | null;
+}
+
+export interface OwnershipBreakdown {
+  as_of: string | null;
+  promoters_pct: number;
+  fii_pct: number;
+  dii_pct: number;
+  govt_pct: number;
+  public_pct: number;
+  others_pct: number;
 }
 
 export interface StockDetail {
@@ -255,6 +274,7 @@ export interface StockDetail {
   };
   valuation_bands?: ValuationBandsPayload;
   dividends?: DividendsPayload;
+  ownership?: OwnershipBreakdown;
   officers?: Officer[];
   financials: {
     annual_income_cr: IncomeRow[];

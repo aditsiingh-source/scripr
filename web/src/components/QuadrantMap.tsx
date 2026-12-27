@@ -404,7 +404,7 @@ export function QuadrantMap({ stocks, filteredSymbols, watchlist, hydrated }: Qu
   return (
     <section
       aria-label="Nifty 50 Interactive Quadrant Map"
-      className="rounded-2xl border overflow-hidden transition-colors"
+      className="rounded-[4px] border overflow-hidden transition-colors"
       style={{
         backgroundColor: "var(--bg-surface)",
         borderColor: "var(--border-subtle)",
@@ -1073,7 +1073,7 @@ export function QuadrantMap({ stocks, filteredSymbols, watchlist, hydrated }: Qu
                 {/* Outlier Note if pinned */}
                 {activePoint?.clamped && (
                   <p
-                    className="rounded-lg border px-2.5 py-1.5 text-[11px] leading-snug"
+                    className="rounded-[4px] border px-2.5 py-1.5 text-[11px] leading-snug"
                     style={{
                       borderColor: "var(--border-subtle)",
                       backgroundColor: "var(--bg-surface)",
@@ -1086,7 +1086,7 @@ export function QuadrantMap({ stocks, filteredSymbols, watchlist, hydrated }: Qu
 
                 {/* KPI Grid */}
                 <div
-                  className="grid grid-cols-3 rounded-xl border overflow-hidden"
+                  className="grid grid-cols-3 rounded-[4px] border overflow-hidden"
                   style={{
                     borderColor: "var(--border-subtle)",
                     backgroundColor: "var(--bg-surface)",
@@ -1160,7 +1160,7 @@ export function QuadrantMap({ stocks, filteredSymbols, watchlist, hydrated }: Qu
               <div className="flex flex-col sm:flex-row lg:flex-col gap-2 pt-1">
                 <Link
                   href={`/stock/${encodeURIComponent(activeStock.symbol)}`}
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold transition-transform active:scale-[0.99] hover:opacity-95"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-[4px] px-4 py-3 text-sm font-semibold transition-transform active:scale-[0.99] hover:opacity-95"
                   style={{
                     backgroundColor: "var(--accent)",
                     color: "var(--accent-contrast)",
@@ -1173,7 +1173,7 @@ export function QuadrantMap({ stocks, filteredSymbols, watchlist, hydrated }: Qu
                   href={`/compare?a=${encodeURIComponent(
                     activeStock.symbol
                   )}&b=${encodeURIComponent(comparePartner)}`}
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border px-4 py-2.5 text-xs font-semibold transition-colors hover:opacity-90"
+                  className="inline-flex items-center justify-center gap-2 rounded-[4px] border px-4 py-2.5 text-xs font-semibold transition-colors hover:opacity-90"
                   style={{
                     borderColor: "var(--border-subtle)",
                     backgroundColor: "var(--bg-surface)",

@@ -97,8 +97,14 @@ export function FinancialsPanel({
       csvRows.push(["Price / Book", String(market.price_to_book ?? "")]);
       csvRows.push(["EV / EBITDA", String(market.ev_to_ebitda ?? "")]);
     }
+    const sanitizeCsvCell = (raw: string) => {
+      // Prevent CSV formula injection (Excel/Sheets DDE) while keeping valid signed numbers intact
+      const isPlainNumber = /^-?\d+(\.\d+)?$/.test(raw.trim());
+      const safe = !isPlainNumber && /^[=+\-@\t\r]/.test(raw) ? `'${raw}` : raw;
+      return `"${safe.replace(/"/g, '""')}"`;
+    };
     const content = csvRows
-      .map((r) => r.map((v) => `"${v.replace(/"/g, '""')}"`).join(","))
+      .map((r) => r.map(sanitizeCsvCell).join(","))
       .join("\n");
     const blob = new Blob([content], { type: "text/csv;charset=utf-8;" });
     const url = URL.createObjectURL(blob);
@@ -164,18 +170,91 @@ export function FinancialsPanel({
   };
 
   return (
-    <div className="space-y-4">
-      {/* Editorial Control Toolbar */}
-      <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 sm:p-4 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-2">
+    <div className="space-y-6">
+      {/* Clean Underline Statement Tabs (single row, horizontally scrollable on tiny phones) */}
+      <div className="no-scrollbar flex items-center gap-6 overflow-x-auto border-b border-[var(--border-subtle)]">
+        {[
+          { k: "income" as const, l: "Income" },
+          { k: "balance" as const, l: "Balance Sheet" },
+          { k: "cashflow" as const, l: "Cash Flow" },
+          { k: "ratios" as const, l: "Key Ratios" },
+        ].map((t) => {
+          const active = tab === t.k;
+          return (
+            <button
+              type="button"
+              key={t.k}
+              onClick={() => setTab(t.k)}
+              className={`relative shrink-0 pb-3 text-[13.5px] sm:text-sm font-medium whitespace-nowrap transition-colors cursor-pointer ${
+                active
+                  ? "text-[var(--text-primary)] font-semibold"
+                  : "text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+              }`}
+            >
+              {t.l}
+              {active && (
+                <span className="absolute inset-x-0 bottom-0 h-[2px] rounded-full bg-[var(--text-primary)]" />
+              )}
+            </button>
+          );
+        })}
+      </div>
+
+      {/* Whisper-quiet Controls Row (no heavy border box, zero wrapping clash, no CSV clutter) */}
+      <div className="flex flex-wrap items-center justify-between gap-2.5">
+        {/* Left: Charts vs Table toggle */}
+        <div className="inline-flex items-center rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-0.5 text-xs">
+          <button
+            type="button"
+            onClick={() => setView("simple")}
+            className={`inline-flex items-center gap-1.5 rounded-[4px] px-3 py-1.5 transition-all cursor-pointer ${
+              view === "simple"
+                ? "bg-[var(--accent)] text-[var(--accent-contrast)] font-semibold"
+                : "text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+            }`}
+          >
+            <BarChart3 className="h-3.5 w-3.5" />
+            <span>Charts</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => setView("table")}
+            className={`inline-flex items-center gap-1.5 rounded-[4px] px-3 py-1.5 transition-all cursor-pointer ${
+              view === "table"
+                ? "bg-[var(--accent)] text-[var(--accent-contrast)] font-semibold"
+                : "text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+            }`}
+          >
+            <Table2 className="h-3.5 w-3.5" />
+            <span>Table</span>
+          </button>
+        </div>
+
+        {/* Right: Annual/Quarterly switch (+ optional % of Sales toggle in Income table) */}
+        <div className="flex items-center gap-2">
+          {tab === "income" && view === "table" && (
+            <button
+              type="button"
+              onClick={() => setCommonSize((v) => !v)}
+              title="Show as % of Sales"
+              className={`rounded-[4px] border px-2.5 py-1.5 font-mono text-[11px] font-semibold transition-colors cursor-pointer ${
+                commonSize
+                  ? "border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--accent-contrast)]"
+                  : "border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+              }`}
+            >
+              %
+            </button>
+          )}
+
           {tab === "income" ? (
-            <div className="inline-flex rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-0.5 text-xs font-medium">
+            <div className="inline-flex items-center rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-0.5 text-xs">
               <button
                 type="button"
                 onClick={() => setFreq("annual")}
-                className={`pressable rounded-full px-3.5 py-1.5 cursor-pointer ${
+                className={`rounded-[4px] px-3 py-1.5 transition-all cursor-pointer ${
                   freq === "annual"
-                    ? "bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-sm font-semibold"
+                    ? "bg-[var(--bg-elevated)] text-[var(--text-primary)] font-semibold"
                     : "text-[var(--text-muted)] hover:text-[var(--text-primary)]"
                 }`}
               >
@@ -184,9 +263,9 @@ export function FinancialsPanel({
               <button
                 type="button"
                 onClick={() => setFreq("quarterly")}
-                className={`pressable rounded-full px-3.5 py-1.5 cursor-pointer ${
+                className={`rounded-[4px] px-3 py-1.5 transition-all cursor-pointer ${
                   freq === "quarterly"
-                    ? "bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-sm font-semibold"
+                    ? "bg-[var(--bg-elevated)] text-[var(--text-primary)] font-semibold"
                     : "text-[var(--text-muted)] hover:text-[var(--text-primary)]"
                 }`}
               >
@@ -194,93 +273,18 @@ export function FinancialsPanel({
               </button>
             </div>
           ) : (
-            <span className="inline-flex items-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-1.5 font-mono text-[10.5px] uppercase tracking-[0.12em] text-[var(--text-muted)]">
-              {tab === "ratios" ? "Latest snapshot" : "Annual figures"}
+            <span className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[var(--text-muted)]">
+              {tab === "ratios" ? "Latest" : "Annual"}
             </span>
           )}
-
-          {tab === "income" && view === "table" && (
-            <button
-              type="button"
-              onClick={() => setCommonSize((v) => !v)}
-              className={`pressable rounded-full border px-3.5 py-1.5 text-xs font-semibold cursor-pointer ${
-                commonSize
-                  ? "border-[var(--accent)] bg-[var(--accent)]/12 text-[var(--text-primary)]"
-                  : "border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
-              }`}
-            >
-              Common Size %
-            </button>
-          )}
         </div>
-
-        <div className="flex flex-wrap items-center gap-2">
-          <div className="inline-flex rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-0.5 text-xs font-medium">
-            <button
-              type="button"
-              onClick={() => setView("simple")}
-              className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 transition-all cursor-pointer ${
-                view === "simple"
-                  ? "bg-[var(--accent)] text-[var(--accent-contrast)] font-semibold shadow-sm"
-                  : "text-[var(--text-muted)] hover:text-[var(--text-primary)]"
-              }`}
-            >
-              <BarChart3 className="h-3.5 w-3.5" />
-              Simplify
-            </button>
-            <button
-              type="button"
-              onClick={() => setView("table")}
-              className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 transition-all cursor-pointer ${
-                view === "table"
-                  ? "bg-[var(--accent)] text-[var(--accent-contrast)] font-semibold shadow-sm"
-                  : "text-[var(--text-muted)] hover:text-[var(--text-primary)]"
-              }`}
-            >
-              <Table2 className="h-3.5 w-3.5" />
-              Statements
-            </button>
-          </div>
-
-          <button
-            type="button"
-            onClick={downloadCsv}
-            className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors cursor-pointer"
-          >
-            <Download className="h-3.5 w-3.5" />
-            CSV
-          </button>
-        </div>
-      </div>
-
-      {/* Statement Sub-Tab Pills */}
-      <div className="flex flex-wrap gap-1.5">
-        {[
-          { k: "income" as const, l: "Income Statement" },
-          { k: "balance" as const, l: "Balance Sheet" },
-          { k: "cashflow" as const, l: "Cash Flow" },
-          { k: "ratios" as const, l: "Key Ratios" },
-        ].map((t) => (
-          <button
-            type="button"
-            key={t.k}
-            onClick={() => setTab(t.k)}
-            className={`rounded-full px-4 py-1.5 text-xs font-semibold transition-all cursor-pointer border ${
-              tab === t.k
-                ? "border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-contrast)] shadow-sm"
-                : "border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)]"
-            }`}
-          >
-            {t.l}
-          </button>
-        ))}
       </div>
 
       {view === "simple" ? (
         <div key={`simple-${tab}-${freq}`} className="drawer-reveal">
           {tab === "income" && (
             <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-              <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
+              <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
                 <div className="mb-3 flex items-baseline justify-between gap-2">
                   <p className="font-display text-base font-semibold text-[var(--text-primary)]">
                     {isFinancial ? "Total Income vs. Net Profit" : "Revenue vs. Net Profit"}
@@ -312,7 +316,7 @@ export function FinancialsPanel({
               </div>
 
               {hasOperatingOrEbitda ? (
-                <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
+                <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
                   <div className="mb-3 flex items-baseline justify-between gap-2">
                     <p className="font-display text-base font-semibold text-[var(--text-primary)]">
                       Operating Profit vs. EBITDA
@@ -343,7 +347,7 @@ export function FinancialsPanel({
                   </div>
                 </div>
               ) : (
-                <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
+                <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
                   <div className="mb-3 flex items-baseline justify-between gap-2">
                     <p className="font-display text-base font-semibold text-[var(--text-primary)]">
                       Diluted EPS Trend
@@ -379,7 +383,7 @@ export function FinancialsPanel({
           {tab === "balance" &&
             (hasBalanceData ? (
               <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-                <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
+                <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
                   <div className="mb-3 flex items-baseline justify-between gap-2">
                     <p className="font-display text-base font-semibold text-[var(--text-primary)]">
                       Total Assets vs. Total Liabilities
@@ -410,7 +414,7 @@ export function FinancialsPanel({
                   </div>
                 </div>
 
-                <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
+                <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
                   <div className="mb-3 flex items-baseline justify-between gap-2">
                     <p className="font-display text-base font-semibold text-[var(--text-primary)]">
                       Equity vs. Debt &amp; Cash
@@ -443,7 +447,7 @@ export function FinancialsPanel({
                 </div>
               </div>
             ) : (
-              <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-10 text-center text-sm text-[var(--text-muted)]">
+              <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-10 text-center text-sm text-[var(--text-muted)]">
                 No balance sheet chart data available for {symbol}.
               </div>
             ))}
@@ -451,7 +455,7 @@ export function FinancialsPanel({
           {tab === "cashflow" &&
             (hasCashflowData ? (
               <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-                <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
+                <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
                   <div className="mb-3 flex items-baseline justify-between gap-2">
                     <p className="font-display text-base font-semibold text-[var(--text-primary)]">
                       Operating CF vs. Free Cash Flow
@@ -482,7 +486,7 @@ export function FinancialsPanel({
                   </div>
                 </div>
 
-                <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
+                <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
                   <div className="mb-3 flex items-baseline justify-between gap-2">
                     <p className="font-display text-base font-semibold text-[var(--text-primary)]">
                       {hasBuybacks ? "CapEx, Dividends & Buybacks" : "CapEx vs. Dividends Paid"}
@@ -517,14 +521,14 @@ export function FinancialsPanel({
                 </div>
               </div>
             ) : (
-              <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-10 text-center text-sm text-[var(--text-muted)]">
+              <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-10 text-center text-sm text-[var(--text-muted)]">
                 No cash flow chart data available for {symbol}.
               </div>
             ))}
 
           {tab === "ratios" && (
             <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-              <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-4">
+              <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-4">
                 <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--text-muted)]">
                   Profitability &amp; Returns
                 </p>
@@ -534,7 +538,7 @@ export function FinancialsPanel({
                 <RatioBarRow label="Operating Margin" value={health.operating_margin_pct} max={45} unit="%" tone="neutral" />
               </div>
 
-              <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-4">
+              <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-4">
                 <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--text-muted)]">
                   Valuation Multiples
                 </p>
@@ -544,7 +548,7 @@ export function FinancialsPanel({
                 <RatioBarRow label="EV / EBITDA" value={market.ev_to_ebitda} max={50} unit="x" tone="neutral" />
               </div>
 
-              <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-4">
+              <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-4">
                 <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--text-muted)]">
                   Margins &amp; Strength
                 </p>
@@ -557,7 +561,7 @@ export function FinancialsPanel({
           )}
         </div>
       ) : (
-        <div key={`table-${tab}-${freq}`} className="drawer-reveal overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
+        <div key={`table-${tab}-${freq}`} className="drawer-reveal overflow-hidden rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
           <div className="overflow-x-auto">
             {tab === "income" && (
               <StatementTable
@@ -666,7 +670,7 @@ export function FinancialsPanel({
               />
             )}
             {tab === "ratios" && (
-              <div className="grid gap-3 p-5 sm:grid-cols-2 lg:grid-cols-4 text-xs">
+              <div className="grid grid-cols-2 gap-3 p-4 sm:p-5 sm:grid-cols-3 lg:grid-cols-4 text-xs">
                 <RatioCard label="ROE" value={fmtPct(health.roe_pct)} />
                 <RatioCard label="ROA" value={fmtPct(health.roa_pct)} />
                 <RatioCard label="Operating Margin" value={fmtPct(health.operating_margin_pct)} />
@@ -702,6 +706,21 @@ export function FinancialsPanel({
           </div>
         </div>
       )}
+
+      {/* Download CSV tucked cleanly far away at the bottom */}
+      <div className="mt-8 border-t border-[var(--border-subtle)] pt-5 flex items-center justify-between gap-3">
+        <p className="font-mono text-[10.5px] text-[var(--text-muted)]">
+          All figures in ₹ Crore · audited filings
+        </p>
+        <button
+          type="button"
+          onClick={downloadCsv}
+          className="inline-flex items-center gap-1.5 rounded-[4px] border border-[var(--border-subtle)] bg-transparent px-3 py-1.5 font-mono text-[11px] font-medium text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)] transition-colors cursor-pointer shrink-0"
+        >
+          <Download className="h-3.5 w-3.5" />
+          <span>Download CSV</span>
+        </button>
+      </div>
     </div>
   );
 }
@@ -725,10 +744,12 @@ function StatementTable({
   return (
     <table className="w-full text-left border-collapse text-xs">
       <thead>
-        <tr className="border-b border-[var(--border-subtle)] bg-[var(--bg-elevated)]/70 font-mono text-[10px] font-semibold uppercase tracking-wider text-[var(--text-muted)]">
-          <th className="py-3 pl-5 pr-3">Line Item ({unitLabel})</th>
+        <tr className="border-b border-[var(--border-subtle)] bg-[var(--bg-elevated)]/80 font-mono text-[10px] font-semibold uppercase tracking-wider text-[var(--text-muted)]">
+          <th className="sticky left-0 z-10 bg-[var(--bg-elevated)] py-3 pl-4 pr-3 sm:pl-5 whitespace-nowrap">
+            {unitLabel}
+          </th>
           {headers.map((h) => (
-            <th key={h} className="px-3.5 py-3 text-right tabular-nums whitespace-nowrap">
+            <th key={h} className="px-3 py-3 sm:px-3.5 text-right tabular-nums whitespace-nowrap">
               {h}
             </th>
           ))}
@@ -744,11 +765,17 @@ function StatementTable({
                 : "text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)]/25 transition-colors"
             }
           >
-            <td className="py-3 pl-5 pr-3 whitespace-nowrap">{row.label}</td>
+            <td
+              className={`sticky left-0 z-10 py-3 pl-4 pr-3 sm:pl-5 whitespace-nowrap ${
+                row.bold ? "bg-[var(--bg-elevated)]" : "bg-[var(--bg-surface)]"
+              }`}
+            >
+              {row.label}
+            </td>
             {row.values.map((v, i) => (
               <td
                 key={i}
-                className="px-3.5 py-3 text-right font-mono tabular-nums whitespace-nowrap"
+                className="px-3 py-3 sm:px-3.5 text-right font-mono tabular-nums whitespace-nowrap"
               >
                 {v}
               </td>
@@ -762,7 +789,7 @@ function StatementTable({
 
 function RatioCard({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-3.5">
+    <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-3.5">
       <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[var(--text-muted)]">
         {label}
       </p>

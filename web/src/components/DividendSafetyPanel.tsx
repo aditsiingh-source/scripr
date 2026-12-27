@@ -43,7 +43,7 @@ export function DividendSafetyPanel({ dividends }: DividendSafetyPanelProps) {
 
   if (!dividends || !dividends.has_dividends || enriched.length === 0) {
     return (
-      <div className="surface-card rounded-2xl p-6 text-center space-y-1.5">
+      <div className="surface-card rounded-[4px] p-6 text-center space-y-1.5">
         <p className="font-display text-base font-medium text-[var(--text-primary)]">
           No Regular Dividend History
         </p>
@@ -84,7 +84,7 @@ export function DividendSafetyPanel({ dividends }: DividendSafetyPanelProps) {
 
       {/* Big Serif Stat Trio */}
       <div className="grid gap-3 sm:grid-cols-3">
-        <div className="surface-card rounded-2xl p-5">
+        <div className="surface-card rounded-[4px] p-5">
           <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)]">
             Dividend Yield
           </p>
@@ -99,7 +99,7 @@ export function DividendSafetyPanel({ dividends }: DividendSafetyPanelProps) {
           </p>
         </div>
 
-        <div className="surface-card rounded-2xl p-5">
+        <div className="surface-card rounded-[4px] p-5">
           <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)]">
             Payout Streak
           </p>
@@ -119,7 +119,7 @@ export function DividendSafetyPanel({ dividends }: DividendSafetyPanelProps) {
           </p>
         </div>
 
-        <div className="surface-card rounded-2xl p-5">
+        <div className="surface-card rounded-[4px] p-5">
           <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)]">
             5Y Dividend CAGR
           </p>
@@ -140,7 +140,7 @@ export function DividendSafetyPanel({ dividends }: DividendSafetyPanelProps) {
       {/* Main Split Deck: 10Y DPS Chart + Payout Cushion Meters */}
       <div className="grid gap-4 lg:grid-cols-12">
         {/* Left: 10Y DPS Step / Bar Chart in Prussian Blue & Teal */}
-        <div className="lg:col-span-7 surface-card rounded-2xl p-5 space-y-4">
+        <div className="lg:col-span-7 surface-card rounded-[4px] p-5 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h4 className="font-display text-base font-medium text-[var(--text-primary)]">
@@ -202,7 +202,7 @@ export function DividendSafetyPanel({ dividends }: DividendSafetyPanelProps) {
                       const row = payload[0]?.payload as (typeof enriched)[number] | undefined;
                       if (!row) return null;
                       return (
-                        <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-lg text-xs space-y-1">
+                        <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-lg text-xs space-y-1">
                           <p className="font-mono text-[10px] text-[var(--text-muted)]">CY {row.year}</p>
                           <p className="font-display text-base font-semibold tabular-nums text-[var(--text-primary)]">
                             ₹{row.dps.toFixed(2)}
@@ -257,7 +257,7 @@ export function DividendSafetyPanel({ dividends }: DividendSafetyPanelProps) {
                       const row = payload[0]?.payload as (typeof enriched)[number] | undefined;
                       if (!row) return null;
                       return (
-                        <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-lg text-xs space-y-1">
+                        <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-lg text-xs space-y-1">
                           <p className="font-mono text-[10px] text-[var(--text-muted)]">CY {row.year}</p>
                           <p className="font-display text-base font-semibold tabular-nums text-[var(--text-primary)]">
                             ₹{row.dps.toFixed(2)}
@@ -291,7 +291,7 @@ export function DividendSafetyPanel({ dividends }: DividendSafetyPanelProps) {
         </div>
 
         {/* Right: Sleek Horizontal Payout Cushion Meters */}
-        <div className="lg:col-span-5 surface-card rounded-2xl p-5 space-y-4">
+        <div className="lg:col-span-5 surface-card rounded-[4px] p-5 space-y-4">
           <div className="space-y-1.5">
             <h4 className="font-display text-base font-medium text-[var(--text-primary)]">
               Payout Cushion Meters
@@ -363,7 +363,7 @@ export function DividendSafetyPanel({ dividends }: DividendSafetyPanelProps) {
               })}
             </div>
           ) : (
-            <div className="flex h-52 flex-col items-center justify-center rounded-xl border border-dashed border-[var(--border-subtle)] px-4 text-center space-y-1">
+            <div className="flex h-52 flex-col items-center justify-center rounded-[4px] border border-dashed border-[var(--border-subtle)] px-4 text-center space-y-1">
               <p className="font-display text-lg font-semibold tabular-nums text-[var(--text-primary)]">
                 {fmtPct(dividends.payout_ratio_pct)}
               </p>

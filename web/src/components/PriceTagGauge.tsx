@@ -14,6 +14,7 @@ import {
 } from "recharts";
 import { fmtMultiple, fmtPct, fmtPrice, fmtShortDate } from "@/lib/format";
 import type { PriceTagVerdict } from "@/lib/story";
+import type { PeerAverages } from "@/lib/data";
 import type { StockDetail, ValuationBand } from "@/lib/types";
 
 type MetricKey = "pe" | "pb" | "ps";
@@ -52,9 +53,9 @@ const VERDICT_STYLES: Record<
 };
 
 const METRIC_LABELS: Record<MetricKey, { short: string; full: string }> = {
-  pe: { short: "P/E", full: "Price to Earnings" },
-  pb: { short: "P/B", full: "Price to Book" },
-  ps: { short: "P/S", full: "Price to Sales" },
+  pe: { short: "P/E", full: "P/E Ratio" },
+  pb: { short: "P/B", full: "P/B Ratio" },
+  ps: { short: "P/S", full: "P/S Ratio" },
 };
 
 function ordinal(n: number): string {
@@ -137,16 +138,17 @@ function formatStreetSummary(rec: string | null): string | null {
 export function PriceTagGauge({
   stock,
   verdict,
+  peerAverages,
   qualitySlot,
 }: {
   stock: StockDetail;
   verdict: PriceTagVerdictInfo;
+  peerAverages?: PeerAverages;
   qualitySlot?: React.ReactNode;
 }) {
   const bands = stock.valuation_bands;
   const isFinancial = stock.meta.is_financial;
-  const defaultMetric: MetricKey =
-    isFinancial && bands?.pb ? "pb" : bands?.pe ? "pe" : bands?.pb ? "pb" : "ps";
+  const defaultMetric: MetricKey = bands?.pe ? "pe" : "pb";
 
   const [metric, setMetric] = useState<MetricKey>(defaultMetric);
   const [range, setRange] = useState<RangeKey>("5Y");
@@ -155,7 +157,6 @@ export function PriceTagGauge({
     const out: MetricKey[] = [];
     if (bands?.pe) out.push("pe");
     if (bands?.pb) out.push("pb");
-    if (bands?.ps) out.push("ps");
     return out;
   }, [bands]);
 
@@ -230,7 +231,7 @@ export function PriceTagGauge({
 
   if (!activeBand) {
     return (
-      <div className="border-t border-b border-[var(--border-subtle)] py-6 sm:py-8">
+      <div className="border-t border-[var(--border-subtle)] pt-6 sm:pt-8 pb-2">
         <div className="flex flex-wrap items-center gap-3">
           <span className="font-display text-4xl font-semibold tracking-[-0.04em] text-[var(--text-primary)] tabular-nums">
             {activeVerdict.multipleText}
@@ -245,17 +246,13 @@ export function PriceTagGauge({
 
   return (
     <div className="space-y-8">
-      <div className="border-t border-b border-[var(--border-subtle)] py-6 sm:py-8">
-        {/* Top Row: Tight Display Multiple + Metric Switcher inline on mobile */}
-        <div>
-          <p className="text-[11px] font-mono uppercase tracking-[0.12em] text-[var(--text-muted)]">
-            {METRIC_LABELS[metric].full}
-          </p>
-          <div className="mt-1.5 flex items-center justify-between gap-3">
-            <span className="font-display text-5xl sm:text-6xl font-semibold leading-none tracking-[-0.05em] text-[var(--text-primary)] tabular-nums">
-              {activeVerdict.multipleText}
-            </span>
-
+      <div className="border-t border-[var(--border-subtle)] pt-6 sm:pt-8 pb-2">
+        {/* Top Row: Tight Display Multiple (left) + Selected Metric Competitor Avg (right) on BOTH mobile & desktop */}
+        <div className="space-y-2.5">
+          <div className="flex items-center justify-between gap-3">
+            <p className="font-display text-lg sm:text-xl font-semibold tracking-[-0.02em] text-[var(--text-secondary)]">
+              {METRIC_LABELS[metric].full}
+            </p>
             {availableMetrics.length > 1 && (
               <div className="inline-flex shrink-0 rounded-[8px] bg-[var(--bg-surface)] p-0.5 border border-[var(--border-subtle)]">
                 {availableMetrics.map((mk) => (
@@ -275,10 +272,36 @@ export function PriceTagGauge({
               </div>
             )}
           </div>
+
+          <div className="flex items-end justify-between gap-4">
+            <span className="font-display text-5xl sm:text-6xl font-semibold leading-none tracking-[-0.05em] text-[var(--text-primary)] tabular-nums">
+              {activeVerdict.multipleText}
+            </span>
+
+            {peerAverages && peerAverages.peerCount > 0 && (() => {
+              const peerVal =
+                metric === "pe"
+                  ? peerAverages.avgPe
+                  : metric === "pb"
+                    ? peerAverages.avgPb
+                    : null;
+              if (peerVal === null) return null;
+              return (
+                <div className="text-right shrink-0">
+                  <p className="text-[10px] font-mono uppercase tracking-[0.12em] text-[var(--text-muted)]">
+                    PEER Average
+                  </p>
+                  <p className="mt-1 font-display text-3xl sm:text-4xl font-semibold leading-none tracking-[-0.04em] text-[var(--text-secondary)] tabular-nums">
+                    {peerVal.toFixed(1)}x
+                  </p>
+                </div>
+              );
+            })()}
+          </div>
         </div>
 
         {/* 5Y Percentile Track */}
-        <div className="mt-7 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] px-4 py-4 sm:px-5">
+        <div className="mt-7 rounded-[4px] bg-[var(--bg-surface)] border border-[var(--border-subtle)] px-4 py-4 sm:px-5">
           <div className="relative h-2.5 rounded-full">
             <div
               className="h-full w-full rounded-full"
@@ -298,23 +321,18 @@ export function PriceTagGauge({
           <div className="mt-3 grid grid-cols-5 text-[10px] sm:text-[11px] font-mono tabular-nums text-[var(--text-muted)]">
             <div className="text-left">
               <div className="text-[var(--text-secondary)] font-medium">{fmtMultiple(activeBand.q10)}</div>
-              <div>10th</div>
             </div>
             <div className="text-center">
               <div className="text-[var(--text-secondary)] font-medium">{fmtMultiple(activeBand.q30)}</div>
-              <div>30th</div>
             </div>
             <div className="text-center">
               <div className="text-[var(--text-primary)] font-semibold">{fmtMultiple(activeBand.q50)}</div>
-              <div>Median</div>
             </div>
             <div className="text-center">
               <div className="text-[var(--text-secondary)] font-medium">{fmtMultiple(activeBand.q70)}</div>
-              <div>70th</div>
             </div>
             <div className="text-right">
               <div className="text-[var(--text-secondary)] font-medium">{fmtMultiple(activeBand.q90)}</div>
-              <div>90th</div>
             </div>
           </div>
         </div>

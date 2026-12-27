@@ -249,30 +249,52 @@ export function extractCompanyOverview(summary: string | null): CompanyOverview 
   const branchMatch = text.match(/(\d[\d,]*)\s+(?:retail\s+|domestic\s+)?branches/i);
   const branches = branchMatch ? branchMatch[1] : null;
 
-  // Build concise single paragraph using ONLY complete sentences (never cut mid-sentence)
-  const sentences = text
+  // Build concise, non-repetitive paragraph where every sentence adds distinct meaning
+  const rawSentences = text
     .split(/(?<=[.!?])\s+(?=[A-Z0-9])/)
     .map((s) => s.trim())
     .filter((s) => s.length >= 20)
-    .filter((s) => !/^the company was (formerly|incorporated|founded)/i.test(s));
+    .filter((s) => !/^(the company was (formerly|incorporated|founded)|it was (incorporated|founded|established)|headquartered in)/i.test(s));
+
+  const tokenSet = (s: string) =>
+    new Set(
+      s
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, "")
+        .split(/\s+/)
+        .filter((w) => w.length > 3 && !["that", "this", "with", "from", "into", "their", "which", "also", "other", "such", "india", "indian", "limited", "company", "services", "products", "business", "provides", "offers", "operates"].includes(w))
+    );
+
+  const isRedundant = (candidate: string, chosen: string[]) => {
+    const cSet = tokenSet(candidate);
+    if (cSet.size === 0) return true;
+    for (const prev of chosen) {
+      const pSet = tokenSet(prev);
+      let overlap = 0;
+      for (const w of cSet) if (pSet.has(w)) overlap++;
+      if (overlap / Math.min(cSet.size, pSet.size || 1) >= 0.55) return true;
+    }
+    return false;
+  };
 
   const picked: string[] = [];
   let wordCount = 0;
-  for (const s of sentences) {
+  for (const s of rawSentences) {
+    if (picked.length > 0 && isRedundant(s, picked)) continue;
     const tokens = s.split(/\s+/);
-    if (picked.length === 0 || wordCount + tokens.length <= 72) {
+    if (picked.length === 0 || wordCount + tokens.length <= 58) {
       picked.push(s);
       wordCount += tokens.length;
     } else {
       break;
     }
-    if (picked.length >= 2 && wordCount >= 35) break;
+    if (picked.length >= 2 && wordCount >= 28) break;
   }
 
   let paragraph = picked.join(" ").trim();
   if (paragraph && !/[.!?]$/.test(paragraph)) paragraph += ".";
   if (!paragraph) {
-    paragraph = "Core Nifty 100 operating business serving customers across India.";
+    paragraph = "Core Indian operating business serving customers nationwide.";
   }
 
   return { paragraph, foundedYear, branches };

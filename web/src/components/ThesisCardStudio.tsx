@@ -362,7 +362,7 @@ export function ThesisCardStudio({
               {factTiles.map((tile) => (
                 <div
                   key={tile.label}
-                  className="rounded-lg border border-white/10 bg-[#141416]/85 px-2.5 py-2 backdrop-blur-sm"
+                  className="rounded-[4px] border border-white/10 bg-[#141416]/85 px-2.5 py-2 backdrop-blur-sm"
                 >
                   <p className="text-[9.5px] font-mono uppercase tracking-wider text-[#8E8E8A]">
                     {tile.label}
@@ -373,7 +373,7 @@ export function ThesisCardStudio({
                 </div>
               ))}
 
-              <div className="col-span-2 sm:col-span-1 rounded-lg border border-white/10 bg-[#141416]/85 px-2.5 py-1.5 backdrop-blur-sm flex flex-col justify-between">
+              <div className="col-span-2 sm:col-span-1 rounded-[4px] border border-white/10 bg-[#141416]/85 px-2.5 py-1.5 backdrop-blur-sm flex flex-col justify-between">
                 <div className="flex items-center justify-between gap-2 text-[9.5px] font-mono uppercase tracking-wider text-[#8E8E8A]">
                   <span>26W</span>
                   {sparkChangePct !== null && (

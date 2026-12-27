@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CSV_SOURCES = [
     (ROOT / "data" / "ind_nifty50list.csv", "NIFTY50"),
     (ROOT / "data" / "ind_niftynext50list.csv", "NIFTYNEXT50"),
+    (ROOT / "data" / "ind_nifty500list.csv", "NIFTY500"),
 ]
 OUT_DIR = ROOT / "data" / "nifty50"
 INDEX_PATH = ROOT / "data" / "nifty50_index.json"
@@ -770,6 +771,14 @@ def fetch_stock(row: dict[str, str], nifty_5y_close: pd.Series) -> dict[str, Any
         "ebitda": ["EBITDA", "Normalized EBITDA"],
         "net_income": ["Net Income", "Net Income Common Stockholders"],
         "diluted_eps": ["Diluted EPS"],
+        "interest_expense": ["Interest Expense", "Interest Expense Non Operating"],
+        "tax_provision": ["Tax Provision"],
+        "depreciation": ["Reconciled Depreciation", "Depreciation And Amortization In Income Statement"],
+        "salaries_wages": ["Salaries And Wages"],
+        "insurance_claims": ["Insurance And Claims"],
+        "other_ga": ["Other Gand A"],
+        "occupancy_equip": ["Occupancy And Equipment"],
+        "minority_interests": ["Minority Interests"],
     }
     bs_map = {
         "total_assets": ["Total Assets"],
@@ -970,24 +979,33 @@ def fetch_stock(row: dict[str, str], nifty_5y_close: pd.Series) -> dict[str, Any
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--symbols", nargs="*", help="Optional subset of NSE symbols")
+    parser.add_argument("--skip-existing", action="store_true", help="Skip symbols that already have JSON files")
     parser.add_argument("--delay", type=float, default=0.35)
     args = parser.parse_args()
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     constituents: list[dict[str, str]] = []
+    seen_syms: set[str] = set()
     for csv_path, universe in CSV_SOURCES:
         if not csv_path.exists():
             continue
         with csv_path.open("r", encoding="utf-8-sig", newline="") as f:
             for r in csv.DictReader(f):
-                if not (r.get("Symbol") or "").strip():
+                sym_u = (r.get("Symbol") or "").upper().strip()
+                if not sym_u or sym_u in seen_syms:
                     continue
+                seen_syms.add(sym_u)
                 r["_universe"] = universe
                 constituents.append(r)
 
     if args.symbols:
         wanted = {s.upper().strip() for s in args.symbols}
         constituents = [r for r in constituents if r["Symbol"].upper().strip() in wanted]
+    elif args.skip_existing:
+        constituents = [
+            r for r in constituents
+            if not (OUT_DIR / f"{r['Symbol'].strip()}.json").exists()
+        ]
 
     print("Fetching Nifty 50 benchmark (^NSEI) 5y daily history...")
     nifty_5y = yf.Ticker("^NSEI").history(period="5y", interval="1d", auto_adjust=False)
@@ -1001,8 +1019,30 @@ def main() -> None:
     for i, row in enumerate(constituents, start=1):
         sym = row["Symbol"].strip()
         try:
+            out_path = OUT_DIR / f"{sym}.json"
+            prev_data = None
+            if out_path.exists():
+                try:
+                    prev_data = json.loads(out_path.read_text(encoding="utf-8"))
+                except Exception:
+                    prev_data = None
+
             data = fetch_stock(row, nifty_5y_close)
-            (OUT_DIR / f"{sym}.json").write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+            # Preserve ownership (fetched separately via fetch_ownership.py) and nifty500_close benchmark bars
+            if prev_data:
+                if "ownership" not in data and prev_data.get("ownership"):
+                    data["ownership"] = prev_data["ownership"]
+                prev_n500 = {
+                    b["date"]: b["nifty500_close"]
+                    for b in prev_data.get("price_history_weekly", [])
+                    if b.get("date") and b.get("nifty500_close") is not None
+                }
+                if prev_n500:
+                    for b in data.get("price_history_weekly", []):
+                        if b.get("nifty500_close") is None and b.get("date") in prev_n500:
+                            b["nifty500_close"] = prev_n500[b["date"]]
+
+            out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
 
             m = data["market"]
             h = data["health"]
@@ -1050,11 +1090,12 @@ def main() -> None:
         if args.delay > 0 and i < len(constituents):
             time.sleep(args.delay)
 
-    if args.symbols and INDEX_PATH.exists():
+    if (args.symbols or args.skip_existing) and INDEX_PATH.exists():
         existing = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
         fresh = {r["symbol"] for r in summary_rows}
         summary_rows = [r for r in existing.get("stocks", []) if r["symbol"] not in fresh] + summary_rows
-        errors = []
+        if args.symbols:
+            errors = []
     if summary_rows:
         summary_rows.sort(key=lambda r: (r["market_cap_cr"] or 0), reverse=True)
         index_payload = {

@@ -1,0 +1,41 @@
+# scripr.in
+
+> Calm, plain-English fundamental analysis for all 500 Nifty 500 Indian stocks.
+
+scripr.in is a free, open-access Indian stock screener built to answer everyday investor questions clearly without dumping walls of raw spreadsheet numbers. It covers all **500 companies in the Nifty 500 index** (Nifty 50, Nifty Next 50, and the broader Nifty 500), with zero login required and no Buy/Sell/Hold investment advice.
+
+## Key Pages & URL Structure
+- **Homepage:** https://scripr.in/ — Overview and quick access to the largest Nifty 50 companies.
+- **Search Directory:** https://scripr.in/search — Instant search across all 500 Nifty 500 stocks by company name, NSE ticker, or sector. Supports index filters (`Nifty 50`, `Nifty Next 50`, `Nifty 500`), market-cap tiers (`Large Cap`, `Mid Cap`, `Small Cap`), sector, and trend stage.
+- **Search Query Deep Link:** `https://scripr.in/search?q={QUERY}` (example: https://scripr.in/search?q=HDFCBANK)
+- **Company Dossier:** `https://scripr.in/stock/{SYMBOL}` (examples: https://scripr.in/stock/RELIANCE, https://scripr.in/stock/HDFCBANK, https://scripr.in/stock/TCS, https://scripr.in/stock/INFY, https://scripr.in/stock/ITC)
+- **Deep Dive Financial Statements:** `https://scripr.in/stock/{SYMBOL}/deep-dive` (full annual & quarterly Income Statement, Balance Sheet, Cash Flow, Key Ratios, and CSV export)
+- **Sitemap:** https://scripr.in/sitemap.xml (1,004 URLs covering all 500 company dossiers and 500 Deep Dive pages)
+- **Privacy Policy:** https://scripr.in/privacy
+- **Terms of Service:** https://scripr.in/terms
+
+## What Every Stock Dossier Answers
+Every `/stock/{SYMBOL}` page provides structured, human-readable answers sourced directly from public exchange filings and market data:
+1. **Business Overview:** Plain-English explanation of what the company actually does, its NSE industry, website, and ISIN.
+2. **Who Owns It:** Latest shareholding pattern (`Promoters %`, `FII %`, `DII %`, `Government %`, `Public %`) with reporting quarter (`as_of`).
+3. **Cash vs. Debt:** Simple visual comparison of total cash & equivalents versus total debt.
+4. **3-Question Summary:** Instant Yes/No health check — Is revenue growing? Is it profitable? Does it pay a dividend?
+5. **India Footprint:** Geographic HQ and footprint map across Indian states.
+6. **Annual & Quarterly Momentum:** Revenue and net profit trends across recent quarters and fiscal years.
+7. **Market Valuation Temperature:** Current **P/E Ratio** (default) or **P/B Ratio** compared against the company's own historical range.
+8. **Price vs. Nifty 500:** Relative price chart comparing the stock against the Nifty 500 benchmark.
+9. **Dividend Check:** Current dividend yield and payout ratio.
+10. **Leadership (Who Runs It?):** Key executives and directors.
+11. **Deep Dive (`/stock/{SYMBOL}/deep-dive`):** Complete multi-year and quarterly Income Statement, Balance Sheet, Cash Flow Statement, and Key Ratios with interactive charts and CSV download.
+
+## Data Honesty & Scope
+- Covers Indian NSE/BSE equities in the **Nifty 500** index (500 / 500 stocks).
+- Values genuinely absent in public filings (such as Gross Profit / EBITDA for banks & NBFCs, or unavailable annual history for newly listed REITs/IPOs) are explicitly labeled **"Data not provided"** — never fabricated.
+- scripr.in is an informational and educational research platform operated by rrainbbow consultancy. It is **not** a SEBI-registered investment advisor and does **not** issue Buy, Sell, or Hold recommendations.
+
+## Contact
+- Website: https://scripr.in
+- Email: scripr.in@gmail.com
+- X (Twitter): https://x.com/scripr_in
+- Instagram: https://instagram.com/scripr.in
+- YouTube: https://youtube.com/@Scripr

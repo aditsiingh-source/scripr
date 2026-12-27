@@ -87,7 +87,7 @@ export function ConvictionRadar({
       : "var(--text-muted)";
 
   return (
-    <div className="surface-card rounded-2xl p-5 sm:p-6 space-y-5">
+    <div className="surface-card rounded-[4px] p-5 sm:p-6 space-y-5">
       {/* Top Eyebrow & Reset */}
       <div className="flex items-start justify-between gap-3">
         <div>
@@ -206,7 +206,7 @@ export function ConvictionRadar({
                 const row = payload[0]?.payload as (typeof radarData)[number] | undefined;
                 if (!row) return null;
                 return (
-                  <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-2 shadow-lg text-xs">
+                  <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-2 shadow-lg text-xs">
                     <p className="font-semibold text-[var(--text-primary)]">{row.axis}</p>
                     <p className="mt-0.5 font-mono tabular-nums text-[var(--text-secondary)]">
                       {row.rated ? `${row.score} / 5 · ${row.label}` : "Not stamped yet"}
@@ -221,7 +221,7 @@ export function ConvictionRadar({
         {/* Graceful empty overlay when 0 stamped */}
         {ratedCount === 0 && (
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
-            <div className="rounded-xl border border-dashed border-[var(--border-subtle)] bg-[var(--bg-surface)]/90 backdrop-blur-sm px-4 py-2.5 text-center shadow-sm">
+            <div className="rounded-[4px] border border-dashed border-[var(--border-subtle)] bg-[var(--bg-surface)]/90 backdrop-blur-sm px-4 py-2.5 text-center shadow-sm">
               <p className="font-display text-sm font-medium text-[var(--text-primary)]">
                 Shape your thesis polygon
               </p>

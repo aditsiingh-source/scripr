@@ -25,7 +25,7 @@ export function StampRating({
 
   return (
     <section
-      className={`surface-card rounded-2xl transition-colors ${
+      className={`surface-card rounded-[4px] transition-colors ${
         compact ? "p-3.5 sm:p-4 space-y-3" : "p-5 sm:p-6 space-y-5"
       }`}
     >

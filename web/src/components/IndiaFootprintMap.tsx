@@ -3,18 +3,17 @@ import {
   INDIA_MAP_VIEWBOX,
   INDIA_STATES,
 } from "@/data/indiaStates";
-import { STOCK_FOOTPRINTS } from "@/data/stockFootprints";
+import type { StockFootprint } from "@/data/stockFootprints";
 
 type Zone = "hq" | "primary" | "secondary" | "none";
 
 export function IndiaFootprintMap({
-  symbol,
+  footprint,
   companyName,
 }: {
-  symbol: string;
+  footprint: StockFootprint | null;
   companyName: string;
 }) {
-  const footprint = STOCK_FOOTPRINTS[symbol.toUpperCase()];
   if (!footprint) return null;
 
   const primarySet = new Set(footprint.primary);
@@ -77,8 +76,10 @@ export function IndiaFootprintMap({
           Minimal
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#43B36A]" />
-          HQ
+          <svg className="h-3.5 w-3.5 shrink-0 text-[#cf5555]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
+          </svg>
+          HQ · {footprint.hqCity}
         </span>
       </div>
 
@@ -111,37 +112,20 @@ export function IndiaFootprintMap({
             );
           })}
 
-          {/* Pulsing fading radar ring around solid green HQ dot */}
-          <circle
-            cx={hqCoords[0]}
-            cy={hqCoords[1]}
-            r="5.5"
-            fill="none"
-            stroke="#43B36A"
-            strokeWidth="1.5"
-          >
-            <animate
-              attributeName="r"
-              from="5.5"
-              to="18"
-              dur="2.2s"
-              repeatCount="indefinite"
+          {/* Static Google Maps–style teardrop HQ pin anchored right at hqCoords */}
+          <g transform={`translate(${hqCoords[0]}, ${hqCoords[1]})`}>
+            {/* Subtle ground contact shadow */}
+            <ellipse cx="0" cy="0.5" rx="4.5" ry="1.8" fill="rgba(0,0,0,0.32)" />
+            {/* Teardrop pin (tip lands precisely at 0,0) */}
+            <path
+              d="M 0 0 C -2 -4.5 -8.5 -10.5 -8.5 -16 A 8.5 8.5 0 1 1 8.5 -16 C 8.5 -10.5 2 -4.5 0 0 Z"
+              fill="#cf5555"
+              stroke="rgba(0,0,0,0.38)"
+              strokeWidth="0.9"
             />
-            <animate
-              attributeName="opacity"
-              from="0.75"
-              to="0"
-              dur="2.2s"
-              repeatCount="indefinite"
-            />
-          </circle>
-          {/* Solid green HQ dot (no border) */}
-          <circle
-            cx={hqCoords[0]}
-            cy={hqCoords[1]}
-            r="5"
-            fill="#43B36A"
-          />
+            {/* Crisp inner pinhole */}
+            <circle cx="0" cy="-16" r="3" fill="var(--bg-canvas)" />
+          </g>
         </svg>
       </div>
     </div>

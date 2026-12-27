@@ -277,7 +277,7 @@ export function DossierClient({
       {/* THE PULSE — Hero Verdict Sheet */}
       <section
         id="pulse"
-        className="scroll-mt-32 rounded-3xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-8 shadow-[var(--shadow-card)] space-y-6"
+        className="scroll-mt-32 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-8 shadow-[var(--shadow-card)] space-y-6"
       >
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="space-y-3 min-w-0 max-w-2xl">
@@ -304,7 +304,7 @@ export function DossierClient({
                 <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--text-primary)] leading-[1.08]">
                   {shortName}
                 </h1>
-                <span className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2.5 py-0.5 font-mono text-xs font-semibold text-[var(--text-secondary)]">
+                <span className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2.5 py-0.5 font-mono text-xs font-semibold text-[var(--text-secondary)]">
                   NSE: {meta.symbol}
                 </span>
               </div>
@@ -337,7 +337,7 @@ export function DossierClient({
 
         {/* Auto-generated Plain-English Synthesis */}
         <div
-          className="rounded-2xl border border-[var(--border-subtle)] border-l-4 bg-[var(--bg-elevated)]/60 px-5 py-4"
+          className="rounded-[4px] border border-[var(--border-subtle)] border-l-4 bg-[var(--bg-elevated)]/60 px-5 py-4"
           style={{ borderLeftColor: "var(--accent)" }}
         >
           <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)] mb-1">
@@ -466,7 +466,7 @@ export function DossierClient({
         />
 
         <div className="grid gap-4 lg:grid-cols-12">
-          <div className="lg:col-span-7 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 space-y-4">
+          <div className="lg:col-span-7 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 space-y-4">
             <h3 className="flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">
               <Building2 className="h-3.5 w-3.5 text-[var(--indigo)]" />
               Franchise Brief
@@ -481,11 +481,11 @@ export function DossierClient({
                   {meta.employees.toLocaleString("en-IN")} employees
                 </span>
               )}
-              {meta.website && (
+              {meta.website && /^https?:\/\//i.test(meta.website) && (
                 <a
                   href={meta.website}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 font-semibold text-[var(--indigo)] hover:underline"
                 >
                   Official website <ExternalLink className="h-3 w-3" />
@@ -494,7 +494,7 @@ export function DossierClient({
             </div>
           </div>
 
-          <div className="lg:col-span-5 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 space-y-4">
+          <div className="lg:col-span-5 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 space-y-4">
             <h3 className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">
               Scale & Revenue Profile
             </h3>
@@ -524,7 +524,7 @@ export function DossierClient({
         </div>
 
         {/* Peer Comparison Table */}
-        <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 space-y-4">
+        <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)]">
@@ -733,7 +733,7 @@ export function DossierClient({
         {/* Balanced Strengths vs Watchouts Scale */}
         <div className="grid gap-4 md:grid-cols-2">
           <div
-            className="rounded-2xl border border-[var(--border-subtle)] border-t-[3px] bg-[var(--bg-surface)] p-5 space-y-3"
+            className="rounded-[4px] border border-[var(--border-subtle)] border-t-[3px] bg-[var(--bg-surface)] p-5 space-y-3"
             style={{ borderTopColor: "var(--teal)" }}
           >
             <h3
@@ -762,7 +762,7 @@ export function DossierClient({
           </div>
 
           <div
-            className="rounded-2xl border border-[var(--border-subtle)] border-t-[3px] bg-[var(--bg-surface)] p-5 space-y-3"
+            className="rounded-[4px] border border-[var(--border-subtle)] border-t-[3px] bg-[var(--bg-surface)] p-5 space-y-3"
             style={{ borderTopColor: "var(--crimson, var(--accent))" }}
           >
             <h3
@@ -822,7 +822,7 @@ export function DossierClient({
             />
           </div>
 
-          <div className="lg:col-span-7 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 space-y-5">
+          <div className="lg:col-span-7 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 space-y-5">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
                 <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">
@@ -870,7 +870,7 @@ export function DossierClient({
                     type="button"
                     onClick={() => setBucket(meta.symbol, active ? null : b)}
                     style={style}
-                    className={`rounded-xl border py-3 font-mono text-xs font-bold uppercase tracking-[0.14em] transition-all cursor-pointer ${
+                    className={`rounded-[4px] border py-3 font-mono text-xs font-bold uppercase tracking-[0.14em] transition-all cursor-pointer ${
                       active
                         ? "shadow-sm"
                         : "border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
@@ -887,7 +887,7 @@ export function DossierClient({
               onChange={(e) => setNote(meta.symbol, e.target.value)}
               rows={5}
               placeholder={`Document your ${meta.symbol} thesis: core edge, key catalyst, valuation anchor, and what would prove you wrong...`}
-              className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-input)] p-3.5 text-sm leading-relaxed text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent)] focus:outline-none"
+              className="w-full rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-input)] p-3.5 text-sm leading-relaxed text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent)] focus:outline-none"
             />
 
             <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-4 text-xs text-[var(--text-muted)]">
@@ -937,7 +937,7 @@ function ChapterHeading({
 
 function Kpi({ label, value, sub }: { label: string; value: string; sub: string }) {
   return (
-    <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 px-3.5 py-3">
+    <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 px-3.5 py-3">
       <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[var(--text-muted)]">
         {label}
       </p>
@@ -966,9 +966,9 @@ function EditorialLifecyclePanel({
 
   return (
     <div className="grid gap-4 lg:grid-cols-12">
-      <div className="lg:col-span-5 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-4">
+      <div className="lg:col-span-5 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 space-y-4">
         <div className="flex items-start gap-4">
-          <div className="relative flex h-20 w-20 shrink-0 flex-col items-center justify-center rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]">
+          <div className="relative flex h-20 w-20 shrink-0 flex-col items-center justify-center rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]">
             <svg viewBox="0 0 80 80" className="absolute inset-1 h-[calc(100%-8px)] w-[calc(100%-8px)] -rotate-90">
               <circle
                 cx="40"
@@ -1053,7 +1053,7 @@ function EditorialLifecyclePanel({
       </div>
 
       {/* Editorial Growth Cycle Curve */}
-      <div className="lg:col-span-7 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 flex flex-col justify-between gap-3">
+      <div className="lg:col-span-7 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 flex flex-col justify-between gap-3">
         <div className="flex items-center justify-between gap-2">
           <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">
             Corporate Lifecycle Curve
@@ -1196,7 +1196,7 @@ function EditorialLifecyclePanel({
 function EditorialOfficersGrid({ officers }: { officers?: Officer[] }) {
   if (!officers || officers.length === 0) {
     return (
-      <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 text-sm text-[var(--text-secondary)]">
+      <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 text-sm text-[var(--text-secondary)]">
         Executive officer details were not returned for this ticker in the latest snapshot. Check
         the company&apos;s annual report on NSE for full governance disclosures.
       </div>
@@ -1208,7 +1208,7 @@ function EditorialOfficersGrid({ officers }: { officers?: Officer[] }) {
       {officers.map((o) => (
         <div
           key={`${o.name}-${o.title}`}
-          className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 flex items-start gap-3.5 hover:border-[var(--border-strong)] transition-colors"
+          className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 flex items-start gap-3.5 hover:border-[var(--border-strong)] transition-colors"
         >
           <div
             className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full font-display text-sm font-semibold"

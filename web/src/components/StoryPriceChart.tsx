@@ -111,16 +111,23 @@ export function StoryPriceChart({
   }, [validBars, range]);
 
   const niftyData = useMemo(() => {
-    const baseBar = slice.find((b) => b.nifty_close !== null && (b.nifty_close ?? 0) > 0);
-    if (!baseBar || !baseBar.close || !baseBar.nifty_close) return [];
+    const getBench = (b: (typeof slice)[number]) => b.nifty500_close ?? b.nifty_close ?? null;
+    const baseBar = slice.find((b) => {
+      const v = getBench(b);
+      return v !== null && v > 0;
+    });
+    const baseNifty = baseBar ? getBench(baseBar) : null;
+    if (!baseBar || !baseBar.close || !baseNifty) return [];
     const baseStock = baseBar.close;
-    const baseNifty = baseBar.nifty_close;
     return slice
-      .filter((b) => b.close !== null && b.nifty_close !== null && (b.nifty_close ?? 0) > 0)
+      .filter((b) => {
+        const v = getBench(b);
+        return b.close !== null && v !== null && v > 0;
+      })
       .map((b) => ({
         date: b.date,
         stockRet: Number((((b.close as number) / baseStock - 1) * 100).toFixed(2)),
-        niftyRet: Number((((b.nifty_close as number) / baseNifty - 1) * 100).toFixed(2)),
+        niftyRet: Number((((getBench(b) as number) / baseNifty - 1) * 100).toFixed(2)),
       }));
   }, [slice]);
 
@@ -169,11 +176,11 @@ export function StoryPriceChart({
 
   return (
     <div className="space-y-8">
-      {/* Main Open Editorial Chart Panel — vs. Nifty 50 */}
+      {/* Main Open Editorial Chart Panel — vs. Nifty 500 */}
       <div className="border-b border-[var(--border-subtle)] pb-6 sm:pb-8 lg:border-b-0 lg:pb-0">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-reader text-[15px] text-[var(--text-secondary)]">
-            {companyName ?? symbol} returns compared against Nifty 50.
+          <p className="font-display text-lg sm:text-xl font-semibold tracking-[-0.02em] text-[var(--text-secondary)]">
+            {companyName ?? symbol} vs Nifty 500
           </p>
 
           <div className="inline-flex self-start rounded-[8px] bg-[var(--bg-surface)] p-0.5 border border-[var(--border-subtle)] shrink-0">
@@ -301,7 +308,7 @@ export function StoryPriceChart({
           </span>
           <span className="inline-flex items-center gap-1.5">
             <span className="h-0 w-4 border-t border-dashed border-[var(--text-secondary)]" />
-            <span className="text-[var(--text-secondary)]">Nifty 50 benchmark</span>
+            <span className="text-[var(--text-secondary)]">Nifty 500 benchmark</span>
           </span>
         </div>
       </div>

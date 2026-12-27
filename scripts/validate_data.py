@@ -37,7 +37,7 @@ for d in rows:
     if not px or px <= 0:
         hard.append(f"{sym}: missing price")
         continue
-    if d["meta"].get("universe") not in ("NIFTY50", "NIFTYNEXT50"):
+    if d["meta"].get("universe") not in ("NIFTY50", "NIFTYNEXT50", "NIFTY500"):
         hard.append(f"{sym}: universe tag missing")
 
     # Chronology / duplicates

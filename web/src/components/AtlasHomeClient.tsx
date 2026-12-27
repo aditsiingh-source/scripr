@@ -487,7 +487,7 @@ export function AtlasHomeClient({
               Know the Nifty 50.
               <br />
               <span
-                className="inline-block mt-1 rounded-xl px-2.5 py-0.5 -ml-2"
+                className="inline-block mt-1 rounded-[4px] px-2.5 py-0.5 -ml-2"
                 style={{
                   backgroundColor: "var(--accent-soft)",
                   color: "var(--accent-text)",
@@ -507,7 +507,7 @@ export function AtlasHomeClient({
           {/* Universal Smart Finder Box (grows richer on desktop with shortcut hints & intent chips) */}
           <form
             onSubmit={handleSmartSubmit}
-            className="surface-card rounded-3xl p-4 sm:p-5 space-y-3.5 relative overflow-visible"
+            className="surface-card rounded-[4px] p-4 sm:p-5 space-y-3.5 relative overflow-visible"
             style={{
               backgroundImage:
                 "radial-gradient(circle at top right, var(--accent-soft), transparent 55%)",
@@ -516,7 +516,7 @@ export function AtlasHomeClient({
             <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-2.5">
                 <div
-                  className="flex h-9 w-9 shrink-0 -rotate-3 items-center justify-center rounded-xl font-display text-lg font-bold shadow-sm"
+                  className="flex h-9 w-9 shrink-0 -rotate-3 items-center justify-center rounded-[4px] font-display text-lg font-bold shadow-sm"
                   style={{ backgroundColor: "var(--accent)", color: "var(--accent-contrast)" }}
                 >
                   <Search className="h-4 w-4" />
@@ -530,7 +530,7 @@ export function AtlasHomeClient({
                   </p>
                 </div>
               </div>
-              <span className="hidden sm:inline-flex rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2 py-0.5 font-mono text-[10px] text-[var(--text-muted)]">
+              <span className="hidden sm:inline-flex rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2 py-0.5 font-mono text-[10px] text-[var(--text-muted)]">
                 ⌘K anytime
               </span>
             </div>
@@ -542,10 +542,10 @@ export function AtlasHomeClient({
                   value={heroInput}
                   onChange={(e) => setHeroInput(e.target.value)}
                   placeholder='e.g. "HDFCBANK", "stage 2", "oversold", "cheap", "compare"'
-                  className="w-full rounded-xl border border-[var(--border-strong)] bg-[var(--bg-input)] px-3.5 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent)] focus:outline-none"
+                  className="w-full rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-input)] px-3.5 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent)] focus:outline-none"
                 />
                 {smartMatches.length > 0 && (
-                  <div className="absolute left-0 right-0 top-[calc(100%+6px)] z-30 overflow-hidden rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] shadow-xl">
+                  <div className="absolute left-0 right-0 top-[calc(100%+6px)] z-30 overflow-hidden rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-surface)] shadow-xl">
                     {smartMatches.map((m) => (
                       <Link
                         key={m.symbol}
@@ -570,7 +570,7 @@ export function AtlasHomeClient({
               </div>
               <button
                 type="submit"
-                className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xl px-5 py-2.5 text-sm font-semibold transition-all hover:opacity-90 active:scale-[0.98] cursor-pointer"
+                className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-[4px] px-5 py-2.5 text-sm font-semibold transition-all hover:opacity-90 active:scale-[0.98] cursor-pointer"
                 style={{ backgroundColor: "var(--accent)", color: "var(--accent-contrast)" }}
               >
                 Open
@@ -589,14 +589,14 @@ export function AtlasHomeClient({
                   key={chip.label}
                   type="button"
                   onClick={chip.onClick}
-                  className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2.5 py-1 font-medium text-[var(--text-secondary)] hover:border-[var(--accent)] hover:text-[var(--text-primary)] transition-colors cursor-pointer"
+                  className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2.5 py-1 font-medium text-[var(--text-secondary)] hover:border-[var(--accent)] hover:text-[var(--text-primary)] transition-colors cursor-pointer"
                 >
                   {chip.label}
                 </button>
               ))}
               <Link
                 href="/compare"
-                className="inline-flex items-center gap-1 rounded-lg border border-[var(--border-subtle)] bg-[var(--indigo-soft)] px-2.5 py-1 font-medium text-[var(--indigo)] hover:opacity-85 transition-opacity"
+                className="inline-flex items-center gap-1 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--indigo-soft)] px-2.5 py-1 font-medium text-[var(--indigo)] hover:opacity-85 transition-opacity"
               >
                 <GitCompareArrows className="h-3 w-3" />
                 Compare 2
@@ -606,7 +606,7 @@ export function AtlasHomeClient({
         </div>
 
         {/* Right: Daily Nifty 50 Pulse Bento (prominent above the fold on desktop!) */}
-        <div className="lg:col-span-5 surface-card rounded-3xl p-4 sm:p-5 flex flex-col justify-between gap-4">
+        <div className="lg:col-span-5 surface-card rounded-[4px] p-4 sm:p-5 flex flex-col justify-between gap-4">
           <div className="flex items-start justify-between gap-3 border-b border-[var(--border-subtle)] pb-3.5">
             <div>
               <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">
@@ -685,7 +685,7 @@ export function AtlasHomeClient({
             {topAlpha && (
               <Link
                 href={`/stock/${topAlpha.symbol}`}
-                className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/65 p-3 hover:border-[var(--teal)] transition-colors group"
+                className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/65 p-3 hover:border-[var(--teal)] transition-colors group"
               >
                 <div className="flex items-center justify-between text-[10px] font-mono uppercase tracking-wider text-[var(--teal)]">
                   <span>6M Alpha #1</span>
@@ -702,7 +702,7 @@ export function AtlasHomeClient({
             {mostOversold && (
               <Link
                 href={`/stock/${mostOversold.symbol}`}
-                className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/65 p-3 hover:border-[var(--crimson)] transition-colors group"
+                className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/65 p-3 hover:border-[var(--crimson)] transition-colors group"
               >
                 <div className="flex items-center justify-between text-[10px] font-mono uppercase tracking-wider text-[var(--crimson)]">
                   <span>Oversold RSI</span>
@@ -719,7 +719,7 @@ export function AtlasHomeClient({
             {topYield && (
               <Link
                 href={`/stock/${topYield.symbol}`}
-                className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/65 p-3 hover:border-[var(--indigo)] transition-colors group"
+                className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/65 p-3 hover:border-[var(--indigo)] transition-colors group"
               >
                 <div className="flex items-center justify-between text-[10px] font-mono uppercase tracking-wider text-[var(--indigo)]">
                   <span>Top Yield</span>
@@ -736,7 +736,7 @@ export function AtlasHomeClient({
             <button
               type="button"
               onClick={() => jumpFilter({ val: "Cheap", sort: "trailing_pe", dir: "asc" })}
-              className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/65 p-3 text-left hover:border-[var(--ochre)] transition-colors group cursor-pointer"
+              className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/65 p-3 text-left hover:border-[var(--ochre)] transition-colors group cursor-pointer"
             >
               <div className="flex items-center justify-between text-[10px] font-mono uppercase tracking-wider text-[var(--ochre)]">
                 <span>Value Zone</span>
@@ -781,7 +781,7 @@ export function AtlasHomeClient({
             const inner = (
               <>
                 <div
-                  className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl"
+                  className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[4px]"
                   style={{ backgroundColor: tile.bg, color: tile.color }}
                 >
                   <Icon className="h-4 w-4" />
@@ -800,7 +800,7 @@ export function AtlasHomeClient({
               <Link
                 key={tile.label}
                 href={tile.href}
-                className="surface-card rounded-2xl p-3 flex items-center gap-2.5 hover:border-[var(--border-strong)] hover:-translate-y-0.5 transition-all"
+                className="surface-card rounded-[4px] p-3 flex items-center gap-2.5 hover:border-[var(--border-strong)] hover:-translate-y-0.5 transition-all"
               >
                 {inner}
               </Link>
@@ -809,7 +809,7 @@ export function AtlasHomeClient({
                 key={tile.label}
                 type="button"
                 onClick={tile.action}
-                className="surface-card rounded-2xl p-3 flex items-center gap-2.5 hover:border-[var(--border-strong)] hover:-translate-y-0.5 transition-all cursor-pointer"
+                className="surface-card rounded-[4px] p-3 flex items-center gap-2.5 hover:border-[var(--border-strong)] hover:-translate-y-0.5 transition-all cursor-pointer"
               >
                 {inner}
               </button>
@@ -820,7 +820,7 @@ export function AtlasHomeClient({
 
       {/* 3. PERSONAL WORKSPACE SPLIT (Recently Viewed + Your Conviction Board) */}
       <section className="grid gap-4 lg:grid-cols-2">
-        <div className="surface-card rounded-3xl p-5 space-y-3">
+        <div className="surface-card rounded-[4px] p-5 space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="flex items-center gap-2 font-display text-lg font-semibold text-[var(--text-primary)]">
               <Clock className="h-4 w-4 text-[var(--accent)]" />
@@ -835,7 +835,7 @@ export function AtlasHomeClient({
                 <Link
                   key={s.symbol}
                   href={`/stock/${s.symbol}`}
-                  className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-3 flex items-center justify-between gap-2 hover:border-[var(--accent)] transition-colors"
+                  className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-3 flex items-center justify-between gap-2 hover:border-[var(--accent)] transition-colors"
                 >
                   <div className="min-w-0">
                     <p className="font-mono text-xs font-bold text-[var(--text-primary)]">
@@ -851,7 +851,7 @@ export function AtlasHomeClient({
             </div>
           ) : (
             <div
-              className="rounded-2xl border border-dashed border-[var(--border-strong)] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+              className="rounded-[4px] border border-dashed border-[var(--border-strong)] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
               style={{
                 backgroundImage:
                   "repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(148,163,184,0.06) 10px, rgba(148,163,184,0.06) 20px)",
@@ -867,7 +867,7 @@ export function AtlasHomeClient({
               </div>
               <Link
                 href="/stock/HDFCBANK"
-                className="inline-flex shrink-0 items-center gap-1 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--accent)] transition-colors"
+                className="inline-flex shrink-0 items-center gap-1 rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--accent)] transition-colors"
               >
                 Start with HDFCBANK →
               </Link>
@@ -875,7 +875,7 @@ export function AtlasHomeClient({
           )}
         </div>
 
-        <div className="surface-card rounded-3xl p-5 space-y-3">
+        <div className="surface-card rounded-[4px] p-5 space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="flex items-center gap-2 font-display text-lg font-semibold text-[var(--text-primary)]">
               <Bookmark className="h-4 w-4 text-[var(--teal)]" />
@@ -894,7 +894,7 @@ export function AtlasHomeClient({
                   <Link
                     key={s.symbol}
                     href={`/stock/${s.symbol}`}
-                    className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-3 flex items-center justify-between gap-2 hover:border-[var(--teal)] transition-colors"
+                    className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-3 flex items-center justify-between gap-2 hover:border-[var(--teal)] transition-colors"
                   >
                     <div className="min-w-0">
                       <div className="flex items-center gap-1.5">
@@ -934,7 +934,7 @@ export function AtlasHomeClient({
             </div>
           ) : (
             <div
-              className="rounded-2xl border border-dashed border-[var(--border-strong)] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+              className="rounded-[4px] border border-dashed border-[var(--border-strong)] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
               style={{
                 backgroundImage:
                   "repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(148,163,184,0.06) 10px, rgba(148,163,184,0.06) 20px)",
@@ -950,7 +950,7 @@ export function AtlasHomeClient({
               </div>
               <Link
                 href="/compare?a=HDFCBANK&b=ICICIBANK"
-                className="inline-flex shrink-0 items-center gap-1 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--teal)] transition-colors"
+                className="inline-flex shrink-0 items-center gap-1 rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--teal)] transition-colors"
               >
                 Compare Banks →
               </Link>
@@ -960,7 +960,7 @@ export function AtlasHomeClient({
       </section>
 
       {/* 4. 2-COLUMN NUMBERED LEADERBOARD (01–05 | 06–10 on desktop; crisp 1-col top 6 on mobile!) */}
-      <section className="surface-card rounded-3xl p-5 sm:p-6 space-y-4">
+      <section className="surface-card rounded-[4px] p-5 sm:p-6 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <h2 className="font-display text-xl sm:text-2xl font-semibold text-[var(--text-primary)]">
@@ -1010,7 +1010,7 @@ export function AtlasHomeClient({
               <Link
                 key={s.symbol}
                 href={`/stock/${s.symbol}`}
-                className={`items-center justify-between gap-3 rounded-xl border-b border-[var(--border-subtle)] py-2.5 px-2 hover:bg-[var(--bg-elevated)]/65 transition-colors ${
+                className={`items-center justify-between gap-3 rounded-[4px] border-b border-[var(--border-subtle)] py-2.5 px-2 hover:bg-[var(--bg-elevated)]/65 transition-colors ${
                   idx >= 6 ? "hidden md:flex" : "flex"
                 }`}
               >
@@ -1077,7 +1077,7 @@ export function AtlasHomeClient({
                 <Link
                   key={s.symbol}
                   href={`/stock/${s.symbol}`}
-                  className={`surface-card rounded-3xl p-5 flex flex-col justify-between gap-4 hover:border-[var(--accent)] hover:-translate-y-0.5 transition-all group ${
+                  className={`surface-card rounded-[4px] p-5 flex flex-col justify-between gap-4 hover:border-[var(--accent)] hover:-translate-y-0.5 transition-all group ${
                     isHero ? "md:col-span-2 lg:row-span-2 lg:p-7" : ""
                   }`}
                 >
@@ -1218,7 +1218,7 @@ export function AtlasHomeClient({
         </div>
 
         {/* Filter toolbar */}
-        <div className="surface-card rounded-2xl p-3 flex flex-col gap-2.5">
+        <div className="surface-card rounded-[4px] p-3 flex flex-col gap-2.5">
           <div className="flex flex-wrap items-center gap-2">
             <div className="relative flex-1 min-w-[200px]">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[var(--text-muted)]" />
@@ -1227,14 +1227,14 @@ export function AtlasHomeClient({
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Filter ticker, company, or sector..."
-                className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-input)] py-2 pl-8 pr-3 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent)] focus:outline-none"
+                className="w-full rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-input)] py-2 pl-8 pr-3 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent)] focus:outline-none"
               />
             </div>
 
             <select
               value={sector}
               onChange={(e) => setSector(e.target.value)}
-              className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-input)] px-3 py-2 text-xs text-[var(--text-primary)] focus:outline-none"
+              className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-input)] px-3 py-2 text-xs text-[var(--text-primary)] focus:outline-none"
             >
               <option value="ALL">All Sectors ({sectors.length})</option>
               {sectors.map((s) => (
@@ -1245,7 +1245,7 @@ export function AtlasHomeClient({
             <select
               value={sortKey}
               onChange={(e) => setSortKey(e.target.value as SortKey)}
-              className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-input)] px-3 py-2 text-xs text-[var(--text-primary)] focus:outline-none"
+              className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-input)] px-3 py-2 text-xs text-[var(--text-primary)] focus:outline-none"
             >
               <option value="market_cap_cr">Sort: Market Cap</option>
               <option value="rs_6m_vs_nifty_pct">Sort: 6M RS vs Nifty</option>
@@ -1259,7 +1259,7 @@ export function AtlasHomeClient({
             <button
               type="button"
               onClick={() => setSortDir((d) => (d === "desc" ? "asc" : "desc"))}
-              className="inline-flex items-center gap-1 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-input)] px-3 py-2 font-mono text-xs text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+              className="inline-flex items-center gap-1 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-input)] px-3 py-2 font-mono text-xs text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
             >
               <ArrowDownUp className="h-3.5 w-3.5" />
               {sortDir.toUpperCase()}
@@ -1269,7 +1269,7 @@ export function AtlasHomeClient({
               <button
                 type="button"
                 onClick={clearFilters}
-                className="inline-flex items-center gap-1 rounded-xl px-2.5 py-2 text-xs font-semibold text-[var(--crimson)] hover:bg-[var(--crimson-soft)] cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-[4px] px-2.5 py-2 text-xs font-semibold text-[var(--crimson)] hover:bg-[var(--crimson-soft)] cursor-pointer"
               >
                 <X className="h-3.5 w-3.5" />
                 Reset
@@ -1320,7 +1320,7 @@ export function AtlasHomeClient({
                 <Link
                   key={s.symbol}
                   href={`/stock/${s.symbol}`}
-                  className="surface-card rounded-2xl p-4 flex flex-col gap-3 hover:border-[var(--accent)] transition-all group"
+                  className="surface-card rounded-[4px] p-4 flex flex-col gap-3 hover:border-[var(--accent)] transition-all group"
                 >
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0">
@@ -1373,7 +1373,7 @@ export function AtlasHomeClient({
             })}
           </div>
         ) : (
-          <div className="surface-card overflow-hidden rounded-2xl">
+          <div className="surface-card overflow-hidden rounded-[4px]">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse text-xs">
                 <thead>
@@ -1444,7 +1444,7 @@ export function AtlasHomeClient({
 
       {/* 9. HIGH-CONTRAST TRUST ANCHOR (Local-first guarantee!) */}
       <section
-        className="rounded-3xl border border-[var(--border-subtle)] p-6 sm:p-8 grid gap-6 lg:grid-cols-12 items-center"
+        className="rounded-[4px] border border-[var(--border-subtle)] p-6 sm:p-8 grid gap-6 lg:grid-cols-12 items-center"
         style={{ backgroundColor: "var(--indigo)", color: "#F6F2E9" }}
       >
         <div className="lg:col-span-7 space-y-2.5">
@@ -1469,7 +1469,7 @@ export function AtlasHomeClient({
             { k: "5Y Val Bands", v: "Quantile math" },
             { k: "10Y Dividends", v: "Real payout data" },
           ].map((item) => (
-            <div key={item.k} className="rounded-2xl bg-white/10 border border-white/15 p-3.5">
+            <div key={item.k} className="rounded-[4px] bg-white/10 border border-white/15 p-3.5">
               <p className="font-display text-lg font-semibold text-white">{item.k}</p>
               <p className="font-mono text-[10px] text-white/70 mt-0.5">{item.v}</p>
             </div>
@@ -1522,7 +1522,7 @@ function ShowcaseCarousel({
             <Link
               key={s.symbol}
               href={`/stock/${s.symbol}`}
-              className="surface-card snap-start shrink-0 w-[235px] sm:w-[255px] rounded-2xl p-4 flex flex-col justify-between gap-3 hover:border-[var(--accent)] transition-all group"
+              className="surface-card snap-start shrink-0 w-[235px] sm:w-[255px] rounded-[4px] p-4 flex flex-col justify-between gap-3 hover:border-[var(--accent)] transition-all group"
             >
               <div className="flex items-start justify-between gap-2">
                 <div className="min-w-0">

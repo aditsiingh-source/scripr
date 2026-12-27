@@ -137,7 +137,7 @@ export function ValuationThermometer({
 
   if (!bands || !activeBand || data.length === 0) {
     return (
-      <div className="surface-card rounded-2xl p-6 text-center text-sm text-[var(--text-secondary)]">
+      <div className="surface-card rounded-[4px] p-6 text-center text-sm text-[var(--text-secondary)]">
         Historical valuation thermometer requires positive trailing EPS, BVPS, or revenue per share.
       </div>
     );
@@ -162,7 +162,7 @@ export function ValuationThermometer({
   ];
 
   return (
-    <div className="surface-card rounded-2xl p-4 sm:p-6 space-y-6">
+    <div className="surface-card rounded-[4px] p-4 sm:p-6 space-y-6">
       {/* Top Switcher Bar */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-1.5">
@@ -253,7 +253,7 @@ export function ValuationThermometer({
       </div>
 
       {/* Signature Horizontal Percentile Thermometer Track */}
-      <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 px-4 pt-9 pb-4 sm:px-5">
+      <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 px-4 pt-9 pb-4 sm:px-5">
         <div className="relative">
           {/* Base Ruler Track */}
           <div className="relative h-3 w-full rounded-full bg-[var(--border-subtle)]/70 overflow-hidden">
@@ -311,7 +311,7 @@ export function ValuationThermometer({
           >
             {/* Floating label pill above pin */}
             <div
-              className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded-md px-1.5 py-0.5 font-mono text-[10px] font-bold tabular-nums shadow-sm"
+              className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 whitespace-nowrap rounded-[4px] px-1.5 py-0.5 font-mono text-[10px] font-bold tabular-nums shadow-sm"
               style={{
                 backgroundColor: zoneInfo.colorVar,
                 color: "var(--bg-canvas)",
@@ -371,7 +371,7 @@ export function ValuationThermometer({
             </span>
             <span className="inline-flex items-center gap-1.5">
               <span
-                className="h-2.5 w-3.5 rounded-sm"
+                className="h-2.5 w-3.5 rounded-[4px]"
                 style={{
                   backgroundColor: "color-mix(in srgb, var(--indigo) 22%, transparent)",
                   border: "1px solid color-mix(in srgb, var(--indigo) 45%, transparent)",
@@ -476,7 +476,7 @@ export function ValuationThermometer({
                   const rowZone = zoneFromMultiple(impliedMult, activeBand);
                   const rowPct = estimatePercentile(impliedMult, activeBand);
                   return (
-                    <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-lg text-xs space-y-1">
+                    <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-lg text-xs space-y-1">
                       <p className="font-mono text-[10px] text-[var(--text-muted)]">{row.date}</p>
                       <p className="font-display text-base font-semibold tabular-nums text-[var(--text-primary)]">
                         {fmtPrice(row.close)}

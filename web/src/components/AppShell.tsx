@@ -6,12 +6,18 @@ import { usePathname, useRouter } from "next/navigation";
 import {
   ArrowRight,
   Home,
-  Moon,
   Search,
-  Sun,
   X,
 } from "lucide-react";
+import { AccountMenu } from "@/components/AccountMenu";
+import {
+  SaveRibbonIcon,
+  requestSignUp,
+  useAuth,
+} from "@/components/AddToListRibbon";
+import { SignUpDrawer } from "@/components/SignUpDrawer";
 import { CompanyLogo } from "@/components/CompanyLogo";
+import SwitchButton from "@/components/kokonutui/switch-button";
 
 export interface SearchTicker {
   symbol: string;
@@ -83,33 +89,37 @@ export function AppShell({
   const [query, setQuery] = useState("");
   const [activeIndex, setActiveIndex] = useState(0);
   const [theme, setTheme] = useState<"dark" | "light">("dark");
+  const { user } = useAuth();
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     const saved = window.localStorage.getItem("scripr-theme");
     const initial = saved === "light" ? "light" : "dark";
     setTheme(initial);
-    if (document.documentElement.getAttribute("data-theme") !== initial) {
-      document.documentElement.setAttribute("data-theme", initial);
+    const root = document.documentElement;
+    if (root.getAttribute("data-theme") !== initial) {
+      root.setAttribute("data-theme", initial);
     }
+    root.classList.toggle("dark", initial === "dark");
   }, []);
 
-  const toggleTheme = useCallback(() => {
-    setTheme((prev) => {
-      const next = prev === "dark" ? "light" : "dark";
-      const root = document.documentElement;
+  const applyTheme = useCallback((next: "dark" | "light", instantGuard = false) => {
+    const root = document.documentElement;
+    if (instantGuard) {
       root.classList.add("theme-switching");
-      root.setAttribute("data-theme", next);
-      window.localStorage.setItem("scripr-theme", next);
-      // Force single synchronous repaint so hero, Read Data pill & marquee flip in the exact same frame
-      void root.offsetHeight;
+    }
+    root.setAttribute("data-theme", next);
+    root.classList.toggle("dark", next === "dark");
+    root.style.colorScheme = next;
+    window.localStorage.setItem("scripr-theme", next);
+    if (instantGuard) {
       window.requestAnimationFrame(() => {
         window.requestAnimationFrame(() => {
           root.classList.remove("theme-switching");
         });
       });
-      return next;
-    });
+    }
+    setTheme(next);
   }, []);
 
   const isHome = pathname === "/";
@@ -191,6 +201,7 @@ export function AppShell({
     }
   }, [searchOpen]);
 
+
   return (
     <div className="relative min-h-screen flex flex-col bg-[var(--bg-canvas)] text-[var(--text-primary)]">
       {/* Desktop: GoDiverge-inspired whisper-quiet floating chrome */}
@@ -204,107 +215,241 @@ export function AppShell({
             <BrandWordmark className="text-[19px]" />
           </Link>
 
-          {/* Right: Compact 6px-radius matte action buttons */}
-          <div className="pointer-events-auto flex items-center gap-1.5">
+          {/* Right: Floating desktop navigation pill + 3-bar menu button */}
+          <div className="pointer-events-auto flex items-center gap-2">
             <button
               type="button"
-              onClick={toggleTheme}
-              aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-              title={theme === "dark" ? "Light mode" : "Dark mode"}
-              className="pressable inline-flex h-8 w-8 items-center justify-center rounded-[6px] border border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-secondary)] backdrop-blur-md transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)] cursor-pointer"
+              onClick={() => {
+                if (!user) {
+                  requestSignUp();
+                  return;
+                }
+                router.push("/saved");
+              }}
+              aria-label="Saved stocks"
+              title="Saved stocks"
+              aria-current={pathname.startsWith("/saved") ? "page" : undefined}
+              className={`pressable inline-flex h-8 items-center justify-center gap-1.5 rounded-[4px] border px-3 text-[12px] font-medium backdrop-blur-md transition-colors cursor-pointer ${
+                pathname.startsWith("/saved")
+                  ? "border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-canvas)]"
+                  : "border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-primary)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)]"
+              }`}
             >
-              {theme === "dark" ? (
-                <Sun className="h-3.5 w-3.5 stroke-[1.75]" />
-              ) : (
-                <Moon className="h-3.5 w-3.5 stroke-[1.75]" />
-              )}
+              <SaveRibbonIcon
+                filled={pathname.startsWith("/saved")}
+                className="h-[13px] w-[10px] shrink-0"
+              />
+              <span>Saved</span>
             </button>
+
+            <Link
+              href="/search"
+              aria-label="Search Nifty 500 stocks"
+              aria-current={pathname.startsWith("/search") ? "page" : undefined}
+              className={`pressable inline-flex h-8 items-center justify-center gap-1.5 rounded-[4px] border px-3 text-[12px] font-medium backdrop-blur-md transition-colors ${
+                pathname.startsWith("/search")
+                  ? "border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-canvas)]"
+                  : "border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-primary)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)]"
+              }`}
+            >
+              <Search className="h-3.5 w-3.5 shrink-0" />
+              <span>Search</span>
+            </Link>
+
+            <SwitchButton
+              size="sm"
+              showLabel={false}
+              theme={theme}
+              onThemeChange={applyTheme}
+              className="rounded-[4px] border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-primary)] backdrop-blur-md hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] dark:border-[var(--border-subtle)] dark:bg-[var(--bg-glass)] dark:text-[var(--text-primary)] dark:hover:border-[var(--border-strong)] dark:hover:bg-[var(--bg-elevated)] shadow-none"
+            />
+
+            <AccountMenu
+              theme={theme}
+              onThemeChange={applyTheme}
+              surface="glass"
+            />
+
           </div>
         </div>
       </header>
 
-      {/* Mobile: Clean frosted top strip */}
+      {/* Mobile: Clean frosted top strip (logo goes Home, theme switch on right) */}
       <header className="md:hidden fixed inset-x-0 top-0 z-50 flex h-12 items-center justify-between border-b border-[var(--border-subtle)] bg-[var(--bg-glass)] px-3.5 backdrop-blur-md">
         <Link href="/" className="flex items-center">
           <BrandWordmark className="text-[17px]" />
         </Link>
         <div className="flex items-center gap-1.5">
-          <button
-            type="button"
-            onClick={toggleTheme}
-            aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-            className="pressable inline-flex h-7 w-7 items-center justify-center rounded-[6px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)] cursor-pointer"
-          >
-            {theme === "dark" ? (
-              <Sun className="h-3.5 w-3.5 stroke-[1.75]" />
-            ) : (
-              <Moon className="h-3.5 w-3.5 stroke-[1.75]" />
-            )}
-          </button>
+          <SwitchButton
+            size="sm"
+            showLabel={false}
+            theme={theme}
+            onThemeChange={applyTheme}
+            className="rounded-[4px] border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] dark:border-[var(--border-subtle)] dark:bg-[var(--bg-surface)] dark:text-[var(--text-primary)] dark:hover:border-[var(--border-strong)] dark:hover:bg-[var(--bg-elevated)] shadow-none"
+          />
+          <AccountMenu
+            theme={theme}
+            onThemeChange={applyTheme}
+            surface="solid"
+          />
         </div>
       </header>
+
+      {/* Mobile: Floating bottom navigation pill (Home · Search · Saved) */}
+      <nav
+        aria-label="Primary mobile navigation"
+        className="md:hidden pointer-events-none fixed inset-x-0 bottom-[max(1rem,env(safe-area-inset-bottom))] z-50 flex justify-center px-4"
+      >
+        <div className="pointer-events-auto inline-flex items-center gap-1 rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-glass)] p-1.5 shadow-[var(--shadow-float)] backdrop-blur-xl">
+          <Link
+            href="/"
+            aria-label="Home"
+            aria-current={isHome ? "page" : undefined}
+            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-3.5 text-[12px] font-medium transition-colors ${
+              isHome
+                ? "bg-[var(--text-primary)] text-[var(--bg-canvas)]"
+                : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+            }`}
+          >
+            <Home className="h-4 w-4" />
+            <span>Home</span>
+          </Link>
+
+          <Link
+            href="/search"
+            aria-label="Search"
+            aria-current={pathname.startsWith("/search") ? "page" : undefined}
+            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-3.5 text-[12px] font-medium transition-colors ${
+              pathname.startsWith("/search")
+                ? "bg-[var(--text-primary)] text-[var(--bg-canvas)]"
+                : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+            }`}
+          >
+            <Search className="h-4 w-4" />
+            <span>Search</span>
+          </Link>
+
+          <button
+            type="button"
+            onClick={() => {
+              if (!user) {
+                requestSignUp();
+                return;
+              }
+              router.push("/saved");
+            }}
+            aria-label="Saved"
+            aria-current={pathname.startsWith("/saved") ? "page" : undefined}
+            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-3.5 text-[12px] font-medium transition-colors cursor-pointer ${
+              pathname.startsWith("/saved")
+                ? "bg-[var(--text-primary)] text-[var(--bg-canvas)]"
+                : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+            }`}
+          >
+            <SaveRibbonIcon
+              filled={pathname.startsWith("/saved")}
+              className="h-[14px] w-[11px]"
+            />
+            <span>Saved</span>
+          </button>
+        </div>
+      </nav>
 
       {/* Main Content */}
       <main className="relative z-[1] flex-1 w-full pt-12 md:pt-0">{children}</main>
 
       {/* Minimal Editorial Footer */}
-      <footer className="relative z-[1] mt-auto border-t border-[var(--border-subtle)] py-8 text-[11px] text-[var(--text-muted)]">
-        <div className="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-2.5 px-4 sm:px-6 text-center sm:text-left">
-          <div className="flex items-center">
+      <footer className="relative z-[1] mt-auto border-t border-[var(--border-subtle)] py-8 pb-24 md:pb-8 text-[11px] text-[var(--text-muted)]">
+        <div className="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-3 px-4 sm:px-6 text-center sm:text-left">
+          <div className="flex items-center gap-4">
             <BrandWordmark className="text-[15px] opacity-80" />
+            <span className="hidden sm:inline text-[var(--border-strong)]">·</span>
+            <nav aria-label="Legal" className="flex items-center gap-3">
+              <Link href="/privacy" className="hover:text-[var(--text-primary)] transition-colors">
+                Privacy
+              </Link>
+              <Link href="/terms" className="hover:text-[var(--text-primary)] transition-colors">
+                Terms
+              </Link>
+            </nav>
           </div>
-          <p>Personal study notes only · Not SEBI-registered investment advice.</p>
+          <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4">
+            <p>Personal study notes only · Not SEBI-registered investment advice.</p>
+            <span className="hidden sm:inline text-[var(--border-strong)]">·</span>
+            <div aria-label="Social links" className="flex items-center gap-3 text-[var(--text-primary)]">
+              <a
+                href="https://x.com/scripr_in"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X (@scripr_in)"
+                title="X · @scripr_in"
+                className="opacity-70 hover:opacity-100 transition-opacity"
+              >
+                <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+              </a>
+              <a
+                href="https://instagram.com/scripr.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram (@scripr.in)"
+                title="Instagram · @scripr.in"
+                className="opacity-70 hover:opacity-100 transition-opacity"
+              >
+                <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                </svg>
+              </a>
+              <a
+                href="https://youtube.com/@Scripr"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube (Scripr)"
+                title="YouTube · Scripr"
+                className="opacity-70 hover:opacity-100 transition-opacity"
+              >
+                <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                </svg>
+              </a>
+            </div>
+          </div>
         </div>
       </footer>
 
-      {/* Mobile Floating Bottom Pill */}
-      <nav
-        aria-label="Mobile navigation"
-        className="md:hidden fixed bottom-3.5 left-1/2 z-40 -translate-x-1/2 flex items-center gap-1 rounded-full glass-chrome px-2 py-1.5"
-      >
-        <Link
-          href="/"
-          className={`flex flex-col items-center justify-center rounded-full px-3.5 py-1.5 text-[10px] font-medium transition-colors ${
-            isHome
-              ? "text-[var(--text-primary)] bg-[var(--accent-soft)]"
-              : "text-[var(--text-secondary)]"
-          }`}
-        >
-          <Home className="h-4 w-4 mb-0.5" />
-          <span>Home</span>
-        </Link>
-
-        <button
-          type="button"
-          onClick={openSearch}
-          className="flex items-center gap-1.5 rounded-full bg-[var(--lavender)] px-4 py-2.5 text-xs font-semibold text-[var(--lavender-ink)] shadow-lg active:scale-95 transition-transform mx-1 cursor-pointer"
+      {/* Instant 50-Stock Search Modal — mounted only when open (zero idle full-screen backdrop-blur layer) */}
+      {searchOpen && (
+        <div
+          data-open={true}
+          className="fixed inset-0 z-50 flex items-start justify-center px-3 pt-16 sm:pt-24 backdrop-blur-md"
+          style={{ backgroundColor: "var(--modal-scrim)" }}
+          onClick={closeSearch}
+          role="dialog"
+          aria-modal="true"
           aria-label="Search Nifty 100 stocks"
         >
-          <Search className="h-3.5 w-3.5" />
-          <span>Search</span>
-        </button>
-      </nav>
-
-      {/* Instant 50-Stock Search Modal — smooth spring open & close */}
-      <div
-        data-open={searchOpen}
-        aria-hidden={!searchOpen}
-        className="fluid-modal-backdrop fixed inset-0 z-50 flex items-start justify-center px-3 pt-16 sm:pt-24 backdrop-blur-md"
-        style={{ backgroundColor: "var(--modal-scrim)" }}
-        onClick={closeSearch}
-        role="dialog"
-        aria-modal="true"
-        aria-label="Search Nifty 100 stocks"
-      >
-        <div
-          className="fluid-modal-panel w-full max-w-xl overflow-hidden rounded-xl studio-card border-[var(--border-strong)] shadow-2xl"
-          onClick={(e) => e.stopPropagation()}
-        >
+          <div
+            className="drawer-reveal w-full max-w-xl overflow-hidden rounded-[4px] studio-card border-[var(--border-strong)] shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
             <div className="flex items-center gap-3 border-b border-[var(--border-subtle)] px-4 py-3.5">
               <Search className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
               <input
                 ref={inputRef}
-                type="text"
+                type="search"
+                role="searchbox"
+                name="global-company-search"
+                inputMode="search"
+                enterKeyHint="search"
+                autoComplete="off"
+                autoCorrect="off"
+                autoCapitalize="none"
+                spellCheck={false}
+                data-lpignore="true"
+                data-1p-ignore="true"
+                data-form-type="other"
+                aria-label="Search companies"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 onKeyDown={(e) => {
@@ -392,6 +537,9 @@ export function AppShell({
             </div>
           </div>
         </div>
+      )}
+      {/* Smooth Sign-Up Drawer for Saved Watchlist */}
+      <SignUpDrawer />
     </div>
   );
 }

@@ -1,10 +1,4 @@
 import { getNiftyIndex, getStockDetail } from "@/lib/data";
-import { fmtPct } from "@/lib/format";
-import {
-  getPriceTagVerdict,
-  getStockHookFromSummary,
-  getWordyReflections,
-} from "@/lib/story";
 import {
   StudioHomeClient,
   type StudioStockExtra,
@@ -13,8 +7,23 @@ import {
 export default function HomePage() {
   const payload = getNiftyIndex();
 
+  // Keep all 50 Nifty 50 symbols for the 5x10 marching ribbon,
+  // but only compute 26-week sparklines for the 12 featured directory cards.
+  const nifty50Only = payload.stocks.filter(
+    (s) => (s.universe ?? "NIFTY50") === "NIFTY50"
+  );
+  const topOrder = ["HDFCBANK", "RELIANCE", "TCS", "BHARTIARTL", "ITC"];
+  const bySym = new Map(nifty50Only.map((s) => [s.symbol, s]));
+  const topFive = topOrder
+    .map((sym) => bySym.get(sym))
+    .filter((s): s is (typeof nifty50Only)[number] => Boolean(s));
+  const restTop = nifty50Only
+    .filter((s) => !topOrder.includes(s.symbol))
+    .sort((a, b) => (b.market_cap_cr ?? 0) - (a.market_cap_cr ?? 0));
+  const featuredTwelve = [...topFive, ...restTop].slice(0, 12);
+
   const extras: Record<string, StudioStockExtra> = {};
-  for (const s of payload.stocks) {
+  for (const s of featuredTwelve) {
     const detail = getStockDetail(s.symbol);
     const sparkline = detail
       ? detail.price_history_weekly
@@ -23,35 +32,24 @@ export default function HomePage() {
           .filter((v): v is number => typeof v === "number")
       : [];
 
-    const priceTag = detail ? getPriceTagVerdict(detail) : null;
-    const valZone = priceTag?.band?.zone ?? null;
-    const reflections = detail ? getWordyReflections(detail) : [];
-    const primaryReflection = reflections[0] ?? null;
-    const hook = getStockHookFromSummary(s, valZone);
-
     extras[s.symbol] = {
       sparkline,
-      valZone,
-      hook,
-      priceTagLabel: priceTag?.label ?? "Fairly Priced",
-      reflectionBody: primaryReflection?.body ?? hook,
-      reflectionHighlight: primaryReflection?.highlight ?? "",
-      multipleText: priceTag?.multipleText ?? "—",
-      roeText:
-        detail?.health?.roe_pct !== null && detail?.health?.roe_pct !== undefined
-          ? fmtPct(detail.health.roe_pct, false, 1)
-          : s.roe_pct !== null && s.roe_pct !== undefined
-            ? fmtPct(s.roe_pct, false, 1)
-            : "—",
-      rs6mText:
-        detail?.stage_analysis?.weinstein?.rs_6m_vs_nifty_pct !== null &&
-        detail?.stage_analysis?.weinstein?.rs_6m_vs_nifty_pct !== undefined
-          ? fmtPct(detail.stage_analysis.weinstein.rs_6m_vs_nifty_pct, true, 1)
-          : s.rs_6m_vs_nifty_pct !== null && s.rs_6m_vs_nifty_pct !== undefined
-            ? fmtPct(s.rs_6m_vs_nifty_pct, true, 1)
-            : "—",
+      valZone: null,
+      hook: "",
+      priceTagLabel: "",
+      reflectionBody: "",
+      reflectionHighlight: "",
+      multipleText: "—",
+      roeText: "—",
+      rs6mText: "—",
     };
   }
 
-  return <StudioHomeClient payload={payload} extras={extras} />;
+  const slimPayload = {
+    ...payload,
+    count: payload.stocks.length,
+    stocks: nifty50Only,
+  };
+
+  return <StudioHomeClient payload={slimPayload} extras={extras} />;
 }

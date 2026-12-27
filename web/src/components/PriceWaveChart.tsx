@@ -85,7 +85,7 @@ function RsiGaugeDial({ rsi }: { rsi: number | null | undefined }) {
     : { label: "Neutral", colorVar: "var(--indigo)" };
 
   return (
-    <div className="flex flex-col items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 px-3 py-3 sm:px-4">
+    <div className="flex flex-col items-center justify-center rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 px-3 py-3 sm:px-4">
       <div className="w-full max-w-[210px]">
         <svg viewBox="0 0 200 112" className="w-full h-auto overflow-visible" role="img" aria-label={`RSI 14 gauge: ${hasRsi ? rsi.toFixed(1) : "unavailable"}`}>
           {/* Subtle base arc */}
@@ -261,7 +261,7 @@ export function PriceWaveChart({ symbol, history, weinstein }: PriceWaveChartPro
   }, [weinstein]);
 
   return (
-    <div className="surface-card rounded-2xl p-4 sm:p-6 space-y-5">
+    <div className="surface-card rounded-[4px] p-4 sm:p-6 space-y-5">
       {/* Header Row: Title + Mode Switcher + Range Pills */}
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div>
@@ -350,7 +350,7 @@ export function PriceWaveChart({ symbol, history, weinstein }: PriceWaveChartPro
 
         <div className="md:col-span-8 lg:col-span-9 grid grid-cols-2 sm:grid-cols-4 gap-2.5 content-stretch">
           {/* Golden / Death Cross */}
-          <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/45 p-3 flex flex-col justify-between gap-2">
+          <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/45 p-3 flex flex-col justify-between gap-2">
             <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--text-muted)]">
               50 / 200 Cross
             </span>
@@ -380,7 +380,7 @@ export function PriceWaveChart({ symbol, history, weinstein }: PriceWaveChartPro
           </div>
 
           {/* 30-wk MA Slope */}
-          <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/45 p-3 flex flex-col justify-between gap-1.5">
+          <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/45 p-3 flex flex-col justify-between gap-1.5">
             <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--text-muted)]">
               30-wk MA Slope
             </span>
@@ -400,7 +400,7 @@ export function PriceWaveChart({ symbol, history, weinstein }: PriceWaveChartPro
           </div>
 
           {/* 6M Relative Strength vs Nifty */}
-          <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/45 p-3 flex flex-col justify-between gap-1.5">
+          <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/45 p-3 flex flex-col justify-between gap-1.5">
             <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--text-muted)]">
               6M RS vs Nifty
             </span>
@@ -424,7 +424,7 @@ export function PriceWaveChart({ symbol, history, weinstein }: PriceWaveChartPro
           </div>
 
           {/* 52-Week Range Position */}
-          <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/45 p-3 flex flex-col justify-between gap-2">
+          <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/45 p-3 flex flex-col justify-between gap-2">
             <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--text-muted)]">
               52W Position
             </span>
@@ -531,7 +531,7 @@ export function PriceWaveChart({ symbol, history, weinstein }: PriceWaveChartPro
                   const row = payload[0]?.payload as (typeof series)[number] | undefined;
                   if (!row) return null;
                   return (
-                    <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-lg text-xs space-y-1.5 min-w-[168px]">
+                    <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-lg text-xs space-y-1.5 min-w-[168px]">
                       <p className="font-mono text-[10px] text-[var(--text-muted)]">
                         Week of {row.date}
                       </p>
@@ -668,7 +668,7 @@ export function PriceWaveChart({ symbol, history, weinstein }: PriceWaveChartPro
                       ? row.stockPct - row.niftyPct
                       : null;
                   return (
-                    <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-lg text-xs space-y-1 min-w-[164px]">
+                    <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 shadow-lg text-xs space-y-1 min-w-[164px]">
                       <p className="font-mono text-[10px] text-[var(--text-muted)]">{row.date}</p>
                       <div className="flex items-center justify-between gap-3 font-mono tabular-nums">
                         <span style={{ color: "var(--accent)" }}>{symbol}</span>
@@ -795,7 +795,7 @@ function OverlayChip({
 
 function LevelBox({ label, value, sub }: { label: string; value: string; sub: string }) {
   return (
-    <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/40 px-3 py-2">
+    <div className="rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/40 px-3 py-2">
       <p className="font-mono text-[9px] uppercase tracking-wider text-[var(--text-muted)]">{label}</p>
       <p className="mt-0.5 font-mono text-xs font-semibold tabular-nums text-[var(--text-primary)]">{value}</p>
       <p className="font-mono text-[10px] tabular-nums text-[var(--text-muted)]">{sub}</p>
