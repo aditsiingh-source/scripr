@@ -413,10 +413,10 @@ export function OnePagerSnapshot({ stock }: { stock: StockDetail }) {
   };
 
   const cardShell =
-    "hero-theme-invert snap-center snap-always shrink-0 w-[86vw] max-w-[368px] sm:w-[360px] flex aspect-[4/5] flex-col justify-between overflow-hidden rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-canvas)] p-6 text-[var(--text-primary)] shadow-[0_10px_28px_-10px_rgba(0,0,0,0.16)] dark:shadow-[0_16px_40px_-12px_rgba(0,0,0,0.55)]";
+    "hero-theme-invert snap-center snap-always shrink-0 w-[86vw] max-w-[368px] sm:w-[360px] flex aspect-[4/5] flex-col justify-between overflow-hidden rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-canvas)] p-4 sm:p-6 text-[var(--text-primary)] shadow-[0_10px_28px_-10px_rgba(0,0,0,0.16)] dark:shadow-[0_16px_40px_-12px_rgba(0,0,0,0.55)]";
 
   const StepperHeader = ({ slideIdx }: { slideIdx: number }) => (
-    <div className="flex items-center justify-between gap-2">
+    <div className="flex shrink-0 items-center justify-between gap-2">
       <div className="flex min-w-0 items-center gap-2 overflow-hidden">
         <CompanyLogo
           symbol={info.symbol}
@@ -448,7 +448,7 @@ export function OnePagerSnapshot({ stock }: { stock: StockDetail }) {
   );
 
   const CardFooter = () => (
-    <div className="flex items-center justify-between border-t border-[var(--border-subtle)] pt-2.5 text-[9.5px]">
+    <div className="flex shrink-0 items-center justify-between border-t border-[var(--border-subtle)] pt-2.5 text-[9.5px]">
       <span className="font-display text-[13px] font-semibold tracking-[-0.055em] leading-none text-[var(--text-primary)] select-none">
         scripr.in
       </span>
@@ -628,31 +628,31 @@ export function OnePagerSnapshot({ stock }: { stock: StockDetail }) {
         <article className={cardShell}>
           <StepperHeader slideIdx={1} />
 
-          <div className="space-y-3">
-            <h3 className="font-display text-[26px] font-bold tracking-[-0.03em] text-[var(--text-primary)] leading-none">
+          <div className="my-2 flex min-h-0 flex-1 flex-col justify-center gap-2 sm:gap-2.5 overflow-hidden">
+            <h3 className="shrink-0 font-display text-[22px] sm:text-[26px] font-bold tracking-[-0.03em] text-[var(--text-primary)] leading-none">
               Overview
             </h3>
 
-            <div className="rounded-[10px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-3.5">
+            <div className="shrink-0 overflow-hidden rounded-[10px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2.5 sm:p-3.5">
               <p className="font-mono text-[8.5px] uppercase tracking-[0.12em] text-[var(--text-muted)]">
                 What does {info.shortName} do?
               </p>
-              <p className="mt-1 text-[11.5px] leading-relaxed text-[var(--text-secondary)] line-clamp-3">
+              <p className="mt-1 text-[11px] sm:text-[11.5px] leading-[1.45] text-[var(--text-secondary)] line-clamp-2 sm:line-clamp-3">
                 {info.hook}
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-2.5">
+            <div className="grid shrink-0 grid-cols-2 gap-2 sm:gap-2.5">
               {info.metrics.map((m) => (
                 <div
                   key={m.label}
-                  className="rounded-[10px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3.5 py-2.5"
+                  className="rounded-[10px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 sm:px-3.5 sm:py-2.5"
                 >
-                  <p className="font-mono text-[8.5px] uppercase tracking-[0.08em] text-[var(--text-muted)]">
+                  <p className="font-mono text-[8px] sm:text-[8.5px] uppercase tracking-[0.08em] text-[var(--text-muted)]">
                     {m.label}
                   </p>
                   <p
-                    className={`mt-1 font-mono text-[15px] font-bold tabular-nums leading-none ${
+                    className={`mt-1 font-mono text-[13.5px] sm:text-[15px] font-bold tabular-nums leading-none ${
                       m.tone === "bull"
                         ? "text-[var(--signal-bull)]"
                         : m.tone === "bear"
@@ -1166,8 +1166,8 @@ export function OnePagerSnapshot({ stock }: { stock: StockDetail }) {
         </article>
 
         {/* SLIDE 7: THE CTA (Inverted Gallery Contrast) */}
-        <article className="hero-theme-invert snap-center snap-always shrink-0 w-[86vw] max-w-[368px] sm:w-[360px] flex aspect-[4/5] flex-col justify-between overflow-hidden rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-canvas)] p-6 text-[var(--text-primary)] shadow-[0_10px_28px_-10px_rgba(0,0,0,0.16)] dark:shadow-[0_16px_40px_-12px_rgba(0,0,0,0.55)]">
-          <div className="flex items-center">
+        <article className="hero-theme-invert snap-center snap-always shrink-0 w-[86vw] max-w-[368px] sm:w-[360px] flex aspect-[4/5] flex-col justify-between overflow-hidden rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-canvas)] p-5 sm:p-6 text-[var(--text-primary)] shadow-[0_10px_28px_-10px_rgba(0,0,0,0.16)] dark:shadow-[0_16px_40px_-12px_rgba(0,0,0,0.55)]">
+          <div className="flex shrink-0 items-center">
             <span className="font-display text-[20px] font-semibold tracking-[-0.055em] leading-none text-[var(--text-primary)] select-none">
               scripr.in
             </span>
@@ -1186,12 +1186,12 @@ export function OnePagerSnapshot({ stock }: { stock: StockDetail }) {
               href="/search?index=NIFTY500"
               className="inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-5 py-2.5 font-display text-[13.5px] font-bold text-[var(--accent-contrast)] transition-opacity hover:opacity-90"
             >
-              <span>scripr.in/stock/{info.symbol}</span>
+              <span>Visit scripr.in</span>
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
 
-          <div className="space-y-1.5 border-t border-[var(--border-subtle)] pt-3">
+          <div className="shrink-0 space-y-1.5 border-t border-[var(--border-subtle)] pt-3">
             <p className="font-mono text-[10px] font-semibold text-[var(--text-secondary)]">
               Bookmark it for your next stock check.
             </p>

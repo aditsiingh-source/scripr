@@ -45,16 +45,22 @@ export function SectorFocusSheet({
   sectors,
   sector,
   baseline,
+  initialScrollTop,
+  initialRange,
+  onBeforeOpenStock,
   onClose,
   onSelectSector,
 }: {
   sectors: SectorDossier[];
   sector: SectorDossier;
   baseline: MarketBaseline;
+  initialScrollTop?: number;
+  initialRange?: RaceRange;
+  onBeforeOpenStock?: (sectorName: string, sheetScrollTop: number, range: RaceRange) => void;
   onClose: () => void;
   onSelectSector: (name: string) => void;
 }) {
-  const [range, setRange] = useState<RaceRange>("5Y");
+  const [range, setRange] = useState<RaceRange>(initialRange ?? "5Y");
   const [hoverIdx, setHoverIdx] = useState<number | null>(null);
   const [chartWidth, setChartWidth] = useState<number>(320);
   const [mounted, setMounted] = useState(false);
@@ -62,6 +68,7 @@ export function SectorFocusSheet({
   const chartBoxRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
   const scrollBodyRef = useRef<HTMLDivElement>(null);
+  const restoredScrollRef = useRef(false);
 
   const curIndex = sectors.findIndex((s) => s.name === sector.name);
   const prevSector = sectors[(curIndex - 1 + sectors.length) % sectors.length];
@@ -91,10 +98,17 @@ export function SectorFocusSheet({
     return () => window.removeEventListener("keydown", onKey);
   }, [onClose, onSelectSector, prevSector.name, nextSector.name]);
 
-  // Reset scroll to top when switching sectors inside sheet
-  useEffect(() => {
+  // Restore exact scroll inside sheet on Back navigation; otherwise reset to top when switching sectors
+  useLayoutEffect(() => {
+    if (!mounted) return;
+    if (!restoredScrollRef.current && initialScrollTop !== undefined && initialScrollTop > 0) {
+      restoredScrollRef.current = true;
+      scrollBodyRef.current?.scrollTo({ top: initialScrollTop, behavior: "instant" as ScrollBehavior });
+      return;
+    }
+    restoredScrollRef.current = true;
     scrollBodyRef.current?.scrollTo({ top: 0 });
-  }, [sector.name]);
+  }, [mounted, sector.name, initialScrollTop]);
 
   // Measure real CSS pixel width synchronously after portal mounts so SVG is 1:1 with zero flash
   useLayoutEffect(() => {
@@ -651,8 +665,10 @@ export function SectorFocusSheet({
                 <Link
                   key={co.symbol}
                   href={`/stock/${co.symbol}`}
-                  prefetch={false}
-                  className="group flex flex-col justify-between rounded-[14px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] active:scale-[0.985]"
+                  onClick={() =>
+                    onBeforeOpenStock?.(sector.name, scrollBodyRef.current?.scrollTop ?? 0, range)
+                  }
+                  className="obsidian-plate pressable group flex flex-col justify-between rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 transition-all duration-150 hover:-translate-y-0.5 hover:border-[var(--border-strong)] active:scale-[0.975]"
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex items-center gap-3 min-w-0">
@@ -721,8 +737,10 @@ export function SectorFocusSheet({
                 {topMover && (
                   <Link
                     href={`/stock/${topMover.symbol}`}
-                    prefetch={false}
-                    className="group flex items-center justify-between gap-2.5 rounded-[12px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-3 transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] active:scale-[0.985]"
+                    onClick={() =>
+                      onBeforeOpenStock?.(sector.name, scrollBodyRef.current?.scrollTop ?? 0, range)
+                    }
+                    className="obsidian-plate pressable group flex items-center justify-between gap-2.5 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-3 transition-all duration-150 hover:-translate-y-0.5 hover:border-[var(--border-strong)] active:scale-[0.975]"
                   >
                     <div className="flex items-center gap-2.5 min-w-0">
                       <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[9px] border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-1.5 overflow-hidden">
@@ -756,8 +774,10 @@ export function SectorFocusSheet({
                 {biggestDip && (
                   <Link
                     href={`/stock/${biggestDip.symbol}`}
-                    prefetch={false}
-                    className="group flex items-center justify-between gap-2.5 rounded-[12px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-3 transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] active:scale-[0.985]"
+                    onClick={() =>
+                      onBeforeOpenStock?.(sector.name, scrollBodyRef.current?.scrollTop ?? 0, range)
+                    }
+                    className="obsidian-plate pressable group flex items-center justify-between gap-2.5 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-3 transition-all duration-150 hover:-translate-y-0.5 hover:border-[var(--border-strong)] active:scale-[0.975]"
                   >
                     <div className="flex items-center gap-2.5 min-w-0">
                       <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[9px] border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-1.5 overflow-hidden">

@@ -381,6 +381,7 @@ export function StudioHomeClient({
   const cardLogoSlotRefs = useRef<(HTMLDivElement | null)[]>([]);
   const underlineBarRef = useRef<HTMLSpanElement | null>(null);
   const marchBandRef = useRef<HTMLDivElement | null>(null);
+  const marchRowRefs = useRef<(HTMLDivElement | null)[]>([]);
   const outroTitleWrapRef = useRef<HTMLDivElement | null>(null);
   const dockCardRef = useRef<HTMLDivElement | null>(null);
   const searchRowRef = useRef<HTMLDivElement | null>(null);
@@ -429,6 +430,13 @@ export function StudioHomeClient({
     } catch {
       setIsRestoringScroll(false);
     }
+    return () => {
+      try {
+        if ("scrollRestoration" in window.history) {
+          window.history.scrollRestoration = "auto";
+        }
+      } catch {}
+    };
   }, []);
 
   useEffect(() => {
@@ -513,26 +521,62 @@ export function StudioHomeClient({
     const band = marchBandRef.current;
     if (!band) return;
 
-    let bloomed: boolean | null = null;
-    const apply = () => {
+    let rafId = 0;
+    let lastBucket = -1;
+
+    // Continuous scroll-scrubbed saturation: pure monochrome (0% saturation) at top,
+    // slowly & smoothly blooming into full vivid color as you scroll down — applied per
+    // lightweight 48px row (never exceeds mobile GPU texture limits on Back navigation).
+    const update = (force = false) => {
+      rafId = 0;
       const rect = band.getBoundingClientRect();
       const vh = window.innerHeight || 800;
-      const inView = rect.top < vh * 0.92 && rect.bottom > vh * 0.08;
-      const shouldBloom = window.scrollY > 30 && inView;
-      if (shouldBloom === bloomed) return;
-      bloomed = shouldBloom;
-      band.style.filter = shouldBloom
-        ? "grayscale(0) saturate(1.05) brightness(1)"
-        : "grayscale(1) saturate(0.15) brightness(0.45)";
-      band.style.opacity = shouldBloom ? "1" : "0.5";
+
+      let p = 0;
+      if (window.scrollY > 12) {
+        const startY = vh * 0.96;
+        const endY = vh * 0.36;
+        const raw = (startY - rect.top) / Math.max(120, startY - endY);
+        const clamped = Math.max(0, Math.min(1, raw));
+        // Gentle ease-out curve so saturation blooms organically
+        p = clamped * (2 - clamped);
+      }
+
+      const bucket = Math.round(p * 40);
+      if (!force && bucket === lastBucket) return;
+      lastBucket = bucket;
+
+      const gray = ((1 - p) * 100).toFixed(1);
+      const sat = (p * 110).toFixed(1);
+      const bright = (0.72 + p * 0.28).toFixed(3);
+      const op = (0.58 + p * 0.42).toFixed(3);
+      const filterStr =
+        bucket >= 40
+          ? "none"
+          : `grayscale(${gray}%) saturate(${sat}%) brightness(${bright})`;
+
+      for (const rowEl of marchRowRefs.current) {
+        if (!rowEl) continue;
+        rowEl.style.filter = filterStr;
+        rowEl.style.opacity = op;
+      }
     };
 
-    apply();
-    window.addEventListener("scroll", apply, { passive: true });
-    window.addEventListener("resize", apply, { passive: true });
+    const schedule = () => {
+      if (rafId) return;
+      rafId = window.requestAnimationFrame(() => update(false));
+    };
+    const onPageShow = () => update(true);
+
+    update(true);
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule, { passive: true });
+    window.addEventListener("pageshow", onPageShow);
     return () => {
-      window.removeEventListener("scroll", apply);
-      window.removeEventListener("resize", apply);
+      if (rafId) window.cancelAnimationFrame(rafId);
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      window.removeEventListener("pageshow", onPageShow);
     };
   }, []);
 
@@ -771,7 +815,7 @@ export function StudioHomeClient({
               <img
                 src="/art/the-thinker-light.webp"
                 alt="The Thinker statue"
-                loading="lazy"
+                loading="eager"
                 decoding="async"
                 className="hero-thinker-light h-full w-full object-contain object-center"
               />
@@ -804,22 +848,27 @@ export function StudioHomeClient({
                   })}
                 </div>
 
-                  {/* 5 rows × 10 stocks marching right → left infinitely (zero-seam padding loop) */}
+                  {/* 5 rows × 10 stocks marching right → left infinitely (monochrome at top → slowly blooms to full color on scroll) */}
                   <div
                     ref={marchBandRef}
                     aria-hidden="true"
-                    style={{
-                      opacity: 0.5,
-                      filter: "grayscale(1) saturate(0.15) brightness(0.45)",
-                      transition: "filter 550ms ease, opacity 550ms ease",
-                    }}
                     className="stock-march-mask relative my-6 sm:my-8 w-full overflow-hidden flex flex-col gap-5 sm:gap-6"
                   >
                     {MARCH_ROWS.map((row, rIdx) => {
                       const offsets = ["0s", "-14s", "-7s", "-21s", "-11s"];
                       const direction = rIdx % 2 === 1 ? "reverse" : "normal";
                       return (
-                        <div key={`march-row-${rIdx}`} className="w-full overflow-hidden">
+                        <div
+                          key={`march-row-${rIdx}`}
+                          ref={(el) => {
+                            marchRowRefs.current[rIdx] = el;
+                          }}
+                          style={{
+                            opacity: 0.58,
+                            filter: "grayscale(100%) saturate(0%) brightness(0.72)",
+                          }}
+                          className="w-full overflow-hidden"
+                        >
                           <div
                             style={{
                               animationDelay: offsets[rIdx % offsets.length],
@@ -837,6 +886,7 @@ export function StudioHomeClient({
                                     symbol={stock.symbol}
                                     companyName={stock.name}
                                     size="md"
+                                    priority={sIdx < row.length}
                                     className="!h-full !w-full"
                                   />
                                 </div>
@@ -896,12 +946,9 @@ export function StudioHomeClient({
           <div
             ref={searchRowRef}
             id="inline-all-50-directory"
-            aria-hidden={false}
-            data-open={true}
-            style={{ opacity: 1, transform: "translate3d(0, 0, 0)" }}
-            className="fluid-collapse border-t border-[var(--border-subtle)] pt-6 sm:pt-8"
+            className="border-t border-[var(--border-subtle)] pt-6 sm:pt-8"
           >
-            <div className="fluid-collapse-inner">
+            <div>
               <div className="space-y-4 px-[2px] pt-[2px] pb-2">
                 {/* Theme-matched search link that redirects straight to /search */}
                 <div className="relative mx-auto w-full max-w-xl">
@@ -930,7 +977,6 @@ export function StudioHomeClient({
                           key={stock.symbol}
                           data-stock-card={stock.symbol}
                           href={`/stock/${stock.symbol}`}
-                          prefetch={false}
                           onClick={() => {
                             try {
                               sessionStorage.setItem("scripr_gallery_open", "1");
@@ -962,6 +1008,7 @@ export function StudioHomeClient({
                                 symbol={stock.symbol}
                                 companyName={stock.company_name}
                                 size="sm"
+                                priority
                                 className="sm:h-10 sm:w-10"
                               />
                             </div>

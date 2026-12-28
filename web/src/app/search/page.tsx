@@ -3,7 +3,7 @@ import { getNiftyIndex } from "@/lib/data";
 import { SearchPageClient } from "@/components/SearchPageClient";
 
 export const metadata: Metadata = {
-  title: "Search · scripr.in",
+  title: "Search",
   description:
     "Search and filter all Nifty 500 companies by name, ticker, market cap, sector, index, stage, and phase.",
 };

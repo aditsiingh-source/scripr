@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import type { SectorsPagePayload } from "@/lib/sectorsTypes";
@@ -10,10 +10,76 @@ import { SectorFocusSheet } from "./SectorFocusSheet";
 
 type ExplorerTab = "sectors" | "indices";
 
+const SECTORS_STATE_KEY = "scripr_sectors_state";
+
+interface SavedSectorsState {
+  tab: ExplorerTab;
+  filter: WallFilter;
+  scrollY: number;
+  sectorName: string | null;
+  sheetScrollTop: number;
+  range?: "1Y" | "3Y" | "5Y";
+}
+
+function getTrueScrollY(): number {
+  const bodyTop = document.body.style.top;
+  if (document.body.style.position === "fixed" && bodyTop) {
+    const parsed = Math.abs(parseInt(bodyTop, 10));
+    if (Number.isFinite(parsed)) return parsed;
+  }
+  return window.scrollY;
+}
+
 export function SectorsClient({ payload }: { payload: SectorsPagePayload }) {
   const [openSectorName, setOpenSectorName] = useState<string | null>(null);
   const [tab, setTab] = useState<ExplorerTab>("sectors");
   const [filter, setFilter] = useState<WallFilter>("all");
+  const [restoreSheet, setRestoreSheet] = useState<{
+    sectorName: string;
+    scrollTop: number;
+    range?: "1Y" | "3Y" | "5Y";
+  } | null>(null);
+  const restoredRef = useRef(false);
+
+  // Restore exact tab, filter, page scroll, and open sector sheet when coming back from a stock card
+  useLayoutEffect(() => {
+    if (restoredRef.current) return;
+    restoredRef.current = true;
+    try {
+      const raw = window.sessionStorage.getItem(SECTORS_STATE_KEY);
+      if (raw) {
+        window.sessionStorage.removeItem(SECTORS_STATE_KEY);
+        const parsed = JSON.parse(raw) as Partial<SavedSectorsState>;
+        if (parsed.tab === "sectors" || parsed.tab === "indices") {
+          setTab(parsed.tab);
+        }
+        if (
+          parsed.filter &&
+          WALL_FILTERS.some((f) => f.id === parsed.filter)
+        ) {
+          setFilter(parsed.filter);
+        }
+        const y = typeof parsed.scrollY === "number" ? Math.max(0, parsed.scrollY) : 0;
+        if (parsed.sectorName && payload.sectors.some((s) => s.name === parsed.sectorName)) {
+          setRestoreSheet({
+            sectorName: parsed.sectorName,
+            scrollTop: Math.max(0, parsed.sheetScrollTop ?? 0),
+            range: parsed.range,
+          });
+          setOpenSectorName(parsed.sectorName);
+          // Scroll underlying page to exact position once unlocked or right after paint
+          window.requestAnimationFrame(() => {
+            window.scrollTo({ top: y, left: 0, behavior: "instant" as ScrollBehavior });
+          });
+        } else if (y > 0) {
+          window.requestAnimationFrame(() => {
+            window.scrollTo({ top: y, left: 0, behavior: "instant" as ScrollBehavior });
+          });
+        }
+        return;
+      }
+    } catch {}
+  }, [payload.sectors]);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -40,8 +106,39 @@ export function SectorsClient({ payload }: { payload: SectorsPagePayload }) {
   );
 
   const handleOpenSector = useCallback((name: string) => {
+    setRestoreSheet(null);
     setOpenSectorName(name);
   }, []);
+
+  const handleBeforeOpenStockFromSheet = useCallback(
+    (sectorName: string, sheetScrollTop: number, range: "1Y" | "3Y" | "5Y") => {
+      try {
+        const state: SavedSectorsState = {
+          tab,
+          filter,
+          scrollY: getTrueScrollY(),
+          sectorName,
+          sheetScrollTop,
+          range,
+        };
+        window.sessionStorage.setItem(SECTORS_STATE_KEY, JSON.stringify(state));
+      } catch {}
+    },
+    [tab, filter]
+  );
+
+  const handleBeforeOpenStockFromIndices = useCallback(() => {
+    try {
+      const state: SavedSectorsState = {
+        tab: "indices",
+        filter,
+        scrollY: window.scrollY,
+        sectorName: null,
+        sheetScrollTop: 0,
+      };
+      window.sessionStorage.setItem(SECTORS_STATE_KEY, JSON.stringify(state));
+    } catch {}
+  }, [filter]);
 
   const activeFilterIdx = WALL_FILTERS.findIndex((f) => f.id === filter);
   const activeTabIdx = tab === "sectors" ? 0 : 1;
@@ -132,6 +229,7 @@ export function SectorsClient({ payload }: { payload: SectorsPagePayload }) {
         <IndexAnatomySection
           indices={payload.indices}
           onSelectSector={handleOpenSector}
+          onBeforeOpenStock={handleBeforeOpenStockFromIndices}
         />
       )}
 
@@ -161,7 +259,17 @@ export function SectorsClient({ payload }: { payload: SectorsPagePayload }) {
           sectors={payload.sectors}
           sector={openSector}
           baseline={payload.baseline}
-          onClose={() => setOpenSectorName(null)}
+          initialScrollTop={
+            restoreSheet?.sectorName === openSector.name ? restoreSheet.scrollTop : undefined
+          }
+          initialRange={
+            restoreSheet?.sectorName === openSector.name ? restoreSheet.range : undefined
+          }
+          onBeforeOpenStock={handleBeforeOpenStockFromSheet}
+          onClose={() => {
+            setRestoreSheet(null);
+            setOpenSectorName(null);
+          }}
           onSelectSector={handleOpenSector}
         />
       )}

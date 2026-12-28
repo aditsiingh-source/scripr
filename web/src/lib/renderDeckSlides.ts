@@ -928,7 +928,7 @@ export async function renderAllDeckSlides(
     ctx.fillStyle = p.text;
     ctx.fillText("Free.", 84, 680);
 
-    const ctaText = `scripr.in/stock/${d.symbol}  →`;
+    const ctaText = "Visit scripr.in  →";
     ctx.font = "700 32px system-ui, -apple-system, sans-serif";
     const btnW = ctx.measureText(ctaText).width + 80;
     ctx.fillStyle = p.accent;

@@ -158,7 +158,7 @@ export function AllSectorsWall({
             {/* Signal 1 & 2: Identity + Prominent "% of India" on Left · Single Calm Hero Answer on Right */}
             <div className="flex items-start justify-between gap-3">
               <div className="min-w-0 flex-1">
-                <h2 className="font-display text-[23px] sm:text-[26px] font-semibold tracking-[-0.035em] leading-[1.05] text-[var(--text-primary)] truncate">
+                <h2 className="font-display text-[22px] sm:text-[23px] lg:text-[26px] font-semibold tracking-[-0.035em] leading-[1.08] text-[var(--text-primary)]">
                   {sec.shortName}
                 </h2>
                 <div className="mt-2.5 flex items-baseline gap-1.5">

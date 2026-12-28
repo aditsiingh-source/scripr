@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import {
   Area,
@@ -23,19 +24,23 @@ import {
   Layers,
   User,
 } from "lucide-react";
-import {
-  SaveRibbonIcon,
-  requestSignUp,
-  useAuth,
-  useWatchlist,
-} from "@/components/AddToListRibbon";
 import { CompanyLogo } from "@/components/CompanyLogo";
 import { ObsidianVeinBg, getObsidianVariant } from "@/components/ObsidianVeinBg";
 import { IndiaFootprintMap } from "@/components/IndiaFootprintMap";
-import { OnePagerSnapshot } from "@/components/OnePagerSnapshot";
 import { RevenueHundredBar } from "@/components/RevenueHundredBar";
 import { StoryPriceChart } from "@/components/StoryPriceChart";
 import { PriceTagGauge } from "@/components/PriceTagGauge";
+
+const OnePagerSnapshot = dynamic(
+  () => import("@/components/OnePagerSnapshot").then((m) => m.OnePagerSnapshot),
+  {
+    loading: () => (
+      <section className="mt-12 sm:mt-16 border-t-[6px] border-[var(--border-subtle)] pt-8 sm:pt-10">
+        <div className="h-[520px] w-full rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)]/50" />
+      </section>
+    ),
+  }
+);
 import {
   fmtCroreCompact,
   fmtPct,
@@ -89,11 +94,8 @@ export function StoryDossierClient({
   footprint: StockFootprint | null;
 }) {
   const [activeChapter, setActiveChapter] = useState<ChapterId>("story");
-  const { user } = useAuth();
-  const { symbols: watchlist, toggle: toggleWatchlist } = useWatchlist();
 
   const sym = stock.meta.symbol;
-  const isSaved = Boolean(user) && watchlist.includes(sym.toUpperCase());
   const prevSymRef = useRef<string | null>(null);
 
   useEffect(() => {
@@ -297,29 +299,15 @@ export function StoryDossierClient({
             );
           })}
           <span aria-hidden="true" className="mx-0.5 h-3.5 w-px bg-[var(--border-strong)] shrink-0" />
-          <button
-            type="button"
-            onClick={() => {
-              if (!user) {
-                requestSignUp(sym);
-                return;
-              }
-              toggleWatchlist(sym);
-            }}
-            aria-pressed={isSaved}
-            aria-label={isSaved ? `Remove ${sym} from saved` : `Save ${sym}`}
-            className={`pressable shrink-0 inline-flex items-center gap-1.5 rounded-[4px] px-2.5 py-1 sm:px-3 sm:py-1.5 text-[11px] sm:text-xs font-medium whitespace-nowrap cursor-pointer transition-colors ${
-              isSaved
-                ? "text-[var(--text-primary)]"
-                : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
-            }`}
+          <Link
+            href={`/stock/${sym}/deep-dive`}
+            prefetch={false}
+            aria-label={`Deep dive for ${sym}`}
+            className="pressable shrink-0 inline-flex items-center gap-1 rounded-[4px] px-2.5 py-1 sm:px-3.5 sm:py-1.5 text-[11px] sm:text-xs font-medium whitespace-nowrap text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
           >
-            <SaveRibbonIcon
-              filled={isSaved}
-              className="h-[13px] w-[10px] shrink-0"
-            />
-            <span>{isSaved ? "Saved" : "Save"}</span>
-          </button>
+            <span>Deep</span>
+            <ArrowUpRight className="h-3 w-3 shrink-0" />
+          </Link>
         </div>
       </nav>
 

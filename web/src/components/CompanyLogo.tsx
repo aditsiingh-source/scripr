@@ -84,7 +84,9 @@ export function CompanyLogo({
           src={logoSrc!}
           alt={companyName}
           loading={priority ? "eager" : "lazy"}
+          fetchPriority={priority ? "high" : "low"}
           decoding="async"
+          draggable={false}
           onError={() => setFailed(true)}
           className={`h-full w-full object-contain ${
             isInvertDetail

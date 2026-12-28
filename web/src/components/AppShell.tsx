@@ -5,17 +5,9 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
   ArrowRight,
-  Layers,
   Search,
   X,
 } from "lucide-react";
-import { AccountMenu } from "@/components/AccountMenu";
-import {
-  SaveRibbonIcon,
-  requestSignUp,
-  useAuth,
-} from "@/components/AddToListRibbon";
-import { SignUpDrawer } from "@/components/SignUpDrawer";
 import { CompanyLogo } from "@/components/CompanyLogo";
 import SwitchButton from "@/components/kokonutui/switch-button";
 import { useScrollLock } from "@/lib/useScrollLock";
@@ -90,7 +82,6 @@ export function AppShell({
   const [query, setQuery] = useState("");
   const [activeIndex, setActiveIndex] = useState(0);
   const [theme, setTheme] = useState<"dark" | "light">("dark");
-  const { user } = useAuth();
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -205,71 +196,118 @@ export function AppShell({
 
   return (
     <div className="relative min-h-screen flex flex-col bg-[var(--bg-canvas)] text-[var(--text-primary)]">
-      {/* Desktop: GoDiverge-inspired whisper-quiet floating chrome */}
-      <header className="hidden md:flex pointer-events-none fixed inset-x-0 top-0 z-50 px-5 pt-4 lg:px-7">
-        <div className="flex w-full items-center justify-between gap-4">
-          {/* Left: Bare signature scripr.in wordmark (no pill) */}
+      {/* Unified Institutional Top Bar (single razor-slim bar on both mobile & desktop) */}
+      <header className="fixed inset-x-0 top-0 z-50 border-b border-[var(--border-subtle)] bg-[var(--bg-canvas)]/82 backdrop-blur-xl">
+        <div className="mx-auto flex h-[52px] md:h-14 w-full max-w-[1200px] items-center justify-between gap-4 px-4 md:px-6">
+          {/* Left: Signature scripr.in wordmark (links Home) */}
           <Link
             href="/"
-            className="pointer-events-auto group inline-flex items-center px-0.5 py-1 transition-opacity hover:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--border-strong)] rounded-[4px]"
+            aria-label="scripr.in home"
+            className="inline-flex items-center py-1 transition-opacity hover:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--border-strong)] rounded-[6px]"
           >
-            <BrandWordmark className="text-[19px]" />
+            <BrandWordmark className="text-[18px] md:text-[19px]" />
           </Link>
 
-          {/* Right: Floating desktop navigation pill + 3-bar menu button */}
-          <div className="pointer-events-auto flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => {
-                if (!user) {
-                  requestSignUp();
-                  return;
-                }
-                router.push("/saved");
-              }}
-              aria-label="Saved stocks"
-              title="Saved stocks"
-              aria-current={pathname.startsWith("/saved") ? "page" : undefined}
-              className={`pressable inline-flex h-8 items-center justify-center gap-1.5 rounded-[4px] border px-3 text-[12px] font-medium backdrop-blur-md transition-colors cursor-pointer ${
-                pathname.startsWith("/saved")
-                  ? "border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-canvas)]"
-                  : "border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-primary)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)]"
-              }`}
-            >
-              <SaveRibbonIcon
-                filled={pathname.startsWith("/saved")}
-                className="h-[13px] w-[10px] shrink-0"
-              />
-              <span>Saved</span>
-            </button>
-
+          {/* Center (Desktop): Quiet editorial navigation */}
+          <nav
+            aria-label="Primary navigation"
+            className="hidden md:flex items-center gap-7"
+          >
             <Link
               href="/sectors"
-              prefetch={false}
-              aria-label="Sectors and index analysis"
               aria-current={pathname.startsWith("/sectors") ? "page" : undefined}
-              className={`pressable inline-flex h-8 items-center justify-center gap-1.5 rounded-[4px] border px-3 text-[12px] font-medium backdrop-blur-md transition-colors ${
+              className={`relative py-1 text-[13.5px] font-medium tracking-[-0.01em] transition-colors ${
                 pathname.startsWith("/sectors")
-                  ? "border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-canvas)]"
-                  : "border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-primary)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)]"
+                  ? "text-[var(--text-primary)]"
+                  : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
               }`}
             >
-              <Layers className="h-3.5 w-3.5 shrink-0" />
               <span>Sectors</span>
+              {pathname.startsWith("/sectors") && (
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-x-0 -bottom-[17px] h-[1.5px] bg-[var(--text-primary)]"
+                />
+              )}
             </Link>
 
             <Link
               href="/search"
-              aria-label="Search Nifty 500 stocks"
               aria-current={pathname.startsWith("/search") ? "page" : undefined}
-              className={`pressable inline-flex h-8 items-center justify-center gap-1.5 rounded-[4px] border px-3 text-[12px] font-medium backdrop-blur-md transition-colors ${
+              className={`relative py-1 text-[13.5px] font-medium tracking-[-0.01em] transition-colors ${
                 pathname.startsWith("/search")
-                  ? "border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-canvas)]"
-                  : "border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-primary)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)]"
+                  ? "text-[var(--text-primary)]"
+                  : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
               }`}
             >
-              <Search className="h-3.5 w-3.5 shrink-0" />
-              <span>Search</span>
+              <span>Stocks</span>
+              {pathname.startsWith("/search") && (
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-x-0 -bottom-[17px] h-[1.5px] bg-[var(--text-primary)]"
+                />
+              )}
+            </Link>
+          </nav>
+
+          {/* Right (Desktop): Subtle command search + borderless theme switch */}
+          <div className="hidden md:flex items-center gap-2">
+            <button
+              type="button"
+              onClick={openSearch}
+              aria-label="Search Nifty 500 stocks"
+              className="pressable inline-flex h-8 w-[196px] items-center justify-between gap-2 rounded-[8px] border border-[var(--border-subtle)] bg-[var(--bg-surface)]/80 px-2.5 text-[12.5px] text-[var(--text-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-secondary)] cursor-pointer"
+            >
+              <span className="inline-flex items-center gap-2 truncate">
+                <Search className="h-3.5 w-3.5 shrink-0" />
+                <span>Search stocks…</span>
+              </span>
+              <kbd className="font-mono text-[10px] text-[var(--text-muted)]/80">/</kbd>
+            </button>
+
+            <SwitchButton
+              size="sm"
+              showLabel={false}
+              theme={theme}
+              onThemeChange={applyTheme}
+              className="!rounded-[8px] border-transparent bg-transparent text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] dark:border-transparent dark:bg-transparent dark:text-[var(--text-secondary)] dark:hover:bg-[var(--bg-elevated)] dark:hover:text-[var(--text-primary)] shadow-none"
+            />
+          </div>
+
+          {/* Right (Mobile): Ultra-clean single-row editorial nav (Sectors · Search · Theme) */}
+          <nav
+            aria-label="Primary mobile navigation"
+            className="flex md:hidden items-center gap-1"
+          >
+            <Link
+              href="/sectors"
+              aria-current={pathname.startsWith("/sectors") ? "page" : undefined}
+              className={`relative inline-flex h-9 items-center px-2.5 text-[13.5px] font-medium tracking-[-0.01em] transition-colors ${
+                pathname.startsWith("/sectors")
+                  ? "text-[var(--text-primary)]"
+                  : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+              }`}
+            >
+              <span>Sectors</span>
+              {pathname.startsWith("/sectors") && (
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-x-2.5 bottom-[5px] h-[1.5px] rounded-full bg-[var(--text-primary)]"
+                />
+              )}
+            </Link>
+
+            <Link
+              href="/search"
+              aria-label="Search stocks"
+              aria-current={pathname.startsWith("/search") ? "page" : undefined}
+              className={`pressable inline-flex h-9 w-9 items-center justify-center rounded-[8px] transition-colors ${
+                pathname.startsWith("/search")
+                  ? "bg-[var(--bg-elevated)] text-[var(--text-primary)]"
+                  : "text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
+              }`}
+            >
+              <Search className="h-[17px] w-[17px] shrink-0" />
             </Link>
 
             <SwitchButton
@@ -277,106 +315,17 @@ export function AppShell({
               showLabel={false}
               theme={theme}
               onThemeChange={applyTheme}
-              className="rounded-[4px] border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-primary)] backdrop-blur-md hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] dark:border-[var(--border-subtle)] dark:bg-[var(--bg-glass)] dark:text-[var(--text-primary)] dark:hover:border-[var(--border-strong)] dark:hover:bg-[var(--bg-elevated)] shadow-none"
+              className="!h-9 !w-9 !rounded-[8px] border-transparent bg-transparent text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] dark:border-transparent dark:bg-transparent dark:text-[var(--text-secondary)] dark:hover:bg-[var(--bg-elevated)] dark:hover:text-[var(--text-primary)] shadow-none"
             />
-
-            <AccountMenu
-              theme={theme}
-              onThemeChange={applyTheme}
-              surface="glass"
-            />
-
-          </div>
+          </nav>
         </div>
       </header>
-
-      {/* Mobile: Clean frosted top strip (logo goes Home, theme switch on right) */}
-      <header className="md:hidden fixed inset-x-0 top-0 z-50 flex h-12 items-center justify-between border-b border-[var(--border-subtle)] bg-[var(--bg-glass)] px-3.5 backdrop-blur-md">
-        <Link href="/" className="flex items-center">
-          <BrandWordmark className="text-[17px]" />
-        </Link>
-        <div className="flex items-center gap-1.5">
-          <SwitchButton
-            size="sm"
-            showLabel={false}
-            theme={theme}
-            onThemeChange={applyTheme}
-            className="rounded-[4px] border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] dark:border-[var(--border-subtle)] dark:bg-[var(--bg-surface)] dark:text-[var(--text-primary)] dark:hover:border-[var(--border-strong)] dark:hover:bg-[var(--bg-elevated)] shadow-none"
-          />
-          <AccountMenu
-            theme={theme}
-            onThemeChange={applyTheme}
-            surface="solid"
-          />
-        </div>
-      </header>
-
-      {/* Mobile: Floating bottom navigation pill (Sectors · Search · Saved) */}
-      <nav
-        aria-label="Primary mobile navigation"
-        className="md:hidden pointer-events-none fixed inset-x-0 bottom-[max(1rem,env(safe-area-inset-bottom))] z-50 flex justify-center px-3"
-      >
-        <div className="pointer-events-auto inline-flex items-center gap-0.5 rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-glass)] p-1.5 shadow-[var(--shadow-float)] backdrop-blur-xl">
-          <Link
-            href="/sectors"
-            prefetch={false}
-            aria-label="Sectors"
-            aria-current={pathname.startsWith("/sectors") ? "page" : undefined}
-            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-2.5 sm:px-3.5 text-[12px] font-medium transition-colors ${
-              pathname.startsWith("/sectors")
-                ? "bg-[var(--text-primary)] text-[var(--bg-canvas)]"
-                : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
-            }`}
-          >
-            <Layers className="h-4 w-4 shrink-0" />
-            <span>Sectors</span>
-          </Link>
-
-          <Link
-            href="/search"
-            aria-label="Search"
-            aria-current={pathname.startsWith("/search") ? "page" : undefined}
-            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-2.5 sm:px-3.5 text-[12px] font-medium transition-colors ${
-              pathname.startsWith("/search")
-                ? "bg-[var(--text-primary)] text-[var(--bg-canvas)]"
-                : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
-            }`}
-          >
-            <Search className="h-4 w-4 shrink-0" />
-            <span>Search</span>
-          </Link>
-
-          <button
-            type="button"
-            onClick={() => {
-              if (!user) {
-                requestSignUp();
-                return;
-              }
-              router.push("/saved");
-            }}
-            aria-label="Saved"
-            aria-current={pathname.startsWith("/saved") ? "page" : undefined}
-            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-2.5 sm:px-3.5 text-[12px] font-medium transition-colors cursor-pointer ${
-              pathname.startsWith("/saved")
-                ? "bg-[var(--text-primary)] text-[var(--bg-canvas)]"
-                : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
-            }`}
-          >
-            <SaveRibbonIcon
-              filled={pathname.startsWith("/saved")}
-              className="h-[14px] w-[11px] shrink-0"
-            />
-            <span>Saved</span>
-          </button>
-        </div>
-      </nav>
 
       {/* Main Content */}
-      <main className="relative z-[1] flex-1 w-full pt-12 md:pt-0">{children}</main>
+      <main className="relative z-[1] flex-1 w-full pt-[52px] md:pt-0">{children}</main>
 
       {/* Minimal Editorial Footer */}
-      <footer className="relative z-[1] mt-auto border-t border-[var(--border-subtle)] py-8 pb-24 md:pb-8 text-[11px] text-[var(--text-muted)]">
+      <footer className="relative z-[1] mt-auto border-t border-[var(--border-subtle)] py-8 pb-10 md:pb-8 text-[11px] text-[var(--text-muted)]">
         <div className="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-3 px-4 sm:px-6 text-center sm:text-left">
           <div className="flex items-center gap-4">
             <BrandWordmark className="text-[15px] opacity-80" />
@@ -558,8 +507,6 @@ export function AppShell({
           </div>
         </div>
       )}
-      {/* Smooth Sign-Up Drawer for Saved Watchlist */}
-      <SignUpDrawer />
     </div>
   );
 }

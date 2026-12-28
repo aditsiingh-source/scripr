@@ -74,9 +74,11 @@ function buildSmoothCurve(pts: { x: number; y: number }[]): string {
 export function IndexAnatomySection({
   indices,
   onSelectSector,
+  onBeforeOpenStock,
 }: {
   indices: IndexAnatomy[];
   onSelectSector: (name: string) => void;
+  onBeforeOpenStock?: () => void;
 }) {
   const visibleIndices = useMemo(
     () => indices.filter((idx) => idx.id !== "NIFTYNEXT50"),
@@ -469,8 +471,8 @@ export function IndexAnatomySection({
                   <Link
                     key={h.symbol}
                     href={`/stock/${h.symbol}`}
-                    prefetch={false}
-                    className="group flex sm:flex-col items-center sm:items-stretch justify-between gap-3.5 rounded-[14px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3.5 sm:p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] active:scale-[0.985]"
+                    onClick={() => onBeforeOpenStock?.()}
+                    className="obsidian-plate pressable group flex sm:flex-col items-center sm:items-stretch justify-between gap-3.5 rounded-[4px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3.5 sm:p-4 transition-all duration-150 hover:-translate-y-0.5 hover:border-[var(--border-strong)] active:scale-[0.975]"
                   >
                     <div className="flex items-start justify-between gap-2.5 min-w-0 flex-1 sm:flex-none">
                       <div className="flex items-center sm:flex-col sm:items-start gap-3 sm:gap-2.5 min-w-0">

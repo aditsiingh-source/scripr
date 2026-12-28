@@ -20,9 +20,9 @@ export async function generateMetadata({
 }) {
   const { symbol } = await params;
   const stock = getStockDetail(symbol);
-  if (!stock) return { title: "Deep Dive Not Found — scripr.in" };
+  if (!stock) return { title: "Deep Dive Not Found" };
   return {
-    title: `${stock.meta.symbol} Deep Dive — Financials & Valuation | scripr.in`,
+    title: `${stock.meta.symbol} Deep Dive — Financials & Valuation`,
     description: `4-year audited statements, CSV export, and valuation sandbox for ${stock.meta.company_name}.`,
   };
 }

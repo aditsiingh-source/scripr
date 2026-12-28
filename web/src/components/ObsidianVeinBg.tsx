@@ -79,7 +79,9 @@ export function ObsidianVeinBg({
         src={v.srcDark}
         alt=""
         loading="eager"
-        decoding="async"
+        fetchPriority="high"
+        decoding="sync"
+        draggable={false}
         className="obs-photo-dark h-full w-full object-cover"
         style={imgStyle}
       />
@@ -88,7 +90,9 @@ export function ObsidianVeinBg({
         src={v.srcLight}
         alt=""
         loading="eager"
-        decoding="async"
+        fetchPriority="high"
+        decoding="sync"
+        draggable={false}
         className="obs-photo-light h-full w-full object-cover"
         style={imgStyle}
       />

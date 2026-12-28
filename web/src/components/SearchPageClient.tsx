@@ -3,13 +3,8 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { Check, ChevronDown, RotateCcw, Search, SlidersHorizontal, X } from "lucide-react";
-import {
-  SaveRibbonIcon,
-  requestSignUp,
-  useAuth,
-  useWatchlist,
-} from "@/components/AddToListRibbon";
 import { CompanyLogo } from "@/components/CompanyLogo";
 import { fmtPrice } from "@/lib/format";
 import { shortCompanyName } from "@/lib/story";
@@ -236,8 +231,7 @@ function matchesCap(val: number | null, bucket: CapBucket): boolean {
 }
 
 export function SearchPageClient({ stocks }: { stocks: IndexStockSummary[] }) {
-  const { user } = useAuth();
-  const { symbols: watchlist, toggle: toggleWatchlist } = useWatchlist();
+  const router = useRouter();
   const [query, setQuery] = useState("");
   const [selectedIndex, setSelectedIndex] = useState("NIFTY500");
   const [selectedCap, setSelectedCap] = useState<CapBucket>("All");
@@ -604,13 +598,14 @@ export function SearchPageClient({ stocks }: { stocks: IndexStockSummary[] }) {
         ) : (
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-3">
           {shown.map((stock) => {
-            const isSaved = Boolean(user) && watchlist.includes(stock.symbol.toUpperCase());
             return (
               <Link
                 key={stock.symbol}
                 data-search-card={stock.symbol}
                 href={`/stock/${stock.symbol}`}
                 prefetch={false}
+                onPointerEnter={() => router.prefetch(`/stock/${stock.symbol}`)}
+                onTouchStart={() => router.prefetch(`/stock/${stock.symbol}`)}
                 onClick={() => {
                   try {
                     window.sessionStorage.setItem(
@@ -631,7 +626,7 @@ export function SearchPageClient({ stocks }: { stocks: IndexStockSummary[] }) {
                     );
                   } catch {}
                 }}
-                className="obsidian-plate pressable group relative flex items-center gap-2.5 rounded-[4px] p-2.5 sm:p-3 pr-10 sm:pr-11 hover:-translate-y-0.5 hover:border-[var(--border-strong)]"
+                className="obsidian-plate pressable group relative flex items-center gap-2.5 rounded-[4px] p-2.5 sm:p-3 hover:-translate-y-0.5 hover:border-[var(--border-strong)]"
               >
                 <div className="flex min-w-0 items-center gap-2.5">
                   <CompanyLogo
@@ -649,28 +644,6 @@ export function SearchPageClient({ stocks }: { stocks: IndexStockSummary[] }) {
                     </div>
                   </div>
                 </div>
-                <button
-                  type="button"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    if (!user) {
-                      requestSignUp(stock.symbol);
-                      return;
-                    }
-                    toggleWatchlist(stock.symbol);
-                  }}
-                  aria-pressed={isSaved}
-                  aria-label={isSaved ? `Remove ${stock.symbol} from saved` : `Save ${stock.symbol}`}
-                  title={isSaved ? "Saved" : "Save"}
-                  className={`absolute -top-[1px] right-3 sm:right-3.5 inline-flex items-start justify-center transition-colors cursor-pointer ${
-                    isSaved
-                      ? "text-[var(--text-primary)]"
-                      : "text-[var(--text-muted)] hover:text-[var(--text-primary)]"
-                  }`}
-                >
-                  <SaveRibbonIcon filled={isSaved} className="h-[22px] w-[17px]" />
-                </button>
               </Link>
             );
           })}
