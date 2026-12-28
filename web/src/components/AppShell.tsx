@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
   ArrowRight,
-  Home,
+  Layers,
   Search,
   X,
 } from "lucide-react";
@@ -18,6 +18,7 @@ import {
 import { SignUpDrawer } from "@/components/SignUpDrawer";
 import { CompanyLogo } from "@/components/CompanyLogo";
 import SwitchButton from "@/components/kokonutui/switch-button";
+import { useScrollLock } from "@/lib/useScrollLock";
 
 export interface SearchTicker {
   symbol: string;
@@ -122,8 +123,6 @@ export function AppShell({
     setTheme(next);
   }, []);
 
-  const isHome = pathname === "/";
-
   const matches = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) {
@@ -194,6 +193,8 @@ export function AppShell({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [searchOpen, openSearch, closeSearch]);
 
+  useScrollLock(searchOpen);
+
   useEffect(() => {
     if (searchOpen) {
       const id = window.setTimeout(() => inputRef.current?.focus(), 20);
@@ -241,6 +242,21 @@ export function AppShell({
               />
               <span>Saved</span>
             </button>
+
+            <Link
+              href="/sectors"
+              prefetch={false}
+              aria-label="Sectors and index analysis"
+              aria-current={pathname.startsWith("/sectors") ? "page" : undefined}
+              className={`pressable inline-flex h-8 items-center justify-center gap-1.5 rounded-[4px] border px-3 text-[12px] font-medium backdrop-blur-md transition-colors ${
+                pathname.startsWith("/sectors")
+                  ? "border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-canvas)]"
+                  : "border-[var(--border-subtle)] bg-[var(--bg-glass)] text-[var(--text-primary)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)]"
+              }`}
+            >
+              <Layers className="h-3.5 w-3.5 shrink-0" />
+              <span>Sectors</span>
+            </Link>
 
             <Link
               href="/search"
@@ -295,37 +311,38 @@ export function AppShell({
         </div>
       </header>
 
-      {/* Mobile: Floating bottom navigation pill (Home · Search · Saved) */}
+      {/* Mobile: Floating bottom navigation pill (Sectors · Search · Saved) */}
       <nav
         aria-label="Primary mobile navigation"
-        className="md:hidden pointer-events-none fixed inset-x-0 bottom-[max(1rem,env(safe-area-inset-bottom))] z-50 flex justify-center px-4"
+        className="md:hidden pointer-events-none fixed inset-x-0 bottom-[max(1rem,env(safe-area-inset-bottom))] z-50 flex justify-center px-3"
       >
-        <div className="pointer-events-auto inline-flex items-center gap-1 rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-glass)] p-1.5 shadow-[var(--shadow-float)] backdrop-blur-xl">
+        <div className="pointer-events-auto inline-flex items-center gap-0.5 rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-glass)] p-1.5 shadow-[var(--shadow-float)] backdrop-blur-xl">
           <Link
-            href="/"
-            aria-label="Home"
-            aria-current={isHome ? "page" : undefined}
-            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-3.5 text-[12px] font-medium transition-colors ${
-              isHome
+            href="/sectors"
+            prefetch={false}
+            aria-label="Sectors"
+            aria-current={pathname.startsWith("/sectors") ? "page" : undefined}
+            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-2.5 sm:px-3.5 text-[12px] font-medium transition-colors ${
+              pathname.startsWith("/sectors")
                 ? "bg-[var(--text-primary)] text-[var(--bg-canvas)]"
                 : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
             }`}
           >
-            <Home className="h-4 w-4" />
-            <span>Home</span>
+            <Layers className="h-4 w-4 shrink-0" />
+            <span>Sectors</span>
           </Link>
 
           <Link
             href="/search"
             aria-label="Search"
             aria-current={pathname.startsWith("/search") ? "page" : undefined}
-            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-3.5 text-[12px] font-medium transition-colors ${
+            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-2.5 sm:px-3.5 text-[12px] font-medium transition-colors ${
               pathname.startsWith("/search")
                 ? "bg-[var(--text-primary)] text-[var(--bg-canvas)]"
                 : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
             }`}
           >
-            <Search className="h-4 w-4" />
+            <Search className="h-4 w-4 shrink-0" />
             <span>Search</span>
           </Link>
 
@@ -340,7 +357,7 @@ export function AppShell({
             }}
             aria-label="Saved"
             aria-current={pathname.startsWith("/saved") ? "page" : undefined}
-            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-3.5 text-[12px] font-medium transition-colors cursor-pointer ${
+            className={`pressable inline-flex h-9 items-center gap-1.5 rounded-[4px] px-2.5 sm:px-3.5 text-[12px] font-medium transition-colors cursor-pointer ${
               pathname.startsWith("/saved")
                 ? "bg-[var(--text-primary)] text-[var(--bg-canvas)]"
                 : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
@@ -348,7 +365,7 @@ export function AppShell({
           >
             <SaveRibbonIcon
               filled={pathname.startsWith("/saved")}
-              className="h-[14px] w-[11px]"
+              className="h-[14px] w-[11px] shrink-0"
             />
             <span>Saved</span>
           </button>
@@ -364,7 +381,10 @@ export function AppShell({
           <div className="flex items-center gap-4">
             <BrandWordmark className="text-[15px] opacity-80" />
             <span className="hidden sm:inline text-[var(--border-strong)]">·</span>
-            <nav aria-label="Legal" className="flex items-center gap-3">
+            <nav aria-label="Footer links" className="flex items-center gap-3">
+              <Link href="/sectors" prefetch={false} className="hover:text-[var(--text-primary)] transition-colors">
+                Sectors
+              </Link>
               <Link href="/privacy" className="hover:text-[var(--text-primary)] transition-colors">
                 Privacy
               </Link>
@@ -418,19 +438,19 @@ export function AppShell({
         </div>
       </footer>
 
-      {/* Instant 50-Stock Search Modal — mounted only when open (zero idle full-screen backdrop-blur layer) */}
+      {/* Instant 500-Stock Search Modal — mounted only when open */}
       {searchOpen && (
         <div
           data-open={true}
-          className="fixed inset-0 z-50 flex items-start justify-center px-3 pt-16 sm:pt-24 backdrop-blur-md"
+          className="fixed inset-0 z-[110] flex items-start justify-center px-3 pt-16 sm:pt-24 backdrop-blur-md touch-none overscroll-none"
           style={{ backgroundColor: "var(--modal-scrim)" }}
           onClick={closeSearch}
           role="dialog"
           aria-modal="true"
-          aria-label="Search Nifty 100 stocks"
+          aria-label="Search Nifty 500 stocks"
         >
           <div
-            className="drawer-reveal w-full max-w-xl overflow-hidden rounded-[4px] studio-card border-[var(--border-strong)] shadow-2xl"
+            className="drawer-reveal w-full max-w-xl overflow-hidden rounded-[4px] studio-card border-[var(--border-strong)] shadow-2xl touch-auto"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center gap-3 border-b border-[var(--border-subtle)] px-4 py-3.5">
@@ -477,7 +497,7 @@ export function AppShell({
               </button>
             </div>
 
-            <div className="max-h-[60vh] overflow-y-auto py-2">
+            <div className="max-h-[60vh] overflow-y-auto overscroll-contain py-2">
               {query.trim() && (
                 <div className="px-4 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--text-muted)]">
                   Matches ({matches.length})
@@ -486,7 +506,7 @@ export function AppShell({
 
               {matches.length === 0 ? (
                 <div className="px-4 py-8 text-center text-sm text-[var(--text-muted)]">
-                  No Nifty 100 company matched &ldquo;{query}&rdquo;.
+                  No Nifty 500 company matched &ldquo;{query}&rdquo;.
                 </div>
               ) : (
                 matches.map((t, idx) => {

@@ -22,6 +22,7 @@ import {
   getStockHookFromSummary,
   shortCompanyName,
 } from "@/lib/story";
+import { useScrollLock } from "@/lib/useScrollLock";
 import type { IndexStockSummary, NiftyIndexPayload } from "@/lib/types";
 
 export interface StudioStockExtra {
@@ -179,6 +180,7 @@ function FilterMenu({
 }) {
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
+  const [mobileLocked, setMobileLocked] = useState(false);
   const [popoverPos, setPopoverPos] = useState<{ top: number; left: number } | null>(null);
   const wrapRef = useRef<HTMLDivElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
@@ -186,6 +188,12 @@ function FilterMenu({
   useEffect(() => {
     setMounted(true);
   }, []);
+
+  useEffect(() => {
+    setMobileLocked(open && typeof window !== "undefined" && window.innerWidth < 640);
+  }, [open]);
+
+  useScrollLock(mobileLocked);
 
   useEffect(() => {
     if (!open) return;
@@ -254,7 +262,7 @@ function FilterMenu({
           <>
             {/* Mobile backdrop */}
             <div
-              className="sm:hidden fixed inset-0 z-[90] bg-[var(--modal-scrim)] backdrop-blur-[4px]"
+              className="sm:hidden fixed inset-0 z-[115] bg-[var(--modal-scrim)] backdrop-blur-[4px] touch-none overscroll-none"
               onClick={() => setOpen(false)}
             />
             {/* Mobile bottom-sheet / Desktop viewport-anchored popover (immune to parent overflow/transform) */}
@@ -270,10 +278,10 @@ function FilterMenu({
                     }
                   : undefined
               }
-              className="fixed inset-x-0 bottom-0 z-[100] max-h-[70svh] overflow-hidden rounded-t-[20px] border-t border-[var(--border-strong)] bg-[var(--bg-surface)] shadow-[var(--shadow-float)] sm:inset-x-auto sm:bottom-auto sm:top-[var(--pop-top)] sm:left-[var(--pop-left)] sm:w-[250px] sm:max-h-[320px] sm:rounded-[12px] sm:border sm:border-[var(--border-strong)]"
+              className="fixed inset-x-0 bottom-0 z-[120] max-h-[70svh] overflow-hidden rounded-t-[20px] border-t border-[var(--border-strong)] bg-[var(--bg-surface)] shadow-[var(--shadow-float)] sm:inset-x-auto sm:bottom-auto sm:top-[var(--pop-top)] sm:left-[var(--pop-left)] sm:w-[250px] sm:max-h-[320px] sm:rounded-[12px] sm:border sm:border-[var(--border-strong)]"
             >
               {/* Mobile sheet handle + header */}
-              <div className="sm:hidden flex flex-col items-center border-b border-[var(--border-subtle)] px-4 pt-2.5 pb-3">
+              <div className="sm:hidden flex flex-col items-center border-b border-[var(--border-subtle)] px-4 pt-2.5 pb-3 touch-none">
                 <div className="mb-2.5 h-1 w-9 rounded-full bg-[var(--border-strong)]" />
                 <div className="flex w-full items-center justify-between">
                   <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--text-muted)]">
@@ -290,7 +298,7 @@ function FilterMenu({
                 </div>
               </div>
 
-              <div className="overflow-y-auto max-h-[56svh] sm:max-h-[300px] p-1.5 pb-[max(1rem,env(safe-area-inset-bottom))] sm:pb-1.5">
+              <div className="overflow-y-auto overscroll-contain max-h-[56svh] sm:max-h-[300px] p-1.5 pb-[max(1rem,env(safe-area-inset-bottom))] sm:pb-1.5">
                 {options.map((opt) => {
                   const isSelected = opt.key === value;
                   return (

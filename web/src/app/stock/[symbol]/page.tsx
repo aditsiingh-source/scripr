@@ -85,14 +85,22 @@ export async function generateMetadata({
       siteName: "scripr.in",
       title: `${title} | scripr.in`,
       description,
-      images: [{ url: "/icon.png", width: 512, height: 512, alt: `${shortName} on scripr.in` }],
+      images: [
+        {
+          url: "/og.png",
+          width: 1200,
+          height: 630,
+          type: "image/png",
+          alt: `${shortName} on scripr.in`,
+        },
+      ],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       site: "@scripr_in",
       title: `${title} | scripr.in`,
       description,
-      images: ["/icon.png"],
+      images: ["/og.png"],
     },
   };
 }

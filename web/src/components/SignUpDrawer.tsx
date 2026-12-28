@@ -1,8 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { useRouter } from "next/navigation";
 import { Loader2, X } from "lucide-react";
+import { useScrollLock } from "@/lib/useScrollLock";
 import {
   SIGNUP_EVENT,
   saveSymbolDirect,
@@ -50,7 +52,14 @@ export function SignUpDrawer() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [gisReady, setGisReady] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const googleBtnRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  useScrollLock(open);
 
   useEffect(() => {
     const onOpen = (e: Event) => {
@@ -66,16 +75,11 @@ export function SignUpDrawer() {
 
   useEffect(() => {
     if (!open) return;
-    const prev = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape" && !loading) setOpen(false);
     };
     window.addEventListener("keydown", onKey);
-    return () => {
-      document.body.style.overflow = prev;
-      window.removeEventListener("keydown", onKey);
-    };
+    return () => window.removeEventListener("keydown", onKey);
   }, [open, loading]);
 
   const finishWithToken = useCallback(
@@ -197,11 +201,11 @@ export function SignUpDrawer() {
     }
   };
 
-  if (!open) return null;
+  if (!open || !mounted) return null;
 
-  return (
+  return createPortal(
     <div
-      className="fixed inset-0 z-[100] flex items-end sm:items-center justify-center sm:p-6"
+      className="fixed inset-0 z-[130] flex items-end sm:items-center justify-center sm:p-6 touch-none overscroll-none"
       role="dialog"
       aria-modal="true"
       aria-labelledby="scripr-login-title"
@@ -211,7 +215,7 @@ export function SignUpDrawer() {
         onClick={() => {
           if (!loading) setOpen(false);
         }}
-        className="absolute inset-0 bg-black/60 backdrop-blur-[6px] animate-fade-in"
+        className="absolute inset-0 bg-black/60 backdrop-blur-[6px] animate-fade-in touch-none"
       />
 
       {/* Corporate In-Site Login Card */}
@@ -307,6 +311,7 @@ export function SignUpDrawer() {
               Private watchlist · No spam, no investment advice.
             </div>
           </div>
-        </div>
+        </div>,
+    document.body
   );
 }

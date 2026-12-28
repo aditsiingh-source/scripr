@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import Link from "next/link";
 import { Check, ChevronDown, RotateCcw, Search, SlidersHorizontal, X } from "lucide-react";
 import {
@@ -12,6 +13,7 @@ import {
 import { CompanyLogo } from "@/components/CompanyLogo";
 import { fmtPrice } from "@/lib/format";
 import { shortCompanyName } from "@/lib/story";
+import { useScrollLock } from "@/lib/useScrollLock";
 import type { IndexStockSummary } from "@/lib/types";
 
 type SortKey = "mcap" | "name" | "price" | "pe" | "rs" | "roe" | "dividend";
@@ -71,6 +73,14 @@ function FilterSelect<T extends string>({
   const rootRef = useRef<HTMLDivElement>(null);
 
   const activeLabel = options.find((o) => o.key === value)?.label ?? value;
+
+  const [isMobileLocked, setIsMobileLocked] = useState(false);
+
+  useEffect(() => {
+    setIsMobileLocked(open && typeof window !== "undefined" && window.innerWidth < 640);
+  }, [open]);
+
+  useScrollLock(isMobileLocked);
 
   useEffect(() => {
     if (!open) return;
@@ -149,57 +159,61 @@ function FilterSelect<T extends string>({
             })}
           </div>
 
-          {/* Mobile centered themed popup (clears floating bottom pill completely) */}
-          <div
-            className="sm:hidden fixed inset-0 z-[60] flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]"
-            onClick={() => setOpen(false)}
-          >
-            <div
-              role="listbox"
-              aria-label={label}
-              onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-xs rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 py-3 shadow-[var(--shadow-float)]"
-            >
-              <div className="mb-3 flex items-center justify-between border-b border-[var(--border-subtle)] pb-2.5">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--text-secondary)]">
-                  {label}
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setOpen(false)}
-                  aria-label="Close"
-                  className="inline-flex h-7 w-7 items-center justify-center rounded-[4px] text-[var(--text-muted)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] cursor-pointer"
+          {/* Mobile centered themed popup rendered in body portal (clears floating bottom pill & locks background scroll) */}
+          {typeof document !== "undefined" &&
+            createPortal(
+              <div
+                className="sm:hidden fixed inset-0 z-[120] flex items-center justify-center bg-black/60 p-4 backdrop-blur-[2px] touch-none overscroll-none"
+                onClick={() => setOpen(false)}
+              >
+                <div
+                  role="listbox"
+                  aria-label={label}
+                  onClick={(e) => e.stopPropagation()}
+                  className="w-full max-w-xs rounded-[4px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 py-3 shadow-[var(--shadow-float)] touch-auto"
                 >
-                  <X className="h-4 w-4" />
-                </button>
-              </div>
-              <div className="max-h-[52vh] overflow-y-auto space-y-0.5">
-                {options.map((opt) => {
-                  const selected = opt.key === value;
-                  return (
+                  <div className="mb-3 flex items-center justify-between border-b border-[var(--border-subtle)] pb-2.5 touch-none">
+                    <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--text-secondary)]">
+                      {label}
+                    </span>
                     <button
-                      key={opt.key}
                       type="button"
-                      role="option"
-                      aria-selected={selected}
-                      onClick={() => {
-                        onChange(opt.key);
-                        setOpen(false);
-                      }}
-                      className={`flex w-full items-center justify-between gap-3 rounded-[4px] px-3 py-3 text-left text-[14px] transition-colors cursor-pointer ${
-                        selected
-                          ? "bg-[var(--accent-soft)] font-medium text-[var(--text-primary)]"
-                          : "text-[var(--text-secondary)] active:bg-[var(--bg-elevated)]"
-                      }`}
+                      onClick={() => setOpen(false)}
+                      aria-label="Close"
+                      className="inline-flex h-7 w-7 items-center justify-center rounded-[4px] text-[var(--text-muted)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] cursor-pointer"
                     >
-                      <span className="truncate">{opt.label}</span>
-                      {selected && <Check className="h-4 w-4 shrink-0 text-[var(--text-primary)]" />}
+                      <X className="h-4 w-4" />
                     </button>
-                  );
-                })}
-              </div>
-            </div>
-          </div>
+                  </div>
+                  <div className="max-h-[52vh] overflow-y-auto overscroll-contain space-y-0.5">
+                    {options.map((opt) => {
+                      const selected = opt.key === value;
+                      return (
+                        <button
+                          key={opt.key}
+                          type="button"
+                          role="option"
+                          aria-selected={selected}
+                          onClick={() => {
+                            onChange(opt.key);
+                            setOpen(false);
+                          }}
+                          className={`flex w-full items-center justify-between gap-3 rounded-[4px] px-3 py-3 text-left text-[14px] transition-colors cursor-pointer ${
+                            selected
+                              ? "bg-[var(--accent-soft)] font-medium text-[var(--text-primary)]"
+                              : "text-[var(--text-secondary)] active:bg-[var(--bg-elevated)]"
+                          }`}
+                        >
+                          <span className="truncate">{opt.label}</span>
+                          {selected && <Check className="h-4 w-4 shrink-0 text-[var(--text-primary)]" />}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              </div>,
+              document.body
+            )}
         </>
       )}
     </div>

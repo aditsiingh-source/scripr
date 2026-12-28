@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { createPortal } from "react-dom";
 import Link from "next/link";
 import { X } from "lucide-react";
 import {
@@ -12,12 +13,20 @@ import {
 import { CompanyLogo } from "@/components/CompanyLogo";
 import { fmtPrice } from "@/lib/format";
 import { shortCompanyName } from "@/lib/story";
+import { useScrollLock } from "@/lib/useScrollLock";
 import type { IndexStockSummary } from "@/lib/types";
 
 export function SavedPageClient({ stocks }: { stocks: IndexStockSummary[] }) {
   const { user } = useAuth();
   const { symbols, toggle } = useWatchlist();
   const [confirmRemove, setConfirmRemove] = useState<IndexStockSummary | null>(null);
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  useScrollLock(Boolean(confirmRemove));
 
   useEffect(() => {
     if (!confirmRemove) return;
@@ -134,52 +143,55 @@ export function SavedPageClient({ stocks }: { stocks: IndexStockSummary[] }) {
         </div>
       )}
 
-      {/* Delete confirmation modal */}
-      {confirmRemove && (
-        <div
-          className="fixed inset-0 z-[100] flex items-center justify-center p-4"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="remove-stock-title"
-        >
+      {/* Delete confirmation modal rendered in body portal */}
+      {mounted &&
+        confirmRemove &&
+        createPortal(
           <div
-            onClick={() => setConfirmRemove(null)}
-            className="absolute inset-0 bg-black/60 backdrop-blur-[4px]"
-          />
-          <div
-            className="drawer-reveal relative z-10 w-full max-w-[340px] rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)] p-5 shadow-[0_24px_64px_-18px_rgba(0,0,0,0.75)]"
+            className="fixed inset-0 z-[120] flex items-center justify-center p-4 touch-none overscroll-none"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="remove-stock-title"
           >
-            <h2
-              id="remove-stock-title"
-              className="font-display text-[17px] font-semibold tracking-[-0.02em] text-[var(--text-primary)]"
+            <div
+              onClick={() => setConfirmRemove(null)}
+              className="absolute inset-0 bg-black/60 backdrop-blur-[4px] touch-none"
+            />
+            <div
+              className="drawer-reveal relative z-10 w-full max-w-[340px] rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)] p-5 shadow-[0_24px_64px_-18px_rgba(0,0,0,0.75)] touch-auto"
             >
-              Remove {shortCompanyName(confirmRemove.company_name)}?
-            </h2>
-            <p className="mt-1.5 text-[13px] text-[var(--text-secondary)]">
-              This will remove <span className="font-mono text-[12px] text-[var(--text-primary)]">{confirmRemove.symbol}</span> from your saved list.
-            </p>
-            <div className="mt-5 flex items-center justify-end gap-2">
-              <button
-                type="button"
-                onClick={() => setConfirmRemove(null)}
-                className="pressable h-9 rounded-xl border border-[var(--border-subtle)] bg-transparent px-4 text-[13px] font-medium text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)] cursor-pointer"
+              <h2
+                id="remove-stock-title"
+                className="font-display text-[17px] font-semibold tracking-[-0.02em] text-[var(--text-primary)]"
               >
-                Cancel
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  toggle(confirmRemove.symbol);
-                  setConfirmRemove(null);
-                }}
-                className="pressable h-9 rounded-xl bg-[var(--signal-bear)] px-4 text-[13px] font-medium text-white transition-opacity hover:opacity-90 cursor-pointer"
-              >
-                Delete
-              </button>
+                Remove {shortCompanyName(confirmRemove.company_name)}?
+              </h2>
+              <p className="mt-1.5 text-[13px] text-[var(--text-secondary)]">
+                This will remove <span className="font-mono text-[12px] text-[var(--text-primary)]">{confirmRemove.symbol}</span> from your saved list.
+              </p>
+              <div className="mt-5 flex items-center justify-end gap-2">
+                <button
+                  type="button"
+                  onClick={() => setConfirmRemove(null)}
+                  className="pressable h-9 rounded-xl border border-[var(--border-subtle)] bg-transparent px-4 text-[13px] font-medium text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)] cursor-pointer"
+                >
+                  Cancel
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    toggle(confirmRemove.symbol);
+                    setConfirmRemove(null);
+                  }}
+                  className="pressable h-9 rounded-xl bg-[var(--signal-bear)] px-4 text-[13px] font-medium text-white transition-opacity hover:opacity-90 cursor-pointer"
+                >
+                  Delete
+                </button>
+              </div>
             </div>
-          </div>
-        </div>
-      )}
+          </div>,
+          document.body
+        )}
     </div>
   );
 }

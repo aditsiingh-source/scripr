@@ -63,15 +63,23 @@ export const metadata: Metadata = {
     title: "scripr.in — Indian Stock Screener in Plain English",
     description:
       "A calm Indian stock screener covering all 500 Nifty 500 companies — fundamental analysis made for the clarity of your mind.",
-    images: [{ url: "/icon.png", width: 512, height: 512, alt: "scripr.in" }],
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "scripr.in — Fundamental analysis made for the clarity of your mind",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     site: "@scripr_in",
     title: "scripr.in — Indian Stock Screener in Plain English",
     description:
       "Understand any Nifty 500 business in five calm minutes — story, numbers, price, and balance.",
-    images: ["/icon.png"],
+    images: ["/og.png"],
   },
   icons: {
     icon: [

@@ -17,6 +17,7 @@ import {
   useAuth,
   useWatchlist,
 } from "@/components/AddToListRibbon";
+import { useScrollLock } from "@/lib/useScrollLock";
 
 function getInitials(name: string, email: string): string {
   const source = name.trim() || email.trim();
@@ -47,6 +48,8 @@ export function AccountMenu({
   useEffect(() => {
     setMounted(true);
   }, []);
+
+  useScrollLock(confirmSignOut);
 
   useEffect(() => {
     if (!open && !confirmSignOut) return;
@@ -245,14 +248,14 @@ export function AccountMenu({
         confirmSignOut &&
         createPortal(
           <div
-            className="fixed inset-0 z-[120] flex items-center justify-center p-4"
+            className="fixed inset-0 z-[120] flex items-center justify-center p-4 touch-none overscroll-none"
             role="dialog"
             aria-modal="true"
             aria-labelledby="signout-confirm-title"
           >
             <div
               onClick={() => setConfirmSignOut(false)}
-              className="absolute inset-0 bg-black/60 backdrop-blur-[4px]"
+              className="absolute inset-0 bg-black/60 backdrop-blur-[4px] touch-none"
             />
             <div
               className="drawer-reveal relative z-10 w-full max-w-[340px] rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)] p-5 shadow-[0_24px_64px_-18px_rgba(0,0,0,0.75)]"

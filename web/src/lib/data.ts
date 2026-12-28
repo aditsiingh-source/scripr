@@ -9,6 +9,9 @@ interface CacheEntry<T> {
 
 const indexCache: { entry: CacheEntry<NiftyIndexPayload> | null } = { entry: null };
 const stockCache = new Map<string, CacheEntry<StockDetail>>();
+const benchmarkCache: { entry: CacheEntry<{ date: string; close: number }[]> | null } = {
+  entry: null,
+};
 let cachedDataDir: string | null = null;
 
 function resolveDataDir(): string {
@@ -38,7 +41,33 @@ export function getAllSymbols(): string[] {
   return getNiftyIndex().stocks.map((s) => s.symbol);
 }
 
-const VALID_SYMBOL_RE = /^[A-Z0-9&-]{1,24}$/;
+export const VALID_SYMBOL_RE = /^[A-Z0-9&-]{1,24}$/;
+
+export function getNifty500Benchmark(): { date: string; close: number }[] {
+  const filePath = path.join(resolveDataDir(), "nifty500_benchmark.json");
+  let stat: fs.Stats;
+  try {
+    stat = fs.statSync(filePath);
+  } catch {
+    return [];
+  }
+  if (benchmarkCache.entry && benchmarkCache.entry.mtimeMs === stat.mtimeMs) {
+    return benchmarkCache.entry.value;
+  }
+  try {
+    const raw = fs.readFileSync(filePath, "utf-8");
+    const parsed = JSON.parse(raw) as { bars?: { date: string; close: number }[] };
+    const bars = Array.isArray(parsed.bars)
+      ? parsed.bars.filter(
+          (b) => typeof b?.date === "string" && typeof b?.close === "number" && Number.isFinite(b.close) && b.close > 0
+        )
+      : [];
+    benchmarkCache.entry = { mtimeMs: stat.mtimeMs, value: bars };
+    return bars;
+  } catch {
+    return [];
+  }
+}
 
 export function safeJsonLd(value: unknown): string {
   return JSON.stringify(value)
