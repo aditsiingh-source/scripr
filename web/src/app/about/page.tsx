@@ -6,15 +6,15 @@ import { getNiftyIndex, safeJsonLd } from "@/lib/data";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "scripr.in — Indian stock fundamentals made easy. Learn what scripr.in is and our aim: calm, plain-English stock and sector analysis for all 500 Nifty 500 companies, free with no login.",
+    "scripr.in — Fundamental analysis, every stock explained simple. Learn what scripr.in is and our aim: calm stock and sector analysis for all 500 Nifty 500 companies, free with no login.",
   keywords: [
     "scripr",
     "scripr.in",
-    "scripr.in fundamentals made easy",
+    "every stock explained simple",
+    "fundamental analysis India",
     "Indian stock screener",
     "Nifty 500 stocks",
     "Nifty 50 fundamentals",
-    "NSE stock analysis plain English",
     "Indian sector analysis",
     "rrainbbow consultancy",
   ],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     siteName: "scripr.in",
     title: "About | scripr.in",
     description:
-      "Fundamental analysis made for the clarity of your mind — plain-English stock & sector research across all 500 Nifty 500 Indian companies.",
+      "Fundamental analysis, every stock explained simple — calm stock & sector research across all 500 Nifty 500 Indian companies.",
     images: [
       {
         url: "/og.png",
