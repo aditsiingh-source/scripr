@@ -14,30 +14,30 @@
     "website": "https://www.cmpdi.co.in",
     "employees": 2634,
     "business_summary": "Central Mine Planning & Design Institute Limited provides consultancy and support services in India and internationally. The company offers geological exploration and drilling, project planning and design, engineering, research and development, laboratory, environmental, information technology, human resource development, and specialised services, including geomatics including remote Sensing, ventilation and gas survey in mines, controlled blasting, performance evaluation of new explosives, mining electronics, mine capacity assessment, mine support design, rock mass rating non-destructive testing, management system consultancy, and measurement of coal and OBR. It also provides coal preparation, management, infrastructure civil engineering, and contract management cell services. Central Mine Planning and Design Institute Limited was incorporated in 1975 and is headquartered in Ranchi, India. Central Mine Planning and Design Institute Limited operates as a subsidiary of Coal India Limited.",
-    "fetched_at": "2026-12-25T18:53:39.649004+00:00",
+    "fetched_at": "2026-12-29T12:04:49.982995+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
-    "current_price": 216.89,
-    "previous_close": 215.33,
+    "current_price": 214.57,
+    "previous_close": 216.49,
     "market_cap_cr": null,
     "enterprise_value_cr": 13889.13,
     "shares_outstanding_cr": null,
     "fifty_two_week_high": 283.69,
     "fifty_two_week_low": 150.16,
-    "pct_from_52w_high": -23.55,
-    "pct_from_52w_low": 44.44,
+    "pct_from_52w_high": -24.36,
+    "pct_from_52w_low": 42.89,
     "beta": null,
-    "trailing_pe": 23.05,
-    "forward_pe": 20.85,
-    "price_to_book": 6.33,
+    "trailing_pe": 22.8,
+    "forward_pe": 20.63,
+    "price_to_book": 6.27,
     "price_to_sales": null,
     "ev_to_ebitda": 16.45,
-    "ev_to_revenue": 5.71,
-    "dividend_yield_pct": 1.46,
+    "ev_to_revenue": 5.72,
+    "dividend_yield_pct": 1.48,
     "payout_ratio_pct": 22.43,
     "trailing_eps": 9.41,
     "forward_eps": 10.4,
@@ -98,31 +98,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 216.89,
-      "ma30w": 221.61,
-      "ma30w_pct_diff": -2.13,
-      "ma30w_slope_4w_pct": -1.22,
-      "ma50d": 194.52,
-      "ma50d_pct_diff": 11.5,
+      "price": 214.57,
+      "ma30w": 220.85,
+      "ma30w_pct_diff": -2.84,
+      "ma30w_slope_4w_pct": -1.38,
+      "ma50d": 194.81,
+      "ma50d_pct_diff": 10.14,
       "ma200d": null,
       "ma200d_pct_diff": null,
-      "rsi14": 62.0,
+      "rsi14": 59.3,
       "cross_status": "N/A",
       "cross_since": null,
       "fifty_two_week_high": 283.69,
       "fifty_two_week_low": 150.16,
-      "pct_from_52w_high": -23.55,
-      "pct_from_52w_low": 44.44,
-      "rs_3m_vs_nifty_pct": -6.07,
-      "rs_6m_vs_nifty_pct": -17.92,
+      "pct_from_52w_high": -24.36,
+      "pct_from_52w_low": 42.89,
+      "rs_3m_vs_nifty_pct": -7.73,
+      "rs_6m_vs_nifty_pct": -26.82,
       "rs_12m_vs_nifty_pct": null,
-      "volume_ratio_20w": 3.92,
+      "volume_ratio_20w": 1.43,
       "breakout_level": 283.69,
       "support_level": null,
       "reasoning": [
-        "Price is -2.1% below a falling 30-week MA (-1.22% 4-wk slope).",
-        "6M relative return is -17.9% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 62.0 (neutral)."
+        "Price is -2.8% below a falling 30-week MA (-1.38% 4-wk slope).",
+        "6M relative return is -26.8% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 59.3 (neutral)."
       ]
     }
   },
@@ -130,19 +130,49 @@
     "pros": [
       "High net profitability (27.6% net margin).",
       "Low leverage (Debt/Equity 0.1%).",
-      "Analyst consensus mean target implies +36.0% upside."
+      "Analyst consensus mean target implies +37.5% upside."
     ],
     "cons": [
       "Contracting earnings (-8.1% YoY).",
-      "Weak technical structure (Stage 4: Declining; -2.1% vs. 30-wk MA).",
-      "Trading 23.6% below its 52-week high (overhead supply).",
-      "Lagging Nifty 500 over 6M (-23.4% relative)."
+      "Weak technical structure (Stage 4: Declining; -2.8% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-26.8% relative).",
+      "Trading 24.4% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
-    "pe": null,
-    "pb": null,
+    "pe": {
+      "label": "Trailing P/E",
+      "current": 22.8,
+      "denominator": 9.41,
+      "zone": "Fair",
+      "q10": 19.13,
+      "q30": 21.41,
+      "q50": 22.96,
+      "q70": 25.21,
+      "q90": 26.59,
+      "price_at_q10": 180.01,
+      "price_at_q30": 201.47,
+      "price_at_q50": 216.05,
+      "price_at_q70": 237.23,
+      "price_at_q90": 250.21
+    },
+    "pb": {
+      "label": "Price / Book",
+      "current": 6.27,
+      "denominator": 34.24,
+      "zone": "Fair",
+      "q10": 5.26,
+      "q30": 5.88,
+      "q50": 6.31,
+      "q70": 6.93,
+      "q90": 7.31,
+      "price_at_q10": 180.1,
+      "price_at_q30": 201.33,
+      "price_at_q50": 216.05,
+      "price_at_q70": 237.28,
+      "price_at_q90": 250.29
+    },
     "ps": null,
     "series": [
       {
@@ -224,12 +254,16 @@
       {
         "date": "2026-12-25",
         "close": 216.89
+      },
+      {
+        "date": "2027-01-01",
+        "close": 214.57
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.46,
+    "current_yield_pct": 1.48,
     "payout_ratio_pct": 22.43,
     "streak_years": 1,
     "cagr_3y_pct": null,
@@ -1027,6 +1061,20 @@
       "nifty_close": 25280.4,
       "rs_norm": 124.92,
       "nifty500_close": 23664.05
+    },
+    {
+      "date": "2027-01-01",
+      "open": 217.13,
+      "high": 221.15,
+      "low": 210.61,
+      "close": 214.57,
+      "volume": 2550435,
+      "ma30w": 220.85,
+      "ma50d": 194.81,
+      "ma200d": null,
+      "nifty_close": 25274.85,
+      "rs_norm": 123.61,
+      "nifty500_close": 23656.8
     }
   ],
   "ownership": {

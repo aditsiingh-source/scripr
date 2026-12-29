@@ -14,29 +14,29 @@
     "website": "https://www.icicilife.com",
     "employees": 18963,
     "business_summary": "ICICI Life Insurance Limited provides life insurance, annuity, pension, and health insurance products to individuals and groups in India. The company offers term, savings, unit linked, guaranteed return, child education, and retirement insurance plans; and pension fund management services. It distributes its products through individual and corporate agents, banks, and brokers, as well as through proprietary sales force (PSF) and online channels. The company was formerly known as ICICI Prudential Life Insurance Company Limited and change its name to ICICI Life Insurance Limited in September 2026. The company was incorporated in 2000 and is based in Mumbai, India. ICICI Life Insurance Limited is a subsidiary of ICICI Bank Limited.",
-    "fetched_at": "2026-12-25T18:56:50.486021+00:00",
+    "fetched_at": "2026-12-29T12:04:56.263162+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
-    "current_price": 447.25,
-    "previous_close": 446.3,
-    "market_cap_cr": 64906.29,
+    "current_price": 444.2,
+    "previous_close": 450.0,
+    "market_cap_cr": 64462.3,
     "enterprise_value_cr": 63880.79,
     "shares_outstanding_cr": 145.12,
     "fifty_two_week_high": 706.8,
     "fifty_two_week_low": 401.65,
-    "pct_from_52w_high": -36.72,
-    "pct_from_52w_low": 11.35,
+    "pct_from_52w_high": -37.15,
+    "pct_from_52w_low": 10.59,
     "beta": 0.47,
-    "trailing_pe": 36.93,
-    "forward_pe": 31.68,
-    "price_to_book": 4.76,
-    "price_to_sales": 0.98,
+    "trailing_pe": 36.68,
+    "forward_pe": 31.46,
+    "price_to_book": 4.72,
+    "price_to_sales": 0.97,
     "ev_to_ebitda": 34.69,
-    "ev_to_revenue": 1.01,
+    "ev_to_revenue": 0.96,
     "dividend_yield_pct": 0.37,
     "payout_ratio_pct": 13.58,
     "trailing_eps": 12.11,
@@ -96,31 +96,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 447.25,
-      "ma30w": 474.8,
-      "ma30w_pct_diff": -5.8,
-      "ma30w_slope_4w_pct": -2.04,
-      "ma50d": 449.43,
-      "ma50d_pct_diff": -0.49,
-      "ma200d": 496.4,
-      "ma200d_pct_diff": -9.9,
-      "rsi14": 42.1,
+      "price": 444.2,
+      "ma30w": 473.5,
+      "ma30w_pct_diff": -6.19,
+      "ma30w_slope_4w_pct": -1.67,
+      "ma50d": 449.47,
+      "ma50d_pct_diff": -1.17,
+      "ma200d": 494.61,
+      "ma200d_pct_diff": -10.19,
+      "rsi14": 40.7,
       "cross_status": "Death Cross",
       "cross_since": "2026-03-30",
       "fifty_two_week_high": 706.8,
       "fifty_two_week_low": 401.65,
-      "pct_from_52w_high": -36.72,
-      "pct_from_52w_low": 11.35,
-      "rs_3m_vs_nifty_pct": -12.65,
-      "rs_6m_vs_nifty_pct": -14.01,
-      "rs_12m_vs_nifty_pct": -28.26,
-      "volume_ratio_20w": 0.74,
+      "pct_from_52w_high": -37.15,
+      "pct_from_52w_low": 10.59,
+      "rs_3m_vs_nifty_pct": -13.58,
+      "rs_6m_vs_nifty_pct": -12.6,
+      "rs_12m_vs_nifty_pct": -30.51,
+      "volume_ratio_20w": 1.0,
       "breakout_level": 706.8,
-      "support_level": 496.4,
+      "support_level": 494.61,
       "reasoning": [
-        "Price is -5.8% below a falling 30-week MA (-2.04% 4-wk slope).",
-        "6M relative return is -14.0% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 42.1 (neutral).",
+        "Price is -6.2% below a falling 30-week MA (-1.67% 4-wk slope).",
+        "6M relative return is -12.6% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 40.7 (neutral).",
         "Death Cross active since 2026-03-30."
       ]
     }
@@ -128,594 +128,594 @@
   "pros_and_cons": {
     "pros": [
       "Strong earnings growth (+35.6% YoY).",
-      "Analyst consensus mean target implies +40.6% upside."
+      "Analyst consensus mean target implies +41.6% upside."
     ],
     "cons": [
       "Sluggish revenue growth (-11.0% YoY).",
-      "Elevated bank/financial valuation (4.76x P/B).",
+      "Elevated bank/financial valuation (4.72x P/B).",
       "Thin net profit margin (2.5%).",
-      "Weak technical structure (Stage 4: Declining; -5.8% vs. 30-wk MA).",
-      "Lagging Nifty 500 over 6M (-9.4% relative)."
+      "Weak technical structure (Stage 4: Declining; -6.2% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-12.6% relative)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 36.93,
+      "current": 36.68,
       "denominator": 12.11,
       "zone": "Cheap",
-      "q10": 37.32,
-      "q30": 42.39,
-      "q50": 45.9,
+      "q10": 37.27,
+      "q30": 42.32,
+      "q50": 45.79,
       "q70": 49.2,
       "q90": 54.52,
-      "price_at_q10": 451.95,
-      "price_at_q30": 513.34,
-      "price_at_q50": 555.85,
+      "price_at_q10": 451.34,
+      "price_at_q30": 512.5,
+      "price_at_q50": 554.52,
       "price_at_q70": 595.81,
       "price_at_q90": 660.24
     },
     "pb": {
       "label": "Price / Book",
-      "current": 4.75,
+      "current": 4.72,
       "denominator": 94.06,
       "zone": "Cheap",
       "q10": 4.8,
-      "q30": 5.46,
-      "q50": 5.91,
+      "q30": 5.45,
+      "q50": 5.9,
       "q70": 6.33,
       "q90": 7.02,
       "price_at_q10": 451.49,
-      "price_at_q30": 513.57,
-      "price_at_q50": 555.89,
+      "price_at_q30": 512.63,
+      "price_at_q50": 554.95,
       "price_at_q70": 595.4,
       "price_at_q90": 660.3
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.03,
-      "denominator": 435.59,
+      "current": 0.97,
+      "denominator": 458.3,
       "zone": "Cheap",
-      "q10": 1.04,
-      "q30": 1.18,
-      "q50": 1.28,
-      "q70": 1.37,
-      "q90": 1.52,
-      "price_at_q10": 453.01,
-      "price_at_q30": 514.0,
-      "price_at_q50": 557.56,
-      "price_at_q70": 596.76,
-      "price_at_q90": 662.1
+      "q10": 0.98,
+      "q30": 1.12,
+      "q50": 1.21,
+      "q70": 1.3,
+      "q90": 1.44,
+      "price_at_q10": 449.13,
+      "price_at_q30": 513.3,
+      "price_at_q50": 554.54,
+      "price_at_q70": 595.79,
+      "price_at_q90": 659.95
     },
     "series": [
       {
-        "date": "2021-12-24",
-        "close": 564.35
+        "date": "2021-12-31",
+        "close": 560.8
       },
       {
-        "date": "2022-01-07",
-        "close": 583.8
+        "date": "2022-01-14",
+        "close": 591.1
       },
       {
-        "date": "2022-01-21",
-        "close": 577.55
+        "date": "2022-01-28",
+        "close": 545.35
       },
       {
-        "date": "2022-02-04",
-        "close": 535.8
+        "date": "2022-02-11",
+        "close": 517.3
       },
       {
-        "date": "2022-02-18",
-        "close": 525.2
+        "date": "2022-02-25",
+        "close": 477.45
       },
       {
-        "date": "2022-03-04",
-        "close": 451.9
+        "date": "2022-03-11",
+        "close": 463.05
       },
       {
-        "date": "2022-03-18",
-        "close": 492.3
+        "date": "2022-03-25",
+        "close": 488.25
       },
       {
-        "date": "2022-04-01",
-        "close": 508.0
+        "date": "2022-04-08",
+        "close": 533.8
       },
       {
-        "date": "2022-04-15",
-        "close": 541.0
+        "date": "2022-04-22",
+        "close": 524.1
       },
       {
-        "date": "2022-04-29",
-        "close": 525.75
+        "date": "2022-05-06",
+        "close": 510.05
       },
       {
-        "date": "2022-05-13",
-        "close": 489.4
+        "date": "2022-05-20",
+        "close": 513.5
       },
       {
-        "date": "2022-05-27",
-        "close": 529.3
+        "date": "2022-06-03",
+        "close": 549.2
       },
       {
-        "date": "2022-06-10",
-        "close": 559.05
+        "date": "2022-06-17",
+        "close": 507.3
       },
       {
-        "date": "2022-06-24",
-        "close": 492.85
+        "date": "2022-07-01",
+        "close": 500.25
       },
       {
-        "date": "2022-07-08",
-        "close": 518.25
+        "date": "2022-07-15",
+        "close": 517.1
       },
       {
-        "date": "2022-07-22",
-        "close": 532.25
+        "date": "2022-07-29",
+        "close": 553.6
       },
       {
-        "date": "2022-08-05",
-        "close": 582.1
+        "date": "2022-08-12",
+        "close": 558.8
       },
       {
-        "date": "2022-08-19",
-        "close": 576.5
+        "date": "2022-08-26",
+        "close": 591.85
       },
       {
-        "date": "2022-09-02",
-        "close": 592.9
+        "date": "2022-09-09",
+        "close": 585.05
       },
       {
-        "date": "2022-09-16",
-        "close": 556.35
+        "date": "2022-09-23",
+        "close": 545.55
       },
       {
-        "date": "2022-09-30",
-        "close": 525.95
-      },
-      {
-        "date": "2022-10-14",
-        "close": 513.35
-      },
-      {
-        "date": "2022-10-28",
-        "close": 502.15
-      },
-      {
-        "date": "2022-11-11",
-        "close": 488.6
-      },
-      {
-        "date": "2022-11-25",
-        "close": 452.1
-      },
-      {
-        "date": "2022-12-09",
-        "close": 456.85
-      },
-      {
-        "date": "2022-12-23",
-        "close": 439.65
-      },
-      {
-        "date": "2023-01-06",
-        "close": 473.0
-      },
-      {
-        "date": "2023-01-20",
-        "close": 470.7
-      },
-      {
-        "date": "2023-02-03",
-        "close": 418.0
-      },
-      {
-        "date": "2023-02-17",
-        "close": 417.55
-      },
-      {
-        "date": "2023-03-03",
-        "close": 405.55
-      },
-      {
-        "date": "2023-03-17",
-        "close": 405.9
-      },
-      {
-        "date": "2023-03-31",
-        "close": 435.7
-      },
-      {
-        "date": "2023-04-14",
-        "close": 442.9
-      },
-      {
-        "date": "2023-04-28",
-        "close": 434.5
-      },
-      {
-        "date": "2023-05-12",
-        "close": 433.3
-      },
-      {
-        "date": "2023-05-26",
-        "close": 445.95
-      },
-      {
-        "date": "2023-06-09",
-        "close": 495.05
-      },
-      {
-        "date": "2023-06-23",
-        "close": 556.15
-      },
-      {
-        "date": "2023-07-07",
-        "close": 573.3
-      },
-      {
-        "date": "2023-07-21",
-        "close": 551.05
-      },
-      {
-        "date": "2023-08-04",
-        "close": 579.0
-      },
-      {
-        "date": "2023-08-18",
-        "close": 537.5
-      },
-      {
-        "date": "2023-09-01",
-        "close": 561.8
-      },
-      {
-        "date": "2023-09-15",
-        "close": 595.0
-      },
-      {
-        "date": "2023-09-29",
-        "close": 566.2
-      },
-      {
-        "date": "2023-10-13",
+        "date": "2022-10-07",
         "close": 522.6
       },
       {
-        "date": "2023-10-27",
-        "close": 519.0
+        "date": "2022-10-21",
+        "close": 510.0
       },
       {
-        "date": "2023-11-10",
-        "close": 530.1
+        "date": "2022-11-04",
+        "close": 514.6
       },
       {
-        "date": "2023-11-24",
-        "close": 555.45
+        "date": "2022-11-18",
+        "close": 469.7
       },
       {
-        "date": "2023-12-08",
-        "close": 543.55
+        "date": "2022-12-02",
+        "close": 482.25
       },
       {
-        "date": "2023-12-22",
-        "close": 518.95
+        "date": "2022-12-16",
+        "close": 444.35
       },
       {
-        "date": "2024-01-05",
-        "close": 541.0
+        "date": "2022-12-30",
+        "close": 451.3
       },
       {
-        "date": "2024-01-19",
-        "close": 494.6
+        "date": "2023-01-13",
+        "close": 469.55
       },
       {
-        "date": "2024-02-02",
-        "close": 506.5
+        "date": "2023-01-27",
+        "close": 465.25
       },
       {
-        "date": "2024-02-16",
-        "close": 512.05
+        "date": "2023-02-10",
+        "close": 437.55
       },
       {
-        "date": "2024-03-01",
-        "close": 539.45
+        "date": "2023-02-24",
+        "close": 399.7
       },
       {
-        "date": "2024-03-15",
-        "close": 567.75
+        "date": "2023-03-10",
+        "close": 394.0
       },
       {
-        "date": "2024-03-29",
-        "close": 608.65
+        "date": "2023-03-24",
+        "close": 420.25
       },
       {
-        "date": "2024-04-12",
-        "close": 629.0
+        "date": "2023-04-07",
+        "close": 440.95
       },
       {
-        "date": "2024-04-26",
-        "close": 566.25
+        "date": "2023-04-21",
+        "close": 444.1
       },
       {
-        "date": "2024-05-10",
-        "close": 591.75
+        "date": "2023-05-05",
+        "close": 435.7
       },
       {
-        "date": "2024-05-24",
-        "close": 579.5
+        "date": "2023-05-19",
+        "close": 425.85
       },
       {
-        "date": "2024-06-07",
-        "close": 571.4
+        "date": "2023-06-02",
+        "close": 471.8
       },
       {
-        "date": "2024-06-21",
-        "close": 604.4
+        "date": "2023-06-16",
+        "close": 534.2
       },
       {
-        "date": "2024-07-05",
-        "close": 643.0
+        "date": "2023-06-30",
+        "close": 572.5
       },
       {
-        "date": "2024-07-19",
-        "close": 643.4
+        "date": "2023-07-14",
+        "close": 587.85
       },
       {
-        "date": "2024-08-02",
-        "close": 728.6
+        "date": "2023-07-28",
+        "close": 580.45
       },
       {
-        "date": "2024-08-16",
-        "close": 720.05
+        "date": "2023-08-11",
+        "close": 560.0
       },
       {
-        "date": "2024-08-30",
-        "close": 753.15
+        "date": "2023-08-25",
+        "close": 548.05
       },
       {
-        "date": "2024-09-13",
-        "close": 755.25
+        "date": "2023-09-08",
+        "close": 556.7
       },
       {
-        "date": "2024-09-27",
-        "close": 789.5
+        "date": "2023-09-22",
+        "close": 578.2
       },
       {
-        "date": "2024-10-11",
-        "close": 742.55
+        "date": "2023-10-06",
+        "close": 559.35
       },
       {
-        "date": "2024-10-25",
-        "close": 742.85
+        "date": "2023-10-20",
+        "close": 526.2
       },
       {
-        "date": "2024-11-08",
-        "close": 710.35
+        "date": "2023-11-03",
+        "close": 520.15
       },
       {
-        "date": "2024-11-22",
-        "close": 687.2
+        "date": "2023-11-17",
+        "close": 559.85
       },
       {
-        "date": "2024-12-06",
-        "close": 674.85
+        "date": "2023-12-01",
+        "close": 558.8
       },
       {
-        "date": "2024-12-20",
-        "close": 653.9
+        "date": "2023-12-15",
+        "close": 519.2
       },
       {
-        "date": "2025-01-03",
-        "close": 673.6
+        "date": "2023-12-29",
+        "close": 534.85
       },
       {
-        "date": "2025-01-17",
-        "close": 645.75
+        "date": "2024-01-12",
+        "close": 529.95
       },
       {
-        "date": "2025-01-31",
-        "close": 616.0
+        "date": "2024-01-26",
+        "close": 486.3
       },
       {
-        "date": "2025-02-14",
-        "close": 582.45
+        "date": "2024-02-09",
+        "close": 521.45
       },
       {
-        "date": "2025-02-28",
-        "close": 551.6
+        "date": "2024-02-23",
+        "close": 522.85
       },
       {
-        "date": "2025-03-14",
-        "close": 536.6
+        "date": "2024-03-08",
+        "close": 583.6
       },
       {
-        "date": "2025-03-28",
-        "close": 564.35
+        "date": "2024-03-22",
+        "close": 581.85
       },
       {
-        "date": "2025-04-11",
-        "close": 552.95
+        "date": "2024-04-05",
+        "close": 620.0
       },
       {
-        "date": "2025-04-25",
-        "close": 595.8
+        "date": "2024-04-19",
+        "close": 588.15
       },
       {
-        "date": "2025-05-09",
-        "close": 581.2
+        "date": "2024-05-03",
+        "close": 576.7
       },
       {
-        "date": "2025-05-23",
-        "close": 642.2
+        "date": "2024-05-17",
+        "close": 590.2
       },
       {
-        "date": "2025-06-06",
-        "close": 636.05
+        "date": "2024-05-31",
+        "close": 545.45
       },
       {
-        "date": "2025-06-20",
-        "close": 633.75
+        "date": "2024-06-14",
+        "close": 613.7
       },
       {
-        "date": "2025-07-04",
-        "close": 650.95
+        "date": "2024-06-28",
+        "close": 605.7
       },
       {
-        "date": "2025-07-18",
-        "close": 633.8
+        "date": "2024-07-12",
+        "close": 651.15
       },
       {
-        "date": "2025-08-01",
-        "close": 601.05
+        "date": "2024-07-26",
+        "close": 724.9
       },
       {
-        "date": "2025-08-15",
-        "close": 626.6
+        "date": "2024-08-09",
+        "close": 739.25
       },
       {
-        "date": "2025-08-29",
-        "close": 599.85
+        "date": "2024-08-23",
+        "close": 731.95
       },
       {
-        "date": "2025-09-12",
-        "close": 600.8
+        "date": "2024-09-06",
+        "close": 750.65
       },
       {
-        "date": "2025-09-26",
-        "close": 585.5
+        "date": "2024-09-20",
+        "close": 768.0
       },
       {
-        "date": "2025-10-10",
-        "close": 597.7
+        "date": "2024-10-04",
+        "close": 755.75
       },
       {
-        "date": "2025-10-24",
-        "close": 601.95
+        "date": "2024-10-18",
+        "close": 745.35
       },
       {
-        "date": "2025-11-07",
-        "close": 615.35
+        "date": "2024-11-01",
+        "close": 744.95
       },
       {
-        "date": "2025-11-21",
-        "close": 610.9
+        "date": "2024-11-15",
+        "close": 693.9
       },
       {
-        "date": "2025-12-05",
+        "date": "2024-11-29",
+        "close": 699.65
+      },
+      {
+        "date": "2024-12-13",
+        "close": 685.75
+      },
+      {
+        "date": "2024-12-27",
+        "close": 656.15
+      },
+      {
+        "date": "2025-01-10",
+        "close": 644.55
+      },
+      {
+        "date": "2025-01-24",
+        "close": 590.5
+      },
+      {
+        "date": "2025-02-07",
+        "close": 600.05
+      },
+      {
+        "date": "2025-02-21",
+        "close": 574.0
+      },
+      {
+        "date": "2025-03-07",
+        "close": 549.55
+      },
+      {
+        "date": "2025-03-21",
+        "close": 581.4
+      },
+      {
+        "date": "2025-04-04",
+        "close": 556.8
+      },
+      {
+        "date": "2025-04-18",
+        "close": 595.65
+      },
+      {
+        "date": "2025-05-02",
+        "close": 607.45
+      },
+      {
+        "date": "2025-05-16",
+        "close": 615.6
+      },
+      {
+        "date": "2025-05-30",
+        "close": 662.4
+      },
+      {
+        "date": "2025-06-13",
+        "close": 629.5
+      },
+      {
+        "date": "2025-06-27",
+        "close": 647.85
+      },
+      {
+        "date": "2025-07-11",
+        "close": 660.7
+      },
+      {
+        "date": "2025-07-25",
+        "close": 618.7
+      },
+      {
+        "date": "2025-08-08",
+        "close": 610.05
+      },
+      {
+        "date": "2025-08-22",
         "close": 626.05
       },
       {
-        "date": "2025-12-19",
-        "close": 650.4
+        "date": "2025-09-05",
+        "close": 596.75
       },
       {
-        "date": "2026-01-02",
-        "close": 678.3
+        "date": "2025-09-19",
+        "close": 602.55
       },
       {
-        "date": "2026-01-16",
-        "close": 678.0
+        "date": "2025-10-03",
+        "close": 601.1
       },
       {
-        "date": "2026-01-30",
-        "close": 636.85
+        "date": "2025-10-17",
+        "close": 595.75
       },
       {
-        "date": "2026-02-13",
-        "close": 643.65
+        "date": "2025-10-31",
+        "close": 591.15
       },
       {
-        "date": "2026-02-27",
-        "close": 654.5
+        "date": "2025-11-14",
+        "close": 629.45
       },
       {
-        "date": "2026-03-13",
-        "close": 583.75
+        "date": "2025-11-28",
+        "close": 619.75
       },
       {
-        "date": "2026-03-27",
-        "close": 530.4
+        "date": "2025-12-12",
+        "close": 647.55
       },
       {
-        "date": "2026-04-10",
-        "close": 547.0
+        "date": "2025-12-26",
+        "close": 649.95
       },
       {
-        "date": "2026-04-24",
-        "close": 514.2
+        "date": "2026-01-09",
+        "close": 685.45
       },
       {
-        "date": "2026-05-08",
-        "close": 567.25
+        "date": "2026-01-23",
+        "close": 638.7
       },
       {
-        "date": "2026-05-22",
-        "close": 520.05
+        "date": "2026-02-06",
+        "close": 651.35
       },
       {
-        "date": "2026-06-05",
-        "close": 483.25
+        "date": "2026-02-20",
+        "close": 651.3
       },
       {
-        "date": "2026-06-19",
-        "close": 500.3
+        "date": "2026-03-06",
+        "close": 614.05
       },
       {
-        "date": "2026-07-03",
-        "close": 485.25
+        "date": "2026-03-20",
+        "close": 552.1
       },
       {
-        "date": "2026-07-17",
-        "close": 497.15
+        "date": "2026-04-03",
+        "close": 503.4
       },
       {
-        "date": "2026-07-31",
-        "close": 515.4
+        "date": "2026-04-17",
+        "close": 562.0
       },
       {
-        "date": "2026-08-14",
-        "close": 509.15
+        "date": "2026-05-01",
+        "close": 513.85
       },
       {
-        "date": "2026-08-28",
-        "close": 506.0
+        "date": "2026-05-15",
+        "close": 535.6
       },
       {
-        "date": "2026-09-11",
-        "close": 471.5
+        "date": "2026-05-29",
+        "close": 503.95
       },
       {
-        "date": "2026-09-25",
-        "close": 463.0
+        "date": "2026-06-12",
+        "close": 468.15
       },
       {
-        "date": "2026-10-09",
-        "close": 460.55
+        "date": "2026-06-26",
+        "close": 491.05
       },
       {
-        "date": "2026-10-23",
-        "close": 422.2
+        "date": "2026-07-10",
+        "close": 510.35
       },
       {
-        "date": "2026-11-06",
-        "close": 438.9
+        "date": "2026-07-24",
+        "close": 500.55
       },
       {
-        "date": "2026-11-20",
-        "close": 462.0
+        "date": "2026-08-07",
+        "close": 501.05
       },
       {
-        "date": "2026-12-04",
-        "close": 473.0
+        "date": "2026-08-21",
+        "close": 515.0
       },
       {
-        "date": "2026-12-18",
-        "close": 451.9
+        "date": "2026-09-04",
+        "close": 494.55
+      },
+      {
+        "date": "2026-09-18",
+        "close": 492.0
+      },
+      {
+        "date": "2026-10-02",
+        "close": 448.05
+      },
+      {
+        "date": "2026-10-16",
+        "close": 445.0
+      },
+      {
+        "date": "2026-10-30",
+        "close": 410.0
+      },
+      {
+        "date": "2026-11-13",
+        "close": 455.55
+      },
+      {
+        "date": "2026-11-27",
+        "close": 468.0
+      },
+      {
+        "date": "2026-12-11",
+        "close": 458.0
       },
       {
         "date": "2026-12-25",
         "close": 447.25
+      },
+      {
+        "date": "2027-01-01",
+        "close": 444.2
       }
     ]
   },
@@ -1028,20 +1028,6 @@
   },
   "price_history_weekly": [
     {
-      "date": "2024-07-05",
-      "open": 602.95,
-      "high": 644.85,
-      "low": 601.2,
-      "close": 643.0,
-      "volume": 11572602,
-      "ma30w": 563.14,
-      "ma50d": 586.0,
-      "ma200d": 556.72,
-      "nifty_close": 24323.85,
-      "rs_norm": 94.2,
-      "nifty500_close": 22987.65
-    },
-    {
       "date": "2024-07-12",
       "open": 641.6,
       "high": 673.7,
@@ -1052,7 +1038,7 @@
       "ma50d": 594.19,
       "ma200d": 558.84,
       "nifty_close": 24502.15,
-      "rs_norm": 94.7,
+      "rs_norm": 96.61,
       "nifty500_close": 23095.45
     },
     {
@@ -1066,7 +1052,7 @@
       "ma50d": 600.22,
       "ma200d": 560.12,
       "nifty_close": 24530.9,
-      "rs_norm": 93.47,
+      "rs_norm": 95.35,
       "nifty500_close": 22853.6
     },
     {
@@ -1080,7 +1066,7 @@
       "ma50d": 609.05,
       "ma200d": 562.69,
       "nifty_close": 24834.85,
-      "rs_norm": 104.02,
+      "rs_norm": 106.11,
       "nifty500_close": 23292.05
     },
     {
@@ -1094,7 +1080,7 @@
       "ma50d": 623.59,
       "ma200d": 566.93,
       "nifty_close": 24717.7,
-      "rs_norm": 105.05,
+      "rs_norm": 107.16,
       "nifty500_close": 23259.45
     },
     {
@@ -1108,7 +1094,7 @@
       "ma50d": 638.43,
       "ma200d": 571.74,
       "nifty_close": 24367.5,
-      "rs_norm": 108.11,
+      "rs_norm": 110.29,
       "nifty500_close": 22923.5
     },
     {
@@ -1122,7 +1108,7 @@
       "ma50d": 652.47,
       "ma200d": 575.65,
       "nifty_close": 24541.15,
-      "rs_norm": 104.56,
+      "rs_norm": 106.66,
       "nifty500_close": 23056.5
     },
     {
@@ -1136,7 +1122,7 @@
       "ma50d": 668.64,
       "ma200d": 581.02,
       "nifty_close": 24823.15,
-      "rs_norm": 105.08,
+      "rs_norm": 107.19,
       "nifty500_close": 23418.65
     },
     {
@@ -1150,7 +1136,7 @@
       "ma50d": 682.83,
       "ma200d": 586.53,
       "nifty_close": 25235.9,
-      "rs_norm": 106.35,
+      "rs_norm": 108.49,
       "nifty500_close": 23734.55
     },
     {
@@ -1164,7 +1150,7 @@
       "ma50d": 698.49,
       "ma200d": 592.26,
       "nifty_close": 24852.15,
-      "rs_norm": 107.64,
+      "rs_norm": 109.8,
       "nifty500_close": 23477.7
     },
     {
@@ -1178,7 +1164,7 @@
       "ma50d": 712.27,
       "ma200d": 597.46,
       "nifty_close": 25356.5,
-      "rs_norm": 106.14,
+      "rs_norm": 108.28,
       "nifty500_close": 23928.2
     },
     {
@@ -1192,7 +1178,7 @@
       "ma50d": 723.34,
       "ma200d": 602.44,
       "nifty_close": 25790.95,
-      "rs_norm": 106.12,
+      "rs_norm": 108.25,
       "nifty500_close": 24193.8
     },
     {
@@ -1206,7 +1192,7 @@
       "ma50d": 736.23,
       "ma200d": 608.1,
       "nifty_close": 26178.95,
-      "rs_norm": 107.47,
+      "rs_norm": 109.63,
       "nifty500_close": 24489.55
     },
     {
@@ -1220,7 +1206,7 @@
       "ma50d": 745.24,
       "ma200d": 612.5,
       "nifty_close": 25014.6,
-      "rs_norm": 107.67,
+      "rs_norm": 109.83,
       "nifty500_close": 23534.95
     },
     {
@@ -1234,7 +1220,7 @@
       "ma50d": 747.76,
       "ma200d": 617.83,
       "nifty_close": 24964.25,
-      "rs_norm": 106.0,
+      "rs_norm": 108.13,
       "nifty500_close": 23611.25
     },
     {
@@ -1248,7 +1234,7 @@
       "ma50d": 749.66,
       "ma200d": 623.37,
       "nifty_close": 24854.05,
-      "rs_norm": 106.87,
+      "rs_norm": 109.02,
       "nifty500_close": 23440.7
     },
     {
@@ -1262,7 +1248,7 @@
       "ma50d": 751.44,
       "ma200d": 628.77,
       "nifty_close": 24180.8,
-      "rs_norm": 109.48,
+      "rs_norm": 111.68,
       "nifty500_close": 22499.05
     },
     {
@@ -1276,7 +1262,7 @@
       "ma50d": 753.33,
       "ma200d": 634.03,
       "nifty_close": 24304.35,
-      "rs_norm": 109.23,
+      "rs_norm": 111.43,
       "nifty500_close": 22823.55
     },
     {
@@ -1290,7 +1276,7 @@
       "ma50d": 751.77,
       "ma200d": 638.81,
       "nifty_close": 24148.2,
-      "rs_norm": 104.83,
+      "rs_norm": 106.94,
       "nifty500_close": 22645.65
     },
     {
@@ -1304,7 +1290,7 @@
       "ma50d": 746.74,
       "ma200d": 642.88,
       "nifty_close": 23532.7,
-      "rs_norm": 105.08,
+      "rs_norm": 107.19,
       "nifty500_close": 21963.1
     },
     {
@@ -1318,7 +1304,7 @@
       "ma50d": 741.37,
       "ma200d": 646.79,
       "nifty_close": 23907.25,
-      "rs_norm": 102.44,
+      "rs_norm": 104.5,
       "nifty500_close": 22225.55
     },
     {
@@ -1332,7 +1318,7 @@
       "ma50d": 735.16,
       "ma200d": 651.26,
       "nifty_close": 24131.1,
-      "rs_norm": 103.32,
+      "rs_norm": 105.4,
       "nifty500_close": 22687.0
     },
     {
@@ -1346,7 +1332,7 @@
       "ma50d": 726.38,
       "ma200d": 655.32,
       "nifty_close": 24677.8,
-      "rs_norm": 97.45,
+      "rs_norm": 99.41,
       "nifty500_close": 23312.1
     },
     {
@@ -1360,7 +1346,7 @@
       "ma50d": 717.13,
       "ma200d": 659.66,
       "nifty_close": 24768.3,
-      "rs_norm": 98.67,
+      "rs_norm": 100.65,
       "nifty500_close": 23358.95
     },
     {
@@ -1374,7 +1360,7 @@
       "ma50d": 708.53,
       "ma200d": 663.28,
       "nifty_close": 23587.5,
-      "rs_norm": 98.79,
+      "rs_norm": 100.78,
       "nifty500_close": 22319.4
     },
     {
@@ -1388,7 +1374,7 @@
       "ma50d": 702.01,
       "ma200d": 665.74,
       "nifty_close": 23813.4,
-      "rs_norm": 98.19,
+      "rs_norm": 100.17,
       "nifty500_close": 22445.2
     },
     {
@@ -1402,7 +1388,7 @@
       "ma50d": 693.83,
       "ma200d": 667.66,
       "nifty_close": 24004.75,
-      "rs_norm": 100.0,
+      "rs_norm": 102.01,
       "nifty500_close": 22708.15
     },
     {
@@ -1416,7 +1402,7 @@
       "ma50d": 683.7,
       "ma200d": 669.85,
       "nifty_close": 23431.5,
-      "rs_norm": 98.03,
+      "rs_norm": 100.0,
       "nifty500_close": 21799.0
     },
     {
@@ -1430,7 +1416,7 @@
       "ma50d": 673.85,
       "ma200d": 671.29,
       "nifty_close": 23203.2,
-      "rs_norm": 99.18,
+      "rs_norm": 101.17,
       "nifty500_close": 21680.25
     },
     {
@@ -1444,7 +1430,7 @@
       "ma50d": 664.12,
       "ma200d": 671.22,
       "nifty_close": 23092.2,
-      "rs_norm": 91.13,
+      "rs_norm": 92.96,
       "nifty500_close": 21318.9
     },
     {
@@ -1458,7 +1444,7 @@
       "ma50d": 655.81,
       "ma200d": 670.68,
       "nifty_close": 23508.4,
-      "rs_norm": 93.38,
+      "rs_norm": 95.26,
       "nifty500_close": 21580.9
     },
     {
@@ -1472,7 +1458,7 @@
       "ma50d": 645.5,
       "ma200d": 670.85,
       "nifty_close": 23559.95,
-      "rs_norm": 90.76,
+      "rs_norm": 92.59,
       "nifty500_close": 21646.15
     },
     {
@@ -1486,7 +1472,7 @@
       "ma50d": 635.78,
       "ma200d": 671.23,
       "nifty_close": 22929.25,
-      "rs_norm": 90.52,
+      "rs_norm": 92.34,
       "nifty500_close": 20633.1
     },
     {
@@ -1500,7 +1486,7 @@
       "ma50d": 624.64,
       "ma200d": 671.14,
       "nifty_close": 22795.9,
-      "rs_norm": 89.73,
+      "rs_norm": 91.54,
       "nifty500_close": 20690.25
     },
     {
@@ -1514,7 +1500,7 @@
       "ma50d": 616.09,
       "ma200d": 670.54,
       "nifty_close": 22124.7,
-      "rs_norm": 88.85,
+      "rs_norm": 90.63,
       "nifty500_close": 19880.9
     },
     {
@@ -1528,7 +1514,7 @@
       "ma50d": 605.33,
       "ma200d": 669.72,
       "nifty_close": 22552.5,
-      "rs_norm": 86.84,
+      "rs_norm": 88.58,
       "nifty500_close": 20443.4
     },
     {
@@ -1542,7 +1528,7 @@
       "ma50d": 596.31,
       "ma200d": 668.98,
       "nifty_close": 22397.2,
-      "rs_norm": 85.38,
+      "rs_norm": 87.1,
       "nifty500_close": 20176.05
     },
     {
@@ -1556,7 +1542,7 @@
       "ma50d": 586.74,
       "ma200d": 669.36,
       "nifty_close": 23350.4,
-      "rs_norm": 88.73,
+      "rs_norm": 90.52,
       "nifty500_close": 21273.9
     },
     {
@@ -1570,7 +1556,7 @@
       "ma50d": 581.26,
       "ma200d": 669.72,
       "nifty_close": 23519.35,
-      "rs_norm": 85.51,
+      "rs_norm": 87.23,
       "nifty500_close": 21339.55
     },
     {
@@ -1584,7 +1570,7 @@
       "ma50d": 575.89,
       "ma200d": 669.0,
       "nifty_close": 22904.45,
-      "rs_norm": 86.63,
+      "rs_norm": 88.37,
       "nifty500_close": 20805.35
     },
     {
@@ -1598,7 +1584,7 @@
       "ma50d": 572.72,
       "ma200d": 667.99,
       "nifty_close": 22828.55,
-      "rs_norm": 86.32,
+      "rs_norm": 88.05,
       "nifty500_close": 20752.85
     },
     {
@@ -1612,7 +1598,7 @@
       "ma50d": 571.01,
       "ma200d": 667.76,
       "nifty_close": 23851.65,
-      "rs_norm": 89.0,
+      "rs_norm": 90.79,
       "nifty500_close": 21681.55
     },
     {
@@ -1626,7 +1612,7 @@
       "ma50d": 570.74,
       "ma200d": 667.25,
       "nifty_close": 24039.35,
-      "rs_norm": 88.32,
+      "rs_norm": 90.1,
       "nifty500_close": 21848.15
     },
     {
@@ -1640,7 +1626,7 @@
       "ma50d": 572.48,
       "ma200d": 666.46,
       "nifty_close": 24346.7,
-      "rs_norm": 88.91,
+      "rs_norm": 90.7,
       "nifty500_close": 22006.0
     },
     {
@@ -1654,7 +1640,7 @@
       "ma50d": 573.74,
       "ma200d": 664.93,
       "nifty_close": 24008.0,
-      "rs_norm": 86.27,
+      "rs_norm": 88.01,
       "nifty500_close": 21675.55
     },
     {
@@ -1668,7 +1654,7 @@
       "ma50d": 577.79,
       "ma200d": 663.59,
       "nifty_close": 25019.8,
-      "rs_norm": 87.68,
+      "rs_norm": 89.45,
       "nifty500_close": 22870.9
     },
     {
@@ -1682,7 +1668,7 @@
       "ma50d": 585.05,
       "ma200d": 660.98,
       "nifty_close": 24853.15,
-      "rs_norm": 92.08,
+      "rs_norm": 93.94,
       "nifty500_close": 22781.05
     },
     {
@@ -1696,7 +1682,7 @@
       "ma50d": 596.43,
       "ma200d": 659.4,
       "nifty_close": 24750.7,
-      "rs_norm": 95.37,
+      "rs_norm": 97.29,
       "nifty500_close": 22801.95
     },
     {
@@ -1710,7 +1696,7 @@
       "ma50d": 604.49,
       "ma200d": 657.36,
       "nifty_close": 25003.05,
-      "rs_norm": 90.66,
+      "rs_norm": 92.48,
       "nifty500_close": 23165.1
     },
     {
@@ -1724,7 +1710,7 @@
       "ma50d": 609.39,
       "ma200d": 654.91,
       "nifty_close": 24718.6,
-      "rs_norm": 90.75,
+      "rs_norm": 92.58,
       "nifty500_close": 22906.2
     },
     {
@@ -1738,7 +1724,7 @@
       "ma50d": 616.96,
       "ma200d": 652.21,
       "nifty_close": 25112.4,
-      "rs_norm": 89.93,
+      "rs_norm": 91.74,
       "nifty500_close": 23041.1
     },
     {
@@ -1752,7 +1738,7 @@
       "ma50d": 624.17,
       "ma200d": 649.2,
       "nifty_close": 25637.8,
-      "rs_norm": 90.05,
+      "rs_norm": 91.86,
       "nifty500_close": 23620.15
     },
     {
@@ -1766,7 +1752,7 @@
       "ma50d": 629.36,
       "ma200d": 646.71,
       "nifty_close": 25461.0,
-      "rs_norm": 91.11,
+      "rs_norm": 92.94,
       "nifty500_close": 23562.45
     },
     {
@@ -1780,7 +1766,7 @@
       "ma50d": 635.74,
       "ma200d": 644.56,
       "nifty_close": 25149.85,
-      "rs_norm": 93.62,
+      "rs_norm": 95.5,
       "nifty500_close": 23282.7
     },
     {
@@ -1794,7 +1780,7 @@
       "ma50d": 641.92,
       "ma200d": 641.35,
       "nifty_close": 24968.4,
-      "rs_norm": 90.46,
+      "rs_norm": 92.28,
       "nifty500_close": 23275.15
     },
     {
@@ -1808,7 +1794,7 @@
       "ma50d": 643.64,
       "ma200d": 637.97,
       "nifty_close": 24837.0,
-      "rs_norm": 88.77,
+      "rs_norm": 90.56,
       "nifty500_close": 23014.8
     },
     {
@@ -1822,7 +1808,7 @@
       "ma50d": 642.65,
       "ma200d": 634.68,
       "nifty_close": 24565.35,
-      "rs_norm": 87.19,
+      "rs_norm": 88.95,
       "nifty500_close": 22673.65
     },
     {
@@ -1836,7 +1822,7 @@
       "ma50d": 638.32,
       "ma200d": 631.51,
       "nifty_close": 24363.3,
-      "rs_norm": 89.23,
+      "rs_norm": 91.03,
       "nifty500_close": 22443.15
     },
     {
@@ -1850,7 +1836,7 @@
       "ma50d": 636.07,
       "ma200d": 628.94,
       "nifty_close": 24631.3,
-      "rs_norm": 90.66,
+      "rs_norm": 92.48,
       "nifty500_close": 22680.25
     },
     {
@@ -1864,7 +1850,7 @@
       "ma50d": 635.52,
       "ma200d": 625.97,
       "nifty_close": 24870.1,
-      "rs_norm": 89.71,
+      "rs_norm": 91.51,
       "nifty500_close": 22991.3
     },
     {
@@ -1878,7 +1864,7 @@
       "ma50d": 633.82,
       "ma200d": 623.75,
       "nifty_close": 24426.85,
-      "rs_norm": 87.51,
+      "rs_norm": 89.27,
       "nifty500_close": 22462.95
     },
     {
@@ -1892,7 +1878,7 @@
       "ma50d": 631.24,
       "ma200d": 621.39,
       "nifty_close": 24741.0,
-      "rs_norm": 85.95,
+      "rs_norm": 87.68,
       "nifty500_close": 22829.15
     },
     {
@@ -1906,7 +1892,7 @@
       "ma50d": 625.64,
       "ma200d": 619.19,
       "nifty_close": 25114.0,
-      "rs_norm": 85.25,
+      "rs_norm": 86.97,
       "nifty500_close": 23190.25
     },
     {
@@ -1920,7 +1906,7 @@
       "ma50d": 619.94,
       "ma200d": 617.0,
       "nifty_close": 25327.05,
-      "rs_norm": 84.78,
+      "rs_norm": 86.49,
       "nifty500_close": 23486.65
     },
     {
@@ -1934,7 +1920,7 @@
       "ma50d": 613.16,
       "ma200d": 615.01,
       "nifty_close": 24654.7,
-      "rs_norm": 84.63,
+      "rs_norm": 86.33,
       "nifty500_close": 22713.15
     },
     {
@@ -1948,7 +1934,7 @@
       "ma50d": 610.06,
       "ma200d": 613.15,
       "nifty_close": 24894.25,
-      "rs_norm": 86.05,
+      "rs_norm": 87.78,
       "nifty500_close": 23027.7
     },
     {
@@ -1962,7 +1948,7 @@
       "ma50d": 607.79,
       "ma200d": 611.46,
       "nifty_close": 25285.35,
-      "rs_norm": 84.24,
+      "rs_norm": 85.93,
       "nifty500_close": 23337.55
     },
     {
@@ -1976,7 +1962,7 @@
       "ma50d": 605.79,
       "ma200d": 609.86,
       "nifty_close": 25709.85,
-      "rs_norm": 82.58,
+      "rs_norm": 84.24,
       "nifty500_close": 23598.05
     },
     {
@@ -1990,7 +1976,7 @@
       "ma50d": 604.66,
       "ma200d": 608.61,
       "nifty_close": 25795.15,
-      "rs_norm": 83.16,
+      "rs_norm": 84.83,
       "nifty500_close": 23686.6
     },
     {
@@ -2004,7 +1990,7 @@
       "ma50d": 601.84,
       "ma200d": 607.23,
       "nifty_close": 25722.1,
-      "rs_norm": 81.9,
+      "rs_norm": 83.55,
       "nifty500_close": 23710.4
     },
     {
@@ -2018,7 +2004,7 @@
       "ma50d": 600.02,
       "ma200d": 606.55,
       "nifty_close": 25492.3,
-      "rs_norm": 86.02,
+      "rs_norm": 87.75,
       "nifty500_close": 23521.5
     },
     {
@@ -2032,7 +2018,7 @@
       "ma50d": 601.76,
       "ma200d": 606.63,
       "nifty_close": 25910.05,
-      "rs_norm": 86.57,
+      "rs_norm": 88.32,
       "nifty500_close": 23836.35
     },
     {
@@ -2046,7 +2032,7 @@
       "ma50d": 603.83,
       "ma200d": 607.14,
       "nifty_close": 26068.15,
-      "rs_norm": 83.51,
+      "rs_norm": 85.19,
       "nifty500_close": 23790.25
     },
     {
@@ -2060,7 +2046,7 @@
       "ma50d": 605.35,
       "ma200d": 607.38,
       "nifty_close": 26202.95,
-      "rs_norm": 84.29,
+      "rs_norm": 85.98,
       "nifty500_close": 23933.2
     },
     {
@@ -2074,7 +2060,7 @@
       "ma50d": 606.81,
       "ma200d": 608.12,
       "nifty_close": 26186.45,
-      "rs_norm": 85.2,
+      "rs_norm": 86.91,
       "nifty500_close": 23835.25
     },
     {
@@ -2088,7 +2074,7 @@
       "ma50d": 610.9,
       "ma200d": 609.47,
       "nifty_close": 26046.95,
-      "rs_norm": 88.6,
+      "rs_norm": 90.38,
       "nifty500_close": 23726.2
     },
     {
@@ -2102,7 +2088,7 @@
       "ma50d": 615.27,
       "ma200d": 611.32,
       "nifty_close": 25966.4,
-      "rs_norm": 89.26,
+      "rs_norm": 91.06,
       "nifty500_close": 23677.55
     },
     {
@@ -2116,7 +2102,7 @@
       "ma50d": 619.68,
       "ma200d": 613.32,
       "nifty_close": 26042.3,
-      "rs_norm": 88.94,
+      "rs_norm": 90.73,
       "nifty500_close": 23780.25
     },
     {
@@ -2130,7 +2116,7 @@
       "ma50d": 626.96,
       "ma200d": 616.28,
       "nifty_close": 26328.55,
-      "rs_norm": 91.81,
+      "rs_norm": 93.66,
       "nifty500_close": 24099.0
     },
     {
@@ -2144,7 +2130,7 @@
       "ma50d": 635.21,
       "ma200d": 619.52,
       "nifty_close": 25683.3,
-      "rs_norm": 95.11,
+      "rs_norm": 97.02,
       "nifty500_close": 23467.35
     },
     {
@@ -2158,7 +2144,7 @@
       "ma50d": 642.74,
       "ma200d": 621.66,
       "nifty_close": 25694.35,
-      "rs_norm": 94.03,
+      "rs_norm": 95.93,
       "nifty500_close": 23485.3
     },
     {
@@ -2172,7 +2158,7 @@
       "ma50d": 645.42,
       "ma200d": 623.84,
       "nifty_close": 25048.65,
-      "rs_norm": 90.87,
+      "rs_norm": 92.69,
       "nifty500_close": 22706.2
     },
     {
@@ -2186,7 +2172,7 @@
       "ma50d": 646.37,
       "ma200d": 625.5,
       "nifty_close": 25320.65,
-      "rs_norm": 89.63,
+      "rs_norm": 91.43,
       "nifty500_close": 23079.5
     },
     {
@@ -2200,7 +2186,7 @@
       "ma50d": 650.21,
       "ma200d": 627.05,
       "nifty_close": 25693.7,
-      "rs_norm": 90.34,
+      "rs_norm": 92.16,
       "nifty500_close": 23434.0
     },
     {
@@ -2214,7 +2200,7 @@
       "ma50d": 652.61,
       "ma200d": 628.06,
       "nifty_close": 25471.1,
-      "rs_norm": 90.05,
+      "rs_norm": 91.86,
       "nifty500_close": 23313.15
     },
     {
@@ -2228,7 +2214,7 @@
       "ma50d": 654.69,
       "ma200d": 629.11,
       "nifty_close": 25571.25,
-      "rs_norm": 90.77,
+      "rs_norm": 92.59,
       "nifty500_close": 23395.0
     },
     {
@@ -2242,7 +2228,7 @@
       "ma50d": 657.14,
       "ma200d": 630.82,
       "nifty_close": 25178.65,
-      "rs_norm": 92.63,
+      "rs_norm": 94.5,
       "nifty500_close": 23166.85
     },
     {
@@ -2256,7 +2242,7 @@
       "ma50d": 655.61,
       "ma200d": 631.1,
       "nifty_close": 24450.45,
-      "rs_norm": 89.5,
+      "rs_norm": 91.3,
       "nifty500_close": 22481.3
     },
     {
@@ -2270,7 +2256,7 @@
       "ma50d": 649.65,
       "ma200d": 630.08,
       "nifty_close": 23151.1,
-      "rs_norm": 89.86,
+      "rs_norm": 91.66,
       "nifty500_close": 21391.2
     },
     {
@@ -2284,7 +2270,7 @@
       "ma50d": 639.06,
       "ma200d": 628.01,
       "nifty_close": 23114.5,
-      "rs_norm": 85.12,
+      "rs_norm": 86.83,
       "nifty500_close": 21327.9
     },
     {
@@ -2298,7 +2284,7 @@
       "ma50d": 627.28,
       "ma200d": 625.94,
       "nifty_close": 22819.6,
-      "rs_norm": 82.83,
+      "rs_norm": 84.5,
       "nifty500_close": 21020.15
     },
     {
@@ -2312,7 +2298,7 @@
       "ma50d": 617.47,
       "ma200d": 624.01,
       "nifty_close": 22713.1,
-      "rs_norm": 78.98,
+      "rs_norm": 80.57,
       "nifty500_close": 20938.35
     },
     {
@@ -2326,7 +2312,7 @@
       "ma50d": 605.65,
       "ma200d": 621.49,
       "nifty_close": 24050.6,
-      "rs_norm": 81.05,
+      "rs_norm": 82.68,
       "nifty500_close": 22346.75
     },
     {
@@ -2340,7 +2326,7 @@
       "ma50d": 599.23,
       "ma200d": 619.98,
       "nifty_close": 24353.55,
-      "rs_norm": 82.24,
+      "rs_norm": 83.89,
       "nifty500_close": 22869.4
     },
     {
@@ -2354,7 +2340,7 @@
       "ma50d": 587.92,
       "ma200d": 617.1,
       "nifty_close": 23897.95,
-      "rs_norm": 76.68,
+      "rs_norm": 78.22,
       "nifty500_close": 22570.05
     },
     {
@@ -2368,7 +2354,7 @@
       "ma50d": 578.08,
       "ma200d": 614.39,
       "nifty_close": 23997.55,
-      "rs_norm": 76.31,
+      "rs_norm": 77.84,
       "nifty500_close": 22683.55
     },
     {
@@ -2382,7 +2368,7 @@
       "ma50d": 568.73,
       "ma200d": 611.37,
       "nifty_close": 24176.15,
-      "rs_norm": 83.61,
+      "rs_norm": 85.3,
       "nifty500_close": 23115.65
     },
     {
@@ -2396,7 +2382,7 @@
       "ma50d": 556.87,
       "ma200d": 609.07,
       "nifty_close": 23643.5,
-      "rs_norm": 80.73,
+      "rs_norm": 82.35,
       "nifty500_close": 22531.15
     },
     {
@@ -2410,7 +2396,7 @@
       "ma50d": 544.91,
       "ma200d": 606.45,
       "nifty_close": 23719.3,
-      "rs_norm": 78.13,
+      "rs_norm": 79.71,
       "nifty500_close": 22651.3
     },
     {
@@ -2424,7 +2410,7 @@
       "ma50d": 538.54,
       "ma200d": 604.59,
       "nifty_close": 23547.75,
-      "rs_norm": 76.27,
+      "rs_norm": 77.8,
       "nifty500_close": 22657.0
     },
     {
@@ -2438,7 +2424,7 @@
       "ma50d": 528.47,
       "ma200d": 601.27,
       "nifty_close": 23366.7,
-      "rs_norm": 73.7,
+      "rs_norm": 75.18,
       "nifty500_close": 22465.35
     },
     {
@@ -2452,7 +2438,7 @@
       "ma50d": 521.52,
       "ma200d": 597.32,
       "nifty_close": 23622.9,
-      "rs_norm": 70.62,
+      "rs_norm": 72.04,
       "nifty500_close": 22599.8
     },
     {
@@ -2466,7 +2452,7 @@
       "ma50d": 520.45,
       "ma200d": 594.16,
       "nifty_close": 24013.1,
-      "rs_norm": 74.25,
+      "rs_norm": 75.74,
       "nifty500_close": 23144.2
     },
     {
@@ -2480,7 +2466,7 @@
       "ma50d": 516.76,
       "ma200d": 591.98,
       "nifty_close": 24056.0,
-      "rs_norm": 72.74,
+      "rs_norm": 74.21,
       "nifty500_close": 23113.7
     },
     {
@@ -2494,7 +2480,7 @@
       "ma50d": 510.01,
       "ma200d": 589.25,
       "nifty_close": 24270.85,
-      "rs_norm": 71.25,
+      "rs_norm": 72.68,
       "nifty500_close": 23301.15
     },
     {
@@ -2508,7 +2494,7 @@
       "ma50d": 506.49,
       "ma200d": 586.47,
       "nifty_close": 24206.9,
-      "rs_norm": 75.13,
+      "rs_norm": 76.64,
       "nifty500_close": 23348.4
     },
     {
@@ -2522,7 +2508,7 @@
       "ma50d": 504.37,
       "ma200d": 584.16,
       "nifty_close": 24334.3,
-      "rs_norm": 72.81,
+      "rs_norm": 74.27,
       "nifty500_close": 23336.3
     },
     {
@@ -2536,7 +2522,7 @@
       "ma50d": 498.78,
       "ma200d": 581.85,
       "nifty_close": 23767.45,
-      "rs_norm": 75.05,
+      "rs_norm": 76.56,
       "nifty500_close": 22913.3
     },
     {
@@ -2550,7 +2536,7 @@
       "ma50d": 497.45,
       "ma200d": 579.66,
       "nifty_close": 24383.6,
-      "rs_norm": 75.33,
+      "rs_norm": 76.84,
       "nifty500_close": 23460.7
     },
     {
@@ -2564,7 +2550,7 @@
       "ma50d": 496.61,
       "ma200d": 577.61,
       "nifty_close": 24570.65,
-      "rs_norm": 72.67,
+      "rs_norm": 74.13,
       "nifty500_close": 23712.1
     },
     {
@@ -2578,7 +2564,7 @@
       "ma50d": 498.51,
       "ma200d": 575.32,
       "nifty_close": 24366.0,
-      "rs_norm": 74.47,
+      "rs_norm": 75.96,
       "nifty500_close": 23594.9
     },
     {
@@ -2592,7 +2578,7 @@
       "ma50d": 501.75,
       "ma200d": 572.91,
       "nifty_close": 24252.0,
-      "rs_norm": 75.68,
+      "rs_norm": 77.2,
       "nifty500_close": 23530.3
     },
     {
@@ -2606,7 +2592,7 @@
       "ma50d": 503.39,
       "ma200d": 570.58,
       "nifty_close": 24175.65,
-      "rs_norm": 74.59,
+      "rs_norm": 76.09,
       "nifty500_close": 23528.55
     },
     {
@@ -2620,7 +2606,7 @@
       "ma50d": 503.57,
       "ma200d": 567.43,
       "nifty_close": 23897.7,
-      "rs_norm": 73.75,
+      "rs_norm": 75.23,
       "nifty500_close": 23254.15
     },
     {
@@ -2634,7 +2620,7 @@
       "ma50d": 501.43,
       "ma200d": 563.65,
       "nifty_close": 23398.1,
-      "rs_norm": 71.81,
+      "rs_norm": 73.26,
       "nifty500_close": 22866.5
     },
     {
@@ -2648,7 +2634,7 @@
       "ma50d": 500.76,
       "ma200d": 560.87,
       "nifty_close": 23346.4,
-      "rs_norm": 75.1,
+      "rs_norm": 76.61,
       "nifty500_close": 22840.55
     },
     {
@@ -2662,7 +2648,7 @@
       "ma50d": 497.23,
       "ma200d": 557.41,
       "nifty_close": 23140.5,
-      "rs_norm": 71.3,
+      "rs_norm": 72.74,
       "nifty500_close": 22603.5
     },
     {
@@ -2676,7 +2662,7 @@
       "ma50d": 493.23,
       "ma200d": 553.84,
       "nifty_close": 22421.95,
-      "rs_norm": 71.21,
+      "rs_norm": 72.64,
       "nifty500_close": 21857.75
     },
     {
@@ -2690,7 +2676,7 @@
       "ma50d": 488.34,
       "ma200d": 549.28,
       "nifty_close": 22520.45,
-      "rs_norm": 72.88,
+      "rs_norm": 74.34,
       "nifty500_close": 21866.65
     },
     {
@@ -2704,7 +2690,7 @@
       "ma50d": 481.76,
       "ma200d": 544.28,
       "nifty_close": 23146.15,
-      "rs_norm": 68.51,
+      "rs_norm": 69.89,
       "nifty500_close": 22270.05
     },
     {
@@ -2718,7 +2704,7 @@
       "ma50d": 476.03,
       "ma200d": 539.78,
       "nifty_close": 22600.0,
-      "rs_norm": 66.57,
+      "rs_norm": 67.91,
       "nifty500_close": 21427.6
     },
     {
@@ -2732,7 +2718,7 @@
       "ma50d": 466.61,
       "ma200d": 533.01,
       "nifty_close": 23053.1,
-      "rs_norm": 63.38,
+      "rs_norm": 64.65,
       "nifty500_close": 21895.9
     },
     {
@@ -2746,7 +2732,7 @@
       "ma50d": 457.98,
       "ma200d": 526.55,
       "nifty_close": 25030.35,
-      "rs_norm": 62.49,
+      "rs_norm": 63.74,
       "nifty500_close": 23456.95
     },
     {
@@ -2760,7 +2746,7 @@
       "ma50d": 453.24,
       "ma200d": 522.31,
       "nifty_close": 25144.3,
-      "rs_norm": 64.56,
+      "rs_norm": 65.86,
       "nifty500_close": 23734.2
     },
     {
@@ -2774,7 +2760,7 @@
       "ma50d": 449.67,
       "ma200d": 517.56,
       "nifty_close": 25800.6,
-      "rs_norm": 63.81,
+      "rs_norm": 65.1,
       "nifty500_close": 24088.8
     },
     {
@@ -2788,7 +2774,7 @@
       "ma50d": 449.69,
       "ma200d": 514.15,
       "nifty_close": 25607.2,
-      "rs_norm": 65.13,
+      "rs_norm": 66.44,
       "nifty500_close": 23949.35
     },
     {
@@ -2802,7 +2788,7 @@
       "ma50d": 450.13,
       "ma200d": 509.98,
       "nifty_close": 25698.9,
-      "rs_norm": 65.59,
+      "rs_norm": 66.91,
       "nifty500_close": 24066.25
     },
     {
@@ -2816,7 +2802,7 @@
       "ma50d": 449.27,
       "ma200d": 505.54,
       "nifty_close": 25921.8,
-      "rs_norm": 62.96,
+      "rs_norm": 64.23,
       "nifty500_close": 24227.25
     },
     {
@@ -2830,7 +2816,7 @@
       "ma50d": 450.29,
       "ma200d": 500.68,
       "nifty_close": 25728.55,
-      "rs_norm": 62.59,
+      "rs_norm": 63.85,
       "nifty500_close": 24122.05
     },
     {
@@ -2844,8 +2830,22 @@
       "ma50d": 449.43,
       "ma200d": 496.4,
       "nifty_close": 25280.4,
-      "rs_norm": 63.05,
+      "rs_norm": 64.31,
       "nifty500_close": 23664.05
+    },
+    {
+      "date": "2027-01-01",
+      "open": 447.0,
+      "high": 453.3,
+      "low": 442.2,
+      "close": 444.2,
+      "volume": 1290830,
+      "ma30w": 473.5,
+      "ma50d": 449.47,
+      "ma200d": 494.61,
+      "nifty_close": 25274.85,
+      "rs_norm": 63.89,
+      "nifty500_close": 23656.8
     }
   ],
   "ownership": {

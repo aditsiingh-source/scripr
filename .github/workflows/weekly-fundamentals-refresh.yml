@@ -45,6 +45,7 @@ jobs:
         run: |
           mkdir -p web/data/nifty50
           cp -f data/nifty50_index.json web/data/nifty50_index.json
+          [ -f data/nifty500_benchmark.json ] && cp -f data/nifty500_benchmark.json web/data/nifty500_benchmark.json
           cp -f data/nifty50/*.json web/data/nifty50/
 
       - name: Report any stale annual or quarterly stocks
@@ -71,10 +72,11 @@ jobs:
         run: |
           git config user.name "scripr-bot"
           git config user.email "bot@scripr.in"
-          git add data/nifty50_index.json data/nifty50/*.json web/data/nifty50_index.json web/data/nifty50/*.json
+          git add data/nifty50_index.json data/nifty500_benchmark.json data/nifty50/*.json web/data/nifty50_index.json web/data/nifty500_benchmark.json web/data/nifty50/*.json
           if git diff --cached --quiet; then
             echo "No fundamental changes to commit."
             exit 0
           fi
           git commit -m "chore(data): weekly Nifty 500 fundamentals & ratios update ($(date -u +'%Y-%m-%d'))"
+          git pull --rebase --autostash origin main
           git push

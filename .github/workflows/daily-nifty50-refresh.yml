@@ -16,7 +16,7 @@ concurrency:
 jobs:
   refresh-data:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 25
 
     steps:
       - name: Checkout repository
@@ -32,11 +32,8 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r scripts/requirements.txt
 
-      - name: Fetch latest Nifty 500 closing prices & fundamentals
-        run: python scripts/fetch_nifty50.py --delay 0.25
-
-      - name: Patch any lagging quarterly/cashflow data from Screener.in
-        run: python scripts/patch_from_screener.py
+      - name: Batch-update Nifty 500 closing prices, ratios & technicals
+        run: python scripts/fetch_nifty50.py --prices-only --batch-size 50
 
       - name: Validate all 500 snapshots (blocks publishing bad data)
         run: python scripts/validate_data.py
@@ -45,16 +42,18 @@ jobs:
         run: |
           mkdir -p web/data/nifty50
           cp -f data/nifty50_index.json web/data/nifty50_index.json
+          [ -f data/nifty500_benchmark.json ] && cp -f data/nifty500_benchmark.json web/data/nifty500_benchmark.json
           cp -f data/nifty50/*.json web/data/nifty50/
 
       - name: Commit & push updated snapshots
         run: |
           git config user.name "scripr-bot"
           git config user.email "bot@scripr.in"
-          git add data/nifty50_index.json data/nifty50/*.json web/data/nifty50_index.json web/data/nifty50/*.json
+          git add data/nifty50_index.json data/nifty500_benchmark.json data/nifty50/*.json web/data/nifty50_index.json web/data/nifty500_benchmark.json web/data/nifty50/*.json
           if git diff --cached --quiet; then
             echo "No price changes to commit."
             exit 0
           fi
           git commit -m "chore(data): daily Nifty 500 closing update ($(date -u +'%Y-%m-%d'))"
+          git pull --rebase --autostash origin main
           git push

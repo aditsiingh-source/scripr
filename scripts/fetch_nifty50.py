@@ -12,7 +12,9 @@ Zero LLM APIs. Zero TradingView. Zero fabricated data (missing -> None).
 from __future__ import annotations
 
 import argparse
+import bisect
 import csv
+import datetime as dt
 import json
 import math
 import time
@@ -32,6 +34,7 @@ CSV_SOURCES = [
 ]
 OUT_DIR = ROOT / "data" / "nifty50"
 INDEX_PATH = ROOT / "data" / "nifty50_index.json"
+BENCHMARK_500_PATH = ROOT / "data" / "nifty500_benchmark.json"
 
 
 def safe_float(val: Any, ndigits: int = 2) -> float | None:
@@ -114,10 +117,10 @@ def extract_row(df: pd.DataFrame | None, candidates: list[str]) -> pd.Series | N
 def extract_statement(df: pd.DataFrame | None, field_map: dict[str, list[str]], max_periods: int = 5) -> list[dict[str, Any]]:
     if df is None or df.empty:
         return []
-    cols = sorted(list(df.columns)[:max_periods])
-    rows: list[dict[str, Any]] = []
+    cols = sorted(list(df.columns))[-max_periods:]
+    by_period: dict[str, dict[str, Any]] = {}
     for col in cols:
-        period = col.strftime("%Y-%m-%d") if hasattr(col, "strftime") else str(col)
+        period = col.strftime("%Y-%m-%d") if hasattr(col, "strftime") else str(col)[:10]
         entry: dict[str, Any] = {"period": period}
         has_any = False
         for out_key, candidates in field_map.items():
@@ -127,8 +130,8 @@ def extract_statement(df: pd.DataFrame | None, field_map: dict[str, list[str]], 
             if val is not None:
                 has_any = True
         if has_any:
-            rows.append(entry)
-    return rows
+            by_period[period] = entry
+    return [by_period[p] for p in sorted(by_period.keys())]
 
 
 def compute_rsi(close: pd.Series, period: int = 14) -> pd.Series:
@@ -732,18 +735,387 @@ def build_pros_and_cons(
     return {"pros": pros[:5], "cons": cons[:5]}
 
 
+def fetch_with_retry(fn, attempts: int = 3, base_delay: float = 1.0):
+    last_exc = None
+    for attempt in range(attempts):
+        try:
+            return fn()
+        except Exception as exc:
+            last_exc = exc
+            if attempt < attempts - 1:
+                time.sleep(base_delay * (2 ** attempt))
+    if last_exc:
+        raise last_exc
+    return None
+
+
+def fetch_benchmark_history(ticker: str, label: str) -> pd.DataFrame:
+    for attempt in range(4):
+        try:
+            df = yf.Ticker(ticker).history(period="5y", interval="1d", auto_adjust=False)
+            if df is not None and not df.empty and "Close" in df.columns and not df["Close"].dropna().empty:
+                df = df[~df.index.duplicated(keep="last")].sort_index()
+                return df
+        except Exception as exc:
+            print(f"  [warn] {label} ({ticker}) attempt {attempt + 1}/4 failed: {exc}")
+        time.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(f"Failed to fetch {label} ({ticker}) 5y history after retries.")
+
+
+def build_nifty500_lookup(n500_df: pd.DataFrame | None) -> tuple[list[dt.date], list[float]]:
+    if n500_df is None or n500_df.empty:
+        return [], []
+    s = n500_df["Close"].dropna()
+    if s.index.tz is not None:
+        s.index = s.index.tz_localize(None)
+    dates = [ts.date() for ts in s.index]
+    values = [round(float(v), 2) for v in s.values]
+    return dates, values
+
+
+def apply_nifty500_close(
+    bars: list[dict[str, Any]],
+    n500_dates: list[dt.date],
+    n500_values: list[float],
+    max_days: int = 7,
+) -> None:
+    if not bars or not n500_dates:
+        return
+    for b in bars:
+        date_str = b.get("date")
+        if not date_str:
+            continue
+        try:
+            bd = dt.date.fromisoformat(date_str[:10])
+        except ValueError:
+            continue
+        i = bisect.bisect_right(n500_dates, bd) - 1
+        if i >= 0 and (bd - n500_dates[i]).days <= max_days:
+            b["nifty500_close"] = n500_values[i]
+
+
+def save_nifty500_benchmark(n500_dates: list[dt.date], n500_values: list[float]) -> None:
+    if not n500_dates:
+        return
+    bench_data = {
+        "symbol": "^CRSLDX",
+        "name": "NIFTY 500",
+        "interval": "1d",
+        "count": len(n500_dates),
+        "last_date": n500_dates[-1].isoformat(),
+        "last_close": n500_values[-1],
+        "bars": [{"date": d.isoformat(), "close": v} for d, v in zip(n500_dates, n500_values)],
+    }
+    BENCHMARK_500_PATH.write_text(json.dumps(bench_data, indent=2), encoding="utf-8")
+
+
+def _clean_statement_rows(rows: list[dict[str, Any]] | None) -> list[dict[str, Any]]:
+    if not rows:
+        return []
+    by_period: dict[str, dict[str, Any]] = {}
+    for r in rows:
+        p = r.get("period")
+        if p:
+            by_period[str(p)] = r
+    return [by_period[p] for p in sorted(by_period.keys())]
+
+
+def merge_with_previous(data: dict[str, Any], prev_data: dict[str, Any] | None) -> dict[str, Any]:
+    """Guarantee a refresh never downgrades valid cached data with empty/stale Yahoo responses."""
+    px = (data.get("market") or {}).get("current_price")
+    if px is None or px <= 0:
+        raise RuntimeError("Missing or non-positive current_price from Yahoo Finance")
+
+    # Always normalize statement chronology & uniqueness
+    fin = data.setdefault("financials", {})
+    for key in ("annual_income_cr", "annual_balance_cr", "annual_cashflow_cr", "quarterly_income_cr"):
+        fin[key] = _clean_statement_rows(fin.get(key))
+
+    if not prev_data:
+        return data
+
+    # Preserve ownership (fetched separately via fetch_ownership.py)
+    if "ownership" not in data and prev_data.get("ownership"):
+        data["ownership"] = prev_data["ownership"]
+
+    # Preserve business_summary & officers if Yahoo returned empty
+    if not (data["meta"].get("business_summary") or "").strip() and prev_data.get("meta", {}).get("business_summary"):
+        data["meta"]["business_summary"] = prev_data["meta"]["business_summary"]
+    if not data.get("officers") and prev_data.get("officers"):
+        data["officers"] = prev_data["officers"]
+
+    # Preserve non-empty / fresher financial statements (e.g. Screener.in patches)
+    prev_fin = prev_data.get("financials") or {}
+    for key in ("annual_income_cr", "annual_balance_cr", "annual_cashflow_cr", "quarterly_income_cr"):
+        curr_rows = fin.get(key) or []
+        prev_rows = _clean_statement_rows(prev_fin.get(key))
+        if not prev_rows:
+            continue
+        if not curr_rows:
+            fin[key] = prev_rows
+        elif prev_rows[-1]["period"] > curr_rows[-1]["period"]:
+            fin[key] = prev_rows
+        elif prev_rows[-1]["period"] == curr_rows[-1]["period"] and len(prev_rows) > len(curr_rows):
+            fin[key] = prev_rows
+
+    # Preserve dividends history if Yahoo returned empty
+    if not (data.get("dividends") or {}).get("annual_dps") and (prev_data.get("dividends") or {}).get("annual_dps"):
+        data["dividends"] = prev_data["dividends"]
+
+    # Preserve nifty500_close bars if not yet populated
+    prev_n500 = {
+        b["date"]: b["nifty500_close"]
+        for b in prev_data.get("price_history_weekly", [])
+        if b.get("date") and b.get("nifty500_close") is not None
+    }
+    if prev_n500:
+        for b in data.get("price_history_weekly", []):
+            if b.get("nifty500_close") is None and b.get("date") in prev_n500:
+                b["nifty500_close"] = prev_n500[b["date"]]
+
+    return data
+
+
+def _extract_ticker_df(batch_df: pd.DataFrame | None, yf_sym: str, batch_size: int) -> pd.DataFrame:
+    if batch_df is None or batch_df.empty:
+        return pd.DataFrame()
+    if isinstance(batch_df.columns, pd.MultiIndex):
+        if yf_sym in batch_df.columns.get_level_values(0):
+            sub = batch_df[yf_sym].copy()
+        elif yf_sym in batch_df.columns.get_level_values(-1):
+            sub = batch_df.xs(yf_sym, axis=1, level=-1).copy()
+        else:
+            return pd.DataFrame()
+    elif batch_size == 1:
+        sub = batch_df.copy()
+    else:
+        return pd.DataFrame()
+    if "Close" not in sub.columns:
+        return pd.DataFrame()
+    sub = sub.dropna(subset=["Close"])
+    if sub.empty:
+        return pd.DataFrame()
+    return sub[~sub.index.duplicated(keep="last")].sort_index()
+
+
+def download_prices_batched(symbols: list[str], batch_size: int = 50) -> dict[str, pd.DataFrame]:
+    """Fast, rate-limit-friendly 5y daily OHLCV downloader using Yahoo's Chart API in batches."""
+    results: dict[str, pd.DataFrame] = {}
+    missing: list[str] = []
+
+    total_batches = (len(symbols) + batch_size - 1) // batch_size
+    for b_idx in range(0, len(symbols), batch_size):
+        chunk = symbols[b_idx : b_idx + batch_size]
+        yf_syms = [f"{s}.NS" for s in chunk]
+        batch_num = b_idx // batch_size + 1
+        print(f"[Batch {batch_num}/{total_batches}] Downloading {len(chunk)} tickers (5y daily)...")
+        batch_df = None
+        for attempt in range(3):
+            try:
+                batch_df = yf.download(
+                    tickers=yf_syms if len(yf_syms) > 1 else yf_syms[0],
+                    period="5y",
+                    interval="1d",
+                    auto_adjust=False,
+                    group_by="ticker",
+                    threads=True,
+                    progress=False,
+                )
+                if batch_df is not None and not batch_df.empty:
+                    break
+            except Exception as exc:
+                print(f"  [warn] Batch {batch_num} attempt {attempt + 1}/3 error: {exc}")
+            time.sleep(1.5 * (attempt + 1))
+
+        for sym, yf_sym in zip(chunk, yf_syms):
+            sub = _extract_ticker_df(batch_df, yf_sym, len(chunk))
+            if not sub.empty and safe_float(sub["Close"].iloc[-1], 2) not in (None, 0):
+                results[sym] = sub
+            else:
+                missing.append(sym)
+
+        if b_idx + batch_size < len(symbols):
+            time.sleep(0.4)
+
+    # Individual retry pass for any ticker missed in batch download
+    if missing:
+        print(f"Retrying {len(missing)} missed ticker(s) individually...")
+        for sym in missing:
+            for attempt in range(3):
+                try:
+                    df = yf.Ticker(f"{sym}.NS").history(period="5y", interval="1d", auto_adjust=False)
+                    if df is not None and not df.empty and "Close" in df.columns:
+                        df = df.dropna(subset=["Close"])
+                        if not df.empty and safe_float(df["Close"].iloc[-1], 2) not in (None, 0):
+                            results[sym] = df[~df.index.duplicated(keep="last")].sort_index()
+                            break
+                except Exception:
+                    pass
+                time.sleep(0.8 * (attempt + 1))
+
+    return results
+
+
+def update_stock_prices_only(
+    prev_data: dict[str, Any],
+    daily_5y: pd.DataFrame,
+    nifty_5y_close: pd.Series,
+    n500_dates: list[dt.date],
+    n500_values: list[float],
+) -> dict[str, Any]:
+    """Update closing prices, price-derived ratios, technicals, and weekly bars without re-scraping fundamentals."""
+    d = json.loads(json.dumps(prev_data))
+    close_s = daily_5y["Close"].dropna().astype(float)
+    if close_s.empty:
+        raise RuntimeError("Empty close series")
+
+    new_price = safe_float(close_s.iloc[-1], 2)
+    if new_price is None or new_price <= 0:
+        raise RuntimeError(f"Invalid closing price: {new_price}")
+    prev_close = safe_float(close_s.iloc[-2], 2) if len(close_s) >= 2 else new_price
+
+    market = d["market"]
+    health = d["health"]
+    dividends = d.get("dividends") or {}
+    is_financial = bool(d["meta"].get("is_financial"))
+
+    old_price = safe_float(market.get("current_price"), 4)
+    old_ev = safe_float(market.get("enterprise_value_cr"), 4)
+    old_ev_ebitda = safe_float(market.get("ev_to_ebitda"), 4)
+    old_div_yield = safe_float(market.get("dividend_yield_pct"), 4)
+
+    market["current_price"] = new_price
+    market["previous_close"] = prev_close
+
+    # Recompute price-derived valuation ratios cleanly
+    shares_cr = safe_float(market.get("shares_outstanding_cr"), 4)
+    if shares_cr and shares_cr > 0:
+        market["market_cap_cr"] = round(shares_cr * new_price, 2)
+    elif market.get("market_cap_cr") and old_price and old_price > 0:
+        market["market_cap_cr"] = round(market["market_cap_cr"] * (new_price / old_price), 2)
+
+    mcap = market.get("market_cap_cr")
+    ttm_rev = health.get("revenue_ttm_cr")
+
+    if not is_financial and mcap is not None:
+        debt = health.get("total_debt_cr")
+        cash = health.get("total_cash_cr")
+        if debt is not None and cash is not None:
+            market["enterprise_value_cr"] = round(mcap + debt - cash, 2)
+
+    new_ev = market.get("enterprise_value_cr")
+    trailing_eps = safe_float(market.get("trailing_eps"), 4)
+    forward_eps = safe_float(market.get("forward_eps"), 4)
+    bvps = safe_float(market.get("book_value_per_share"), 4)
+
+    if trailing_eps and trailing_eps > 0:
+        market["trailing_pe"] = round(new_price / trailing_eps, 2)
+    if forward_eps and forward_eps > 0:
+        market["forward_pe"] = round(new_price / forward_eps, 2)
+    if bvps and bvps > 0:
+        market["price_to_book"] = round(new_price / bvps, 2)
+    if mcap and ttm_rev and ttm_rev > 0:
+        market["price_to_sales"] = round(mcap / ttm_rev, 2)
+    if new_ev and ttm_rev and ttm_rev > 0:
+        market["ev_to_revenue"] = round(new_ev / ttm_rev, 2)
+    if old_ev_ebitda and old_ev and old_ev > 0 and new_ev and new_ev > 0:
+        market["ev_to_ebitda"] = round(old_ev_ebitda * (new_ev / old_ev), 2)
+    if old_div_yield is not None and old_div_yield > 0 and old_price and old_price > 0:
+        scaled_yield = round(old_div_yield * (old_price / new_price), 2)
+        market["dividend_yield_pct"] = scaled_yield
+        if dividends:
+            dividends["current_yield_pct"] = scaled_yield
+
+    rev_per_share = (ttm_rev / shares_cr) if (ttm_rev and shares_cr and shares_cr > 0) else None
+    weinstein, price_history_weekly, valuation_bands = compute_technicals_and_weekly(
+        daily_5y, nifty_5y_close, trailing_eps, bvps, rev_per_share
+    )
+
+    if price_history_weekly:
+        apply_nifty500_close(price_history_weekly, n500_dates, n500_values)
+        d["price_history_weekly"] = price_history_weekly
+        d["stage_analysis"]["weinstein"] = weinstein
+        d["valuation_bands"] = valuation_bands
+        market["fifty_two_week_high"] = weinstein.get("fifty_two_week_high") or market.get("fifty_two_week_high")
+        market["fifty_two_week_low"] = weinstein.get("fifty_two_week_low") or market.get("fifty_two_week_low")
+        market["pct_from_52w_high"] = weinstein.get("pct_from_52w_high")
+        market["pct_from_52w_low"] = weinstein.get("pct_from_52w_low")
+    else:
+        # Recently listed stock (< 60 daily bars): still update 52W range from available bars
+        hi = safe_float(daily_5y["High"].max(), 2) if "High" in daily_5y.columns else new_price
+        lo = safe_float(daily_5y["Low"].min(), 2) if "Low" in daily_5y.columns else new_price
+        market["fifty_two_week_high"] = max(hi or new_price, new_price)
+        market["fifty_two_week_low"] = min(lo or new_price, new_price)
+        market["pct_from_52w_high"] = pct_diff(new_price, market["fifty_two_week_high"])
+        market["pct_from_52w_low"] = pct_diff(new_price, market["fifty_two_week_low"])
+        if d.get("stage_analysis", {}).get("weinstein"):
+            d["stage_analysis"]["weinstein"]["price"] = new_price
+            d["stage_analysis"]["weinstein"]["fifty_two_week_high"] = market["fifty_two_week_high"]
+            d["stage_analysis"]["weinstein"]["fifty_two_week_low"] = market["fifty_two_week_low"]
+            d["stage_analysis"]["weinstein"]["pct_from_52w_high"] = market["pct_from_52w_high"]
+            d["stage_analysis"]["weinstein"]["pct_from_52w_low"] = market["pct_from_52w_low"]
+
+    lifecycle = d["stage_analysis"]["lifecycle"]
+    d["pros_and_cons"] = build_pros_and_cons(market, health, d["stage_analysis"]["weinstein"], lifecycle, is_financial)
+    d["meta"]["fetched_at"] = datetime.now(timezone.utc).isoformat()
+    return d
+
+
+def build_summary_row(data: dict[str, Any]) -> dict[str, Any]:
+    sym = data["meta"]["symbol"]
+    m = data["market"]
+    h = data["health"]
+    lc = data["stage_analysis"]["lifecycle"]
+    ws = data["stage_analysis"]["weinstein"]
+    dv = data["dividends"]
+    return {
+        "symbol": sym,
+        "company_name": data["meta"]["company_name"],
+        "nse_industry": data["meta"]["nse_industry"],
+        "is_financial": data["meta"]["is_financial"],
+        "universe": data["meta"].get("universe"),
+        "current_price": m["current_price"],
+        "market_cap_cr": m["market_cap_cr"],
+        "trailing_pe": m["trailing_pe"],
+        "price_to_book": m["price_to_book"],
+        "dividend_yield_pct": m["dividend_yield_pct"],
+        "dividend_streak": dv["streak_years"],
+        "dividend_status": dv["status_label"],
+        "roe_pct": h["roe_pct"],
+        "revenue_growth_yoy_pct": h["revenue_growth_yoy_pct"],
+        "profit_margin_pct": h["profit_margin_pct"],
+        "lifecycle_stage": lc["stage"],
+        "phase_number": lc["phase_number"],
+        "weinstein_stage": ws["stage"],
+        "weinstein_stage_number": ws["stage_number"],
+        "ma30w_pct_diff": ws["ma30w_pct_diff"],
+        "rsi14": ws["rsi14"],
+        "rs_6m_vs_nifty_pct": ws["rs_6m_vs_nifty_pct"],
+        "pct_from_52w_high": ws["pct_from_52w_high"],
+        "annual_years": len(data["financials"]["annual_income_cr"]),
+        "weekly_bars": len(data["price_history_weekly"]),
+        "file": f"nifty50/{sym}.json",
+    }
+
+
 def fetch_stock(row: dict[str, str], nifty_5y_close: pd.Series) -> dict[str, Any]:
     symbol = row["Symbol"].strip()
     yf_sym = f"{symbol}.NS"
     t = yf.Ticker(yf_sym)
 
     try:
-        info = t.info or {}
+        info = fetch_with_retry(lambda: t.info or {}, attempts=3, base_delay=1.0) or {}
     except Exception:
         info = {}
 
     try:
-        daily_5y = t.history(period="5y", interval="1d", auto_adjust=False)
+        daily_5y = fetch_with_retry(
+            lambda: t.history(period="5y", interval="1d", auto_adjust=False),
+            attempts=3,
+            base_delay=1.0,
+        )
+        if daily_5y is None:
+            daily_5y = pd.DataFrame()
     except Exception:
         daily_5y = pd.DataFrame()
 
@@ -857,7 +1229,13 @@ def fetch_stock(row: dict[str, str], nifty_5y_close: pd.Series) -> dict[str, Any
     div_yield = dividends.get("current_yield_pct") if dividends.get("current_yield_pct") is not None else div_yield
     officers = extract_officers(info)
 
-    current_price = safe_float(info.get("currentPrice") or info.get("regularMarketPrice") or weinstein.get("price"), 2)
+    current_price = safe_float(
+        info.get("currentPrice")
+        or info.get("regularMarketPrice")
+        or weinstein.get("price")
+        or (daily_5y["Close"].dropna().iloc[-1] if (daily_5y is not None and not daily_5y.empty and "Close" in daily_5y.columns and not daily_5y["Close"].dropna().empty) else None),
+        2,
+    )
     market = {
         "current_price": current_price,
         "previous_close": safe_float(info.get("previousClose"), 2),
@@ -980,6 +1358,8 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--symbols", nargs="*", help="Optional subset of NSE symbols")
     parser.add_argument("--skip-existing", action="store_true", help="Skip symbols that already have JSON files")
+    parser.add_argument("--prices-only", action="store_true", help="Fast daily mode: batch-update closing prices, ratios & technicals while preserving fundamentals")
+    parser.add_argument("--batch-size", type=int, default=50, help="Batch size for --prices-only downloads")
     parser.add_argument("--delay", type=float, default=0.35)
     args = parser.parse_args()
 
@@ -1008,17 +1388,29 @@ def main() -> None:
         ]
 
     print("Fetching Nifty 50 benchmark (^NSEI) 5y daily history...")
-    nifty_5y = yf.Ticker("^NSEI").history(period="5y", interval="1d", auto_adjust=False)
-    if nifty_5y.empty:
-        raise RuntimeError("Failed to fetch ^NSEI history.")
+    nifty_5y = fetch_benchmark_history("^NSEI", "Nifty 50")
     nifty_5y_close = nifty_5y["Close"]
 
-    summary_rows: list[dict[str, Any]] = []
+    print("Fetching Nifty 500 benchmark (^CRSLDX) 5y daily history...")
+    n500_dates: list[dt.date] = []
+    n500_values: list[float] = []
+    try:
+        n500_df = fetch_benchmark_history("^CRSLDX", "Nifty 500")
+        n500_dates, n500_values = build_nifty500_lookup(n500_df)
+        save_nifty500_benchmark(n500_dates, n500_values)
+        print(f"Saved Nifty 500 benchmark ({len(n500_dates)} bars, last={n500_dates[-1]} @ {n500_values[-1]})")
+    except Exception as exc:
+        print(f"  [warn] Could not refresh ^CRSLDX benchmark ({exc}); preserving existing nifty500_close bars.")
+
+    updated_count = 0
+    preserved_count = 0
     errors: list[tuple[str, str]] = []
 
-    for i, row in enumerate(constituents, start=1):
-        sym = row["Symbol"].strip()
-        try:
+    if args.prices_only:
+        all_syms = [r["Symbol"].strip() for r in constituents]
+        price_map = download_prices_batched(all_syms, batch_size=args.batch_size)
+        for i, row in enumerate(constituents, start=1):
+            sym = row["Symbol"].strip()
             out_path = OUT_DIR / f"{sym}.json"
             prev_data = None
             if out_path.exists():
@@ -1027,75 +1419,72 @@ def main() -> None:
                 except Exception:
                     prev_data = None
 
-            data = fetch_stock(row, nifty_5y_close)
-            # Preserve ownership (fetched separately via fetch_ownership.py) and nifty500_close benchmark bars
-            if prev_data:
-                if "ownership" not in data and prev_data.get("ownership"):
-                    data["ownership"] = prev_data["ownership"]
-                prev_n500 = {
-                    b["date"]: b["nifty500_close"]
-                    for b in prev_data.get("price_history_weekly", [])
-                    if b.get("date") and b.get("nifty500_close") is not None
-                }
-                if prev_n500:
-                    for b in data.get("price_history_weekly", []):
-                        if b.get("nifty500_close") is None and b.get("date") in prev_n500:
-                            b["nifty500_close"] = prev_n500[b["date"]]
+            try:
+                if prev_data and sym in price_map:
+                    data = update_stock_prices_only(prev_data, price_map[sym], nifty_5y_close, n500_dates, n500_values)
+                    out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+                    updated_count += 1
+                elif not prev_data:
+                    # Brand-new ticker not yet on disk: fall back to full fetch
+                    data = fetch_stock(row, nifty_5y_close)
+                    data = merge_with_previous(data, None)
+                    apply_nifty500_close(data.get("price_history_weekly", []), n500_dates, n500_values)
+                    out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+                    updated_count += 1
+                else:
+                    preserved_count += 1
+                    errors.append((sym, "No fresh price bars returned; kept previous snapshot"))
+                    print(f"[{i:03d}/{len(constituents):03d}] {sym:<11} SKIP (kept previous valid snapshot)")
+            except Exception as exc:
+                preserved_count += 1
+                errors.append((sym, str(exc)))
+                print(f"[{i:03d}/{len(constituents):03d}] {sym:<11} ERROR (kept previous snapshot): {exc}")
+        print(f"Prices-only pass complete: {updated_count} updated, {preserved_count} preserved from cache.")
+    else:
+        for i, row in enumerate(constituents, start=1):
+            sym = row["Symbol"].strip()
+            out_path = OUT_DIR / f"{sym}.json"
+            prev_data = None
+            if out_path.exists():
+                try:
+                    prev_data = json.loads(out_path.read_text(encoding="utf-8"))
+                except Exception:
+                    prev_data = None
 
-            out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+            try:
+                data = fetch_stock(row, nifty_5y_close)
+                data = merge_with_previous(data, prev_data)
+                apply_nifty500_close(data.get("price_history_weekly", []), n500_dates, n500_values)
+                out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+                updated_count += 1
 
-            m = data["market"]
-            h = data["health"]
-            lc = data["stage_analysis"]["lifecycle"]
-            ws = data["stage_analysis"]["weinstein"]
-            dv = data["dividends"]
+                m = data["market"]
+                lc = data["stage_analysis"]["lifecycle"]
+                ws = data["stage_analysis"]["weinstein"]
+                dv = data["dividends"]
+                print(
+                    f"[{i:03d}/{len(constituents):03d}] {sym:<11} "
+                    f"Px={m['current_price']} | P{lc['phase_number']} {lc['stage']:<18} | "
+                    f"WS{ws['stage_number']} RSI={ws['rsi14']} | DivYrs={len(dv['annual_dps'])} Off={len(data['officers'])}"
+                )
+            except Exception as exc:
+                preserved_count += 1
+                errors.append((sym, str(exc)))
+                print(f"[{i:03d}/{len(constituents):03d}] {sym:<11} ERROR (kept previous snapshot): {exc}")
 
-            summary_rows.append({
-                "symbol": sym,
-                "company_name": data["meta"]["company_name"],
-                "nse_industry": data["meta"]["nse_industry"],
-                "is_financial": data["meta"]["is_financial"],
-                "universe": data["meta"].get("universe"),
-                "current_price": m["current_price"],
-                "market_cap_cr": m["market_cap_cr"],
-                "trailing_pe": m["trailing_pe"],
-                "price_to_book": m["price_to_book"],
-                "dividend_yield_pct": m["dividend_yield_pct"],
-                "dividend_streak": dv["streak_years"],
-                "dividend_status": dv["status_label"],
-                "roe_pct": h["roe_pct"],
-                "revenue_growth_yoy_pct": h["revenue_growth_yoy_pct"],
-                "profit_margin_pct": h["profit_margin_pct"],
-                "lifecycle_stage": lc["stage"],
-                "phase_number": lc["phase_number"],
-                "weinstein_stage": ws["stage"],
-                "weinstein_stage_number": ws["stage_number"],
-                "ma30w_pct_diff": ws["ma30w_pct_diff"],
-                "rsi14": ws["rsi14"],
-                "rs_6m_vs_nifty_pct": ws["rs_6m_vs_nifty_pct"],
-                "pct_from_52w_high": ws["pct_from_52w_high"],
-                "annual_years": len(data["financials"]["annual_income_cr"]),
-                "weekly_bars": len(data["price_history_weekly"]),
-                "file": f"nifty50/{sym}.json",
-            })
-            print(
-                f"[{i:02d}/{len(constituents):02d}] {sym:<11} "
-                f"Px={m['current_price']} | P{lc['phase_number']} {lc['stage']:<18} | "
-                f"WS{ws['stage_number']} RSI={ws['rsi14']} | DivYrs={len(dv['annual_dps'])} Off={len(data['officers'])}"
-            )
+            if args.delay > 0 and i < len(constituents):
+                time.sleep(args.delay)
+
+    # Always rebuild index from ALL valid JSON files on disk so no stock is ever dropped
+    summary_rows: list[dict[str, Any]] = []
+    for fp in sorted(OUT_DIR.glob("*.json")):
+        try:
+            doc = json.loads(fp.read_text(encoding="utf-8"))
+            if (doc.get("market") or {}).get("current_price"):
+                summary_rows.append(build_summary_row(doc))
         except Exception as exc:
-            errors.append((sym, str(exc)))
-            print(f"[{i:02d}/{len(constituents):02d}] {sym:<11} ERROR: {exc}")
+            print(f"  [warn] Skipping unreadable {fp.name} during index rebuild: {exc}")
 
-        if args.delay > 0 and i < len(constituents):
-            time.sleep(args.delay)
-
-    if (args.symbols or args.skip_existing) and INDEX_PATH.exists():
-        existing = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
-        fresh = {r["symbol"] for r in summary_rows}
-        summary_rows = [r for r in existing.get("stocks", []) if r["symbol"] not in fresh] + summary_rows
-        if args.symbols:
-            errors = []
     if summary_rows:
         summary_rows.sort(key=lambda r: (r["market_cap_cr"] or 0), reverse=True)
         index_payload = {
@@ -1108,7 +1497,13 @@ def main() -> None:
             "stocks": summary_rows,
         }
         INDEX_PATH.write_text(json.dumps(index_payload, indent=2, ensure_ascii=False), encoding="utf-8")
-        print(f"\nSaved enriched index: {INDEX_PATH} ({len(summary_rows)} stocks, {len(errors)} errors)")
+        print(f"\nSaved enriched index: {INDEX_PATH} ({len(summary_rows)} stocks, {updated_count} updated, {len(errors)} skipped)")
+
+    # Fail loudly only if a systemic outage prevented >15% of requested stocks from updating
+    if constituents and updated_count < max(1, int(len(constituents) * 0.85)):
+        raise SystemExit(
+            f"Too many failures: only {updated_count}/{len(constituents)} stocks updated. Aborting publish."
+        )
 
 
 if __name__ == "__main__":
