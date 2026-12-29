@@ -38,14 +38,14 @@ export function computeRevenueSplit(rows: IncomeRow[]): RevenueSplitResult | nul
     latest.gross_profit !== null &&
     latest.ebitda !== null &&
     latest.operating_income !== null;
+  const hasOpDetail =
+    !isDetailed &&
+    latest.ebitda !== null &&
+    latest.operating_income !== null;
 
-  if (isDetailed) {
-    const gp = latest.gross_profit as number;
+  if (isDetailed || hasOpDetail) {
     const ebitda = latest.ebitda as number;
     const opInc = latest.operating_income as number;
-
-    const cogs = Math.max(0, rev - gp);
-    const opex = Math.max(0, gp - ebitda);
     const dep = Math.max(0, ebitda - opInc);
 
     const intExp =
@@ -61,29 +61,49 @@ export function computeRevenueSplit(rows: IncomeRow[]): RevenueSplitResult | nul
         ? Math.abs(latest.minority_interests)
         : 0;
 
-    if (cogs > 0) {
-      segments.push({
-        key: "cogs",
-        label: "Direct Costs",
-        amountCr: cogs,
-        pct: toPct(cogs),
-        color: "#b91c1c",
-        textClass: "text-white",
-        textHex: "#ffffff",
-        note: "Raw materials & cost of goods/services",
-      });
-    }
-    if (opex > 0) {
-      segments.push({
-        key: "opex",
-        label: "Operating Expenses",
-        amountCr: opex,
-        pct: toPct(opex),
-        color: "#dc2626",
-        textClass: "text-white",
-        textHex: "#ffffff",
-        note: "Salaries, marketing & day-to-day running costs",
-      });
+    if (isDetailed) {
+      const gp = latest.gross_profit as number;
+      const cogs = Math.max(0, rev - gp);
+      const opex = Math.max(0, gp - ebitda);
+
+      if (cogs > 0) {
+        segments.push({
+          key: "cogs",
+          label: "Direct Costs",
+          amountCr: cogs,
+          pct: toPct(cogs),
+          color: "#b91c1c",
+          textClass: "text-white",
+          textHex: "#ffffff",
+          note: "Raw materials & cost of goods/services",
+        });
+      }
+      if (opex > 0) {
+        segments.push({
+          key: "opex",
+          label: "Operating Expenses",
+          amountCr: opex,
+          pct: toPct(opex),
+          color: "#dc2626",
+          textClass: "text-white",
+          textHex: "#ffffff",
+          note: "Salaries, marketing & day-to-day running costs",
+        });
+      }
+    } else {
+      const opCosts = Math.max(0, rev - ebitda);
+      if (opCosts > 0) {
+        segments.push({
+          key: "opex",
+          label: "Operating Costs",
+          amountCr: opCosts,
+          pct: toPct(opCosts),
+          color: "#dc2626",
+          textClass: "text-white",
+          textHex: "#ffffff",
+          note: "Fulfillment, salaries, marketing & running expenses",
+        });
+      }
     }
 
     if (intExp > 0 || tax > 0) {
@@ -182,7 +202,7 @@ export function computeRevenueSplit(rows: IncomeRow[]): RevenueSplitResult | nul
         : 0;
 
     const hasBankDetail =
-      insClaims > 0 || salaries > 0 || branchAdmin > 0 || tax > 0;
+      insClaims > 0 || salaries > 0 || branchAdmin > 0;
 
     if (hasBankDetail) {
       if (insClaims > 0) {
@@ -372,6 +392,6 @@ export function computeRevenueSplit(rows: IncomeRow[]): RevenueSplitResult | nul
     isProfit,
     lossPct: isProfit ? 0 : profitPct,
     segments: normalized,
-    isBankNote: !isDetailed,
+    isBankNote: !isDetailed && !hasOpDetail,
   };
 }
