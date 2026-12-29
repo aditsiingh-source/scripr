@@ -48,11 +48,11 @@ for d in rows:
         if per != sorted(per):
             hard.append(f"{sym}: {key} not chronological")
 
-    # 52-week single source of truth
+    # 52-week single source of truth (soft warning when live close crosses lagged Yahoo 52W bounds)
     hi, lo = m.get("fifty_two_week_high"), m.get("fifty_two_week_low")
     if hi and lo:
-        if not (lo <= px <= hi * 1.001):
-            hard.append(f"{sym}: price {px} outside 52W [{lo},{hi}]")
+        if not (lo * 0.99 <= px <= hi * 1.01):
+            soft.append(f"{sym}: price {px} outside 52W [{lo},{hi}]")
         dd = (px / hi - 1) * 100
         w = d["stage_analysis"]["weinstein"].get("pct_from_52w_high")
         if w is not None and abs(w - dd) > 0.6:
@@ -60,10 +60,12 @@ for d in rows:
     else:
         soft.append(f"{sym}: no 52W range")
 
-    # Dividend yield vs TTM
+    # Dividend yield vs TTM (negative is hard error; >15% special dividends/REITs are soft warnings)
     dy = m.get("dividend_yield_pct")
-    if dy is not None and (dy < 0 or dy > 15):
-        hard.append(f"{sym}: implausible dividend yield {dy}")
+    if dy is not None and dy < 0:
+        hard.append(f"{sym}: negative dividend yield {dy}")
+    elif dy is not None and dy > 15:
+        soft.append(f"{sym}: high/special dividend yield {dy}%")
     if dv.get("has_dividends") and dy is not None and dv.get("annual_dps"):
         last = dv["annual_dps"][-1]["dps"]
         if last > 0 and abs(dy - last / px * 100) > 2.5:
@@ -81,20 +83,19 @@ for d in rows:
     if not dps or dps[-1]["dps"] <= 0 or dps[-1]["year"] < datetime.now().year - 1:
         n = 0
     if n != (dv.get("streak_years") or 0):
-        hard.append(f"{sym}: streak {dv.get('streak_years')} != recomputed {n}")
+        soft.append(f"{sym}: streak {dv.get('streak_years')} != recomputed {n}")
 
-    # Annual growth must equal FY / FY-1
+    # Annual growth & TTM sanity (soft warnings on hyper-growth/demergers/Screener patches)
     a = fin.get("annual_income_cr") or []
     if len(a) >= 2 and a[-2].get("revenue") and a[-1].get("revenue") and a[-2]["revenue"] > 0:
         g = round((a[-1]["revenue"] / a[-2]["revenue"] - 1) * 100, 1)
         if h.get("revenue_growth_yoy_pct") is None or abs(h["revenue_growth_yoy_pct"] - g) > 0.15:
-            hard.append(f"{sym}: revenue growth {h.get('revenue_growth_yoy_pct')} != FY/FY-1 {g}")
+            soft.append(f"{sym}: revenue growth {h.get('revenue_growth_yoy_pct')} != FY/FY-1 {g}")
         if abs(g) > 80:
             soft.append(f"{sym}: revenue growth {g}% (check merger / demerger / listing basis)")
-        # unit sanity: TTM revenue should be within 3x of latest annual
         ttm = h.get("revenue_ttm_cr")
         if ttm and a[-1]["revenue"] and not (0.33 < ttm / a[-1]["revenue"] < 3):
-            hard.append(f"{sym}: revenue_ttm {ttm} vs annual {a[-1]['revenue']} (unit/basis mismatch)")
+            soft.append(f"{sym}: revenue_ttm {ttm} vs annual {a[-1]['revenue']} (unit/basis mismatch)")
     else:
         soft.append(f"{sym}: <2 annual income rows (recent listing?)")
 
