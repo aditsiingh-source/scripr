@@ -155,6 +155,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`dark ${interTight.variable} ${libreFranklin.variable} ${newsreader.variable} ${jetbrainsMono.variable}`}
     >
       <head>
+        <link rel="preload" as="image" href="/art/the-thinker.webp" type="image/webp" />
+        <link rel="preload" as="image" href="/art/obsidian-side-left.webp" type="image/webp" />
+        <link rel="preload" as="image" href="/art/obsidian-side-right.webp" type="image/webp" />
         <script
           dangerouslySetInnerHTML={{
             __html: `(function(){try{var t=localStorage.getItem('scripr-theme');var theme=(t==='light'||t==='dark')?t:'dark';var r=document.documentElement;r.setAttribute('data-theme',theme);r.classList.toggle('dark',theme==='dark');r.style.colorScheme=theme;}catch(e){}})();`,

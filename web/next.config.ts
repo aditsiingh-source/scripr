@@ -75,6 +75,16 @@ const nextConfig: NextConfig = {
           { key: "X-Robots-Tag", value: "noai, noimageai" },
         ],
       },
+      {
+        source: "/art/(.*)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+          { key: "X-Robots-Tag", value: "noai, noimageai" },
+        ],
+      },
     ];
   },
 };

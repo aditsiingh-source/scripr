@@ -747,13 +747,15 @@ export function StudioHomeClient({
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 overflow-hidden select-none"
         >
-          {/* Left obsidian cliff — Dark mode PNG */}
+          {/* Left obsidian cliff — Dark mode WebP */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/art/obsidian-side-left.webp"
             alt=""
             loading="eager"
-            decoding="async"
+            fetchPriority="high"
+            decoding="sync"
+            draggable={false}
             className="hero-cliff-dark absolute left-0 top-1/2 -translate-y-1/2 h-[78%] sm:h-[94%] w-auto max-w-none opacity-[0.82] sm:opacity-[0.95]"
           />
           {/* Right obsidian cliff — Dark mode WebP */}
@@ -762,7 +764,9 @@ export function StudioHomeClient({
             src="/art/obsidian-side-right.webp"
             alt=""
             loading="eager"
-            decoding="async"
+            fetchPriority="high"
+            decoding="sync"
+            draggable={false}
             className="hero-cliff-dark absolute right-0 top-1/2 -translate-y-1/2 h-[78%] sm:h-[94%] w-auto max-w-none opacity-[0.82] sm:opacity-[0.95]"
           />
           {/* Left white obsidian cliff — Exact 1:1 RGBA alpha match */}
@@ -770,8 +774,9 @@ export function StudioHomeClient({
           <img
             src="/art/obsidian-side-left-light.webp"
             alt=""
-            loading="lazy"
-            decoding="async"
+            loading="eager"
+            decoding="sync"
+            draggable={false}
             className="hero-cliff-light absolute left-0 top-1/2 -translate-y-1/2 h-[78%] sm:h-[94%] w-auto max-w-none opacity-[0.88] sm:opacity-[0.95]"
           />
           {/* Right white obsidian cliff — Exact 1:1 RGBA alpha match */}
@@ -779,8 +784,9 @@ export function StudioHomeClient({
           <img
             src="/art/obsidian-side-right-light.webp"
             alt=""
-            loading="lazy"
-            decoding="async"
+            loading="eager"
+            decoding="sync"
+            draggable={false}
             className="hero-cliff-light absolute right-0 top-1/2 -translate-y-1/2 h-[78%] sm:h-[94%] w-auto max-w-none opacity-[0.88] sm:opacity-[0.95]"
           />
         </div>
@@ -808,7 +814,8 @@ export function StudioHomeClient({
                 alt="The Thinker statue"
                 loading="eager"
                 fetchPriority="high"
-                decoding="async"
+                decoding="sync"
+                draggable={false}
                 className="hero-thinker-dark h-full w-full object-contain object-center"
               />
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -816,7 +823,8 @@ export function StudioHomeClient({
                 src="/art/the-thinker-light.webp"
                 alt="The Thinker statue"
                 loading="eager"
-                decoding="async"
+                decoding="sync"
+                draggable={false}
                 className="hero-thinker-light h-full w-full object-contain object-center"
               />
             </div>
