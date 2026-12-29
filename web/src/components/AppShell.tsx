@@ -269,6 +269,9 @@ export function AppShell({
             <BrandWordmark className="text-[15px] opacity-80" />
             <span className="hidden sm:inline text-[var(--border-strong)]">·</span>
             <nav aria-label="Footer links" className="flex items-center gap-3">
+              <Link href="/about" className="hover:text-[var(--text-primary)] transition-colors">
+                About
+              </Link>
               <Link href="/sectors" prefetch={false} className="hover:text-[var(--text-primary)] transition-colors">
                 Sectors
               </Link>
