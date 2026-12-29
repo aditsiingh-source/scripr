@@ -119,9 +119,8 @@ function getLastPoint(
 
 function fmtEstimatedPrice(price: number | null): string {
   if (price === null || !Number.isFinite(price)) return "—";
-  const step = price >= 10000 ? 100 : price >= 1000 ? 50 : price >= 100 ? 10 : 5;
-  const est = Math.floor(price / step) * step;
-  return `₹${est.toLocaleString("en-IN")}`;
+  const whole = Math.floor(price);
+  return `₹${whole.toLocaleString("en-IN")}`;
 }
 
 function buildAreaPath(pts: number[], w: number, h: number, padY = 10): string {

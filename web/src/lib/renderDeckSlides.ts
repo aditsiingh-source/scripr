@@ -356,10 +356,7 @@ export async function renderAllDeckSlides(
       const hMin = Math.min(...d.hookPts);
       const hMax = Math.max(...d.hookPts);
       const hMid = (hMin + hMax) / 2;
-      const est = (v: number) => {
-        const s = v >= 10000 ? 100 : v >= 1000 ? 50 : v >= 100 ? 10 : 5;
-        return `₹${(Math.floor(v / s) * s).toLocaleString("en-IN")}`;
-      };
+      const est = (v: number) => `₹${Math.floor(v).toLocaleString("en-IN")}`;
       ctx.font = "500 22px ui-monospace, SFMono-Regular, Menlo, monospace";
       [
         { y: gy + 16, v: hMax },
