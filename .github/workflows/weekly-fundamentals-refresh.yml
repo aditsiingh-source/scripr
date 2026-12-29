@@ -1,4 +1,4 @@
-﻿name: Weekly Fundamentals & Ratios Refresh
+﻿name: Weekly Nifty 500 Fundamentals & Ratios Refresh
 
 on:
   schedule:
@@ -16,7 +16,7 @@ concurrency:
 jobs:
   refresh-fundamentals:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
 
     steps:
       - name: Checkout repository
@@ -32,13 +32,13 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r scripts/requirements.txt
 
-      - name: Refresh all fundamentals, quarterly/annual statements & ratios
-        run: python scripts/fetch_nifty50.py --delay 0.7
+      - name: Refresh all 500 Nifty 500 fundamentals, quarterly/annual statements & ratios
+        run: python scripts/fetch_nifty50.py --delay 0.35
 
       - name: Patch any lagging quarterly/cashflow data from Screener.in
         run: python scripts/patch_from_screener.py
 
-      - name: Validate all 100 snapshots (blocks publishing bad data)
+      - name: Validate all 500 snapshots (blocks publishing bad data)
         run: python scripts/validate_data.py
 
       - name: Sync refreshed JSON into web/data
@@ -63,8 +63,8 @@ jobs:
                   stale_q.append((sym, q[-1]['period'] if q else 'NONE'))
               if not cf or cf[-1]['period'] < '2026-01-01':
                   stale_cf.append((sym, cf[-1]['period'] if cf else 'NONE'))
-          print(f'Stale quarterly (<2026-09): {len(stale_q)}/50', stale_q)
-          print(f'Stale cashflow (<2026-01): {len(stale_cf)}/50', stale_cf)
+          print(f'Stale quarterly (<2026-09): {len(stale_q)}/{len(files)}', stale_q[:20])
+          print(f'Stale cashflow (<2026-01): {len(stale_cf)}/{len(files)}', stale_cf[:20])
           "
 
       - name: Commit & push updated snapshots
@@ -76,5 +76,5 @@ jobs:
             echo "No fundamental changes to commit."
             exit 0
           fi
-          git commit -m "chore(data): weekly Nifty 50 fundamentals & ratios update ($(date -u +'%Y-%m-%d'))"
+          git commit -m "chore(data): weekly Nifty 500 fundamentals & ratios update ($(date -u +'%Y-%m-%d'))"
           git push

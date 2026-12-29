@@ -1,4 +1,4 @@
-name: Daily Nifty 100 Closing Update
+name: Daily Nifty 500 Closing Update
 
 on:
   schedule:
@@ -16,7 +16,7 @@ concurrency:
 jobs:
   refresh-data:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 75
 
     steps:
       - name: Checkout repository
@@ -32,13 +32,13 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r scripts/requirements.txt
 
-      - name: Fetch latest Nifty 100 closing prices & fundamentals
-        run: python scripts/fetch_nifty50.py --delay 0.5
+      - name: Fetch latest Nifty 500 closing prices & fundamentals
+        run: python scripts/fetch_nifty50.py --delay 0.25
 
       - name: Patch any lagging quarterly/cashflow data from Screener.in
         run: python scripts/patch_from_screener.py
 
-      - name: Validate all 100 snapshots (blocks publishing bad data)
+      - name: Validate all 500 snapshots (blocks publishing bad data)
         run: python scripts/validate_data.py
 
       - name: Sync refreshed JSON into web/data
@@ -56,5 +56,5 @@ jobs:
             echo "No price changes to commit."
             exit 0
           fi
-          git commit -m "chore(data): daily Nifty 50 closing update ($(date -u +'%Y-%m-%d'))"
+          git commit -m "chore(data): daily Nifty 500 closing update ($(date -u +'%Y-%m-%d'))"
           git push
