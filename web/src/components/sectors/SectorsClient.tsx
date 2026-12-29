@@ -240,7 +240,7 @@ export function SectorsClient({ payload }: { payload: SectorsPagePayload }) {
             Explore all 500 stocks
           </h3>
           <p className="mt-0.5 text-[14px] text-[var(--text-secondary)]">
-            Search and filter every Nifty 500 business in plain English.
+            Every Nifty 500 business, explained simple.
           </p>
         </div>
         <Link

@@ -6,15 +6,16 @@ import { getNiftyIndex, safeJsonLd } from "@/lib/data";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "scripr.in — Fundamental analysis, every stock explained simple. Learn what scripr.in is and our aim: calm stock and sector analysis for all 500 Nifty 500 companies, free with no login.",
+    "scripr.in — Every Indian stock, explained simple. Learn what scripr.in is and our aim: calm, visual stock and sector analysis for all 500 Nifty 500 companies, free with no login.",
   keywords: [
     "scripr",
     "scripr.in",
     "every stock explained simple",
-    "fundamental analysis India",
+    "scripr.in fundamentals made easy",
     "Indian stock screener",
     "Nifty 500 stocks",
     "Nifty 50 fundamentals",
+    "NSE stock analysis simplified",
     "Indian sector analysis",
     "rrainbbow consultancy",
   ],
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
     siteName: "scripr.in",
     title: "About | scripr.in",
     description:
-      "Fundamental analysis, every stock explained simple — calm stock & sector research across all 500 Nifty 500 Indian companies.",
+      "Fundamental analysis made for the clarity of your mind — plain-English stock & sector research across all 500 Nifty 500 Indian companies.",
     images: [
       {
         url: "/og.png",
@@ -46,7 +47,7 @@ const ABOUT_JSON_LD = {
   name: "About scripr.in",
   url: "https://scripr.in/about",
   description:
-    "scripr.in is a free, open-access Indian stock and sector research platform operated by rrainbbow consultancy, covering all 500 Nifty 500 companies in plain English.",
+    "scripr.in is a free, open-access Indian stock and sector research platform operated by rrainbbow consultancy — every Nifty 500 company explained simple.",
   mainEntity: {
     "@type": "Organization",
     name: "scripr.in",
@@ -154,7 +155,7 @@ export default function AboutPage() {
                 02 · Honesty
               </p>
               <h3 className="font-display text-[17px] font-semibold tracking-[-0.02em] text-[var(--text-primary)]">
-                Plain English, real filings
+                Explained simple, real filings
               </h3>
               <p className="text-[13px] leading-[1.6] text-[var(--text-secondary)]">
                 Numbers come from public market data and filings. When a figure is genuinely missing

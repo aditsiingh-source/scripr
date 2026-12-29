@@ -60,7 +60,7 @@ export async function generateMetadata({
 
   const statsLine = stats.length ? ` ${stats.join(" · ")}.` : "";
   const title = `${shortName} (${sym}) Share Price, Chart & Fundamentals`;
-  const description = `${name} (${sym}) —${statsLine} Explore business overview, India footprint, annual & quarterly momentum, peer averages, vs. Nifty 500 chart, dividends, and leadership in plain English.`;
+  const description = `${name} (${sym}) —${statsLine} Business overview, revenue split, ownership, debt vs equity, P/E valuation, and full financials — explained simple.`;
   const canonicalUrl = `${SITE_URL}/stock/${encodeURIComponent(sym)}`;
 
   return {

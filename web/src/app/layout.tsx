@@ -37,11 +37,11 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://scripr.in"),
   title: {
-    default: "scripr.in — Fundamental Analysis, Every Stock Explained Simple",
+    default: "scripr.in — Every Indian Stock, Explained Simple",
     template: "%s | scripr.in",
   },
   description:
-    "Fundamental analysis for all 500 Nifty 500 Indian stocks — every stock explained simple. Business overview, revenue split, shareholding, valuation, sector analysis, and financial statements. Free, no login.",
+    "Every Nifty 500 stock explained simple — business overview, revenue split, ownership, debt vs equity, P/E & P/B valuation, sector analysis, and full financials. Free, no login.",
   keywords: [
     "scripr",
     "scripr.in",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     "Nifty 50 screener",
     "NSE share price",
     "fundamental analysis India",
-    "Indian sector analysis",
+    "stock fundamentals simplified",
   ],
   alternates: {
     canonical: "/",
@@ -61,9 +61,9 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "https://scripr.in",
     siteName: "scripr.in",
-    title: "scripr.in — Fundamental Analysis, Every Stock Explained Simple",
+    title: "scripr.in — Every Indian Stock, Explained Simple",
     description:
-      "Fundamental analysis for all 500 Nifty 500 Indian stocks — every stock explained simple. Free, no login.",
+      "Every Nifty 500 stock explained simple — fundamental analysis made for the clarity of your mind.",
     images: [
       {
         url: "/og.png",
@@ -77,9 +77,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@scripr_in",
-    title: "scripr.in — Fundamental Analysis, Every Stock Explained Simple",
+    title: "scripr.in — Every Indian Stock, Explained Simple",
     description:
-      "Fundamental analysis for all 500 Nifty 500 Indian stocks — every stock explained simple.",
+      "Every Nifty 500 stock explained simple — story, numbers, price, balance, and sectors in 60 seconds.",
     images: ["/og.png"],
   },
   icons: {
@@ -123,7 +123,7 @@ const SITE_JSON_LD = {
       name: "scripr.in",
       url: "https://scripr.in",
       description:
-        "Fundamental analysis for all 500 Nifty 500 Indian stocks — every stock explained simple. Business overview, revenue split, shareholding, debt vs equity, P/E & P/B valuation, sector analysis, and financial statements.",
+        "Every Nifty 500 stock explained simple — business overview, shareholding, revenue split, debt vs equity, P/E & P/B valuation, sector analysis, and full financial statements.",
       potentialAction: {
         "@type": "SearchAction",
         target: {
