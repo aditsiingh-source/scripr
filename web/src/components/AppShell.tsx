@@ -196,133 +196,71 @@ export function AppShell({
 
   return (
     <div className="relative min-h-screen flex flex-col bg-[var(--bg-canvas)] text-[var(--text-primary)]">
-      {/* Unified Institutional Top Bar (single razor-slim bar on both mobile & desktop) */}
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-[var(--border-subtle)] bg-[var(--bg-canvas)]/82 backdrop-blur-xl">
-        <div className="mx-auto flex h-[52px] md:h-14 w-full max-w-[1200px] items-center justify-between gap-4 px-4 md:px-6">
-          {/* Left: Signature scripr.in wordmark (links Home) */}
+      {/* Unified Floating Chrome (Mobile: semi-transparent theme ribbon + capsule; Desktop: transparent floating corners) */}
+      <header className="pointer-events-none fixed inset-x-0 top-0 z-50 border-b border-[var(--border-subtle)]/70 bg-[var(--bg-canvas)]/72 px-3.5 py-2.5 backdrop-blur-md md:border-b-0 md:bg-transparent md:px-6 md:pt-4 md:pb-0 md:backdrop-blur-none lg:px-8">
+        <div className="flex w-full items-center justify-between gap-2">
           <Link
             href="/"
             aria-label="scripr.in home"
-            className="inline-flex items-center py-1 transition-opacity hover:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--border-strong)] rounded-[6px]"
+            className="pointer-events-auto inline-flex items-center px-0.5 py-1 transition-opacity hover:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--border-strong)] rounded-[6px]"
           >
-            <BrandWordmark className="text-[18px] md:text-[19px]" />
+            <BrandWordmark className="text-[17px] sm:text-[19px]" />
           </Link>
 
-          {/* Center (Desktop): Quiet editorial navigation */}
           <nav
             aria-label="Primary navigation"
-            className="hidden md:flex items-center gap-7"
+            className="pointer-events-auto inline-flex items-center gap-0.5 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-glass)] p-1 shadow-[var(--shadow-float)] backdrop-blur-xl"
           >
             <Link
               href="/sectors"
               aria-current={pathname.startsWith("/sectors") ? "page" : undefined}
-              className={`relative py-1 text-[13.5px] font-medium tracking-[-0.01em] transition-colors ${
+              className={`pressable inline-flex h-8 items-center rounded-full px-2.5 sm:px-3.5 text-[12px] sm:text-[12.5px] font-medium tracking-[-0.01em] transition-colors ${
                 pathname.startsWith("/sectors")
-                  ? "text-[var(--text-primary)]"
-                  : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
-              }`}
-            >
-              <span>Sectors</span>
-              {pathname.startsWith("/sectors") && (
-                <span
-                  aria-hidden="true"
-                  className="absolute inset-x-0 -bottom-[17px] h-[1.5px] bg-[var(--text-primary)]"
-                />
-              )}
-            </Link>
-
-            <Link
-              href="/search"
-              aria-current={pathname.startsWith("/search") ? "page" : undefined}
-              className={`relative py-1 text-[13.5px] font-medium tracking-[-0.01em] transition-colors ${
-                pathname.startsWith("/search")
-                  ? "text-[var(--text-primary)]"
-                  : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
-              }`}
-            >
-              <span>Stocks</span>
-              {pathname.startsWith("/search") && (
-                <span
-                  aria-hidden="true"
-                  className="absolute inset-x-0 -bottom-[17px] h-[1.5px] bg-[var(--text-primary)]"
-                />
-              )}
-            </Link>
-          </nav>
-
-          {/* Right (Desktop): Subtle command search + borderless theme switch */}
-          <div className="hidden md:flex items-center gap-2">
-            <button
-              type="button"
-              onClick={openSearch}
-              aria-label="Search Nifty 500 stocks"
-              className="pressable inline-flex h-8 w-[196px] items-center justify-between gap-2 rounded-[8px] border border-[var(--border-subtle)] bg-[var(--bg-surface)]/80 px-2.5 text-[12.5px] text-[var(--text-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-secondary)] cursor-pointer"
-            >
-              <span className="inline-flex items-center gap-2 truncate">
-                <Search className="h-3.5 w-3.5 shrink-0" />
-                <span>Search stocks…</span>
-              </span>
-              <kbd className="font-mono text-[10px] text-[var(--text-muted)]/80">/</kbd>
-            </button>
-
-            <SwitchButton
-              size="sm"
-              showLabel={false}
-              theme={theme}
-              onThemeChange={applyTheme}
-              className="!rounded-[8px] border-transparent bg-transparent text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] dark:border-transparent dark:bg-transparent dark:text-[var(--text-secondary)] dark:hover:bg-[var(--bg-elevated)] dark:hover:text-[var(--text-primary)] shadow-none"
-            />
-          </div>
-
-          {/* Right (Mobile): Ultra-clean single-row editorial nav (Sectors · Search · Theme) */}
-          <nav
-            aria-label="Primary mobile navigation"
-            className="flex md:hidden items-center gap-1"
-          >
-            <Link
-              href="/sectors"
-              aria-current={pathname.startsWith("/sectors") ? "page" : undefined}
-              className={`relative inline-flex h-9 items-center px-2.5 text-[13.5px] font-medium tracking-[-0.01em] transition-colors ${
-                pathname.startsWith("/sectors")
-                  ? "text-[var(--text-primary)]"
-                  : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
-              }`}
-            >
-              <span>Sectors</span>
-              {pathname.startsWith("/sectors") && (
-                <span
-                  aria-hidden="true"
-                  className="absolute inset-x-2.5 bottom-[5px] h-[1.5px] rounded-full bg-[var(--text-primary)]"
-                />
-              )}
-            </Link>
-
-            <Link
-              href="/search"
-              aria-label="Search stocks"
-              aria-current={pathname.startsWith("/search") ? "page" : undefined}
-              className={`pressable inline-flex h-9 w-9 items-center justify-center rounded-[8px] transition-colors ${
-                pathname.startsWith("/search")
-                  ? "bg-[var(--bg-elevated)] text-[var(--text-primary)]"
+                  ? "bg-[var(--text-primary)] text-[var(--bg-canvas)]"
                   : "text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
               }`}
             >
-              <Search className="h-[17px] w-[17px] shrink-0" />
+              Sectors
             </Link>
+
+            <Link
+              href="/search"
+              aria-label="Search Nifty 500 stocks"
+              aria-current={pathname.startsWith("/search") ? "page" : undefined}
+              className={`pressable inline-flex h-8 items-center gap-1 sm:gap-1.5 rounded-full px-2.5 sm:px-3.5 text-[12px] sm:text-[12.5px] font-medium tracking-[-0.01em] transition-colors ${
+                pathname.startsWith("/search")
+                  ? "bg-[var(--text-primary)] text-[var(--bg-canvas)]"
+                  : "text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
+              }`}
+            >
+              <Search className="h-3.5 w-3.5 shrink-0 opacity-80" />
+              <span>Search</span>
+            </Link>
+
+            <span
+              aria-hidden="true"
+              className="mx-0.5 sm:mx-1 h-4 w-px bg-[var(--border-subtle)] shrink-0"
+            />
 
             <SwitchButton
               size="sm"
               showLabel={false}
               theme={theme}
               onThemeChange={applyTheme}
-              className="!h-9 !w-9 !rounded-[8px] border-transparent bg-transparent text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] dark:border-transparent dark:bg-transparent dark:text-[var(--text-secondary)] dark:hover:bg-[var(--bg-elevated)] dark:hover:text-[var(--text-primary)] shadow-none"
+              className="!h-8 !w-8 !rounded-full border-transparent bg-transparent text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] dark:border-transparent dark:bg-transparent dark:text-[var(--text-secondary)] dark:hover:bg-[var(--bg-elevated)] dark:hover:text-[var(--text-primary)] shadow-none"
             />
           </nav>
         </div>
       </header>
 
       {/* Main Content */}
-      <main className="relative z-[1] flex-1 w-full pt-[52px] md:pt-0">{children}</main>
+      <main
+        className={`relative z-[1] flex-1 w-full ${
+          pathname === "/" ? "pt-0" : "pt-16"
+        } md:pt-0`}
+      >
+        {children}
+      </main>
 
       {/* Minimal Editorial Footer */}
       <footer className="relative z-[1] mt-auto border-t border-[var(--border-subtle)] py-8 pb-10 md:pb-8 text-[11px] text-[var(--text-muted)]">

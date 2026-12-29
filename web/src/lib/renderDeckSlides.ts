@@ -81,16 +81,16 @@ interface Palette {
 function getPalette(dark: boolean): Palette {
   if (dark) {
     return {
-      bg: "#09090b",
-      surface: "#101013",
-      elevated: "#18181c",
-      border: "rgba(255,255,255,0.10)",
-      borderStrong: "rgba(255,255,255,0.20)",
-      text: "#fafafa",
+      bg: "#000000",
+      surface: "#000000",
+      elevated: "#0c0c0e",
+      border: "rgba(255,255,255,0.11)",
+      borderStrong: "rgba(255,255,255,0.22)",
+      text: "#ffffff",
       textSec: "#d4d4d8",
       textMuted: "#71717a",
-      accent: "#fafafa",
-      accentContrast: "#09090b",
+      accent: "#ffffff",
+      accentContrast: "#000000",
       bull: "#52c97a",
       bear: "#f87171",
     };

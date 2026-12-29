@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import {
@@ -59,15 +59,6 @@ import type { IndexStockSummary, StockDetail } from "@/lib/types";
 import type { PeerAverages } from "@/lib/data";
 import type { StockFootprint } from "@/data/stockFootprints";
 
-type ChapterId = "story" | "ratio" | "price" | "balance" | "deep-dive";
-
-const CHAPTERS: { id: Exclude<ChapterId, "deep-dive">; label: string }[] = [
-  { id: "story", label: "Story" },
-  { id: "ratio", label: "Numbers" },
-  { id: "price", label: "Price" },
-  { id: "balance", label: "Balance" },
-];
-
 const TONE_COLOR: Record<"bull" | "info" | "warn" | "bear", string> = {
   bull: "text-[var(--signal-bull)]",
   info: "text-[var(--signal-info)]",
@@ -93,8 +84,6 @@ export function StoryDossierClient({
   peerAverages?: PeerAverages;
   footprint: StockFootprint | null;
 }) {
-  const [activeChapter, setActiveChapter] = useState<ChapterId>("story");
-
   const sym = stock.meta.symbol;
   const prevSymRef = useRef<string | null>(null);
 
@@ -104,51 +93,6 @@ export function StoryDossierClient({
     }
     prevSymRef.current = sym;
   }, [sym]);
-
-  useEffect(() => {
-    const targets: { id: ChapterId; elId: string }[] = [
-      { id: "story", elId: "story" },
-      { id: "ratio", elId: "numbers-start" },
-      { id: "price", elId: "price" },
-      { id: "balance", elId: "balance" },
-      { id: "deep-dive", elId: "deep-dive" },
-    ];
-
-    let rafId = 0;
-    let lastChapter: ChapterId = "story";
-
-    const updateChapter = () => {
-      rafId = 0;
-      const threshold = window.innerHeight * 0.5;
-      let current: ChapterId = "story";
-      for (const t of targets) {
-        const el = document.getElementById(t.elId);
-        if (!el) continue;
-        if (el.getBoundingClientRect().top <= threshold) {
-          current = t.id;
-        }
-      }
-      if (current !== lastChapter) {
-        lastChapter = current;
-        setActiveChapter(current);
-      }
-    };
-
-    const onScroll = () => {
-      if (!rafId) {
-        rafId = window.requestAnimationFrame(updateChapter);
-      }
-    };
-
-    updateChapter();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll, { passive: true });
-    return () => {
-      if (rafId) window.cancelAnimationFrame(rafId);
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-    };
-  }, []);
 
   const shortName = useMemo(
     () => shortCompanyName(stock.meta.company_name),
@@ -275,44 +219,8 @@ export function StoryDossierClient({
         </div>
       </section>
 
-      {/* Floating Chapter Jump Pill — click-through row (pointer-events only on pill fill) */}
-      <nav
-        aria-label="Story chapters"
-        className="dossier-enter-pill pointer-events-none sticky top-[56px] md:top-[58px] lg:top-[14px] z-40 md:z-50 mt-7 flex justify-center"
-      >
-        <div className="pointer-events-auto inline-flex max-w-full items-center gap-0.5 sm:gap-1 rounded-[4px] border border-white/14 bg-[#101012]/96 px-1 py-1 sm:px-2 sm:py-1.5 shadow-[0_16px_40px_-14px_rgba(0,0,0,0.95)] backdrop-blur-xl">
-          {CHAPTERS.map((ch) => {
-            const isActive = activeChapter === ch.id;
-            return (
-              <a
-                key={ch.id}
-                href={ch.id === "ratio" ? "#numbers-start" : `#${ch.id}`}
-                onClick={() => setActiveChapter(ch.id)}
-                className={`pressable shrink-0 rounded-[4px] px-2.5 py-1 sm:px-3.5 sm:py-1.5 text-[11px] sm:text-xs font-medium whitespace-nowrap ${
-                  isActive
-                    ? "bg-[var(--accent)] text-[var(--accent-contrast)]"
-                    : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
-                }`}
-              >
-                {ch.label}
-              </a>
-            );
-          })}
-          <span aria-hidden="true" className="mx-0.5 h-3.5 w-px bg-[var(--border-strong)] shrink-0" />
-          <Link
-            href={`/stock/${sym}/deep-dive`}
-            prefetch={false}
-            aria-label={`Deep dive for ${sym}`}
-            className="pressable shrink-0 inline-flex items-center gap-1 rounded-[4px] px-2.5 py-1 sm:px-3.5 sm:py-1.5 text-[11px] sm:text-xs font-medium whitespace-nowrap text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
-          >
-            <span>Deep</span>
-            <ArrowUpRight className="h-3 w-3 shrink-0" />
-          </Link>
-        </div>
-      </nav>
-
       {/* SECTION: STORY */}
-      <section id="story" className="dossier-enter-body scroll-mt-28 mt-10 sm:mt-14 space-y-6 sm:space-y-8">
+      <section id="story" className="dossier-enter-body scroll-mt-24 mt-8 sm:mt-12 space-y-6 sm:space-y-8">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-0 lg:items-start">
           {/* LEFT COLUMN: Summary + Ownership Donut tightly paired (zero dead vertical gap on PC) */}
           <div className="flex flex-col gap-6 lg:gap-7 lg:pr-8 lg:justify-start">
