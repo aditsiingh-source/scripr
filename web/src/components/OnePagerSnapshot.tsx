@@ -670,7 +670,7 @@ export function OnePagerSnapshot({
             SLIDE 1: CALM COVER — CHEAP OR EXPENSIVE?
            ════════════════════════════════════════════════════════════════ */}
         <article className={cardShell} style={gridBgStyle}>
-          <div className="flex shrink-0 flex-col items-center pt-5 sm:pt-7 text-center">
+          <div className="flex shrink-0 flex-col items-center pt-4 sm:pt-6 text-center">
             <CompanyLogo
               symbol={info.symbol}
               companyName={stock.meta.company_name}
@@ -818,8 +818,8 @@ export function OnePagerSnapshot({
             })()}
           </div>
 
-          <div className="flex shrink-0 flex-col items-center gap-0.5 pb-0.5 text-center">
-            <p className="font-display text-[12.5px] sm:text-[14px] text-[var(--text-secondary)] tabular-nums leading-tight">
+          <div className="flex shrink-0 flex-col items-center gap-1.5 pb-1 text-center">
+            <p className="whitespace-nowrap font-display text-[12.5px] sm:text-[14px] text-[var(--text-secondary)] tabular-nums leading-[1.25]">
               <span
                 className={`font-bold ${
                   info.coverPositive
@@ -831,7 +831,7 @@ export function OnePagerSnapshot({
               </span>{" "}
               over {info.yearsSpan} {info.yearsSpan === 1 ? "year" : "years"}
             </p>
-            <span className="font-display text-[10px] font-medium tracking-[-0.04em] text-[var(--text-muted)]/75 leading-none">
+            <span className="block whitespace-nowrap font-display text-[10px] font-medium tracking-[-0.04em] text-[var(--text-muted)]/75 leading-none">
               scripr.in
             </span>
           </div>
