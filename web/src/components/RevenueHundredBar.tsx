@@ -521,7 +521,7 @@ export function RevenueHundredBar({
                   minHeight: `${Math.max(40, Math.round(profitSeg.pct * 2.2))}px`,
                 }}
                 aria-label={`${profitSeg.label}: ${profitSeg.pct.toFixed(1)}%`}
-                className="flex w-28 sm:w-40 shrink-0 flex-col items-center justify-center rounded-[4px] border border-white px-1 py-1.5 transition-opacity duration-200 cursor-pointer focus:outline-none"
+                className="flex w-28 sm:w-40 shrink-0 flex-col items-center justify-center rounded-[4px] px-1 py-1.5 transition-opacity duration-200 cursor-pointer focus:outline-none"
               >
                 <span
                   className={`font-display text-[13px] sm:text-[15px] font-bold leading-none tabular-nums whitespace-nowrap ${profitSeg.textClass}`}
@@ -531,7 +531,7 @@ export function RevenueHundredBar({
                 <span
                   className={`mt-1 text-[10.5px] sm:text-[11.5px] font-bold leading-none whitespace-nowrap ${profitSeg.textClass}`}
                 >
-                  Remains
+                  Profit
                 </span>
               </button>
             )}

@@ -283,6 +283,16 @@ export interface StockDetail {
     quarterly_income_cr: IncomeRow[];
   };
   price_history_weekly: WeeklyBar[];
+  annual_returns?: {
+    prev_year_close: number | null;
+    cur_year: number;
+    as_of: string;
+    years: {
+      year: number;
+      pct: number;
+      ytd?: boolean;
+    }[];
+  } | null;
 }
 
 export type ThesisBucket = "buy" | "watch" | "pass";

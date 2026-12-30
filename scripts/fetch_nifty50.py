@@ -1057,6 +1057,31 @@ def update_stock_prices_only(
 
     lifecycle = d["stage_analysis"]["lifecycle"]
     d["pros_and_cons"] = build_pros_and_cons(market, health, d["stage_analysis"]["weinstein"], lifecycle, is_financial)
+
+    # Keep current-year YTD bar in annual_returns live at every daily close
+    ar = d.get("annual_returns")
+    if isinstance(ar, dict) and ar.get("years") and new_price and new_price > 0:
+        last_dt = str(close_s.index[-1])[:10] if len(close_s) else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        cur_yr = int(last_dt[:4]) if len(last_dt) >= 4 and last_dt[:4].isdigit() else ar.get("cur_year")
+        prev_close_yr = ar.get("prev_year_close")
+        # Roll over cleanly when a new calendar year begins
+        if cur_yr and ar.get("cur_year") and cur_yr > ar["cur_year"]:
+            prev_close_yr = old_price or new_price
+            ar["prev_year_close"] = round(prev_close_yr, 4)
+            ar["cur_year"] = cur_yr
+            for yrow in ar["years"]:
+                yrow.pop("ytd", None)
+        if prev_close_yr and prev_close_yr > 0 and cur_yr:
+            ytd_pct = round(((new_price / prev_close_yr) - 1.0) * 100.0, 2)
+            years_list = ar["years"]
+            if years_list and years_list[-1].get("year") == cur_yr:
+                years_list[-1]["pct"] = ytd_pct
+                years_list[-1]["ytd"] = True
+            else:
+                years_list.append({"year": cur_yr, "pct": ytd_pct, "ytd": True})
+                ar["years"] = years_list[-10:]
+            ar["as_of"] = last_dt
+
     d["meta"]["fetched_at"] = datetime.now(timezone.utc).isoformat()
     return d
 

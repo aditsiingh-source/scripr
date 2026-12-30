@@ -28,6 +28,7 @@ import { CompanyLogo } from "@/components/CompanyLogo";
 import { ObsidianVeinBg, getObsidianVariant } from "@/components/ObsidianVeinBg";
 import { IndiaFootprintMap } from "@/components/IndiaFootprintMap";
 import { RevenueHundredBar } from "@/components/RevenueHundredBar";
+import { AnnualReturnsBar } from "@/components/AnnualReturnsBar";
 import { StoryPriceChart } from "@/components/StoryPriceChart";
 import { PriceTagGauge } from "@/components/PriceTagGauge";
 
@@ -441,6 +442,13 @@ export function StoryDossierClient({
           rows={stock.financials.annual_income_cr}
         />
 
+        {/* Static 10-year calendar-year returns bar graph */}
+        <AnnualReturnsBar
+          companyName={shortName}
+          annualReturns={stock.annual_returns}
+          currentPrice={stock.market.current_price}
+        />
+
       </section>
 
 
@@ -590,14 +598,17 @@ export function StoryDossierClient({
                           </clipPath>
                         </defs>
 
-                        {/* Soft active phase column highlight */}
+                        {/* Soft active phase column highlight with thin crisp border */}
                         <rect
-                          x={colX}
-                          y="0"
-                          width="100"
-                          height="116"
+                          x={colX + 0.75}
+                          y="0.75"
+                          width="98.5"
+                          height="114.5"
                           fill="var(--text-primary)"
-                          fillOpacity="0.04"
+                          fillOpacity="0.045"
+                          stroke="var(--text-primary)"
+                          strokeOpacity="0.22"
+                          strokeWidth="1"
                           rx="4"
                         />
 
@@ -1068,8 +1079,8 @@ export function StoryDossierClient({
         )}
       </section>
 
-      {/* 4:5 SHAREABLE ONE-PAGER SNAPSHOT (RIGHT BEFORE DEEP DIVE) */}
-      <OnePagerSnapshot stock={stock} />
+      {/* 1:1 SHAREABLE SNAPSHOT DECK (RIGHT BEFORE DEEP DIVE) */}
+      <OnePagerSnapshot stock={stock} footprint={footprint} />
 
       {/* LAYER 3: DISCOVERABLE ON-DEMAND DEEP DIVE */}
       <section id="deep-dive" className="scroll-mt-28 mt-12 sm:mt-16 border-t-[6px] border-white/15 pt-8 sm:pt-10 space-y-6 sm:space-y-8">
