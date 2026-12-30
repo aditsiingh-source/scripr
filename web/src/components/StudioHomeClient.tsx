@@ -522,38 +522,35 @@ export function StudioHomeClient({
     if (!band) return;
 
     let rafId = 0;
-    let lastBucket = -1;
+    let curP = -1;
+    let targetP = 0;
+    let endScroll = 420;
 
-    // Continuous scroll-scrubbed saturation: pure monochrome (0% saturation) at top,
-    // slowly & smoothly blooming into full vivid color as you scroll down — applied per
-    // lightweight 48px row (never exceeds mobile GPU texture limits on Back navigation).
-    const update = (force = false) => {
-      rafId = 0;
+    // Measure exact scroll distance from top (scrollY = 0) to when the logo band
+    // sits squarely in the viewport sweet spot — guarantees 0% at top with ZERO sudden jump.
+    const measure = () => {
       const rect = band.getBoundingClientRect();
+      const bandDocTop = rect.top + (window.scrollY || 0);
       const vh = window.innerHeight || 800;
+      // Full 100% color arrives right as the band settles into the upper-center of the screen
+      endScroll = Math.max(240, bandDocTop - vh * 0.3);
+    };
 
-      let p = 0;
-      if (window.scrollY > 12) {
-        const startY = vh * 0.96;
-        const endY = vh * 0.36;
-        const raw = (startY - rect.top) / Math.max(120, startY - endY);
-        const clamped = Math.max(0, Math.min(1, raw));
-        // Gentle ease-out curve so saturation blooms organically
-        p = clamped * (2 - clamped);
-      }
+    const computeTarget = () => {
+      const sy = Math.max(0, window.scrollY || 0);
+      const t = Math.max(0, Math.min(1, sy / endScroll));
+      // Hermite smoothstep (zero derivative at 0 and 1 = silk start & silk finish)
+      targetP = t * t * (3 - 2 * t);
+    };
 
-      const bucket = Math.round(p * 40);
-      if (!force && bucket === lastBucket) return;
-      lastBucket = bucket;
-
-      const gray = ((1 - p) * 100).toFixed(1);
-      const sat = (p * 110).toFixed(1);
-      const bright = (0.72 + p * 0.28).toFixed(3);
-      const op = (0.58 + p * 0.42).toFixed(3);
+    const applyFilter = (p: number) => {
+      const clamped = Math.max(0, Math.min(1, p));
+      const sat = (clamped * 100).toFixed(2);
+      const bright = (0.78 + clamped * 0.22).toFixed(3);
+      const op = (0.62 + clamped * 0.38).toFixed(3);
+      // saturate(100%) brightness(1.000) is visually identical to "none" (zero end-pop)
       const filterStr =
-        bucket >= 40
-          ? "none"
-          : `grayscale(${gray}%) saturate(${sat}%) brightness(${bright})`;
+        clamped >= 0.999 ? "none" : `saturate(${sat}%) brightness(${bright})`;
 
       for (const rowEl of marchRowRefs.current) {
         if (!rowEl) continue;
@@ -562,20 +559,52 @@ export function StudioHomeClient({
       }
     };
 
-    const schedule = () => {
-      if (rafId) return;
-      rafId = window.requestAnimationFrame(() => update(false));
-    };
-    const onPageShow = () => update(true);
+    const tick = () => {
+      rafId = 0;
+      computeTarget();
 
-    update(true);
+      if (curP < 0) {
+        curP = targetP;
+      } else {
+        const diff = targetP - curP;
+        if (Math.abs(diff) < 0.0008) {
+          curP = targetP;
+        } else {
+          // Damped lerp glides smoothly even across discrete mouse-wheel ticks
+          curP += diff * 0.14;
+          rafId = window.requestAnimationFrame(tick);
+        }
+      }
+
+      applyFilter(curP);
+    };
+
+    const schedule = () => {
+      if (!rafId) {
+        rafId = window.requestAnimationFrame(tick);
+      }
+    };
+
+    const onResize = () => {
+      measure();
+      schedule();
+    };
+
+    const onPageShow = () => {
+      measure();
+      curP = -1;
+      tick();
+    };
+
+    measure();
+    tick();
     window.addEventListener("scroll", schedule, { passive: true });
-    window.addEventListener("resize", schedule, { passive: true });
+    window.addEventListener("resize", onResize, { passive: true });
     window.addEventListener("pageshow", onPageShow);
     return () => {
       if (rafId) window.cancelAnimationFrame(rafId);
       window.removeEventListener("scroll", schedule);
-      window.removeEventListener("resize", schedule);
+      window.removeEventListener("resize", onResize);
       window.removeEventListener("pageshow", onPageShow);
     };
   }, []);
@@ -872,8 +901,8 @@ export function StudioHomeClient({
                             marchRowRefs.current[rIdx] = el;
                           }}
                           style={{
-                            opacity: 0.58,
-                            filter: "grayscale(100%) saturate(0%) brightness(0.72)",
+                            opacity: 0.62,
+                            filter: "saturate(0%) brightness(0.78)",
                           }}
                           className="w-full overflow-hidden"
                         >
