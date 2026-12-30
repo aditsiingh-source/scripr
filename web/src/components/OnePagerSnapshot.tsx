@@ -468,7 +468,7 @@ export function OnePagerSnapshot({
 
     try {
       setDownloading(true);
-      const { toBlob } = await import("html-to-image");
+      const html2canvas = (await import("html2canvas-pro")).default;
 
       // Wait for web fonts & all slide logos to be fully decoded so capture is 100% 1:1
       if (typeof document !== "undefined" && document.fonts?.ready) {
@@ -501,25 +501,82 @@ export function OnePagerSnapshot({
         "cta",
       ];
 
-      // Warm-up pass on Slide 1 so Safari/Chromium inline font cache is hot on the very first PNG
-      if (cards[0]) {
-        await toBlob(cards[0], { pixelRatio: 1, cacheBust: false }).catch(() => null);
-      }
-
       const blobs: { filename: string; blob: Blob }[] = [];
       for (let i = 0; i < cards.length; i++) {
         const card = cards[i];
         const computedBg = window.getComputedStyle(card).backgroundColor || "#f7f7f5";
-        const blob = await toBlob(card, {
-          pixelRatio: 3,
-          cacheBust: false,
+
+        // Snapshot exact computed SVG colors & pixel dimensions from the live DOM
+        const origSvgs = Array.from(card.querySelectorAll("svg"));
+        const svgSnapshots = origSvgs.map((svg) => {
+          const r = svg.getBoundingClientRect();
+          const nodes = Array.from(svg.querySelectorAll("*")).map((el) => {
+            const cs = window.getComputedStyle(el);
+            return {
+              fill: cs.fill,
+              stroke: cs.stroke,
+              stopColor: cs.stopColor,
+              color: cs.color,
+            };
+          });
+          return { w: r.width, h: r.height, nodes };
+        });
+
+        const canvas = await html2canvas(card, {
+          scale: 3,
+          useCORS: true,
+          allowTaint: false,
+          logging: false,
           backgroundColor: computedBg,
-          style: {
-            boxShadow: "none",
-            margin: "0",
-            transform: "none",
+          windowWidth: 1024,
+          windowHeight: 1024,
+          width: 420,
+          height: 420,
+          scrollX: 0,
+          scrollY: 0,
+          onclone: (_doc, clonedCard) => {
+            clonedCard.style.width = "420px";
+            clonedCard.style.maxWidth = "420px";
+            clonedCard.style.height = "420px";
+            clonedCard.style.aspectRatio = "1 / 1";
+            clonedCard.style.boxShadow = "none";
+            clonedCard.style.margin = "0";
+            clonedCard.style.transform = "none";
+            // Resolve CSS variables & color-mix() inside every cloned SVG so Canvas paints exact colors
+            const clonedSvgs = Array.from(clonedCard.querySelectorAll("svg"));
+            clonedSvgs.forEach((cSvg, sIdx) => {
+              const snap = svgSnapshots[sIdx];
+              if (!snap) return;
+              const cr = cSvg.getBoundingClientRect();
+              const targetW = cr.width > 0 ? cr.width : snap.w;
+              const targetH = cr.height > 0 ? cr.height : snap.h;
+              if (targetW > 0 && targetH > 0) {
+                cSvg.setAttribute("width", String(targetW));
+                cSvg.setAttribute("height", String(targetH));
+              }
+              const cNodes = Array.from(cSvg.querySelectorAll("*"));
+              cNodes.forEach((cEl, nIdx) => {
+                const st = snap.nodes[nIdx];
+                if (!st) return;
+                const tag = cEl.tagName.toLowerCase();
+                if (tag === "stop") {
+                  if (st.stopColor) cEl.setAttribute("stop-color", st.stopColor);
+                  return;
+                }
+                if (cEl.getAttribute("fill") && !cEl.getAttribute("fill")?.startsWith("url(") && st.fill) {
+                  cEl.setAttribute("fill", st.fill);
+                }
+                if (cEl.getAttribute("stroke") && st.stroke) {
+                  cEl.setAttribute("stroke", st.stroke);
+                }
+              });
+            });
           },
         });
+
+        const blob = await new Promise<Blob | null>((resolve) =>
+          canvas.toBlob((b) => resolve(b), "image/png", 1)
+        );
         if (blob) {
           const slug = slugs[i] ?? `slide-${i + 1}`;
           blobs.push({
@@ -540,7 +597,7 @@ export function OnePagerSnapshot({
         document.body.removeChild(a);
         setTimeout(() => URL.revokeObjectURL(url), 1500);
         if (i < blobs.length - 1) {
-          await new Promise((r) => setTimeout(r, 180));
+          await new Promise((r) => setTimeout(r, 220));
         }
       }
 
@@ -600,11 +657,11 @@ export function OnePagerSnapshot({
   );
 
   const CardFooter = () => (
-    <div className="flex shrink-0 items-center justify-between border-t border-[var(--border-subtle)] pt-1.5 sm:pt-2 text-[8.5px] sm:text-[9.5px]">
-      <span className="font-display text-[11.5px] sm:text-[13px] font-semibold tracking-[-0.055em] leading-none text-[var(--text-primary)] select-none">
+    <div className="flex shrink-0 items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-1.5 sm:pt-2 text-[8.5px] sm:text-[9.5px]">
+      <span className="shrink-0 whitespace-nowrap font-display text-[11.5px] sm:text-[13px] font-semibold tracking-[-0.055em] leading-none text-[var(--text-primary)] select-none">
         scripr.in
       </span>
-      <span className="font-mono text-[var(--text-muted)] tabular-nums">
+      <span className="shrink-0 whitespace-nowrap font-mono text-[var(--text-muted)] tabular-nums leading-none">
         {info.symbol} · {info.periodLabel}
       </span>
     </div>
@@ -1004,14 +1061,14 @@ export function OnePagerSnapshot({
                     </svg>
                   </div>
 
-                  <div className="flex shrink-0 flex-wrap items-center justify-center gap-x-3.5 gap-y-0.5 font-mono text-[9px] sm:text-[9.5px] text-[var(--text-secondary)]">
-                    <span className="inline-flex items-center gap-1">
-                      <span className="h-2 w-2 rounded-[2px] bg-[var(--signal-bull)]" />
+                  <div className="flex shrink-0 items-center justify-center gap-x-3 font-mono text-[8.5px] sm:text-[9.5px] text-[var(--text-secondary)]">
+                    <span className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap">
+                      <span className="h-2 w-2 shrink-0 rounded-[2px] bg-[var(--signal-bull)]" />
                       Main Hub
                     </span>
-                    <span className="inline-flex items-center gap-1">
+                    <span className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap">
                       <span
-                        className="h-2 w-2 rounded-[2px]"
+                        className="h-2 w-2 shrink-0 rounded-[2px]"
                         style={{
                           backgroundColor:
                             "color-mix(in srgb, var(--signal-bull) 38%, var(--bg-elevated))",
@@ -1019,8 +1076,8 @@ export function OnePagerSnapshot({
                       />
                       Smaller Hub
                     </span>
-                    <span className="inline-flex items-center gap-1 font-semibold text-[var(--text-primary)]">
-                      <span className="h-2 w-2 rounded-full bg-[#ef4444]" />
+                    <span className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap font-semibold text-[var(--text-primary)]">
+                      <span className="h-2 w-2 shrink-0 rounded-full bg-[#ef4444]" />
                       HQ: {footprint.hqCity}
                     </span>
                   </div>
@@ -1046,11 +1103,11 @@ export function OnePagerSnapshot({
 
           <div className="my-1.5 flex min-h-0 flex-1 flex-col justify-between gap-2">
             <div className="flex shrink-0 items-baseline justify-between gap-2">
-              <div>
-                <h3 className="font-display text-[19px] sm:text-[23px] font-bold tracking-[-0.03em] text-[var(--text-primary)] leading-none">
+              <div className="min-w-0">
+                <h3 className="whitespace-nowrap font-display text-[18px] sm:text-[22px] font-bold tracking-[-0.03em] text-[var(--text-primary)] leading-none">
                   Where revenue goes?
                 </h3>
-                <p className="mt-1 font-mono text-[8.5px] sm:text-[9.5px] text-[var(--text-muted)]">
+                <p className="mt-1 whitespace-nowrap font-mono text-[8.5px] sm:text-[9.5px] text-[var(--text-muted)]">
                   Every ₹100 earned in {info.periodLabel}
                 </p>
               </div>
@@ -1101,10 +1158,10 @@ export function OnePagerSnapshot({
                             style={{ backgroundColor: seg.color }}
                           />
                           <span
-                            className={`truncate text-[10.5px] sm:text-[11.5px] ${
+                            className={`text-[10px] sm:text-[11.5px] whitespace-nowrap ${
                               isProfit
                                 ? "font-bold text-[var(--signal-bull)]"
-                                : "font-medium text-[var(--text-secondary)]"
+                                : "truncate font-medium text-[var(--text-secondary)]"
                             }`}
                           >
                             {isProfit ? "Profit" : seg.label}
@@ -1153,7 +1210,7 @@ export function OnePagerSnapshot({
                   <span className="flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full bg-[var(--text-primary)] font-mono text-[7.5px] font-bold text-[var(--bg-canvas)]">
                     1
                   </span>
-                  <span className="text-[9px] sm:text-[10px] font-bold text-[var(--text-primary)] truncate">
+                  <span className="whitespace-nowrap text-[8.5px] sm:text-[10px] font-bold text-[var(--text-primary)]">
                     Revenue growing?
                   </span>
                 </div>
@@ -1208,9 +1265,9 @@ export function OnePagerSnapshot({
                     )}
                   </svg>
                 )}
-                <div className="mt-1 flex items-center justify-between font-mono text-[7.5px] sm:text-[8px] text-[var(--text-muted)]">
-                  <span>{info.firstYear ?? ""}</span>
-                  <span className="font-semibold text-[var(--text-secondary)]">
+                <div className="mt-1 flex items-center justify-between gap-1 font-mono text-[7px] sm:text-[8px] text-[var(--text-muted)]">
+                  <span className="whitespace-nowrap">{info.firstYear ?? ""}</span>
+                  <span className="whitespace-nowrap font-semibold text-[var(--text-secondary)]">
                     {info.revGrowth !== null
                       ? `${info.revGrowth > 0 ? "+" : ""}${info.revGrowth.toFixed(1)}% YoY`
                       : info.lastYear ?? ""}
@@ -1223,7 +1280,7 @@ export function OnePagerSnapshot({
                   <span className="flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full bg-[var(--text-primary)] font-mono text-[7.5px] font-bold text-[var(--bg-canvas)]">
                     2
                   </span>
-                  <span className="text-[9px] sm:text-[10px] font-bold text-[var(--text-primary)] truncate">
+                  <span className="whitespace-nowrap text-[8.5px] sm:text-[10px] font-bold text-[var(--text-primary)]">
                     Is it profitable?
                   </span>
                 </div>
@@ -1278,9 +1335,9 @@ export function OnePagerSnapshot({
                     )}
                   </svg>
                 )}
-                <div className="mt-1 flex items-center justify-between font-mono text-[7.5px] sm:text-[8px] text-[var(--text-muted)]">
-                  <span>{info.firstYear ?? ""}</span>
-                  <span className="font-semibold text-[var(--text-secondary)]">
+                <div className="mt-1 flex items-center justify-between gap-1 font-mono text-[7px] sm:text-[8px] text-[var(--text-muted)]">
+                  <span className="whitespace-nowrap">{info.firstYear ?? ""}</span>
+                  <span className="whitespace-nowrap font-semibold text-[var(--text-secondary)]">
                     {info.margin !== null ? `${info.margin.toFixed(1)}% margin` : info.lastYear ?? ""}
                   </span>
                 </div>
@@ -1288,23 +1345,23 @@ export function OnePagerSnapshot({
             </div>
 
             {/* Row 2: Proof #3 Returning cash? */}
-            <div className={`${subCard} px-3 py-2 flex items-center justify-between gap-2`}>
+            <div className={`${subCard} px-2.5 sm:px-3 py-2 flex items-center justify-between gap-2`}>
               <div className="flex items-center gap-1.5 min-w-0">
                 <span className="flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full bg-[var(--text-primary)] font-mono text-[7.5px] font-bold text-[var(--bg-canvas)]">
                   3
                 </span>
-                <span className="text-[9.5px] sm:text-[10.5px] font-bold text-[var(--text-primary)] truncate">
+                <span className="whitespace-nowrap text-[9px] sm:text-[10.5px] font-bold text-[var(--text-primary)]">
                   Returning cash?
                 </span>
                 <span
-                  className={`text-[9.5px] sm:text-[10.5px] font-bold ${
+                  className={`whitespace-nowrap text-[9px] sm:text-[10.5px] font-bold ${
                     info.hasDividends ? "text-[var(--signal-bull)]" : "text-[var(--text-muted)]"
                   }`}
                 >
                   {info.hasDividends ? "Yes." : "Reinvesting."}
                 </span>
               </div>
-              <span className="shrink-0 font-mono text-[9.5px] sm:text-[10px] font-semibold tabular-nums text-[var(--text-secondary)]">
+              <span className="shrink-0 whitespace-nowrap font-mono text-[8.5px] sm:text-[10px] font-semibold tabular-nums text-[var(--text-secondary)]">
                 {info.hasDividends && info.divYield !== null
                   ? `${info.divYield.toFixed(2)}% yield${info.divStreak > 1 ? ` · ${info.divStreak}Y` : ""}`
                   : "0% div"}
@@ -1457,7 +1514,7 @@ export function OnePagerSnapshot({
                   </p>
                 </div>
                 <span
-                  className={`rounded-full px-2 py-0.5 font-mono text-[8.5px] font-bold ${
+                  className={`shrink-0 whitespace-nowrap rounded-full px-2 py-0.5 font-mono text-[8.5px] font-bold ${
                     info.isFinancial
                       ? "bg-[var(--bg-elevated)] text-[var(--text-secondary)]"
                       : info.deRatio !== null && info.deRatio <= 0.5
@@ -1509,9 +1566,9 @@ export function OnePagerSnapshot({
                       )}
                     </div>
                   </div>
-                  <div className="flex items-center justify-between font-mono text-[9px] text-[var(--text-muted)] tabular-nums">
-                    <span>Equity {fmtCompactMcap(info.equity)}</span>
-                    <span>Debt {fmtCompactMcap(info.debt)}</span>
+                  <div className="flex items-center justify-between gap-2 font-mono text-[8.5px] sm:text-[9px] text-[var(--text-muted)] tabular-nums">
+                    <span className="whitespace-nowrap">Equity {fmtCompactMcap(info.equity)}</span>
+                    <span className="whitespace-nowrap">Debt {fmtCompactMcap(info.debt)}</span>
                   </div>
                 </>
               ) : (
@@ -1531,7 +1588,7 @@ export function OnePagerSnapshot({
                       {info.pe !== null ? `${info.pe.toFixed(1)}×` : "—"}
                     </span>
                     {info.peBand && (
-                      <span className="font-mono text-[9px] text-[var(--text-muted)] tabular-nums">
+                      <span className="whitespace-nowrap font-mono text-[8.5px] sm:text-[9px] text-[var(--text-muted)] tabular-nums">
                         vs {info.peBand.q50.toFixed(1)}× med
                       </span>
                     )}
@@ -1539,7 +1596,7 @@ export function OnePagerSnapshot({
                 </div>
                 {info.pe !== null && info.peBand && (
                   <span
-                    className={`rounded-full px-2 py-0.5 font-mono text-[8.5px] font-bold ${
+                    className={`shrink-0 whitespace-nowrap rounded-full px-2 py-0.5 font-mono text-[8.5px] font-bold ${
                       info.pe <= info.peBand.q50
                         ? "bg-[var(--signal-bull)]/15 text-[var(--signal-bull)]"
                         : "bg-[#eab308]/15 text-[#eab308]"
@@ -1574,10 +1631,10 @@ export function OnePagerSnapshot({
                 );
               })() : null}
 
-              <div className="flex items-center justify-between border-t border-[var(--border-subtle)] pt-1.5 font-mono text-[9px] text-[var(--text-muted)] tabular-nums">
-                <span>P/B {info.pb !== null ? `${info.pb.toFixed(1)}×` : "—"}</span>
-                <span>ROE {info.roe !== null ? `${info.roe.toFixed(1)}%` : "—"}</span>
-                <span>
+              <div className="flex items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-1.5 font-mono text-[8.5px] sm:text-[9px] text-[var(--text-muted)] tabular-nums">
+                <span className="whitespace-nowrap">P/B {info.pb !== null ? `${info.pb.toFixed(1)}×` : "—"}</span>
+                <span className="whitespace-nowrap">ROE {info.roe !== null ? `${info.roe.toFixed(1)}%` : "—"}</span>
+                <span className="whitespace-nowrap">
                   Div {info.divYield !== null ? `${info.divYield.toFixed(2)}%` : "—"}
                 </span>
               </div>
@@ -1598,11 +1655,11 @@ export function OnePagerSnapshot({
             <div className={`${subCard} p-2.5 sm:p-3 space-y-1.5`}>
               <div className="flex items-baseline justify-between gap-2">
                 <div className="flex items-baseline gap-1.5">
-                  <h4 className="font-display text-[13.5px] sm:text-[15px] font-bold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
+                  <h4 className="whitespace-nowrap font-display text-[13px] sm:text-[15px] font-bold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
                     Yearly Returns
                   </h4>
                   {info.annualReturns.length > 0 && (
-                    <span className="font-mono text-[8px] sm:text-[8.5px] text-[var(--text-muted)]">
+                    <span className="whitespace-nowrap font-mono text-[8px] sm:text-[8.5px] text-[var(--text-muted)]">
                       {info.annualReturns[0].year}–
                       {info.annualReturns[info.annualReturns.length - 1].year}
                     </span>
@@ -1742,15 +1799,13 @@ export function OnePagerSnapshot({
             {/* Card 2: Quarterly Momentum */}
             <div className={`${subCard} p-2.5 sm:p-3 space-y-1.5`}>
               <div className="flex items-center justify-between gap-1.5">
-                <div className="flex items-center gap-2">
-                  <h4 className="font-display text-[13px] sm:text-[14.5px] font-bold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
-                    Quarterly Momentum
-                  </h4>
-                </div>
-                <div className="flex items-center gap-1 font-mono text-[8px] sm:text-[8.5px] font-bold tabular-nums">
+                <h4 className="whitespace-nowrap font-display text-[12.5px] sm:text-[14.5px] font-bold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
+                  Quarterly Momentum
+                </h4>
+                <div className="flex shrink-0 items-center gap-1 font-mono text-[8px] sm:text-[8.5px] font-bold tabular-nums">
                   {info.qRevDeltaPct !== null && (
                     <span
-                      className={`rounded-full px-1.5 py-[1px] ${
+                      className={`whitespace-nowrap rounded-full px-1.5 py-[1px] ${
                         info.qRevDeltaPct >= 0
                           ? "bg-[var(--signal-bull)]/15 text-[var(--signal-bull)]"
                           : "bg-[var(--signal-bear)]/15 text-[var(--signal-bear)]"
@@ -1761,7 +1816,7 @@ export function OnePagerSnapshot({
                   )}
                   {info.qProfDeltaPct !== null && (
                     <span
-                      className={`rounded-full px-1.5 py-[1px] ${
+                      className={`whitespace-nowrap rounded-full px-1.5 py-[1px] ${
                         info.qProfDeltaPct >= 0
                           ? "bg-[var(--signal-bull)]/15 text-[var(--signal-bull)]"
                           : "bg-[var(--signal-bear)]/15 text-[var(--signal-bear)]"
@@ -1843,11 +1898,10 @@ export function OnePagerSnapshot({
 
           <div className="my-1.5 flex min-h-0 flex-1 flex-col justify-between gap-2">
             <div className="flex shrink-0 items-baseline justify-between gap-2">
-              <h3 className="font-display text-[20px] sm:text-[23px] font-bold tracking-[-0.03em] text-[var(--text-primary)] leading-none">
+              <h3 className="whitespace-nowrap font-display text-[20px] sm:text-[23px] font-bold tracking-[-0.03em] text-[var(--text-primary)] leading-none">
                 Valuation
               </h3>
-              <span className="font-mono text-[9px] sm:text-[10px] text-[var(--text-muted)] tabular-nums">
-                {info.priceTag.metricName}:{" "}
+              <span className="whitespace-nowrap font-mono text-[8.5px] sm:text-[10px] text-[var(--text-muted)] tabular-nums">
                 <strong className="text-[var(--text-primary)]">
                   {info.priceTag.multipleText}
                 </strong>{" "}
@@ -1857,11 +1911,11 @@ export function OnePagerSnapshot({
 
             {/* Card 1: 5Y Colored Valuation Band Chart */}
             <div className={`${subCard} p-2.5 sm:p-3 space-y-1`}>
-              <div className="flex items-center justify-between">
-                <span className="text-[9.5px] sm:text-[10.5px] font-bold text-[var(--text-primary)]">
+              <div className="flex items-center justify-between gap-2">
+                <span className="whitespace-nowrap text-[9.5px] sm:text-[10.5px] font-bold text-[var(--text-primary)]">
                   Where is {info.priceTag.metricName} today?
                 </span>
-                <span className="font-mono text-[8px] text-[var(--text-muted)]">
+                <span className="whitespace-nowrap font-mono text-[8px] text-[var(--text-muted)]">
                   5 years
                 </span>
               </div>
@@ -1977,11 +2031,11 @@ export function OnePagerSnapshot({
 
             {/* Card 2: Framed Price Tag Spectrum Gauge */}
             <div className="rounded-[10px] border-[1.5px] border-[var(--signal-bull)]/75 bg-[var(--bg-surface)] px-3 py-2 space-y-1.5">
-              <div className="flex items-center justify-between font-mono text-[9px] sm:text-[9.5px]">
-                <span className="font-bold text-[var(--text-primary)] tabular-nums">
+              <div className="flex items-center justify-between gap-2 font-mono text-[9px] sm:text-[9.5px]">
+                <span className="whitespace-nowrap font-bold text-[var(--text-primary)] tabular-nums">
                   Now {info.priceText}
                 </span>
-                <span className="rounded-full bg-[var(--text-primary)] px-2 py-[1.5px] text-[8px] sm:text-[8.5px] font-bold text-[var(--bg-canvas)]">
+                <span className="shrink-0 whitespace-nowrap rounded-full bg-[var(--text-primary)] px-2 py-[1.5px] text-[8px] sm:text-[8.5px] font-bold text-[var(--bg-canvas)]">
                   {info.priceTag.label}
                 </span>
               </div>
@@ -2007,9 +2061,9 @@ export function OnePagerSnapshot({
                 />
               </div>
 
-              <div className="flex items-center justify-between font-mono text-[8px] sm:text-[8.5px] text-[var(--text-muted)] tabular-nums">
-                <span>52W Low {info.low52}</span>
-                <span>52W High {info.high52}</span>
+              <div className="flex items-center justify-between gap-2 font-mono text-[8px] sm:text-[8.5px] text-[var(--text-muted)] tabular-nums">
+                <span className="whitespace-nowrap">52W Low {info.low52}</span>
+                <span className="whitespace-nowrap">52W High {info.high52}</span>
               </div>
             </div>
           </div>
@@ -2039,10 +2093,10 @@ export function OnePagerSnapshot({
             <Link
               href="/search?index=NIFTY500"
               prefetch={false}
-              className="inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-5 py-2.5 font-display text-[13px] font-bold text-[var(--accent-contrast)] transition-opacity hover:opacity-90"
+              className="inline-flex whitespace-nowrap items-center gap-2 rounded-full bg-[var(--accent)] px-5 py-2.5 font-display text-[13px] font-bold text-[var(--accent-contrast)] transition-opacity hover:opacity-90"
             >
-              <span>Visit scripr.in</span>
-              <ArrowRight className="h-3.5 w-3.5" />
+              <span className="whitespace-nowrap">Visit scripr.in</span>
+              <ArrowRight className="h-3.5 w-3.5 shrink-0" />
             </Link>
           </div>
 
