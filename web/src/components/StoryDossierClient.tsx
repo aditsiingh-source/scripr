@@ -323,7 +323,7 @@ export function StoryDossierClient({
                 stock.financials.annual_balance_cr && stock.financials.annual_balance_cr.length > 0
                   ? stock.financials.annual_balance_cr[stock.financials.annual_balance_cr.length - 1]
                   : null;
-              const rawDebt = stock.health.total_debt_cr ?? latestBal?.total_debt ?? null;
+              const rawDebt = latestBal?.total_debt ?? stock.health.total_debt_cr ?? null;
               const rawEquity = latestBal?.total_equity ?? null;
               const debt = Math.max(0, rawDebt ?? 0);
               const equity = Math.max(0, rawEquity ?? 0);
@@ -497,7 +497,7 @@ export function StoryDossierClient({
             {
               q: "Is it profitable?",
               yes: isProfitable,
-              note: profMargin !== null ? `${profMargin.toFixed(1)}% margin` : "Data not provided",
+              note: profMargin !== null ? `${profMargin.toFixed(1)}% TTM` : "Data not provided",
             },
             {
               q: "Is it returning capital?",

@@ -440,7 +440,7 @@ export function DossierClient({
           )}
           <Kpi label="ROE" value={fmtPct(health.roe_pct)} sub={`ROA ${fmtPct(health.roa_pct)}`} />
           <Kpi
-            label="Net Margin"
+            label="Net Margin (TTM)"
             value={fmtPct(health.profit_margin_pct)}
             sub={`Op ${fmtPct(health.operating_margin_pct)}`}
           />
@@ -452,7 +452,7 @@ export function DossierClient({
           <Kpi
             label="14-Day RSI"
             value={stage_analysis.weinstein.rsi14?.toFixed(1) ?? "—"}
-            sub={`6M RS ${fmtPct(stage_analysis.weinstein.rs_6m_vs_nifty_pct, true)}`}
+            sub={`6M vs N500 ${fmtPct(stage_analysis.weinstein.rs_6m_vs_nifty_pct, true)}`}
           />
         </div>
       </section>
@@ -462,7 +462,7 @@ export function DossierClient({
         <ChapterHeading
           numeral="Chapter I"
           title="Business & Competitive Edge"
-          subtitle="What the franchise actually sells, how big the moat stands against Nifty 50 peers, and whether its advantage is widening."
+          subtitle="What the franchise actually sells, how big the moat stands against Nifty 500 peers, and whether its advantage is widening."
         />
 
         <div className="grid gap-4 lg:grid-cols-12">

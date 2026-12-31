@@ -318,7 +318,7 @@ def compute_technicals_and_weekly(
 
         if rs_6m is not None:
             rel_word = "outperforming" if rs_6m > 2 else ("underperforming" if rs_6m < -2 else "in line with")
-            reasoning.append(f"6M relative return is {rs_6m:+.1f}% vs. Nifty 50 ({rel_word}).")
+            reasoning.append(f"6M relative return is {rs_6m:+.1f}% vs. Nifty 500 ({rel_word}).")
         if rsi14 is not None:
             rsi_word = "overbought" if rsi14 >= 70 else ("oversold" if rsi14 <= 30 else "neutral")
             reasoning.append(f"14-day RSI sits at {rsi14:.1f} ({rsi_word}).")
@@ -690,7 +690,7 @@ def build_pros_and_cons(
     if earn_g is not None and earn_g >= 15:
         pros.append(f"Strong earnings growth (+{earn_g:.1f}% YoY).")
     if pm is not None and pm >= 18:
-        pros.append(f"High net profitability ({pm:.1f}% net margin).")
+        pros.append(f"High net profitability ({pm:.1f}% TTM net margin).")
     if not is_financial and fcf is not None and fcf > 0:
         pros.append(f"Positive trailing free cash flow (₹{fcf:,.0f} Cr).")
     if not is_financial and de is not None and de < 35:
@@ -700,7 +700,7 @@ def build_pros_and_cons(
     if st_num == 2:
         pros.append(f"Constructive technical trend ({weinstein['stage']}; {weinstein['ma30w_pct_diff']:+.1f}% vs. 30-wk MA).")
     if rs6 is not None and rs6 >= 5:
-        pros.append(f"Outperforming Nifty 50 over 6M ({rs6:+.1f}% relative).")
+        pros.append(f"Outperforming Nifty 500 over 6M ({rs6:+.1f}% relative).")
     if upside is not None and upside >= 12:
         pros.append(f"Analyst consensus mean target implies {upside:+.1f}% upside.")
 
@@ -719,22 +719,22 @@ def build_pros_and_cons(
     if not is_financial and fcf is not None and fcf < 0:
         cons.append(f"Negative trailing free cash flow (₹{fcf:,.0f} Cr).")
     if pm is not None and 0 <= pm < 7:
-        cons.append(f"Thin net profit margin ({pm:.1f}%).")
+        cons.append(f"Thin TTM net profit margin ({pm:.1f}%).")
     if st_num == 4:
         cons.append(f"Weak technical structure ({weinstein['stage']}; {weinstein['ma30w_pct_diff']:+.1f}% vs. 30-wk MA).")
     if st_num == 3:
         cons.append("Price action shows Stage 3 topping/consolidation around the 30-week MA.")
     if rs6 is not None and rs6 <= -5:
-        cons.append(f"Lagging Nifty 50 over 6M ({rs6:+.1f}% relative).")
+        cons.append(f"Lagging Nifty 500 over 6M ({rs6:+.1f}% relative).")
     if rs12 is not None and rs12 <= -8:
-        cons.append(f"Trailed Nifty 50 over 12M ({rs12:+.1f}% relative).")
+        cons.append(f"Trailed Nifty 500 over 12M ({rs12:+.1f}% relative).")
     if p52_hi is not None and p52_hi <= -12:
         cons.append(f"Trading {abs(p52_hi):.1f}% below its 52-week high (overhead supply).")
     if upside is not None and upside < -3:
         cons.append(f"Trading above analyst consensus mean target ({upside:+.1f}%).")
 
     if not pros:
-        pros.append(f"Established Nifty 50 constituent currently in {lifecycle['stage']} lifecycle stage.")
+        pros.append(f"Established Nifty 500 constituent currently in {lifecycle['stage']} lifecycle stage.")
     if not cons:
         cons.append("No major quantitative red flags triggered; review qualitative filings & governance manually.")
 
@@ -929,6 +929,56 @@ def apply_nifty500_close(
         i = bisect.bisect_right(n500_dates, bd) - 1
         if i >= 0 and (bd - n500_dates[i]).days <= max_days:
             b["nifty500_close"] = n500_values[i]
+
+
+def recompute_rs_vs_nifty500(
+    weinstein: dict[str, Any] | None,
+    bars: list[dict[str, Any]] | None,
+) -> None:
+    """Align 3M / 6M / 12M relative returns with the exact Nifty 500 chart windows (13 / 26 / 52 bars)."""
+    if not weinstein or not bars:
+        return
+    valid = [b for b in bars if b.get("close") is not None and b["close"] > 0]
+    if len(valid) < 2:
+        return
+
+    def calc_rel(count: int) -> float | None:
+        if len(valid) < count:
+            return None
+        sl = valid[-count:]
+        b0 = next((b for b in sl if (b.get("nifty500_close") or b.get("nifty_close"))), None)
+        b1 = sl[-1]
+        if not b0:
+            return None
+        n0 = b0.get("nifty500_close") or b0.get("nifty_close")
+        n1 = b1.get("nifty500_close") or b1.get("nifty_close")
+        if not n0 or not n1 or n0 <= 0 or b0["close"] <= 0:
+            return None
+        s_ret = ((b1["close"] - b0["close"]) / b0["close"]) * 100.0
+        n_ret = ((n1 - n0) / n0) * 100.0
+        return round(s_ret - n_ret, 2)
+
+    rs3 = calc_rel(13)
+    rs6 = calc_rel(26)
+    rs12 = calc_rel(52)
+    if rs3 is not None:
+        weinstein["rs_3m_vs_nifty_pct"] = rs3
+    if rs6 is not None:
+        weinstein["rs_6m_vs_nifty_pct"] = rs6
+        rel_word = "outperforming" if rs6 > 2 else ("underperforming" if rs6 < -2 else "in line with")
+        new_line = f"6M relative return is {rs6:+.1f}% vs. Nifty 500 ({rel_word})."
+        reasons = weinstein.get("reasoning")
+        if isinstance(reasons, list):
+            replaced = False
+            for idx, r in enumerate(reasons):
+                if "6M relative return" in r:
+                    reasons[idx] = new_line
+                    replaced = True
+                    break
+            if not replaced:
+                reasons.append(new_line)
+    if rs12 is not None:
+        weinstein["rs_12m_vs_nifty_pct"] = rs12
 
 
 def save_nifty500_benchmark(n500_dates: list[dt.date], n500_values: list[float]) -> None:
@@ -1188,6 +1238,7 @@ def update_stock_prices_only(
 
     if price_history_weekly:
         apply_nifty500_close(price_history_weekly, n500_dates, n500_values)
+        recompute_rs_vs_nifty500(weinstein, price_history_weekly)
         d["price_history_weekly"] = price_history_weekly
         d["stage_analysis"]["weinstein"] = weinstein
         d["valuation_bands"] = valuation_bands
@@ -1663,6 +1714,14 @@ def main() -> None:
                 data = fetch_stock(row, nifty_5y_close)
                 data = merge_with_previous(data, prev_data)
                 apply_nifty500_close(data.get("price_history_weekly", []), n500_dates, n500_values)
+                recompute_rs_vs_nifty500(data.get("stage_analysis", {}).get("weinstein"), data.get("price_history_weekly", []))
+                data["pros_and_cons"] = build_pros_and_cons(
+                    data["market"],
+                    data["health"],
+                    data["stage_analysis"]["weinstein"],
+                    data["stage_analysis"]["lifecycle"],
+                    bool(data["meta"].get("is_financial")),
+                )
                 out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
                 updated_count += 1
 

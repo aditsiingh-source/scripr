@@ -213,7 +213,7 @@ export function OnePagerSnapshot({
             stock.financials.annual_balance_cr.length - 1
           ]
         : null;
-    const rawDebt = stock.health.total_debt_cr ?? latestBal?.total_debt ?? null;
+    const rawDebt = latestBal?.total_debt ?? stock.health.total_debt_cr ?? null;
     const rawEquity = latestBal?.total_equity ?? null;
     const debt = Math.max(0, rawDebt ?? 0);
     const equity = Math.max(0, rawEquity ?? 0);
@@ -311,7 +311,15 @@ export function OnePagerSnapshot({
       : null;
 
     const revGrowth = stock.health.revenue_growth_yoy_pct;
-    const margin = stock.health.profit_margin_pct;
+    const splitProfitSeg = revenueSplit?.isProfit
+      ? revenueSplit.segments.find((s) => s.key === "profit")
+      : null;
+    const margin =
+      splitProfitSeg !== undefined && splitProfitSeg !== null
+        ? splitProfitSeg.pct
+        : latestRev !== null && latestRev > 0 && latestProfit !== null
+          ? (latestProfit / latestRev) * 100
+          : stock.health.profit_margin_pct;
     const roe = stock.health.roe_pct;
     const pe = stock.market.trailing_pe;
     const pb = stock.market.price_to_book;
