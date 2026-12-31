@@ -2,8 +2,10 @@ name: Daily Nifty 500 Closing Update
 
 on:
   schedule:
-    # Mon-Fri at 10:45 UTC (4:15 PM IST, after NSE market close)
-    - cron: "45 10 * * 1-5"
+    # Mon-Fri at 10:33 UTC (4:03 PM IST — right after NSE finalizes 3:40 PM closing adjustments, off peak :00/:30/:45 slots)
+    - cron: "33 10 * * 1-5"
+    # Mon-Fri backup safety run at 12:19 UTC (5:49 PM IST) — instant no-op if 4:03 PM run already committed today's closes
+    - cron: "19 12 * * 1-5"
   workflow_dispatch:
 
 permissions:
@@ -32,7 +34,7 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r scripts/requirements.txt
 
-      - name: Batch-update Nifty 500 closing prices, ratios & technicals
+      - name: Batch-update all Nifty 500 closing prices (with live NSE v8 quote overlay)
         run: python scripts/fetch_nifty50.py --prices-only --batch-size 50
 
       - name: Validate all 500 snapshots (blocks publishing bad data)
@@ -51,9 +53,10 @@ jobs:
           git config user.email "bot@scripr.in"
           git add data/nifty50_index.json data/nifty500_benchmark.json data/nifty50/*.json web/data/nifty50_index.json web/data/nifty500_benchmark.json web/data/nifty50/*.json
           if git diff --cached --quiet; then
-            echo "No price changes to commit."
+            echo "All 500 stocks already up-to-date — nothing to commit."
             exit 0
           fi
-          git commit -m "chore(data): daily Nifty 500 closing update ($(date -u +'%Y-%m-%d'))"
+          IST_DATE=$(TZ="Asia/Kolkata" date +'%Y-%m-%d')
+          git commit -m "chore(data): daily Nifty 500 closing update (${IST_DATE})"
           git pull --rebase --autostash origin main
           git push

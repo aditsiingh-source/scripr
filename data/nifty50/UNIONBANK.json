@@ -14,28 +14,29 @@
     "website": "https://www.unionbankofindia.bank.in",
     "employees": 73885,
     "business_summary": "Union Bank of India provides banking products and services in India. It operates in four segments: Treasury Operations, Retail Banking Operations, Corporate and Wholesale Banking, and Other Banking Operations. The company provides its products and services to individuals, commercial enterprises, large corporates, public bodies, and institutional customers. Union Bank of India was incorporated in 1919 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-30T22:44:55.011395+00:00",
+    "fetched_at": "2026-12-31T03:23:47.740815+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 196.03,
-    "previous_close": 196.9,
-    "market_cap_cr": 149641.46,
+    "current_price": 198.46,
+    "previous_close": 196.03,
+    "market_cap_cr": 151496.43,
     "enterprise_value_cr": 199114.57,
     "shares_outstanding_cr": 763.36,
     "fifty_two_week_high": 219.72,
     "fifty_two_week_low": 148.12,
-    "pct_from_52w_high": -10.78,
-    "pct_from_52w_low": 32.35,
+    "pct_from_52w_high": -9.68,
+    "pct_from_52w_low": 33.99,
     "beta": 0.8,
-    "trailing_pe": 6.8,
-    "forward_pe": 6.78,
-    "price_to_book": 1.05,
-    "price_to_sales": 2.82,
+    "trailing_pe": 6.89,
+    "forward_pe": 6.86,
+    "price_to_book": 1.06,
+    "price_to_sales": 2.86,
     "ev_to_ebitda": null,
     "ev_to_revenue": 3.75,
-    "dividend_yield_pct": 2.56,
+    "dividend_yield_pct": 2.53,
     "payout_ratio_pct": 17.35,
     "trailing_eps": 28.82,
     "forward_eps": 28.92,
@@ -95,31 +96,31 @@
       "stage_number": 2,
       "sub_stage": "Early / Breakout",
       "ma_period_primary": "30-week",
-      "price": 196.03,
-      "ma30w": 184.64,
-      "ma30w_pct_diff": 6.17,
-      "ma30w_slope_4w_pct": 2.87,
-      "ma50d": 198.46,
-      "ma50d_pct_diff": -1.22,
-      "ma200d": 180.53,
-      "ma200d_pct_diff": 8.59,
-      "rsi14": 44.2,
+      "price": 198.46,
+      "ma30w": 184.72,
+      "ma30w_pct_diff": 7.44,
+      "ma30w_slope_4w_pct": 2.92,
+      "ma50d": 198.98,
+      "ma50d_pct_diff": -0.26,
+      "ma200d": 180.58,
+      "ma200d_pct_diff": 9.9,
+      "rsi14": 47.0,
       "cross_status": "Golden Cross",
       "cross_since": "2025-05-05",
       "fifty_two_week_high": 219.72,
       "fifty_two_week_low": 148.12,
-      "pct_from_52w_high": -10.78,
-      "pct_from_52w_low": 32.35,
-      "rs_3m_vs_nifty_pct": 4.25,
-      "rs_6m_vs_nifty_pct": 16.06,
-      "rs_12m_vs_nifty_pct": 29.1,
+      "pct_from_52w_high": -9.68,
+      "pct_from_52w_low": 33.99,
+      "rs_3m_vs_nifty_pct": 6.57,
+      "rs_6m_vs_nifty_pct": 18.36,
+      "rs_12m_vs_nifty_pct": 31.4,
       "volume_ratio_20w": 0.62,
       "breakout_level": 219.72,
-      "support_level": 184.64,
+      "support_level": 184.72,
       "reasoning": [
-        "Price is +6.2% above a rising 30-week MA (+2.87% 4-wk slope).",
-        "6M relative return is +16.1% vs. Nifty 50 (outperforming).",
-        "14-day RSI sits at 44.2 (neutral).",
+        "Price is +7.4% above a rising 30-week MA (+2.92% 4-wk slope).",
+        "6M relative return is +18.4% vs. Nifty 50 (outperforming).",
+        "14-day RSI sits at 47.0 (neutral).",
         "Golden Cross active since 2025-05-05."
       ]
     }
@@ -128,9 +129,9 @@
     "pros": [
       "Strong return on equity (ROE 16.3%).",
       "High net profitability (41.5% net margin).",
-      "Meaningful dividend yield (2.56%).",
-      "Constructive technical trend (Stage 2: Advancing; +6.2% vs. 30-wk MA).",
-      "Outperforming Nifty 50 over 6M (+16.1% relative)."
+      "Meaningful dividend yield (2.53%).",
+      "Constructive technical trend (Stage 2: Advancing; +7.4% vs. 30-wk MA).",
+      "Outperforming Nifty 50 over 6M (+18.4% relative)."
     ],
     "cons": [
       "Sluggish revenue growth (-0.9% YoY)."
@@ -140,7 +141,7 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 6.8,
+      "current": 6.89,
       "denominator": 28.82,
       "zone": "Expensive",
       "q10": 1.48,
@@ -156,7 +157,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 1.05,
+      "current": 1.06,
       "denominator": 186.92,
       "zone": "Expensive",
       "q10": 0.23,
@@ -172,7 +173,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 2.82,
+      "current": 2.86,
       "denominator": 69.51,
       "zone": "Expensive",
       "q10": 0.61,
@@ -713,13 +714,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 196.03
+        "close": 198.46
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 2.56,
+    "current_yield_pct": 2.53,
     "payout_ratio_pct": 17.35,
     "streak_years": 5,
     "cagr_3y_pct": 18.6,
@@ -2826,16 +2827,16 @@
     {
       "date": "2027-01-01",
       "open": 195.0,
-      "high": 198.11,
+      "high": 200.27,
       "low": 191.52,
-      "close": 196.03,
-      "volume": 18246344,
-      "ma30w": 184.64,
-      "ma50d": 198.46,
-      "ma200d": 180.53,
-      "nifty_close": 25274.85,
-      "rs_norm": 175.38,
-      "nifty500_close": 23656.8
+      "close": 198.46,
+      "volume": 36246732,
+      "ma30w": 184.72,
+      "ma50d": 198.98,
+      "ma200d": 180.58,
+      "nifty_close": 25078.65,
+      "rs_norm": 178.95,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2850,7 +2851,7 @@
   "annual_returns": {
     "prev_year_close": 152.2062,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2890,7 +2891,7 @@
       },
       {
         "year": 2026,
-        "pct": 28.79,
+        "pct": 30.39,
         "ytd": true
       }
     ]

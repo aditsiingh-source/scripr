@@ -14,30 +14,31 @@
     "website": "https://corporate.whirlpool.in",
     "employees": 2076,
     "business_summary": "Whirlpool of India Limited manufactures and markets home appliances in India and internationally. It offers refrigerators, washing machines, air conditioners, microwave ovens, air fryer, kitchen, built-in, and small appliances, as well as dishwasher. The company sells its products through Internet. The company was incorporated in 1960 and is headquartered in Gurugram, India. Whirlpool of India Limited operates as a subsidiary of Whirlpool Corporation.",
-    "fetched_at": "2026-12-30T22:45:09.131039+00:00",
+    "fetched_at": "2026-12-31T03:24:24.857955+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 751.1,
-    "previous_close": 743.35,
-    "market_cap_cr": 9531.46,
-    "enterprise_value_cr": 6931.17,
+    "current_price": 742.15,
+    "previous_close": 751.1,
+    "market_cap_cr": 9417.88,
+    "enterprise_value_cr": 6817.59,
     "shares_outstanding_cr": 12.69,
     "fifty_two_week_high": 1029.95,
     "fifty_two_week_low": 706.0,
-    "pct_from_52w_high": -27.07,
-    "pct_from_52w_low": 6.39,
+    "pct_from_52w_high": -27.94,
+    "pct_from_52w_low": 5.12,
     "beta": 0.38,
-    "trailing_pe": 40.6,
-    "forward_pe": 22.09,
-    "price_to_book": 2.25,
-    "price_to_sales": 1.11,
-    "ev_to_ebitda": 21.26,
-    "ev_to_revenue": 0.81,
-    "dividend_yield_pct": 0.67,
+    "trailing_pe": 40.12,
+    "forward_pe": 21.83,
+    "price_to_book": 2.23,
+    "price_to_sales": 1.1,
+    "ev_to_ebitda": 20.91,
+    "ev_to_revenue": 0.8,
+    "dividend_yield_pct": 0.68,
     "payout_ratio_pct": 27.03,
     "trailing_eps": 18.5,
     "forward_eps": 34.0,
@@ -96,31 +97,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 751.1,
-      "ma30w": 800.88,
-      "ma30w_pct_diff": -6.22,
-      "ma30w_slope_4w_pct": -0.87,
-      "ma50d": 810.24,
-      "ma50d_pct_diff": -7.3,
-      "ma200d": 822.79,
-      "ma200d_pct_diff": -8.71,
-      "rsi14": 33.1,
+      "price": 742.15,
+      "ma30w": 800.58,
+      "ma30w_pct_diff": -7.3,
+      "ma30w_slope_4w_pct": -0.9,
+      "ma50d": 808.3,
+      "ma50d_pct_diff": -8.18,
+      "ma200d": 822.02,
+      "ma200d_pct_diff": -9.72,
+      "rsi14": 30.8,
       "cross_status": "Death Cross",
       "cross_since": "2025-12-05",
       "fifty_two_week_high": 1029.95,
       "fifty_two_week_low": 706.0,
-      "pct_from_52w_high": -27.07,
-      "pct_from_52w_low": 6.39,
-      "rs_3m_vs_nifty_pct": -25.55,
-      "rs_6m_vs_nifty_pct": -11.2,
-      "rs_12m_vs_nifty_pct": -12.96,
+      "pct_from_52w_high": -27.94,
+      "pct_from_52w_low": 5.12,
+      "rs_3m_vs_nifty_pct": -25.72,
+      "rs_6m_vs_nifty_pct": -11.5,
+      "rs_12m_vs_nifty_pct": -13.2,
       "volume_ratio_20w": 0.17,
       "breakout_level": 1029.95,
-      "support_level": 822.79,
+      "support_level": 822.02,
       "reasoning": [
-        "Price is -6.2% below a falling 30-week MA (-0.87% 4-wk slope).",
-        "6M relative return is -11.2% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 33.1 (neutral).",
+        "Price is -7.3% below a falling 30-week MA (-0.90% 4-wk slope).",
+        "6M relative return is -11.5% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 30.8 (neutral).",
         "Death Cross active since 2025-12-05."
       ]
     }
@@ -129,21 +130,21 @@
     "pros": [
       "Positive trailing free cash flow (₹338 Cr).",
       "Low leverage (Debt/Equity 7.8%).",
-      "Analyst consensus mean target implies +26.7% upside."
+      "Analyst consensus mean target implies +28.2% upside."
     ],
     "cons": [
       "Muted capital efficiency (ROE 5.6%).",
       "Sluggish revenue growth (+1.4% YoY).",
       "Contracting earnings (-18.2% YoY).",
       "Thin net profit margin (2.7%).",
-      "Weak technical structure (Stage 4: Declining; -6.2% vs. 30-wk MA)."
+      "Weak technical structure (Stage 4: Declining; -7.3% vs. 30-wk MA)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 40.6,
+      "current": 40.12,
       "denominator": 18.5,
       "zone": "Cheap",
       "q10": 44.03,
@@ -159,7 +160,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 2.25,
+      "current": 2.23,
       "denominator": 333.47,
       "zone": "Cheap",
       "q10": 2.44,
@@ -175,7 +176,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.11,
+      "current": 1.1,
       "denominator": 674.11,
       "zone": "Cheap",
       "q10": 1.21,
@@ -716,13 +717,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 751.1
+        "close": 742.15
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.67,
+    "current_yield_pct": 0.68,
     "payout_ratio_pct": 27.03,
     "streak_years": 10,
     "cagr_3y_pct": 0.0,
@@ -2831,14 +2832,14 @@
       "open": 750.0,
       "high": 762.45,
       "low": 733.8,
-      "close": 751.1,
-      "volume": 244760,
-      "ma30w": 800.88,
-      "ma50d": 810.24,
-      "ma200d": 822.79,
-      "nifty_close": 25274.85,
-      "rs_norm": 40.92,
-      "nifty500_close": 23656.8
+      "close": 742.15,
+      "volume": 353499,
+      "ma30w": 800.58,
+      "ma50d": 808.3,
+      "ma200d": 822.02,
+      "nifty_close": 25078.65,
+      "rs_norm": 40.75,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2853,7 +2854,7 @@
   "annual_returns": {
     "prev_year_close": 899.1731,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2893,7 +2894,7 @@
       },
       {
         "year": 2026,
-        "pct": -16.47,
+        "pct": -17.46,
         "ytd": true
       }
     ]

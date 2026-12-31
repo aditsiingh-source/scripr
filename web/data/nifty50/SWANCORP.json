@@ -14,29 +14,30 @@
     "website": "https://www.swan.co.in",
     "employees": 158,
     "business_summary": "Swan Corp Limited manufactures and markets cotton, polyester cotton, linen and viscose fabrics, and non-lycra products in India and internationally. It operates through Textiles, Energy, Construction/Others, Distribution & Development, Warehousing, Manufacturing, and Shipyard segments. The company develops commercial and residential real estate projects. It is also involved in the operation of the LNG port terminal. In addition, the company engages in the trading of petrochemical products. Further, it engages in commercial shipbuilding, defense vessels, repairs and refits, offshore fabrication, port infrastructure, and port security. The company was formerly known as Swan Energy Limited and changed its name to Swan Corp Limited in July 2025. Swan Corp Limited was incorporated in 1909 and is based in Mumbai, India.",
-    "fetched_at": "2026-12-30T22:45:07.581392+00:00",
+    "fetched_at": "2026-12-31T03:24:21.310644+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 259.44,
-    "previous_close": 260.59,
-    "market_cap_cr": 8133.44,
-    "enterprise_value_cr": 9062.72,
+    "current_price": 250.64,
+    "previous_close": 259.44,
+    "market_cap_cr": 7857.56,
+    "enterprise_value_cr": 8786.84,
     "shares_outstanding_cr": 31.35,
     "fifty_two_week_high": 493.6,
     "fifty_two_week_low": 221.85,
-    "pct_from_52w_high": -47.44,
-    "pct_from_52w_low": 16.94,
+    "pct_from_52w_high": -49.22,
+    "pct_from_52w_low": 12.98,
     "beta": -0.06,
-    "trailing_pe": 10.43,
+    "trailing_pe": 10.08,
     "forward_pe": null,
-    "price_to_book": 0.94,
-    "price_to_sales": 1.99,
-    "ev_to_ebitda": -36.0,
-    "ev_to_revenue": 2.22,
+    "price_to_book": 0.91,
+    "price_to_sales": 1.93,
+    "ev_to_ebitda": -34.9,
+    "ev_to_revenue": 2.15,
     "dividend_yield_pct": 0.06,
     "payout_ratio_pct": 0.6,
     "trailing_eps": 24.87,
@@ -96,31 +97,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 259.44,
-      "ma30w": 280.0,
-      "ma30w_pct_diff": -7.34,
-      "ma30w_slope_4w_pct": -2.43,
-      "ma50d": 246.85,
-      "ma50d_pct_diff": 5.1,
-      "ma200d": 296.95,
-      "ma200d_pct_diff": -12.63,
-      "rsi14": 51.9,
+      "price": 250.64,
+      "ma30w": 279.71,
+      "ma30w_pct_diff": -10.39,
+      "ma30w_slope_4w_pct": -2.53,
+      "ma50d": 246.59,
+      "ma50d_pct_diff": 1.64,
+      "ma200d": 296.41,
+      "ma200d_pct_diff": -15.44,
+      "rsi14": 45.2,
       "cross_status": "Death Cross",
       "cross_since": "2026-01-29",
       "fifty_two_week_high": 493.6,
       "fifty_two_week_low": 221.85,
-      "pct_from_52w_high": -47.44,
-      "pct_from_52w_low": 16.94,
-      "rs_3m_vs_nifty_pct": -17.62,
-      "rs_6m_vs_nifty_pct": -20.69,
-      "rs_12m_vs_nifty_pct": -39.95,
+      "pct_from_52w_high": -49.22,
+      "pct_from_52w_low": 12.98,
+      "rs_3m_vs_nifty_pct": -19.97,
+      "rs_6m_vs_nifty_pct": -22.71,
+      "rs_12m_vs_nifty_pct": -41.1,
       "volume_ratio_20w": 0.28,
       "breakout_level": 493.6,
-      "support_level": 296.95,
+      "support_level": 296.41,
       "reasoning": [
-        "Price is -7.3% below a falling 30-week MA (-2.43% 4-wk slope).",
-        "6M relative return is -20.7% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 51.9 (neutral).",
+        "Price is -10.4% below a falling 30-week MA (-2.53% 4-wk slope).",
+        "6M relative return is -22.7% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 45.2 (neutral).",
         "Death Cross active since 2026-01-29."
       ]
     }
@@ -135,15 +136,15 @@
       "Muted capital efficiency (ROE 8.6%).",
       "Sluggish revenue growth (-11.5% YoY).",
       "Contracting earnings (-63.7% YoY).",
-      "Weak technical structure (Stage 4: Declining; -7.3% vs. 30-wk MA).",
-      "Lagging Nifty 50 over 6M (-20.7% relative)."
+      "Weak technical structure (Stage 4: Declining; -10.4% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-22.7% relative)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 10.43,
+      "current": 10.08,
       "denominator": 24.87,
       "zone": "Cheap",
       "q10": 8.51,
@@ -159,7 +160,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 0.94,
+      "current": 0.91,
       "denominator": 274.78,
       "zone": "Cheap",
       "q10": 0.77,
@@ -175,7 +176,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.99,
+      "current": 1.93,
       "denominator": 130.12,
       "zone": "Cheap",
       "q10": 1.63,
@@ -716,7 +717,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 259.44
+        "close": 250.64
       }
     ]
   },
@@ -2830,15 +2831,15 @@
       "date": "2027-01-01",
       "open": 265.0,
       "high": 267.3,
-      "low": 252.0,
-      "close": 259.44,
-      "volume": 830620,
-      "ma30w": 280.0,
-      "ma50d": 246.85,
-      "ma200d": 296.95,
-      "nifty_close": 25274.85,
-      "rs_norm": 37.03,
-      "nifty500_close": 23656.8
+      "low": 240.49,
+      "close": 250.64,
+      "volume": 1783475,
+      "ma30w": 279.71,
+      "ma50d": 246.59,
+      "ma200d": 296.41,
+      "nifty_close": 25078.65,
+      "rs_norm": 36.06,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2853,7 +2854,7 @@
   "annual_returns": {
     "prev_year_close": 462.6215,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2893,7 +2894,7 @@
       },
       {
         "year": 2026,
-        "pct": -43.92,
+        "pct": -45.82,
         "ytd": true
       }
     ]

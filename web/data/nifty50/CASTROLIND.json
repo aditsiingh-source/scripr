@@ -14,30 +14,31 @@
     "website": "https://www.castrol.com/en_in/india/home.html",
     "employees": 632,
     "business_summary": "Castrol India Limited manufactures and markets automotive and industrial lubricants in India and internationally. The company offers engine and transmission oils, brake fluids, coolants, cleaners, and greases; EV transmission fluids, thermal fluids, and greases; and brake fluid chain lubricants, fork oils, gear oils, coolants, diesel exhaust fluids, hydraulic fluids, rust preventives, cleaners, and forming oils. The company offers its products under the Castor EDGE, Castrol's MAGNATEC, Castrol GTX, Castrol ON, Castrol Activ, Castrol POWER1, Castrol GO!, Castrol VECTON, Castrol CRB, and Castrol RX brands. It serves automotive, aerospace, Data centre and IT cooling, machinery manufacturing, power generation, oil and gas, robotics, wind, marine, and other industries. The company was founded in 1910 and is based in Mumbai, India. Castrol India Limited operates as a subsidiary of Castrol Limited.",
-    "fetched_at": "2026-12-30T22:44:58.111479+00:00",
+    "fetched_at": "2026-12-31T03:23:57.338752+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 189.69,
-    "previous_close": 189.67,
-    "market_cap_cr": 18762.24,
-    "enterprise_value_cr": 17952.51,
+    "current_price": 188.79,
+    "previous_close": 189.69,
+    "market_cap_cr": 18673.22,
+    "enterprise_value_cr": 17863.49,
     "shares_outstanding_cr": 98.91,
     "fifty_two_week_high": 203.4,
     "fifty_two_week_low": 170.1,
-    "pct_from_52w_high": -6.74,
-    "pct_from_52w_low": 11.52,
+    "pct_from_52w_high": -7.18,
+    "pct_from_52w_low": 10.99,
     "beta": 0.33,
-    "trailing_pe": 18.58,
-    "forward_pe": 16.64,
-    "price_to_book": 9.84,
-    "price_to_sales": 2.85,
-    "ev_to_ebitda": 12.5,
-    "ev_to_revenue": 2.72,
-    "dividend_yield_pct": 6.06,
+    "trailing_pe": 18.49,
+    "forward_pe": 16.56,
+    "price_to_book": 9.8,
+    "price_to_sales": 2.83,
+    "ev_to_ebitda": 12.44,
+    "ev_to_revenue": 2.71,
+    "dividend_yield_pct": 6.09,
     "payout_ratio_pct": 112.61,
     "trailing_eps": 10.21,
     "forward_eps": 11.4,
@@ -97,31 +98,31 @@
       "stage_number": 3,
       "sub_stage": "Distribution / Consolidation",
       "ma_period_primary": "30-week",
-      "price": 189.69,
-      "ma30w": 189.81,
-      "ma30w_pct_diff": -0.06,
-      "ma30w_slope_4w_pct": 0.59,
-      "ma50d": 191.5,
-      "ma50d_pct_diff": -0.95,
-      "ma200d": 187.4,
-      "ma200d_pct_diff": 1.22,
-      "rsi14": 44.4,
+      "price": 188.79,
+      "ma30w": 189.78,
+      "ma30w_pct_diff": -0.52,
+      "ma30w_slope_4w_pct": 0.57,
+      "ma50d": 191.35,
+      "ma50d_pct_diff": -1.34,
+      "ma200d": 187.41,
+      "ma200d_pct_diff": 0.74,
+      "rsi14": 40.7,
       "cross_status": "Golden Cross",
       "cross_since": "2026-08-21",
       "fifty_two_week_high": 203.4,
       "fifty_two_week_low": 170.1,
-      "pct_from_52w_high": -6.74,
-      "pct_from_52w_low": 11.52,
-      "rs_3m_vs_nifty_pct": -17.42,
-      "rs_6m_vs_nifty_pct": -1.25,
-      "rs_12m_vs_nifty_pct": 3.05,
+      "pct_from_52w_high": -7.18,
+      "pct_from_52w_low": 10.99,
+      "rs_3m_vs_nifty_pct": -17.0,
+      "rs_6m_vs_nifty_pct": -0.93,
+      "rs_12m_vs_nifty_pct": 3.33,
       "volume_ratio_20w": 0.39,
       "breakout_level": 203.4,
-      "support_level": 187.4,
+      "support_level": 187.41,
       "reasoning": [
-        "30-week MA is flattening (+0.59% 4-wk slope) while price trades within 6.7% of 52-wk high.",
-        "6M relative return is -1.2% vs. Nifty 50 (in line with).",
-        "14-day RSI sits at 44.4 (neutral).",
+        "30-week MA is flattening (+0.57% 4-wk slope) while price trades within 7.2% of 52-wk high.",
+        "6M relative return is -0.9% vs. Nifty 50 (in line with).",
+        "14-day RSI sits at 40.7 (neutral).",
         "Golden Cross active since 2026-08-21."
       ]
     }
@@ -129,7 +130,8 @@
   "pros_and_cons": {
     "pros": [
       "Low leverage (Debt/Equity 2.8%).",
-      "Meaningful dividend yield (6.06%)."
+      "Meaningful dividend yield (6.09%).",
+      "Analyst consensus mean target implies +12.4% upside."
     ],
     "cons": [
       "Price action shows Stage 3 topping/consolidation around the 30-week MA."
@@ -139,7 +141,7 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 18.58,
+      "current": 18.49,
       "denominator": 10.21,
       "zone": "Fair",
       "q10": 11.04,
@@ -155,7 +157,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 9.84,
+      "current": 9.8,
       "denominator": 19.27,
       "zone": "Fair",
       "q10": 5.85,
@@ -171,7 +173,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 2.85,
+      "current": 2.83,
       "denominator": 66.64,
       "zone": "Fair",
       "q10": 1.69,
@@ -712,13 +714,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 189.69
+        "close": 188.79
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 6.06,
+    "current_yield_pct": 6.09,
     "payout_ratio_pct": 112.61,
     "streak_years": 10,
     "cagr_3y_pct": 20.9,
@@ -2826,15 +2828,15 @@
       "date": "2027-01-01",
       "open": 189.21,
       "high": 190.49,
-      "low": 189.11,
-      "close": 189.69,
-      "volume": 1410646,
-      "ma30w": 189.81,
-      "ma50d": 191.5,
-      "ma200d": 187.4,
-      "nifty_close": 25274.85,
-      "rs_norm": 92.43,
-      "nifty500_close": 23656.8
+      "low": 188.5,
+      "close": 188.79,
+      "volume": 4448541,
+      "ma30w": 189.78,
+      "ma50d": 191.35,
+      "ma200d": 187.41,
+      "nifty_close": 25078.65,
+      "rs_norm": 92.72,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2849,7 +2851,7 @@
   "annual_returns": {
     "prev_year_close": 180.1192,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2889,7 +2891,7 @@
       },
       {
         "year": 2026,
-        "pct": 5.31,
+        "pct": 4.81,
         "ytd": true
       }
     ]

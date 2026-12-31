@@ -14,29 +14,30 @@
     "website": "https://www.cupidlimited.com",
     "employees": 196,
     "business_summary": "Cupid Limited manufactures and supplies male and female condoms in India and internationally. The company offers water based lubricant jellies; in vitro diagnostic kits, including viral transport medium, pregnancy detection testing kit, ovulation testing kit, typhoid antibody, dengue, hepatitis b antigen, malaria antigen, syphilis antibody, hepatitis C, HIV/Syphilis Combo, rapid diagnostic, HIV 1 and 2 kit antibody testing kits, as well as COVID-19 antigen tests; and FMCG, personal care, and wellness products including deodorants, perfumes, face wash, hair-removal sprays, hair and body oils, almond hair oil, petroleum moisturizing jelly, toilet sanitizers, menstrual products, and hair removal sprays. The company was formerly known as Cupid Condom Limited and changed its name to Cupid Limited in January 2006. Cupid Limited was incorporated in 1993 and is based in Nashik, India.",
-    "fetched_at": "2026-12-30T22:44:59.000509+00:00",
+    "fetched_at": "2026-12-31T03:23:59.627360+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 379.3,
-    "previous_close": 373.65,
-    "market_cap_cr": 51004.47,
-    "enterprise_value_cr": 51101.13,
+    "current_price": 292.05,
+    "previous_close": 379.3,
+    "market_cap_cr": 39271.96,
+    "enterprise_value_cr": 39368.62,
     "shares_outstanding_cr": 134.47,
     "fifty_two_week_high": 475.0,
     "fifty_two_week_low": 67.42,
-    "pct_from_52w_high": -20.15,
-    "pct_from_52w_low": 462.59,
+    "pct_from_52w_high": -38.52,
+    "pct_from_52w_low": 333.18,
     "beta": 0.22,
-    "trailing_pe": 303.44,
+    "trailing_pe": 233.64,
     "forward_pe": null,
-    "price_to_book": 90.53,
-    "price_to_sales": 91.73,
-    "ev_to_ebitda": 276.12,
-    "ev_to_revenue": 91.9,
+    "price_to_book": 69.7,
+    "price_to_sales": 70.63,
+    "ev_to_ebitda": 212.72,
+    "ev_to_revenue": 70.8,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 1.25,
@@ -92,35 +93,35 @@
       ]
     },
     "weinstein": {
-      "stage": "Stage 2: Advancing",
-      "stage_number": 2,
-      "sub_stage": "Extended",
+      "stage": "Stage 3: Topping",
+      "stage_number": 3,
+      "sub_stage": "Pullback Testing MA",
       "ma_period_primary": "30-week",
-      "price": 379.3,
-      "ma30w": 302.61,
-      "ma30w_pct_diff": 25.34,
-      "ma30w_slope_4w_pct": 15.03,
-      "ma50d": 382.42,
-      "ma50d_pct_diff": -0.82,
-      "ma200d": 238.66,
-      "ma200d_pct_diff": 58.93,
-      "rsi14": 40.3,
+      "price": 292.05,
+      "ma30w": 299.7,
+      "ma30w_pct_diff": -2.55,
+      "ma30w_slope_4w_pct": 13.92,
+      "ma50d": 381.21,
+      "ma50d_pct_diff": -23.39,
+      "ma200d": 239.72,
+      "ma200d_pct_diff": 21.83,
+      "rsi14": 25.5,
       "cross_status": "Golden Cross",
       "cross_since": "2025-06-02",
       "fifty_two_week_high": 475.0,
       "fifty_two_week_low": 67.42,
-      "pct_from_52w_high": -20.15,
-      "pct_from_52w_low": 462.59,
-      "rs_3m_vs_nifty_pct": 8.66,
-      "rs_6m_vs_nifty_pct": 86.62,
-      "rs_12m_vs_nifty_pct": 355.6,
+      "pct_from_52w_high": -38.52,
+      "pct_from_52w_low": 333.18,
+      "rs_3m_vs_nifty_pct": -18.39,
+      "rs_6m_vs_nifty_pct": 43.55,
+      "rs_12m_vs_nifty_pct": 252.47,
       "volume_ratio_20w": 0.56,
       "breakout_level": 475.0,
-      "support_level": 302.61,
+      "support_level": 239.72,
       "reasoning": [
-        "Price is +25.3% above a rising 30-week MA (+15.03% 4-wk slope).",
-        "6M relative return is +86.6% vs. Nifty 50 (outperforming).",
-        "14-day RSI sits at 40.3 (neutral).",
+        "Price slipped -2.5% below a still-rising 30-week MA (+13.92%).",
+        "6M relative return is +43.5% vs. Nifty 50 (outperforming).",
+        "14-day RSI sits at 25.5 (oversold).",
         "Golden Cross active since 2025-06-02."
       ]
     }
@@ -134,16 +135,17 @@
       "Low leverage (Debt/Equity 20.2%)."
     ],
     "cons": [
-      "Rich trailing valuation (303.4x P/E) leaves less margin of safety.",
+      "Rich trailing valuation (233.6x P/E) leaves less margin of safety.",
       "Negative trailing free cash flow (₹-34 Cr).",
-      "Trading 20.1% below its 52-week high (overhead supply)."
+      "Price action shows Stage 3 topping/consolidation around the 30-week MA.",
+      "Trading 38.5% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 303.44,
+      "current": 233.64,
       "denominator": 1.25,
       "zone": "Expensive",
       "q10": 1.85,
@@ -159,7 +161,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 90.53,
+      "current": 69.7,
       "denominator": 4.19,
       "zone": "Expensive",
       "q10": 0.55,
@@ -175,7 +177,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 91.73,
+      "current": 70.63,
       "denominator": 4.14,
       "zone": "Expensive",
       "q10": 0.56,
@@ -716,7 +718,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 379.3
+        "close": 292.05
       }
     ]
   },
@@ -2828,15 +2830,15 @@
       "date": "2027-01-01",
       "open": 402.0,
       "high": 405.0,
-      "low": 371.0,
-      "close": 379.3,
-      "volume": 55991576,
-      "ma30w": 302.61,
-      "ma50d": 382.42,
-      "ma200d": 238.66,
-      "nifty_close": 25274.85,
-      "rs_norm": 2392.41,
-      "nifty500_close": 23656.8
+      "low": 273.0,
+      "close": 292.05,
+      "volume": 141251316,
+      "ma30w": 299.7,
+      "ma50d": 381.21,
+      "ma200d": 239.72,
+      "nifty_close": 25078.65,
+      "rs_norm": 1856.5,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2851,7 +2853,7 @@
   "annual_returns": {
     "prev_year_close": 83.99,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2891,7 +2893,7 @@
       },
       {
         "year": 2026,
-        "pct": 351.6,
+        "pct": 247.72,
         "ytd": true
       }
     ]

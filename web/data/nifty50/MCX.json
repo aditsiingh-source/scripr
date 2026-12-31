@@ -14,27 +14,28 @@
     "website": "https://www.mcxindia.com",
     "employees": 436,
     "business_summary": "Multi Commodity Exchange of India Limited, a commodity derivatives exchange, provides a platform to facilitate online trading of commodity derivatives in India. The company offers iCOMDEX, a real-time commodity futures price indices; and trades in bullion, base metals, energy, and agricultural commodities. It also provides clearing and settlement services; and data feed subscription and membership services. The company has strategic alliances, consultancy, and collaboration agreements with various exchanges, such as Dalian Commodity Exchange, Taiwan Futures Exchange, Zhengzhou Commodity Exchange, Jakarta Futures Exchange, European Energy Exchange AG, CME Group, and London Metal Exchange. Multi Commodity Exchange of India Limited was incorporated in 2002 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-30T22:45:04.516542+00:00",
+    "fetched_at": "2026-12-31T03:24:13.659945+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 3869.0,
-    "previous_close": 3827.8,
-    "market_cap_cr": 98466.05,
+    "current_price": 3809.8,
+    "previous_close": 3869.0,
+    "market_cap_cr": 96959.41,
     "enterprise_value_cr": 95937.72,
     "shares_outstanding_cr": 25.45,
     "fifty_two_week_high": 4178.9,
-    "fifty_two_week_low": 2036.2,
-    "pct_from_52w_high": -7.42,
-    "pct_from_52w_low": 90.01,
+    "fifty_two_week_low": 2062.8,
+    "pct_from_52w_high": -8.83,
+    "pct_from_52w_low": 84.69,
     "beta": 0.65,
-    "trailing_pe": 66.74,
-    "forward_pe": 44.21,
-    "price_to_book": 19.79,
-    "price_to_sales": 30.61,
+    "trailing_pe": 65.72,
+    "forward_pe": 43.54,
+    "price_to_book": 19.49,
+    "price_to_sales": 30.15,
     "ev_to_ebitda": 40.02,
     "ev_to_revenue": 29.83,
     "dividend_yield_pct": 0.2,
@@ -97,31 +98,31 @@
       "stage_number": 2,
       "sub_stage": "Mid-Trend",
       "ma_period_primary": "30-week",
-      "price": 3869.0,
-      "ma30w": 3273.01,
-      "ma30w_pct_diff": 18.21,
-      "ma30w_slope_4w_pct": 3.86,
-      "ma50d": 3678.46,
-      "ma50d_pct_diff": 5.18,
-      "ma200d": 3123.28,
-      "ma200d_pct_diff": 23.88,
-      "rsi14": 47.9,
+      "price": 3809.8,
+      "ma30w": 3271.04,
+      "ma30w_pct_diff": 16.47,
+      "ma30w_slope_4w_pct": 3.79,
+      "ma50d": 3690.32,
+      "ma50d_pct_diff": 3.24,
+      "ma200d": 3129.66,
+      "ma200d_pct_diff": 21.73,
+      "rsi14": 44.9,
       "cross_status": "Golden Cross",
       "cross_since": "2025-05-30",
       "fifty_two_week_high": 4178.9,
-      "fifty_two_week_low": 2036.2,
-      "pct_from_52w_high": -7.42,
-      "pct_from_52w_low": 90.01,
-      "rs_3m_vs_nifty_pct": 8.04,
-      "rs_6m_vs_nifty_pct": 33.35,
-      "rs_12m_vs_nifty_pct": 78.59,
+      "fifty_two_week_low": 2062.8,
+      "pct_from_52w_high": -8.83,
+      "pct_from_52w_low": 84.69,
+      "rs_3m_vs_nifty_pct": 7.06,
+      "rs_6m_vs_nifty_pct": 32.06,
+      "rs_12m_vs_nifty_pct": 76.67,
       "volume_ratio_20w": 0.58,
       "breakout_level": 4178.9,
-      "support_level": 3273.01,
+      "support_level": 3271.04,
       "reasoning": [
-        "Price is +18.2% above a rising 30-week MA (+3.86% 4-wk slope).",
-        "6M relative return is +33.4% vs. Nifty 50 (outperforming).",
-        "14-day RSI sits at 47.9 (neutral).",
+        "Price is +16.5% above a rising 30-week MA (+3.79% 4-wk slope).",
+        "6M relative return is +32.1% vs. Nifty 50 (outperforming).",
+        "14-day RSI sits at 44.9 (neutral).",
         "Golden Cross active since 2025-05-30."
       ]
     }
@@ -131,19 +132,19 @@
       "Strong return on equity (ROE 44.4%).",
       "Strong earnings growth (+137.8% YoY).",
       "High net profitability (55.9% net margin).",
-      "Constructive technical trend (Stage 2: Advancing; +18.2% vs. 30-wk MA).",
-      "Outperforming Nifty 50 over 6M (+33.4% relative)."
+      "Constructive technical trend (Stage 2: Advancing; +16.5% vs. 30-wk MA).",
+      "Outperforming Nifty 50 over 6M (+32.1% relative)."
     ],
     "cons": [
-      "Rich trailing valuation (66.7x P/E) leaves less margin of safety.",
-      "Elevated bank/financial valuation (19.79x P/B)."
+      "Rich trailing valuation (65.7x P/E) leaves less margin of safety.",
+      "Elevated bank/financial valuation (19.49x P/B)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 66.74,
+      "current": 65.72,
       "denominator": 57.97,
       "zone": "Expensive",
       "q10": 4.69,
@@ -159,7 +160,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 19.79,
+      "current": 19.49,
       "denominator": 195.5,
       "zone": "Expensive",
       "q10": 1.39,
@@ -175,7 +176,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 30.61,
+      "current": 30.15,
       "denominator": 126.38,
       "zone": "Expensive",
       "q10": 2.15,
@@ -716,7 +717,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 3869.0
+        "close": 3809.8
       }
     ]
   },
@@ -2838,15 +2839,15 @@
       "date": "2027-01-01",
       "open": 3908.0,
       "high": 3942.2,
-      "low": 3801.3,
-      "close": 3869.0,
-      "volume": 3086371,
-      "ma30w": 3273.01,
-      "ma50d": 3678.46,
-      "ma200d": 3123.28,
-      "nifty_close": 25274.85,
-      "rs_norm": 318.22,
-      "nifty500_close": 23656.8
+      "low": 3780.0,
+      "close": 3809.8,
+      "volume": 5910274,
+      "ma30w": 3271.04,
+      "ma50d": 3690.32,
+      "ma200d": 3129.66,
+      "nifty_close": 25078.65,
+      "rs_norm": 315.8,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2861,7 +2862,7 @@
   "annual_returns": {
     "prev_year_close": 2210.5835,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2901,7 +2902,7 @@
       },
       {
         "year": 2026,
-        "pct": 75.02,
+        "pct": 72.34,
         "ytd": true
       }
     ]

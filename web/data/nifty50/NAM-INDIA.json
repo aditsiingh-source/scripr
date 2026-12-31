@@ -14,30 +14,31 @@
     "website": null,
     "employees": 1142,
     "business_summary": "Nippon Life Asset Management Limited is a publicly owned investment manager. The firm launches and manages equity and fixed income mutual funds for its clients. It also manages exchange traded funds for its clients. The firm invests in the public equity, fixed income and commodity markets. Nippon Life Asset Management Limited was previously known as Reliance Nippon Life Asset Management Limited. Nippon Life Asset Management Limited was founded on February 24, 1995 and is based in Mumbai, India. Nippon Life India Asset Management Limited operates as a subsidiary of Nippon Life Insurance Company.",
-    "fetched_at": "2026-12-30T22:45:05.057459+00:00",
+    "fetched_at": "2026-12-31T03:24:14.898560+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 968.0,
-    "previous_close": 975.0,
-    "market_cap_cr": 61981.04,
+    "current_price": 970.15,
+    "previous_close": 968.0,
+    "market_cap_cr": 62118.7,
     "enterprise_value_cr": 61953.25,
     "shares_outstanding_cr": 64.03,
     "fifty_two_week_high": 1269.5,
     "fifty_two_week_low": 795.8,
-    "pct_from_52w_high": -23.75,
-    "pct_from_52w_low": 21.64,
+    "pct_from_52w_high": -23.58,
+    "pct_from_52w_low": 21.91,
     "beta": 0.65,
-    "trailing_pe": 38.94,
-    "forward_pe": 29.86,
-    "price_to_book": 12.98,
-    "price_to_sales": 20.61,
+    "trailing_pe": 39.02,
+    "forward_pe": 29.92,
+    "price_to_book": 13.01,
+    "price_to_sales": 20.66,
     "ev_to_ebitda": 27.74,
     "ev_to_revenue": 20.61,
-    "dividend_yield_pct": 2.27,
+    "dividend_yield_pct": 2.26,
     "payout_ratio_pct": 86.38,
     "trailing_eps": 24.86,
     "forward_eps": 32.42,
@@ -97,31 +98,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 968.0,
-      "ma30w": 1097.41,
-      "ma30w_pct_diff": -11.79,
-      "ma30w_slope_4w_pct": -1.33,
-      "ma50d": 1009.79,
-      "ma50d_pct_diff": -4.14,
-      "ma200d": 1066.06,
-      "ma200d_pct_diff": -9.2,
-      "rsi14": 40.9,
+      "price": 970.15,
+      "ma30w": 1097.48,
+      "ma30w_pct_diff": -11.6,
+      "ma30w_slope_4w_pct": -1.32,
+      "ma50d": 1007.41,
+      "ma50d_pct_diff": -3.7,
+      "ma200d": 1066.61,
+      "ma200d_pct_diff": -9.04,
+      "rsi14": 41.6,
       "cross_status": "Death Cross",
       "cross_since": "2026-11-26",
       "fifty_two_week_high": 1269.5,
       "fifty_two_week_low": 795.8,
-      "pct_from_52w_high": -23.75,
-      "pct_from_52w_low": 21.64,
-      "rs_3m_vs_nifty_pct": -20.18,
-      "rs_6m_vs_nifty_pct": -24.68,
-      "rs_12m_vs_nifty_pct": 12.48,
+      "pct_from_52w_high": -23.58,
+      "pct_from_52w_low": 21.91,
+      "rs_3m_vs_nifty_pct": -19.1,
+      "rs_6m_vs_nifty_pct": -23.69,
+      "rs_12m_vs_nifty_pct": 13.47,
       "volume_ratio_20w": 0.55,
       "breakout_level": 1269.5,
-      "support_level": 1066.06,
+      "support_level": 1066.61,
       "reasoning": [
-        "Price is -11.8% below a falling 30-week MA (-1.33% 4-wk slope).",
-        "6M relative return is -24.7% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 40.9 (neutral).",
+        "Price is -11.6% below a falling 30-week MA (-1.32% 4-wk slope).",
+        "6M relative return is -23.7% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 41.6 (neutral).",
         "Death Cross active since 2026-11-26."
       ]
     }
@@ -132,20 +133,20 @@
       "Healthy top-line momentum (+21.4% YoY total income growth).",
       "Strong earnings growth (+18.9% YoY).",
       "High net profitability (49.9% net margin).",
-      "Meaningful dividend yield (2.27%)."
+      "Meaningful dividend yield (2.26%)."
     ],
     "cons": [
-      "Elevated bank/financial valuation (12.98x P/B).",
-      "Weak technical structure (Stage 4: Declining; -11.8% vs. 30-wk MA).",
-      "Lagging Nifty 50 over 6M (-24.7% relative).",
-      "Trading 23.8% below its 52-week high (overhead supply)."
+      "Elevated bank/financial valuation (13.01x P/B).",
+      "Weak technical structure (Stage 4: Declining; -11.6% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-23.7% relative).",
+      "Trading 23.6% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 38.94,
+      "current": 39.02,
       "denominator": 24.86,
       "zone": "Rich",
       "q10": 10.2,
@@ -161,7 +162,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 12.98,
+      "current": 13.01,
       "denominator": 74.56,
       "zone": "Rich",
       "q10": 3.4,
@@ -177,7 +178,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 20.61,
+      "current": 20.66,
       "denominator": 46.96,
       "zone": "Rich",
       "q10": 5.4,
@@ -718,13 +719,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 968.0
+        "close": 970.15
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 2.27,
+    "current_yield_pct": 2.26,
     "payout_ratio_pct": 86.38,
     "streak_years": 9,
     "cagr_3y_pct": 19.2,
@@ -2826,16 +2827,16 @@
     {
       "date": "2027-01-01",
       "open": 976.0,
-      "high": 978.0,
-      "low": 960.1,
-      "close": 968.0,
-      "volume": 1015323,
-      "ma30w": 1097.41,
-      "ma50d": 1009.79,
-      "ma200d": 1066.06,
-      "nifty_close": 25274.85,
-      "rs_norm": 134.42,
-      "nifty500_close": 23656.8
+      "high": 998.0,
+      "low": 955.0,
+      "close": 970.15,
+      "volume": 3555581,
+      "ma30w": 1097.48,
+      "ma50d": 1007.41,
+      "ma200d": 1066.61,
+      "nifty_close": 25078.65,
+      "rs_norm": 135.77,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2850,7 +2851,7 @@
   "annual_returns": {
     "prev_year_close": 873.7709,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2890,7 +2891,7 @@
       },
       {
         "year": 2026,
-        "pct": 10.78,
+        "pct": 11.03,
         "ytd": true
       }
     ]

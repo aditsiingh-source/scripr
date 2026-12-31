@@ -14,30 +14,31 @@
     "website": "https://irfc.co.in",
     "employees": 59,
     "business_summary": "Indian Railway Finance Corporation Limited engages in leasing of rolling stock and railway infrastructure assets in India. The company also engages in lending business to other entities under the Ministry of Railways; and borrowing funds from commercial markets, financial markets to finance the acquisition/creation of assets that are leased out to the Indian Railways. Indian Railway Finance Corporation Limited was incorporated in 1986 and is based in New Delhi, India.",
-    "fetched_at": "2026-12-30T22:44:54.380483+00:00",
+    "fetched_at": "2026-12-31T03:23:46.282207+00:00",
     "universe": "NIFTYNEXT50",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 75.42,
-    "previous_close": 76.79,
-    "market_cap_cr": 98562.63,
+    "current_price": 74.6,
+    "previous_close": 75.42,
+    "market_cap_cr": 97491.01,
     "enterprise_value_cr": 499023.09,
     "shares_outstanding_cr": 1306.85,
     "fifty_two_week_high": 137.17,
     "fifty_two_week_low": 73.05,
-    "pct_from_52w_high": -45.02,
-    "pct_from_52w_low": 3.24,
+    "pct_from_52w_high": -45.61,
+    "pct_from_52w_low": 2.12,
     "beta": 0.32,
-    "trailing_pe": 13.37,
-    "forward_pe": 10.33,
-    "price_to_book": 1.63,
-    "price_to_sales": 3.27,
+    "trailing_pe": 13.23,
+    "forward_pe": 10.22,
+    "price_to_book": 1.61,
+    "price_to_sales": 3.24,
     "ev_to_ebitda": null,
     "ev_to_revenue": 16.57,
-    "dividend_yield_pct": 2.92,
+    "dividend_yield_pct": 2.95,
     "payout_ratio_pct": 37.23,
     "trailing_eps": 5.64,
     "forward_eps": 7.3,
@@ -97,31 +98,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 75.42,
-      "ma30w": 83.45,
-      "ma30w_pct_diff": -9.62,
-      "ma30w_slope_4w_pct": -3.17,
-      "ma50d": 79.15,
-      "ma50d_pct_diff": -4.71,
-      "ma200d": 88.51,
-      "ma200d_pct_diff": -14.79,
-      "rsi14": 34.0,
+      "price": 74.6,
+      "ma30w": 83.43,
+      "ma30w_pct_diff": -10.58,
+      "ma30w_slope_4w_pct": -3.19,
+      "ma50d": 79.06,
+      "ma50d_pct_diff": -5.64,
+      "ma200d": 88.39,
+      "ma200d_pct_diff": -15.6,
+      "rsi14": 31.3,
       "cross_status": "Death Cross",
       "cross_since": "2025-08-07",
       "fifty_two_week_high": 137.17,
       "fifty_two_week_low": 73.05,
-      "pct_from_52w_high": -45.02,
-      "pct_from_52w_low": 3.24,
-      "rs_3m_vs_nifty_pct": -14.85,
-      "rs_6m_vs_nifty_pct": -20.87,
-      "rs_12m_vs_nifty_pct": -37.3,
+      "pct_from_52w_high": -45.61,
+      "pct_from_52w_low": 2.12,
+      "rs_3m_vs_nifty_pct": -15.04,
+      "rs_6m_vs_nifty_pct": -20.96,
+      "rs_12m_vs_nifty_pct": -37.19,
       "volume_ratio_20w": 1.06,
       "breakout_level": 137.17,
-      "support_level": 88.51,
+      "support_level": 88.39,
       "reasoning": [
-        "Price is -9.6% below a falling 30-week MA (-3.17% 4-wk slope).",
-        "6M relative return is -20.9% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 34.0 (neutral).",
+        "Price is -10.6% below a falling 30-week MA (-3.19% 4-wk slope).",
+        "6M relative return is -21.0% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 31.3 (neutral).",
         "Death Cross active since 2025-08-07."
       ]
     }
@@ -129,21 +130,21 @@
   "pros_and_cons": {
     "pros": [
       "High net profitability (97.1% net margin).",
-      "Meaningful dividend yield (2.92%)."
+      "Meaningful dividend yield (2.95%)."
     ],
     "cons": [
       "Sluggish revenue growth (+0.5% YoY).",
-      "Weak technical structure (Stage 4: Declining; -9.6% vs. 30-wk MA).",
-      "Lagging Nifty 50 over 6M (-20.9% relative).",
-      "Trailed Nifty 50 over 12M (-37.3% relative).",
-      "Trading 45.0% below its 52-week high (overhead supply)."
+      "Weak technical structure (Stage 4: Declining; -10.6% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-21.0% relative).",
+      "Trailed Nifty 50 over 12M (-37.2% relative).",
+      "Trading 45.6% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 13.37,
+      "current": 13.23,
       "denominator": 5.64,
       "zone": "Fair",
       "q10": 3.89,
@@ -159,7 +160,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 1.63,
+      "current": 1.61,
       "denominator": 46.39,
       "zone": "Fair",
       "q10": 0.47,
@@ -175,7 +176,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.27,
+      "current": 3.24,
       "denominator": 23.05,
       "zone": "Fair",
       "q10": 0.95,
@@ -716,13 +717,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 75.42
+        "close": 74.6
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 2.92,
+    "current_yield_pct": 2.95,
     "payout_ratio_pct": 37.23,
     "streak_years": 6,
     "cagr_3y_pct": 13.6,
@@ -2817,16 +2818,16 @@
     {
       "date": "2027-01-01",
       "open": 77.04,
-      "high": 77.49,
-      "low": 75.1,
-      "close": 75.42,
-      "volume": 22876888,
-      "ma30w": 83.45,
-      "ma50d": 79.15,
-      "ma200d": 88.51,
-      "nifty_close": 25274.85,
-      "rs_norm": 51.52,
-      "nifty500_close": 23656.8
+      "high": 77.8,
+      "low": 73.86,
+      "close": 74.6,
+      "volume": 41169218,
+      "ma30w": 83.43,
+      "ma50d": 79.06,
+      "ma200d": 88.39,
+      "nifty_close": 25078.65,
+      "rs_norm": 51.36,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2841,7 +2842,7 @@
   "annual_returns": {
     "prev_year_close": 125.2312,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2021,
@@ -2865,7 +2866,7 @@
       },
       {
         "year": 2026,
-        "pct": -39.78,
+        "pct": -40.43,
         "ytd": true
       }
     ]

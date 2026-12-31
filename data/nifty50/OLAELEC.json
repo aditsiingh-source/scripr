@@ -14,29 +14,30 @@
     "website": "https://www.olaelectric.com",
     "employees": 6139,
     "business_summary": "Ola Electric Mobility Limited develops, manufactures, and sells electric vehicles in India. It operates through the Automotive and Cell segments. The company provides electric scooters; and electric vehicle components, such as battery packs, motors and vehicle frames, and cells. It also operates charging stations and service centers. Ola Electric Mobility Limited was incorporated in 2017 and is based in Bengaluru, India.",
-    "fetched_at": "2026-12-30T22:45:05.230088+00:00",
+    "fetched_at": "2026-12-31T03:24:15.248531+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 28.92,
-    "previous_close": 28.11,
-    "market_cap_cr": 12778.88,
-    "enterprise_value_cr": 14067.88,
+    "current_price": 27.24,
+    "previous_close": 28.92,
+    "market_cap_cr": 12036.54,
+    "enterprise_value_cr": 13325.54,
     "shares_outstanding_cr": 441.87,
     "fifty_two_week_high": 49.05,
     "fifty_two_week_low": 22.25,
-    "pct_from_52w_high": -41.04,
-    "pct_from_52w_low": 29.98,
+    "pct_from_52w_high": -44.46,
+    "pct_from_52w_low": 22.43,
     "beta": 1.27,
     "trailing_pe": null,
     "forward_pe": -11.29,
-    "price_to_book": 3.91,
-    "price_to_sales": 7.93,
-    "ev_to_ebitda": -11.04,
-    "ev_to_revenue": 8.73,
+    "price_to_book": 3.69,
+    "price_to_sales": 7.47,
+    "ev_to_ebitda": -10.46,
+    "ev_to_revenue": 8.27,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": null,
     "trailing_eps": -3.69,
@@ -96,31 +97,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 28.92,
-      "ma30w": 36.56,
-      "ma30w_pct_diff": -20.9,
-      "ma30w_slope_4w_pct": -3.28,
-      "ma50d": 32.42,
-      "ma50d_pct_diff": -10.8,
-      "ma200d": 35.88,
-      "ma200d_pct_diff": -19.4,
-      "rsi14": 40.3,
+      "price": 27.24,
+      "ma30w": 36.5,
+      "ma30w_pct_diff": -25.37,
+      "ma30w_slope_4w_pct": -3.44,
+      "ma50d": 32.26,
+      "ma50d_pct_diff": -15.56,
+      "ma200d": 35.9,
+      "ma200d_pct_diff": -24.12,
+      "rsi14": 34.8,
       "cross_status": "Death Cross",
       "cross_since": "2026-11-20",
       "fifty_two_week_high": 49.05,
       "fifty_two_week_low": 22.25,
-      "pct_from_52w_high": -41.04,
-      "pct_from_52w_low": 29.98,
-      "rs_3m_vs_nifty_pct": -34.73,
-      "rs_6m_vs_nifty_pct": -39.12,
-      "rs_12m_vs_nifty_pct": -25.27,
+      "pct_from_52w_high": -44.46,
+      "pct_from_52w_low": 22.43,
+      "rs_3m_vs_nifty_pct": -38.39,
+      "rs_6m_vs_nifty_pct": -42.09,
+      "rs_12m_vs_nifty_pct": -28.63,
       "volume_ratio_20w": 0.74,
       "breakout_level": 49.05,
-      "support_level": 35.88,
+      "support_level": 35.9,
       "reasoning": [
-        "Price is -20.9% below a falling 30-week MA (-3.28% 4-wk slope).",
-        "6M relative return is -39.1% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 40.3 (neutral).",
+        "Price is -25.4% below a falling 30-week MA (-3.44% 4-wk slope).",
+        "6M relative return is -42.1% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 34.8 (neutral).",
         "Death Cross active since 2026-11-20."
       ]
     }
@@ -133,8 +134,8 @@
       "Muted capital efficiency (ROE -43.4%).",
       "Sluggish revenue growth (-50.1% YoY).",
       "Negative trailing free cash flow (₹-643 Cr).",
-      "Weak technical structure (Stage 4: Declining; -20.9% vs. 30-wk MA).",
-      "Lagging Nifty 50 over 6M (-39.1% relative)."
+      "Weak technical structure (Stage 4: Declining; -25.4% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-42.1% relative)."
     ]
   },
   "valuation_bands": {
@@ -142,7 +143,7 @@
     "pe": null,
     "pb": {
       "label": "Price / Book",
-      "current": 3.91,
+      "current": 3.69,
       "denominator": 7.39,
       "zone": "Cheap",
       "q10": 4.31,
@@ -158,7 +159,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 7.93,
+      "current": 7.47,
       "denominator": 3.65,
       "zone": "Cheap",
       "q10": 8.73,
@@ -427,7 +428,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 28.92
+        "close": 27.24
       }
     ]
   },
@@ -2434,15 +2435,15 @@
       "date": "2027-01-01",
       "open": 28.84,
       "high": 30.44,
-      "low": 27.8,
-      "close": 28.92,
-      "volume": 283679741,
-      "ma30w": 36.56,
-      "ma50d": 32.42,
-      "ma200d": 35.88,
-      "nifty_close": 25274.85,
-      "rs_norm": 36.53,
-      "nifty500_close": 23656.8
+      "low": 27.02,
+      "close": 27.24,
+      "volume": 342208593,
+      "ma30w": 36.5,
+      "ma50d": 32.26,
+      "ma200d": 35.9,
+      "nifty_close": 25078.65,
+      "rs_norm": 34.68,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2457,7 +2458,7 @@
   "annual_returns": {
     "prev_year_close": 40.89,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2024,
@@ -2469,7 +2470,7 @@
       },
       {
         "year": 2026,
-        "pct": -29.27,
+        "pct": -33.38,
         "ytd": true
       }
     ]

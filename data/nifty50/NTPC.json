@@ -14,28 +14,29 @@
     "website": "https://www.ntpc.co.in",
     "employees": 16785,
     "business_summary": "NTPC Limited operates as an integrated power company in India and Mauritius. It operates through two segments: Generation and Others. The company generates power from fossil fuels, hydro, solar, wind, nuclear, and renewable energy sources. It also engages in the coal mining and energy trading business. NTPC Limited was incorporated in 1975 and is based in New Delhi, India.",
-    "fetched_at": "2026-12-30T22:44:52.827036+00:00",
+    "fetched_at": "2026-12-31T03:23:41.510849+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 317.0,
-    "previous_close": 319.0,
-    "market_cap_cr": 307385.39,
-    "enterprise_value_cr": 579098.41,
+    "current_price": 312.3,
+    "previous_close": 317.0,
+    "market_cap_cr": 302827.94,
+    "enterprise_value_cr": 574540.96,
     "shares_outstanding_cr": 969.67,
     "fifty_two_week_high": 414.4,
     "fifty_two_week_low": 292.05,
-    "pct_from_52w_high": -23.5,
-    "pct_from_52w_low": 8.54,
+    "pct_from_52w_high": -24.64,
+    "pct_from_52w_low": 6.93,
     "beta": 0.34,
-    "trailing_pe": 10.34,
-    "forward_pe": 11.21,
-    "price_to_book": 1.44,
-    "price_to_sales": 1.53,
-    "ev_to_ebitda": 8.91,
-    "ev_to_revenue": 2.89,
-    "dividend_yield_pct": 2.92,
+    "trailing_pe": 10.19,
+    "forward_pe": 11.04,
+    "price_to_book": 1.42,
+    "price_to_sales": 1.51,
+    "ev_to_ebitda": 8.84,
+    "ev_to_revenue": 2.86,
+    "dividend_yield_pct": 2.96,
     "payout_ratio_pct": 29.35,
     "trailing_eps": 30.65,
     "forward_eps": 28.28,
@@ -95,31 +96,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 317.0,
-      "ma30w": 330.47,
-      "ma30w_pct_diff": -4.08,
-      "ma30w_slope_4w_pct": -2.54,
-      "ma50d": 318.1,
-      "ma50d_pct_diff": -0.35,
-      "ma200d": 348.25,
-      "ma200d_pct_diff": -8.97,
-      "rsi14": 46.7,
+      "price": 312.3,
+      "ma30w": 330.31,
+      "ma30w_pct_diff": -5.45,
+      "ma30w_slope_4w_pct": -2.59,
+      "ma50d": 318.05,
+      "ma50d_pct_diff": -1.81,
+      "ma200d": 347.91,
+      "ma200d_pct_diff": -10.24,
+      "rsi14": 41.8,
       "cross_status": "Death Cross",
       "cross_since": "2026-08-04",
       "fifty_two_week_high": 414.4,
       "fifty_two_week_low": 292.05,
-      "pct_from_52w_high": -23.5,
-      "pct_from_52w_low": 8.54,
-      "rs_3m_vs_nifty_pct": -12.12,
-      "rs_6m_vs_nifty_pct": -15.21,
-      "rs_12m_vs_nifty_pct": -5.97,
+      "pct_from_52w_high": -24.64,
+      "pct_from_52w_low": 6.93,
+      "rs_3m_vs_nifty_pct": -12.74,
+      "rs_6m_vs_nifty_pct": -15.72,
+      "rs_12m_vs_nifty_pct": -6.55,
       "volume_ratio_20w": 0.74,
       "breakout_level": 414.4,
-      "support_level": 348.25,
+      "support_level": 347.91,
       "reasoning": [
-        "Price is -4.1% below a falling 30-week MA (-2.54% 4-wk slope).",
-        "6M relative return is -15.2% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 46.7 (neutral).",
+        "Price is -5.5% below a falling 30-week MA (-2.59% 4-wk slope).",
+        "6M relative return is -15.7% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 41.8 (neutral).",
         "Death Cross active since 2026-08-04."
       ]
     }
@@ -127,22 +128,22 @@
   "pros_and_cons": {
     "pros": [
       "Strong earnings growth (+15.5% YoY).",
-      "Meaningful dividend yield (2.92%).",
-      "Analyst consensus mean target implies +31.9% upside."
+      "Meaningful dividend yield (2.96%).",
+      "Analyst consensus mean target implies +33.9% upside."
     ],
     "cons": [
       "Sluggish revenue growth (-0.4% YoY).",
       "High leverage (Debt/Equity 126.0%).",
       "Negative trailing free cash flow (₹-16,406 Cr).",
-      "Weak technical structure (Stage 4: Declining; -4.1% vs. 30-wk MA).",
-      "Lagging Nifty 50 over 6M (-15.2% relative)."
+      "Weak technical structure (Stage 4: Declining; -5.5% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-15.7% relative)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 10.34,
+      "current": 10.19,
       "denominator": 30.65,
       "zone": "Fair",
       "q10": 5.06,
@@ -158,7 +159,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 1.44,
+      "current": 1.42,
       "denominator": 220.17,
       "zone": "Fair",
       "q10": 0.7,
@@ -174,7 +175,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.53,
+      "current": 1.51,
       "denominator": 206.82,
       "zone": "Fair",
       "q10": 0.75,
@@ -715,13 +716,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 317.0
+        "close": 312.3
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 2.92,
+    "current_yield_pct": 2.96,
     "payout_ratio_pct": 29.35,
     "streak_years": 10,
     "cagr_3y_pct": -0.9,
@@ -2836,16 +2837,16 @@
     {
       "date": "2027-01-01",
       "open": 316.0,
-      "high": 319.0,
-      "low": 312.6,
-      "close": 317.0,
-      "volume": 11221617,
-      "ma30w": 330.47,
-      "ma50d": 318.1,
-      "ma200d": 348.25,
-      "nifty_close": 25274.85,
-      "rs_norm": 95.34,
-      "nifty500_close": 23656.8
+      "high": 320.6,
+      "low": 310.0,
+      "close": 312.3,
+      "volume": 27122817,
+      "ma30w": 330.31,
+      "ma50d": 318.05,
+      "ma200d": 347.91,
+      "nifty_close": 25078.65,
+      "rs_norm": 94.66,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2860,7 +2861,7 @@
   "annual_returns": {
     "prev_year_close": 342.452,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2900,7 +2901,7 @@
       },
       {
         "year": 2026,
-        "pct": -7.43,
+        "pct": -8.8,
         "ytd": true
       }
     ]

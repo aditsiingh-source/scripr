@@ -14,30 +14,31 @@
     "website": "https://www.gicre.in",
     "employees": 418,
     "business_summary": "General Insurance Corporation of India engages in the provision of reinsurance services in India and internationally. It provides property, energy, marine, engineering, liability, spares, health, agriculture/weather, motor and workmen compensation, aviation, life, marine hull, cargo and offshore energy, credit, and miscellaneous products. The company was incorporated in 1972 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-30T22:45:00.395916+00:00",
+    "fetched_at": "2026-12-31T03:24:02.710504+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 316.55,
-    "previous_close": 318.55,
-    "market_cap_cr": 55535.53,
+    "current_price": 313.3,
+    "previous_close": 316.55,
+    "market_cap_cr": 54965.35,
     "enterprise_value_cr": 24379.88,
     "shares_outstanding_cr": 175.44,
     "fifty_two_week_high": 417.95,
     "fifty_two_week_low": 308.0,
-    "pct_from_52w_high": -24.26,
-    "pct_from_52w_low": 2.78,
+    "pct_from_52w_high": -25.04,
+    "pct_from_52w_low": 1.72,
     "beta": 0.36,
-    "trailing_pe": 6.19,
-    "forward_pe": 5.56,
+    "trailing_pe": 6.13,
+    "forward_pe": 5.5,
     "price_to_book": 0.55,
-    "price_to_sales": 1.0,
+    "price_to_sales": 0.99,
     "ev_to_ebitda": 2.38,
     "ev_to_revenue": 0.44,
-    "dividend_yield_pct": 4.19,
+    "dividend_yield_pct": 4.23,
     "payout_ratio_pct": 25.92,
     "trailing_eps": 51.12,
     "forward_eps": 56.97,
@@ -97,31 +98,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 316.55,
-      "ma30w": 343.68,
-      "ma30w_pct_diff": -7.89,
-      "ma30w_slope_4w_pct": -2.28,
-      "ma50d": 330.73,
-      "ma50d_pct_diff": -4.29,
-      "ma200d": 356.7,
-      "ma200d_pct_diff": -11.26,
-      "rsi14": 33.8,
+      "price": 313.3,
+      "ma30w": 343.57,
+      "ma30w_pct_diff": -8.81,
+      "ma30w_slope_4w_pct": -2.31,
+      "ma50d": 330.47,
+      "ma50d_pct_diff": -5.2,
+      "ma200d": 356.45,
+      "ma200d_pct_diff": -12.11,
+      "rsi14": 31.2,
       "cross_status": "Death Cross",
       "cross_since": "2026-07-13",
       "fifty_two_week_high": 417.95,
       "fifty_two_week_low": 308.0,
-      "pct_from_52w_high": -24.26,
-      "pct_from_52w_low": 2.78,
-      "rs_3m_vs_nifty_pct": -14.99,
-      "rs_6m_vs_nifty_pct": -16.44,
-      "rs_12m_vs_nifty_pct": -12.6,
+      "pct_from_52w_high": -25.04,
+      "pct_from_52w_low": 1.72,
+      "rs_3m_vs_nifty_pct": -15.12,
+      "rs_6m_vs_nifty_pct": -16.53,
+      "rs_12m_vs_nifty_pct": -12.7,
       "volume_ratio_20w": 0.49,
       "breakout_level": 417.95,
-      "support_level": 356.7,
+      "support_level": 356.45,
       "reasoning": [
-        "Price is -7.9% below a falling 30-week MA (-2.28% 4-wk slope).",
-        "6M relative return is -16.4% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 33.8 (neutral).",
+        "Price is -8.8% below a falling 30-week MA (-2.31% 4-wk slope).",
+        "6M relative return is -16.5% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 31.2 (neutral).",
         "Death Cross active since 2026-07-13."
       ]
     }
@@ -129,22 +130,22 @@
   "pros_and_cons": {
     "pros": [
       "Strong earnings growth (+30.0% YoY).",
-      "Meaningful dividend yield (4.19%).",
-      "Analyst consensus mean target implies +40.7% upside."
+      "Meaningful dividend yield (4.23%).",
+      "Analyst consensus mean target implies +42.2% upside."
     ],
     "cons": [
       "Muted capital efficiency (ROE 9.4%).",
-      "Weak technical structure (Stage 4: Declining; -7.9% vs. 30-wk MA).",
-      "Lagging Nifty 50 over 6M (-16.4% relative).",
-      "Trailed Nifty 50 over 12M (-12.6% relative).",
-      "Trading 24.3% below its 52-week high (overhead supply)."
+      "Weak technical structure (Stage 4: Declining; -8.8% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-16.5% relative).",
+      "Trailed Nifty 50 over 12M (-12.7% relative).",
+      "Trading 25.0% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 6.19,
+      "current": 6.13,
       "denominator": 51.12,
       "zone": "Fair",
       "q10": 2.41,
@@ -176,7 +177,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.0,
+      "current": 0.99,
       "denominator": 317.33,
       "zone": "Fair",
       "q10": 0.39,
@@ -717,13 +718,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 316.55
+        "close": 313.3
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 4.19,
+    "current_yield_pct": 4.23,
     "payout_ratio_pct": 25.92,
     "streak_years": 5,
     "cagr_3y_pct": 22.5,
@@ -2823,16 +2824,16 @@
     {
       "date": "2027-01-01",
       "open": 320.5,
-      "high": 320.9,
-      "low": 315.6,
-      "close": 316.55,
-      "volume": 265210,
-      "ma30w": 343.68,
-      "ma50d": 330.73,
-      "ma200d": 356.7,
-      "nifty_close": 25274.85,
-      "rs_norm": 68.32,
-      "nifty500_close": 23656.8
+      "high": 321.05,
+      "low": 311.2,
+      "close": 313.3,
+      "volume": 558264,
+      "ma30w": 343.57,
+      "ma50d": 330.47,
+      "ma200d": 356.45,
+      "nifty_close": 25078.65,
+      "rs_norm": 68.15,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2847,7 +2848,7 @@
   "annual_returns": {
     "prev_year_close": 365.4294,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2887,7 +2888,7 @@
       },
       {
         "year": 2026,
-        "pct": -13.38,
+        "pct": -14.27,
         "ytd": true
       }
     ]

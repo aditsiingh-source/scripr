@@ -14,30 +14,31 @@
     "website": "https://www.lodhagroup.com",
     "employees": 5783,
     "business_summary": "Lodha Developers Limited, through its subsidiaries, engages in the development of real estate properties in India. It is involved in the development of residential, office, and retail properties, as well as leasing of retail and office spaces. The company also develops warehousing, logistics, light industrial facilities, and digital infrastructure parks. In addition, it offers financing, support, e-commerce application, and facility management services. The company was formerly known as Macrotech Developers Limited and changed its name to Lodha Developers Limited in June 2025. Lodha Developers Limited was founded in 1980 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-30T22:45:03.922109+00:00",
+    "fetched_at": "2026-12-31T03:24:12.041998+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 1200.0,
-    "previous_close": 1204.0,
-    "market_cap_cr": 119916.0,
-    "enterprise_value_cr": 126273.3,
+    "current_price": 1220.1,
+    "previous_close": 1200.0,
+    "market_cap_cr": 121924.59,
+    "enterprise_value_cr": 128281.89,
     "shares_outstanding_cr": 99.93,
     "fifty_two_week_high": 1344.95,
     "fifty_two_week_low": 650.8,
-    "pct_from_52w_high": -10.78,
-    "pct_from_52w_low": 84.39,
+    "pct_from_52w_high": -9.28,
+    "pct_from_52w_low": 87.48,
     "beta": 0.72,
-    "trailing_pe": 27.62,
-    "forward_pe": 23.58,
-    "price_to_book": 4.74,
-    "price_to_sales": 6.36,
-    "ev_to_ebitda": 20.25,
-    "ev_to_revenue": 6.7,
-    "dividend_yield_pct": 0.36,
+    "trailing_pe": 28.08,
+    "forward_pe": 23.98,
+    "price_to_book": 4.82,
+    "price_to_sales": 6.47,
+    "ev_to_ebitda": 20.57,
+    "ev_to_revenue": 6.81,
+    "dividend_yield_pct": 0.35,
     "payout_ratio_pct": 9.79,
     "trailing_eps": 43.45,
     "forward_eps": 50.89,
@@ -98,31 +99,31 @@
       "stage_number": 2,
       "sub_stage": "Mid-Trend",
       "ma_period_primary": "30-week",
-      "price": 1200.0,
-      "ma30w": 1147.06,
-      "ma30w_pct_diff": 4.62,
-      "ma30w_slope_4w_pct": 3.78,
-      "ma50d": 1167.18,
-      "ma50d_pct_diff": 2.81,
-      "ma200d": 1055.13,
-      "ma200d_pct_diff": 13.73,
-      "rsi14": 47.3,
+      "price": 1220.1,
+      "ma30w": 1147.73,
+      "ma30w_pct_diff": 6.31,
+      "ma30w_slope_4w_pct": 3.84,
+      "ma50d": 1170.34,
+      "ma50d_pct_diff": 4.25,
+      "ma200d": 1056.78,
+      "ma200d_pct_diff": 15.45,
+      "rsi14": 51.1,
       "cross_status": "Golden Cross",
       "cross_since": "2026-07-30",
       "fifty_two_week_high": 1344.95,
       "fifty_two_week_low": 650.8,
-      "pct_from_52w_high": -10.78,
-      "pct_from_52w_low": 84.39,
-      "rs_3m_vs_nifty_pct": -4.18,
-      "rs_6m_vs_nifty_pct": 9.39,
-      "rs_12m_vs_nifty_pct": 14.53,
+      "pct_from_52w_high": -9.28,
+      "pct_from_52w_low": 87.48,
+      "rs_3m_vs_nifty_pct": -1.49,
+      "rs_6m_vs_nifty_pct": 12.1,
+      "rs_12m_vs_nifty_pct": 17.13,
       "volume_ratio_20w": 0.69,
       "breakout_level": 1344.95,
-      "support_level": 1147.06,
+      "support_level": 1147.73,
       "reasoning": [
-        "Price is +4.6% above a rising 30-week MA (+3.78% 4-wk slope).",
-        "6M relative return is +9.4% vs. Nifty 50 (outperforming).",
-        "14-day RSI sits at 47.3 (neutral).",
+        "Price is +6.3% above a rising 30-week MA (+3.84% 4-wk slope).",
+        "6M relative return is +12.1% vs. Nifty 50 (outperforming).",
+        "14-day RSI sits at 51.1 (neutral).",
         "Golden Cross active since 2026-07-30."
       ]
     }
@@ -143,7 +144,7 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 27.62,
+      "current": 28.08,
       "denominator": 43.45,
       "zone": "Rich",
       "q10": 11.61,
@@ -159,7 +160,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 4.74,
+      "current": 4.82,
       "denominator": 253.12,
       "zone": "Rich",
       "q10": 1.99,
@@ -175,7 +176,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 6.36,
+      "current": 6.47,
       "denominator": 188.63,
       "zone": "Rich",
       "q10": 2.68,
@@ -716,13 +717,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 1200.0
+        "close": 1220.1
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.36,
+    "current_yield_pct": 0.35,
     "payout_ratio_pct": 9.79,
     "streak_years": 4,
     "cagr_3y_pct": 62.0,
@@ -2799,16 +2800,16 @@
     {
       "date": "2027-01-01",
       "open": 1187.0,
-      "high": 1209.0,
+      "high": 1277.6,
       "low": 1175.9,
-      "close": 1200.0,
-      "volume": 1460176,
-      "ma30w": 1147.06,
-      "ma50d": 1167.18,
-      "ma200d": 1055.13,
-      "nifty_close": 25274.85,
-      "rs_norm": 86.66,
-      "nifty500_close": 23656.8
+      "close": 1220.1,
+      "volume": 4883768,
+      "ma30w": 1147.73,
+      "ma50d": 1170.34,
+      "ma200d": 1056.78,
+      "nifty_close": 25078.65,
+      "rs_norm": 88.8,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2823,7 +2824,7 @@
   "annual_returns": {
     "prev_year_close": 1081.8992,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2021,
@@ -2847,7 +2848,7 @@
       },
       {
         "year": 2026,
-        "pct": 10.92,
+        "pct": 12.77,
         "ytd": true
       }
     ]

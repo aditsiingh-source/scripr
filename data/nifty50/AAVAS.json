@@ -14,27 +14,28 @@
     "website": "https://www.aavas.in",
     "employees": 7649,
     "business_summary": "Aavas Financiers Limited provides housing finance services to low- and middle-income customers in semi-urban and rural areas in India. The company offers home loans for flats, houses, and bungalows; home construction loans for residential houses; resale property purchase loans, and home improvement loans, including loans for tiling or flooring, plaster or painting, etc. It also provides loans against property; micro, small, and medium enterprise loans; and home loan balance transfer, as well as cash salaried plus loans and small ticket size loans. The company was formerly known as AU Housing Finance Limited and changed its name to Aavas Financiers Limited in May 2017. Aavas Financiers Limited was incorporated in 2011 and is based in Jaipur, India.",
-    "fetched_at": "2026-12-30T22:44:55.578303+00:00",
+    "fetched_at": "2026-12-31T03:23:48.959790+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 1092.8,
-    "previous_close": 1119.8,
-    "market_cap_cr": 8665.9,
+    "current_price": 1098.2,
+    "previous_close": 1092.8,
+    "market_cap_cr": 8708.73,
     "enterprise_value_cr": 23425.6,
     "shares_outstanding_cr": 7.93,
     "fifty_two_week_high": 1544.9,
     "fifty_two_week_low": 1045.1,
-    "pct_from_52w_high": -29.26,
-    "pct_from_52w_low": 4.56,
+    "pct_from_52w_high": -28.91,
+    "pct_from_52w_low": 5.08,
     "beta": 0.58,
-    "trailing_pe": 12.36,
-    "forward_pe": 9.72,
+    "trailing_pe": 12.42,
+    "forward_pe": 9.77,
     "price_to_book": 1.61,
-    "price_to_sales": 3.06,
+    "price_to_sales": 3.07,
     "ev_to_ebitda": null,
     "ev_to_revenue": 8.27,
     "dividend_yield_pct": 0.0,
@@ -96,31 +97,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 1092.8,
-      "ma30w": 1262.09,
-      "ma30w_pct_diff": -13.41,
-      "ma30w_slope_4w_pct": -2.62,
-      "ma50d": 1111.18,
-      "ma50d_pct_diff": -1.65,
-      "ma200d": 1276.65,
-      "ma200d_pct_diff": -14.4,
-      "rsi14": 47.3,
+      "price": 1098.2,
+      "ma30w": 1262.27,
+      "ma30w_pct_diff": -13.0,
+      "ma30w_slope_4w_pct": -2.61,
+      "ma50d": 1109.27,
+      "ma50d_pct_diff": -1.0,
+      "ma200d": 1276.0,
+      "ma200d_pct_diff": -13.93,
+      "rsi14": 49.0,
       "cross_status": "Death Cross",
       "cross_since": "2026-09-18",
       "fifty_two_week_high": 1544.9,
       "fifty_two_week_low": 1045.1,
-      "pct_from_52w_high": -29.26,
-      "pct_from_52w_low": 4.56,
-      "rs_3m_vs_nifty_pct": -20.96,
-      "rs_6m_vs_nifty_pct": -31.58,
-      "rs_12m_vs_nifty_pct": -20.29,
+      "pct_from_52w_high": -28.91,
+      "pct_from_52w_low": 5.08,
+      "rs_3m_vs_nifty_pct": -19.63,
+      "rs_6m_vs_nifty_pct": -30.41,
+      "rs_12m_vs_nifty_pct": -19.17,
       "volume_ratio_20w": 0.62,
       "breakout_level": 1544.9,
-      "support_level": 1276.65,
+      "support_level": 1276.0,
       "reasoning": [
-        "Price is -13.4% below a falling 30-week MA (-2.62% 4-wk slope).",
-        "6M relative return is -31.6% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 47.3 (neutral).",
+        "Price is -13.0% below a falling 30-week MA (-2.61% 4-wk slope).",
+        "6M relative return is -30.4% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 49.0 (neutral).",
         "Death Cross active since 2026-09-18."
       ]
     }
@@ -129,20 +130,20 @@
     "pros": [
       "Healthy top-line momentum (+14.0% YoY total income growth).",
       "High net profitability (42.7% net margin).",
-      "Analyst consensus mean target implies +43.5% upside."
+      "Analyst consensus mean target implies +42.8% upside."
     ],
     "cons": [
-      "Weak technical structure (Stage 4: Declining; -13.4% vs. 30-wk MA).",
-      "Lagging Nifty 50 over 6M (-31.6% relative).",
-      "Trailed Nifty 50 over 12M (-20.3% relative).",
-      "Trading 29.3% below its 52-week high (overhead supply)."
+      "Weak technical structure (Stage 4: Declining; -13.0% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-30.4% relative).",
+      "Trailed Nifty 50 over 12M (-19.2% relative).",
+      "Trading 28.9% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 12.36,
+      "current": 12.42,
       "denominator": 88.41,
       "zone": "Cheap",
       "q10": 14.57,
@@ -174,7 +175,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.06,
+      "current": 3.07,
       "denominator": 357.36,
       "zone": "Cheap",
       "q10": 3.6,
@@ -715,7 +716,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 1092.8
+        "close": 1098.2
       }
     ]
   },
@@ -2778,15 +2779,15 @@
       "date": "2027-01-01",
       "open": 1111.1,
       "high": 1127.0,
-      "low": 1090.6,
-      "close": 1092.8,
-      "volume": 75910,
-      "ma30w": 1262.09,
-      "ma50d": 1111.18,
-      "ma200d": 1276.65,
-      "nifty_close": 25274.85,
-      "rs_norm": 60.75,
-      "nifty500_close": 23656.8
+      "low": 1076.1,
+      "close": 1098.2,
+      "volume": 180859,
+      "ma30w": 1262.27,
+      "ma50d": 1109.27,
+      "ma200d": 1276.0,
+      "nifty_close": 25078.65,
+      "rs_norm": 61.53,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2801,7 +2802,7 @@
   "annual_returns": {
     "prev_year_close": 1443.4,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2018,
@@ -2837,7 +2838,7 @@
       },
       {
         "year": 2026,
-        "pct": -24.29,
+        "pct": -23.92,
         "ytd": true
       }
     ]

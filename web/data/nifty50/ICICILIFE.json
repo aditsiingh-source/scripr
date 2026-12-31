@@ -14,30 +14,31 @@
     "website": "https://www.icicilife.com",
     "employees": 18963,
     "business_summary": "ICICI Life Insurance Limited provides life insurance, annuity, pension, and health insurance products to individuals and groups in India. The company offers term, savings, unit linked, guaranteed return, child education, and retirement insurance plans; and pension fund management services. It distributes its products through individual and corporate agents, banks, and brokers, as well as through proprietary sales force (PSF) and online channels. The company was formerly known as ICICI Prudential Life Insurance Company Limited and change its name to ICICI Life Insurance Limited in September 2026. The company was incorporated in 2000 and is based in Mumbai, India. ICICI Life Insurance Limited is a subsidiary of ICICI Bank Limited.",
-    "fetched_at": "2026-12-30T22:45:01.458483+00:00",
+    "fetched_at": "2026-12-31T03:24:06.104395+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 444.2,
-    "previous_close": 450.0,
-    "market_cap_cr": 64462.3,
+    "current_price": 436.0,
+    "previous_close": 444.2,
+    "market_cap_cr": 63272.32,
     "enterprise_value_cr": 63880.79,
     "shares_outstanding_cr": 145.12,
     "fifty_two_week_high": 706.8,
     "fifty_two_week_low": 401.65,
-    "pct_from_52w_high": -37.15,
-    "pct_from_52w_low": 10.59,
+    "pct_from_52w_high": -38.31,
+    "pct_from_52w_low": 8.55,
     "beta": 0.47,
-    "trailing_pe": 36.68,
-    "forward_pe": 31.46,
-    "price_to_book": 4.72,
-    "price_to_sales": 0.97,
+    "trailing_pe": 36.0,
+    "forward_pe": 30.88,
+    "price_to_book": 4.64,
+    "price_to_sales": 0.95,
     "ev_to_ebitda": 34.69,
     "ev_to_revenue": 0.96,
-    "dividend_yield_pct": 0.37,
+    "dividend_yield_pct": 0.38,
     "payout_ratio_pct": 13.58,
     "trailing_eps": 12.11,
     "forward_eps": 14.12,
@@ -96,31 +97,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 444.2,
-      "ma30w": 473.5,
-      "ma30w_pct_diff": -6.19,
-      "ma30w_slope_4w_pct": -1.67,
-      "ma50d": 449.47,
-      "ma50d_pct_diff": -1.17,
-      "ma200d": 494.61,
-      "ma200d_pct_diff": -10.19,
-      "rsi14": 40.7,
+      "price": 436.0,
+      "ma30w": 473.23,
+      "ma30w_pct_diff": -7.87,
+      "ma30w_slope_4w_pct": -1.73,
+      "ma50d": 449.21,
+      "ma50d_pct_diff": -2.94,
+      "ma200d": 493.72,
+      "ma200d_pct_diff": -11.69,
+      "rsi14": 36.2,
       "cross_status": "Death Cross",
       "cross_since": "2026-03-30",
       "fifty_two_week_high": 706.8,
       "fifty_two_week_low": 401.65,
-      "pct_from_52w_high": -37.15,
-      "pct_from_52w_low": 10.59,
-      "rs_3m_vs_nifty_pct": -13.58,
-      "rs_6m_vs_nifty_pct": -12.6,
-      "rs_12m_vs_nifty_pct": -30.51,
+      "pct_from_52w_high": -38.31,
+      "pct_from_52w_low": 8.55,
+      "rs_3m_vs_nifty_pct": -14.54,
+      "rs_6m_vs_nifty_pct": -13.48,
+      "rs_12m_vs_nifty_pct": -30.97,
       "volume_ratio_20w": 1.0,
       "breakout_level": 706.8,
-      "support_level": 494.61,
+      "support_level": 493.72,
       "reasoning": [
-        "Price is -6.2% below a falling 30-week MA (-1.67% 4-wk slope).",
-        "6M relative return is -12.6% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 40.7 (neutral).",
+        "Price is -7.9% below a falling 30-week MA (-1.73% 4-wk slope).",
+        "6M relative return is -13.5% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 36.2 (neutral).",
         "Death Cross active since 2026-03-30."
       ]
     }
@@ -128,21 +129,21 @@
   "pros_and_cons": {
     "pros": [
       "Strong earnings growth (+35.6% YoY).",
-      "Analyst consensus mean target implies +41.6% upside."
+      "Analyst consensus mean target implies +44.2% upside."
     ],
     "cons": [
       "Sluggish revenue growth (-11.0% YoY).",
-      "Elevated bank/financial valuation (4.72x P/B).",
+      "Elevated bank/financial valuation (4.64x P/B).",
       "Thin net profit margin (2.5%).",
-      "Weak technical structure (Stage 4: Declining; -6.2% vs. 30-wk MA).",
-      "Lagging Nifty 50 over 6M (-12.6% relative)."
+      "Weak technical structure (Stage 4: Declining; -7.9% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-13.5% relative)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 36.68,
+      "current": 36.0,
       "denominator": 12.11,
       "zone": "Cheap",
       "q10": 37.27,
@@ -158,7 +159,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 4.72,
+      "current": 4.64,
       "denominator": 94.06,
       "zone": "Cheap",
       "q10": 4.8,
@@ -174,7 +175,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 0.97,
+      "current": 0.95,
       "denominator": 458.3,
       "zone": "Cheap",
       "q10": 0.98,
@@ -715,13 +716,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 444.2
+        "close": 436.0
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.37,
+    "current_yield_pct": 0.38,
     "payout_ratio_pct": 13.58,
     "streak_years": 6,
     "cagr_3y_pct": 40.1,
@@ -2837,15 +2838,15 @@
       "date": "2027-01-01",
       "open": 447.0,
       "high": 453.3,
-      "low": 442.2,
-      "close": 444.2,
-      "volume": 1285033,
-      "ma30w": 473.5,
-      "ma50d": 449.47,
-      "ma200d": 494.61,
-      "nifty_close": 25274.85,
-      "rs_norm": 63.89,
-      "nifty500_close": 23656.8
+      "low": 435.3,
+      "close": 436.0,
+      "volume": 1847526,
+      "ma30w": 473.23,
+      "ma50d": 449.21,
+      "ma200d": 493.72,
+      "nifty_close": 25078.65,
+      "rs_norm": 63.2,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2860,7 +2861,7 @@
   "annual_returns": {
     "prev_year_close": 675.9542,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2900,7 +2901,7 @@
       },
       {
         "year": 2026,
-        "pct": -34.29,
+        "pct": -35.5,
         "ytd": true
       }
     ]

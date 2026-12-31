@@ -14,30 +14,31 @@
     "website": "https://www.canarahsbclife.com",
     "employees": 11308,
     "business_summary": "Canara HSBC Life Insurance Company Limited provides life and other insurance products for individuals, companies, businesses, and organizations in India. It offers term, life, child, group, health, whole life, disability, and accident insurances; and ULIP, pension, savings, retirement, financial, and investment plans. The company sells its policies through bancassurance, agency channels, brokers and other corporate agents, and direct sales, as well as through digital channels, such as website, and mobile app. Canara HSBC Life Insurance Company Limited was formerly known as Canara HSBC Oriental Bank of Commerce Life Insurance Company Limited. The company was incorporated in 2007 and is headquartered in Gurugram, India.",
-    "fetched_at": "2026-12-30T22:44:57.925945+00:00",
+    "fetched_at": "2026-12-31T03:23:56.794510+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 121.07,
-    "previous_close": 120.72,
-    "market_cap_cr": 11452.01,
+    "current_price": 117.58,
+    "previous_close": 121.07,
+    "market_cap_cr": 11121.89,
     "enterprise_value_cr": 9274.18,
     "shares_outstanding_cr": 94.59,
     "fifty_two_week_high": 166.69,
-    "fifty_two_week_low": 119.1,
-    "pct_from_52w_high": -27.37,
-    "pct_from_52w_low": 1.65,
+    "fifty_two_week_low": 116.65,
+    "pct_from_52w_high": -29.46,
+    "pct_from_52w_low": 0.8,
     "beta": null,
-    "trailing_pe": 85.26,
-    "forward_pe": 63.72,
-    "price_to_book": 7.02,
-    "price_to_sales": 0.92,
+    "trailing_pe": 82.8,
+    "forward_pe": 61.88,
+    "price_to_book": 6.82,
+    "price_to_sales": 0.9,
     "ev_to_ebitda": 56.0,
     "ev_to_revenue": 0.75,
-    "dividend_yield_pct": 0.33,
+    "dividend_yield_pct": 0.34,
     "payout_ratio_pct": 28.57,
     "trailing_eps": 1.42,
     "forward_eps": 1.9,
@@ -96,52 +97,52 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 121.07,
-      "ma30w": 138.85,
-      "ma30w_pct_diff": -12.81,
-      "ma30w_slope_4w_pct": -1.36,
-      "ma50d": 126.77,
-      "ma50d_pct_diff": -4.5,
-      "ma200d": 140.66,
-      "ma200d_pct_diff": -13.93,
-      "rsi14": 36.7,
+      "price": 117.58,
+      "ma30w": 138.74,
+      "ma30w_pct_diff": -15.25,
+      "ma30w_slope_4w_pct": -1.44,
+      "ma50d": 126.43,
+      "ma50d_pct_diff": -7.0,
+      "ma200d": 140.52,
+      "ma200d_pct_diff": -16.33,
+      "rsi14": 31.1,
       "cross_status": "Death Cross",
       "cross_since": "2026-11-02",
       "fifty_two_week_high": 166.69,
-      "fifty_two_week_low": 119.1,
-      "pct_from_52w_high": -27.37,
-      "pct_from_52w_low": 1.65,
-      "rs_3m_vs_nifty_pct": -28.56,
-      "rs_6m_vs_nifty_pct": -19.02,
-      "rs_12m_vs_nifty_pct": -15.12,
+      "fifty_two_week_low": 116.65,
+      "pct_from_52w_high": -29.46,
+      "pct_from_52w_low": 0.8,
+      "rs_3m_vs_nifty_pct": -30.11,
+      "rs_6m_vs_nifty_pct": -20.67,
+      "rs_12m_vs_nifty_pct": -16.71,
       "volume_ratio_20w": 0.24,
       "breakout_level": 166.69,
-      "support_level": 140.66,
+      "support_level": 140.52,
       "reasoning": [
-        "Price is -12.8% below a falling 30-week MA (-1.36% 4-wk slope).",
-        "6M relative return is -19.0% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 36.7 (neutral).",
+        "Price is -15.2% below a falling 30-week MA (-1.44% 4-wk slope).",
+        "6M relative return is -20.7% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 31.1 (neutral).",
         "Death Cross active since 2026-11-02."
       ]
     }
   },
   "pros_and_cons": {
     "pros": [
-      "Analyst consensus mean target implies +53.4% upside."
+      "Analyst consensus mean target implies +57.9% upside."
     ],
     "cons": [
       "Muted capital efficiency (ROE 8.4%).",
-      "Rich trailing valuation (85.3x P/E) leaves less margin of safety.",
-      "Elevated bank/financial valuation (7.02x P/B).",
+      "Rich trailing valuation (82.8x P/E) leaves less margin of safety.",
+      "Elevated bank/financial valuation (6.82x P/B).",
       "Thin net profit margin (1.1%).",
-      "Weak technical structure (Stage 4: Declining; -12.8% vs. 30-wk MA)."
+      "Weak technical structure (Stage 4: Declining; -15.2% vs. 30-wk MA)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 85.26,
+      "current": 82.8,
       "denominator": 1.42,
       "zone": "Cheap",
       "q10": 85.75,
@@ -157,7 +158,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 7.02,
+      "current": 6.82,
       "denominator": 17.25,
       "zone": "Cheap",
       "q10": 7.06,
@@ -173,7 +174,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 0.92,
+      "current": 0.9,
       "denominator": 131.09,
       "zone": "Cheap",
       "q10": 0.93,
@@ -318,13 +319,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 121.07
+        "close": 117.58
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.33,
+    "current_yield_pct": 0.34,
     "payout_ratio_pct": 28.57,
     "streak_years": 1,
     "cagr_3y_pct": null,
@@ -1430,16 +1431,16 @@
     {
       "date": "2027-01-01",
       "open": 120.49,
-      "high": 123.35,
-      "low": 119.64,
-      "close": 121.07,
-      "volume": 1023338,
-      "ma30w": 138.85,
-      "ma50d": 126.77,
-      "ma200d": 140.66,
-      "nifty_close": 25274.85,
-      "rs_norm": 110.53,
-      "nifty500_close": 23656.8
+      "high": 123.89,
+      "low": 116.65,
+      "close": 117.58,
+      "volume": 1265670,
+      "ma30w": 138.74,
+      "ma50d": 126.43,
+      "ma200d": 140.52,
+      "nifty_close": 25078.65,
+      "rs_norm": 108.18,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -1454,7 +1455,7 @@
   "annual_returns": {
     "prev_year_close": 149.3014,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2025,
@@ -1462,7 +1463,7 @@
       },
       {
         "year": 2026,
-        "pct": -18.91,
+        "pct": -21.25,
         "ytd": true
       }
     ]

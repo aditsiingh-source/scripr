@@ -14,11 +14,12 @@
     "website": null,
     "employees": null,
     "business_summary": null,
-    "fetched_at": "2026-12-30T22:44:57.716310+00:00",
+    "fetched_at": "2026-12-31T03:23:56.293265+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-29"
   },
   "market": {
     "current_price": 319.44,
@@ -111,15 +112,15 @@
       "fifty_two_week_low": 300.0,
       "pct_from_52w_high": -14.97,
       "pct_from_52w_low": 6.48,
-      "rs_3m_vs_nifty_pct": -15.99,
-      "rs_6m_vs_nifty_pct": -9.35,
-      "rs_12m_vs_nifty_pct": -0.5,
+      "rs_3m_vs_nifty_pct": -15.12,
+      "rs_6m_vs_nifty_pct": -8.54,
+      "rs_12m_vs_nifty_pct": 0.25,
       "volume_ratio_20w": 0.87,
       "breakout_level": 375.69,
       "support_level": 328.31,
       "reasoning": [
         "30-week MA is flat (-0.11% 4-wk slope) with price chopping -2.6% vs. MA.",
-        "6M relative return is -9.3% vs. Nifty 50 (underperforming).",
+        "6M relative return is -8.5% vs. Nifty 50 (underperforming).",
         "14-day RSI sits at 55.0 (neutral).",
         "Death Cross active since 2026-10-23."
       ]
@@ -132,7 +133,7 @@
       "Meaningful dividend yield (6.95%)."
     ],
     "cons": [
-      "Lagging Nifty 50 over 6M (-9.3% relative).",
+      "Lagging Nifty 50 over 6M (-8.5% relative).",
       "Trading 15.0% below its 52-week high (overhead supply)."
     ]
   },
@@ -2749,9 +2750,9 @@
       "ma30w": 328.15,
       "ma50d": 316.59,
       "ma200d": 328.31,
-      "nifty_close": 25274.85,
-      "rs_norm": 102.49,
-      "nifty500_close": 23656.8
+      "nifty_close": 25078.65,
+      "rs_norm": 103.29,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {

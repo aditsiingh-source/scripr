@@ -18,6 +18,10 @@ import datetime as dt
 import json
 import math
 import time
+import urllib.parse
+import urllib.request
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -25,6 +29,8 @@ from typing import Any
 import numpy as np
 import pandas as pd
 import yfinance as yf
+
+IST = timezone(dt.timedelta(hours=5, minutes=30))
 
 ROOT = Path(__file__).resolve().parent.parent
 CSV_SOURCES = [
@@ -749,12 +755,143 @@ def fetch_with_retry(fn, attempts: int = 3, base_delay: float = 1.0):
     return None
 
 
+def fetch_yahoo_v8_quote(yf_sym: str, timeout: int = 8) -> dict[str, Any] | None:
+    """Fetch authoritative post-close/live NSE quote directly from Yahoo v8 Chart metadata (never lags like 5y EOD cache)."""
+    encoded = urllib.parse.quote(yf_sym, safe="")
+    hosts = ("query1.finance.yahoo.com", "query2.finance.yahoo.com")
+    for attempt in range(2):
+        host = hosts[attempt % len(hosts)]
+        url = f"https://{host}/v8/finance/chart/{encoded}?range=5d&interval=1d"
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+                "Accept": "application/json",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                payload = json.loads(resp.read().decode("utf-8"))
+            res_list = (payload.get("chart") or {}).get("result") or []
+            if not res_list:
+                continue
+            res = res_list[0]
+            meta = res.get("meta") or {}
+            px = safe_float(meta.get("regularMarketPrice"), 2)
+            ts = meta.get("regularMarketTime")
+            if px is None or px <= 0 or not ts:
+                continue
+            ist_date = datetime.fromtimestamp(int(ts), IST).date()
+            hi = safe_float(meta.get("regularMarketDayHigh"), 2)
+            lo = safe_float(meta.get("regularMarketDayLow"), 2)
+            vol_raw = meta.get("regularMarketVolume")
+            vol = int(vol_raw) if isinstance(vol_raw, (int, float)) and math.isfinite(vol_raw) and vol_raw >= 0 else 0
+            # Extract today's open if available in the 5d quote array
+            open_px = px
+            quotes = ((res.get("indicators") or {}).get("quote") or [{}])[0]
+            opens = quotes.get("open") or []
+            for ov in reversed(opens):
+                fv = safe_float(ov, 2)
+                if fv is not None and fv > 0:
+                    open_px = fv
+                    break
+            return {
+                "date": ist_date,
+                "price": px,
+                "open": open_px,
+                "high": max(hi or px, px),
+                "low": min(lo or px, px),
+                "volume": vol,
+            }
+        except Exception:
+            if attempt == 0:
+                time.sleep(0.25)
+    return None
+
+
+def overlay_live_quote_on_df(df: pd.DataFrame, quote: dict[str, Any] | None) -> pd.DataFrame:
+    """Ensure daily OHLCV DataFrame includes the exact latest NSE closing bar from Yahoo v8 metadata."""
+    if df is None or df.empty or "Close" not in df.columns:
+        return pd.DataFrame()
+    clean = df.dropna(subset=["Close"]).copy()
+    clean = clean[~clean.index.duplicated(keep="last")].sort_index()
+    if clean.empty or not quote:
+        return clean
+
+    q_date: dt.date = quote["date"]
+    q_px: float = quote["price"]
+    q_open: float = quote["open"]
+    q_hi: float = quote["high"]
+    q_lo: float = quote["low"]
+    q_vol: int = quote["volume"]
+
+    last_ts = clean.index[-1]
+    last_date = last_ts.date()
+
+    if q_date > last_date:
+        tz = getattr(clean.index, "tz", None)
+        new_idx = pd.Timestamp(q_date, tz=tz) if tz is not None else pd.Timestamp(q_date)
+        row: dict[str, Any] = {}
+        for col in clean.columns:
+            if col == "Open":
+                row[col] = q_open
+            elif col == "High":
+                row[col] = q_hi
+            elif col == "Low":
+                row[col] = q_lo
+            elif col == "Close":
+                row[col] = q_px
+            elif col == "Adj Close":
+                row[col] = q_px
+            elif col == "Volume":
+                row[col] = q_vol
+            else:
+                row[col] = 0.0
+        clean.loc[new_idx] = row
+        clean = clean.sort_index()
+    elif q_date == last_date:
+        clean.loc[last_ts, "Close"] = q_px
+        if "Adj Close" in clean.columns:
+            clean.loc[last_ts, "Adj Close"] = q_px
+        if "High" in clean.columns:
+            cur_hi = safe_float(clean.loc[last_ts, "High"], 2) or q_hi
+            clean.loc[last_ts, "High"] = max(cur_hi, q_hi, q_px)
+        if "Low" in clean.columns:
+            cur_lo = safe_float(clean.loc[last_ts, "Low"], 2) or q_lo
+            clean.loc[last_ts, "Low"] = min(cur_lo, q_lo, q_px)
+        if "Volume" in clean.columns and q_vol > 0:
+            cur_vol = safe_float(clean.loc[last_ts, "Volume"], 0) or 0
+            clean.loc[last_ts, "Volume"] = max(int(cur_vol), q_vol)
+
+    return clean
+
+
+def fetch_live_quotes_parallel(symbols: list[str], max_workers: int = 12) -> dict[str, dict[str, Any]]:
+    """Fetch exact latest NSE closing prices for all symbols concurrently in ~10s."""
+    quotes: dict[str, dict[str, Any]] = {}
+    with ThreadPoolExecutor(max_workers=max_workers) as pool:
+        fut_map = {pool.submit(fetch_yahoo_v8_quote, f"{sym}.NS"): sym for sym in symbols}
+        for fut in as_completed(fut_map):
+            sym = fut_map[fut]
+            try:
+                q = fut.result()
+                if q:
+                    quotes[sym] = q
+            except Exception:
+                pass
+    return quotes
+
+
 def fetch_benchmark_history(ticker: str, label: str) -> pd.DataFrame:
     for attempt in range(4):
         try:
             df = yf.Ticker(ticker).history(period="5y", interval="1d", auto_adjust=False)
             if df is not None and not df.empty and "Close" in df.columns and not df["Close"].dropna().empty:
+                df = df.dropna(subset=["Close"])
                 df = df[~df.index.duplicated(keep="last")].sort_index()
+                live_q = fetch_yahoo_v8_quote(ticker)
+                if live_q:
+                    df = overlay_live_quote_on_df(df, live_q)
                 return df
         except Exception as exc:
             print(f"  [warn] {label} ({ticker}) attempt {attempt + 1}/4 failed: {exc}")
@@ -953,6 +1090,21 @@ def download_prices_batched(symbols: list[str], batch_size: int = 50) -> dict[st
                     pass
                 time.sleep(0.8 * (attempt + 1))
 
+    # Live NSE closing-quote overlay pass (guarantees today's 3:30 PM IST close even if 5y EOD cache lags)
+    print(f"Overlaying live NSE closing quotes for {len(symbols)} stocks...")
+    live_quotes = fetch_live_quotes_parallel(symbols, max_workers=12)
+    overlaid = 0
+    for sym, sub in list(results.items()):
+        q = live_quotes.get(sym)
+        if q:
+            before_dt = sub.index[-1].date() if not sub.empty else None
+            updated_sub = overlay_live_quote_on_df(sub, q)
+            if not updated_sub.empty:
+                results[sym] = updated_sub
+                if before_dt != updated_sub.index[-1].date():
+                    overlaid += 1
+    print(f"Live quote overlay ready: {len(live_quotes)}/{len(symbols)} quotes fetched ({overlaid} newer bars appended).")
+
     return results
 
 
@@ -1059,9 +1211,10 @@ def update_stock_prices_only(
     d["pros_and_cons"] = build_pros_and_cons(market, health, d["stage_analysis"]["weinstein"], lifecycle, is_financial)
 
     # Keep current-year YTD bar in annual_returns live at every daily close
+    last_dt = str(close_s.index[-1])[:10] if len(close_s) else datetime.now(IST).strftime("%Y-%m-%d")
+    d["meta"]["price_as_of"] = last_dt
     ar = d.get("annual_returns")
     if isinstance(ar, dict) and ar.get("years") and new_price and new_price > 0:
-        last_dt = str(close_s.index[-1])[:10] if len(close_s) else datetime.now(timezone.utc).strftime("%Y-%m-%d")
         cur_yr = int(last_dt[:4]) if len(last_dt) >= 4 and last_dt[:4].isdigit() else ar.get("cur_year")
         prev_close_yr = ar.get("prev_year_close")
         # Roll over cleanly when a new calendar year begins
@@ -1434,6 +1587,8 @@ def main() -> None:
     if args.prices_only:
         all_syms = [r["Symbol"].strip() for r in constituents]
         price_map = download_prices_batched(all_syms, batch_size=args.batch_size)
+        date_counts: Counter[str] = Counter()
+        unchanged_count = 0
         for i, row in enumerate(constituents, start=1):
             sym = row["Symbol"].strip()
             out_path = OUT_DIR / f"{sym}.json"
@@ -1446,7 +1601,27 @@ def main() -> None:
 
             try:
                 if prev_data and sym in price_map:
-                    data = update_stock_prices_only(prev_data, price_map[sym], nifty_5y_close, n500_dates, n500_values)
+                    df_sym = price_map[sym]
+                    close_s = df_sym["Close"].dropna()
+                    latest_dt = str(close_s.index[-1])[:10] if not close_s.empty else ""
+                    latest_px = safe_float(close_s.iloc[-1], 2) if not close_s.empty else None
+                    prev_px = safe_float((prev_data.get("market") or {}).get("current_price"), 2)
+                    prev_as_of = (prev_data.get("meta") or {}).get("price_as_of")
+                    date_counts[latest_dt or "unknown"] += 1
+
+                    # Skip rewriting unchanged snapshots (e.g. market holidays or duplicate catch-up run)
+                    if (
+                        prev_as_of
+                        and latest_dt == prev_as_of
+                        and latest_px is not None
+                        and prev_px is not None
+                        and abs(latest_px - prev_px) < 0.005
+                    ):
+                        unchanged_count += 1
+                        updated_count += 1
+                        continue
+
+                    data = update_stock_prices_only(prev_data, df_sym, nifty_5y_close, n500_dates, n500_values)
                     out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
                     updated_count += 1
                 elif not prev_data:
@@ -1464,7 +1639,12 @@ def main() -> None:
                 preserved_count += 1
                 errors.append((sym, str(exc)))
                 print(f"[{i:03d}/{len(constituents):03d}] {sym:<11} ERROR (kept previous snapshot): {exc}")
-        print(f"Prices-only pass complete: {updated_count} updated, {preserved_count} preserved from cache.")
+        print(
+            f"Prices-only pass complete: {updated_count} up-to-date "
+            f"({updated_count - unchanged_count} changed, {unchanged_count} unchanged), "
+            f"{preserved_count} preserved from cache."
+        )
+        print(f"Latest closing dates across Nifty 500: {dict(date_counts.most_common(5))}")
     else:
         for i, row in enumerate(constituents, start=1):
             sym = row["Symbol"].strip()
@@ -1512,17 +1692,36 @@ def main() -> None:
 
     if summary_rows:
         summary_rows.sort(key=lambda r: (r["market_cap_cr"] or 0), reverse=True)
+        nifty_clean_close = nifty_5y_close.dropna()
         index_payload = {
             "generated_at": datetime.now(timezone.utc).isoformat(),
             "benchmark": "^NSEI",
-            "nifty_last_close": safe_float(nifty_5y_close.iloc[-1], 2),
-            "nifty_last_date": nifty_5y.index[-1].strftime("%Y-%m-%d"),
+            "nifty_last_close": safe_float(nifty_clean_close.iloc[-1], 2) if not nifty_clean_close.empty else None,
+            "nifty_last_date": nifty_clean_close.index[-1].strftime("%Y-%m-%d") if not nifty_clean_close.empty else None,
             "count": len(summary_rows),
             "errors": [{"symbol": s, "error": e} for s, e in errors],
             "stocks": summary_rows,
         }
-        INDEX_PATH.write_text(json.dumps(index_payload, indent=2, ensure_ascii=False), encoding="utf-8")
-        print(f"\nSaved enriched index: {INDEX_PATH} ({len(summary_rows)} stocks, {updated_count} updated, {len(errors)} skipped)")
+        # Only rewrite index if stock prices or benchmark close actually changed
+        write_index = True
+        if args.prices_only and INDEX_PATH.exists():
+            try:
+                old_idx = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
+                old_px_map = {r["symbol"]: r.get("current_price") for r in old_idx.get("stocks", [])}
+                new_px_map = {r["symbol"]: r.get("current_price") for r in summary_rows}
+                if (
+                    old_px_map == new_px_map
+                    and old_idx.get("nifty_last_close") == index_payload["nifty_last_close"]
+                    and old_idx.get("nifty_last_date") == index_payload["nifty_last_date"]
+                ):
+                    write_index = False
+            except Exception:
+                write_index = True
+        if write_index:
+            INDEX_PATH.write_text(json.dumps(index_payload, indent=2, ensure_ascii=False), encoding="utf-8")
+            print(f"\nSaved enriched index: {INDEX_PATH} ({len(summary_rows)} stocks, {updated_count} up-to-date, {len(errors)} skipped)")
+        else:
+            print(f"\nIndex already up-to-date for {index_payload['nifty_last_date']} (no changes to write).")
 
     # Fail loudly only if a systemic outage prevented >15% of requested stocks from updating
     if constituents and updated_count < max(1, int(len(constituents) * 0.85)):

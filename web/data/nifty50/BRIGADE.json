@@ -14,30 +14,31 @@
     "website": "https://www.brigadegroup.com",
     "employees": 3408,
     "business_summary": "Brigade Enterprises Limited engages in the provision of real estate development, leasing, and related services in India. It operates through Real Estate, Hospitality, and Leasing segments. The company develops and sells various residential and commercial, and retail properties. It also manages star-rated hotels, clubs, and convention centres, as well as the Baking Company. Brigade Enterprises Limited was founded in 1986 and is based in Bengaluru, India.",
-    "fetched_at": "2026-12-30T22:44:57.679687+00:00",
+    "fetched_at": "2026-12-31T03:23:56.182060+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 546.0,
-    "previous_close": 534.65,
-    "market_cap_cr": 17810.52,
-    "enterprise_value_cr": 21992.01,
+    "current_price": 528.9,
+    "previous_close": 546.0,
+    "market_cap_cr": 17252.72,
+    "enterprise_value_cr": 21434.21,
     "shares_outstanding_cr": 32.62,
     "fifty_two_week_high": 735.0,
     "fifty_two_week_low": 450.75,
-    "pct_from_52w_high": -25.71,
-    "pct_from_52w_low": 21.13,
+    "pct_from_52w_high": -28.04,
+    "pct_from_52w_low": 17.34,
     "beta": 0.27,
-    "trailing_pe": 24.55,
-    "forward_pe": 14.93,
-    "price_to_book": 2.49,
-    "price_to_sales": 3.33,
-    "ev_to_ebitda": 14.02,
-    "ev_to_revenue": 4.11,
-    "dividend_yield_pct": 0.37,
+    "trailing_pe": 23.78,
+    "forward_pe": 14.47,
+    "price_to_book": 2.41,
+    "price_to_sales": 3.23,
+    "ev_to_ebitda": 13.66,
+    "ev_to_revenue": 4.01,
+    "dividend_yield_pct": 0.38,
     "payout_ratio_pct": 8.99,
     "trailing_eps": 22.24,
     "forward_eps": 36.56,
@@ -97,31 +98,31 @@
       "stage_number": 3,
       "sub_stage": "Pullback Testing MA",
       "ma_period_primary": "30-week",
-      "price": 546.0,
-      "ma30w": 576.19,
-      "ma30w_pct_diff": -5.24,
-      "ma30w_slope_4w_pct": 1.55,
-      "ma50d": 572.78,
-      "ma50d_pct_diff": -4.68,
-      "ma200d": 561.92,
-      "ma200d_pct_diff": -2.83,
-      "rsi14": 38.0,
+      "price": 528.9,
+      "ma30w": 575.62,
+      "ma30w_pct_diff": -8.12,
+      "ma30w_slope_4w_pct": 1.45,
+      "ma50d": 571.73,
+      "ma50d_pct_diff": -7.49,
+      "ma200d": 562.07,
+      "ma200d_pct_diff": -5.9,
+      "rsi14": 33.5,
       "cross_status": "Golden Cross",
       "cross_since": "2026-09-03",
       "fifty_two_week_high": 735.0,
       "fifty_two_week_low": 450.75,
-      "pct_from_52w_high": -25.71,
-      "pct_from_52w_low": 21.13,
-      "rs_3m_vs_nifty_pct": -16.85,
-      "rs_6m_vs_nifty_pct": 2.12,
-      "rs_12m_vs_nifty_pct": -14.24,
+      "pct_from_52w_high": -28.04,
+      "pct_from_52w_low": 17.34,
+      "rs_3m_vs_nifty_pct": -18.99,
+      "rs_6m_vs_nifty_pct": -0.4,
+      "rs_12m_vs_nifty_pct": -16.05,
       "volume_ratio_20w": 0.27,
       "breakout_level": 735.0,
-      "support_level": 561.92,
+      "support_level": 562.07,
       "reasoning": [
-        "Price slipped -5.2% below a still-rising 30-week MA (+1.55%).",
-        "6M relative return is +2.1% vs. Nifty 50 (outperforming).",
-        "14-day RSI sits at 38.0 (neutral).",
+        "Price slipped -8.1% below a still-rising 30-week MA (+1.45%).",
+        "6M relative return is -0.4% vs. Nifty 50 (in line with).",
+        "14-day RSI sits at 33.5 (neutral).",
         "Golden Cross active since 2026-09-03."
       ]
     }
@@ -129,21 +130,21 @@
   "pros_and_cons": {
     "pros": [
       "Healthy top-line momentum (+12.3% YoY revenue growth).",
-      "Analyst consensus mean target implies +42.7% upside."
+      "Analyst consensus mean target implies +47.4% upside."
     ],
     "cons": [
       "Contracting earnings (-6.0% YoY).",
       "Negative trailing free cash flow (₹-203 Cr).",
       "Price action shows Stage 3 topping/consolidation around the 30-week MA.",
-      "Trailed Nifty 50 over 12M (-14.2% relative).",
-      "Trading 25.7% below its 52-week high (overhead supply)."
+      "Trailed Nifty 50 over 12M (-16.1% relative).",
+      "Trading 28.0% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 24.55,
+      "current": 23.78,
       "denominator": 22.24,
       "zone": "Fair",
       "q10": 15.98,
@@ -159,7 +160,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 2.49,
+      "current": 2.41,
       "denominator": 219.52,
       "zone": "Fair",
       "q10": 1.62,
@@ -175,7 +176,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.33,
+      "current": 3.23,
       "denominator": 163.84,
       "zone": "Fair",
       "q10": 2.17,
@@ -716,13 +717,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 546.0
+        "close": 528.9
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.37,
+    "current_yield_pct": 0.38,
     "payout_ratio_pct": 8.99,
     "streak_years": 10,
     "cagr_3y_pct": 10.1,
@@ -2837,16 +2838,16 @@
     {
       "date": "2027-01-01",
       "open": 544.4,
-      "high": 553.0,
-      "low": 529.1,
-      "close": 546.0,
-      "volume": 377360,
-      "ma30w": 576.19,
-      "ma50d": 572.78,
-      "ma200d": 561.92,
-      "nifty_close": 25274.85,
-      "rs_norm": 58.78,
-      "nifty500_close": 23656.8
+      "high": 554.85,
+      "low": 527.1,
+      "close": 528.9,
+      "volume": 516626,
+      "ma30w": 575.62,
+      "ma50d": 571.73,
+      "ma200d": 562.07,
+      "nifty_close": 25078.65,
+      "rs_norm": 57.38,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2861,7 +2862,7 @@
   "annual_returns": {
     "prev_year_close": 665.5354,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2901,7 +2902,7 @@
       },
       {
         "year": 2026,
-        "pct": -17.96,
+        "pct": -20.53,
         "ytd": true
       }
     ]

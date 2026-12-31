@@ -14,30 +14,31 @@
     "website": "https://www.fivestargroup.in",
     "employees": null,
     "business_summary": "Five-Star Business Finance Limited operates as a non-banking financial company in India. The company offers business and other loans to small business owners and self-employed individuals, as well as for other purposes such as business expansion, home renovation/improvement and other mortgage purposes, including marriage, education, emergency. It also provides mortgage loans. Five-Star Business Finance Limited was incorporated in 1984 and is headquartered in Chennai, India.",
-    "fetched_at": "2026-12-30T22:45:00.083862+00:00",
+    "fetched_at": "2026-12-31T03:24:02.027347+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 345.8,
-    "previous_close": 346.15,
-    "market_cap_cr": 10208.02,
+    "current_price": 336.25,
+    "previous_close": 345.8,
+    "market_cap_cr": 9926.1,
     "enterprise_value_cr": 17110.5,
     "shares_outstanding_cr": 29.52,
-    "fifty_two_week_high": 590.0,
+    "fifty_two_week_high": 577.9,
     "fifty_two_week_low": 333.8,
-    "pct_from_52w_high": -41.39,
-    "pct_from_52w_low": 3.59,
+    "pct_from_52w_high": -41.82,
+    "pct_from_52w_low": 0.73,
     "beta": 0.72,
-    "trailing_pe": 9.14,
-    "forward_pe": 6.84,
-    "price_to_book": 1.29,
-    "price_to_sales": 3.08,
+    "trailing_pe": 8.89,
+    "forward_pe": 6.65,
+    "price_to_book": 1.26,
+    "price_to_sales": 3.0,
     "ev_to_ebitda": null,
     "ev_to_revenue": 5.17,
-    "dividend_yield_pct": 0.58,
+    "dividend_yield_pct": 0.6,
     "payout_ratio_pct": 5.28,
     "trailing_eps": 37.83,
     "forward_eps": 50.57,
@@ -96,31 +97,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 345.8,
-      "ma30w": 476.9,
-      "ma30w_pct_diff": -27.49,
-      "ma30w_slope_4w_pct": -2.66,
-      "ma50d": 404.09,
-      "ma50d_pct_diff": -14.43,
-      "ma200d": 465.79,
-      "ma200d_pct_diff": -25.76,
-      "rsi14": 31.3,
+      "price": 336.25,
+      "ma30w": 476.58,
+      "ma30w_pct_diff": -29.45,
+      "ma30w_slope_4w_pct": -2.72,
+      "ma50d": 400.55,
+      "ma50d_pct_diff": -16.05,
+      "ma200d": 465.44,
+      "ma200d_pct_diff": -27.76,
+      "rsi14": 27.7,
       "cross_status": "Death Cross",
       "cross_since": "2026-11-27",
-      "fifty_two_week_high": 590.0,
+      "fifty_two_week_high": 577.9,
       "fifty_two_week_low": 333.8,
-      "pct_from_52w_high": -41.39,
-      "pct_from_52w_low": 3.59,
-      "rs_3m_vs_nifty_pct": -44.41,
-      "rs_6m_vs_nifty_pct": -41.31,
-      "rs_12m_vs_nifty_pct": -31.03,
+      "pct_from_52w_high": -41.82,
+      "pct_from_52w_low": 0.73,
+      "rs_3m_vs_nifty_pct": -45.43,
+      "rs_6m_vs_nifty_pct": -42.24,
+      "rs_12m_vs_nifty_pct": -32.07,
       "volume_ratio_20w": 1.45,
-      "breakout_level": 590.0,
-      "support_level": 465.79,
+      "breakout_level": 577.9,
+      "support_level": 465.44,
       "reasoning": [
-        "Price is -27.5% below a falling 30-week MA (-2.66% 4-wk slope).",
-        "6M relative return is -41.3% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 31.3 (neutral).",
+        "Price is -29.4% below a falling 30-week MA (-2.72% 4-wk slope).",
+        "6M relative return is -42.2% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 27.7 (oversold).",
         "Death Cross active since 2026-11-27."
       ]
     }
@@ -130,20 +131,20 @@
       "Strong return on equity (ROE 15.2%).",
       "Healthy top-line momentum (+13.0% YoY total income growth).",
       "High net profitability (47.2% net margin).",
-      "Analyst consensus mean target implies +87.3% upside."
+      "Analyst consensus mean target implies +92.6% upside."
     ],
     "cons": [
-      "Weak technical structure (Stage 4: Declining; -27.5% vs. 30-wk MA).",
-      "Lagging Nifty 50 over 6M (-41.3% relative).",
-      "Trailed Nifty 50 over 12M (-31.0% relative).",
-      "Trading 41.4% below its 52-week high (overhead supply)."
+      "Weak technical structure (Stage 4: Declining; -29.4% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-42.2% relative).",
+      "Trailed Nifty 50 over 12M (-32.1% relative).",
+      "Trading 41.8% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 9.14,
+      "current": 8.89,
       "denominator": 37.83,
       "zone": "Cheap",
       "q10": 11.77,
@@ -159,7 +160,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 1.29,
+      "current": 1.26,
       "denominator": 267.75,
       "zone": "Cheap",
       "q10": 1.66,
@@ -175,7 +176,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.08,
+      "current": 3.0,
       "denominator": 112.21,
       "zone": "Cheap",
       "q10": 3.97,
@@ -620,13 +621,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 345.8
+        "close": 336.25
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.58,
+    "current_yield_pct": 0.6,
     "payout_ratio_pct": 5.28,
     "streak_years": 2,
     "cagr_3y_pct": null,
@@ -2693,16 +2694,16 @@
     {
       "date": "2027-01-01",
       "open": 349.15,
-      "high": 352.55,
-      "low": 343.8,
-      "close": 345.8,
-      "volume": 1333062,
-      "ma30w": 476.9,
-      "ma50d": 404.09,
-      "ma200d": 465.79,
-      "nifty_close": 25274.85,
-      "rs_norm": 47.36,
-      "nifty500_close": 23656.8
+      "high": 354.45,
+      "low": 334.65,
+      "close": 336.25,
+      "volume": 1984154,
+      "ma30w": 476.58,
+      "ma50d": 400.55,
+      "ma200d": 465.44,
+      "nifty_close": 25078.65,
+      "rs_norm": 46.42,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2717,7 +2718,7 @@
   "annual_returns": {
     "prev_year_close": 530.3251,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2022,
@@ -2737,7 +2738,7 @@
       },
       {
         "year": 2026,
-        "pct": -34.79,
+        "pct": -36.6,
         "ytd": true
       }
     ]

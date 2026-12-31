@@ -14,30 +14,31 @@
     "website": "https://www.ajantapharma.com",
     "employees": 10421,
     "business_summary": "Ajanta Pharma Limited, together with its subsidiaries, a pharmaceutical formulation company engages in the development, manufacture, and marketing of specialty pharmaceutical finished dosages. The company offers chronic and acute therapies; branded generic products; and a range of dosage forms, including tablets, capsules, eye drops, dry powder suspension, injectables, inhalers, ointments, creams, and liquids. It also serves various therapeutic areas comprising cardiology, dermatology, ophthalmology, gynaecology, nephrology, and pain management. The company operates in India, Africa, Asia, the United States, and internationally. Ajanta Pharma Limited was founded in 1973 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-30T22:44:56.072366+00:00",
+    "fetched_at": "2026-12-31T03:23:50.113908+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 3291.2,
-    "previous_close": 3269.1,
-    "market_cap_cr": 41140.0,
-    "enterprise_value_cr": 40614.13,
+    "current_price": 3326.8,
+    "previous_close": 3291.2,
+    "market_cap_cr": 41585.0,
+    "enterprise_value_cr": 41059.13,
     "shares_outstanding_cr": 12.5,
     "fifty_two_week_high": 3796.0,
-    "fifty_two_week_low": 2545.8,
-    "pct_from_52w_high": -13.3,
-    "pct_from_52w_low": 29.28,
+    "fifty_two_week_low": 2586.5,
+    "pct_from_52w_high": -12.36,
+    "pct_from_52w_low": 28.62,
     "beta": 0.24,
-    "trailing_pe": 32.58,
-    "forward_pe": 27.99,
-    "price_to_book": 8.46,
-    "price_to_sales": 6.62,
-    "ev_to_ebitda": 23.43,
-    "ev_to_revenue": 6.53,
-    "dividend_yield_pct": 0.98,
+    "trailing_pe": 32.94,
+    "forward_pe": 28.29,
+    "price_to_book": 8.55,
+    "price_to_sales": 6.69,
+    "ev_to_ebitda": 23.69,
+    "ev_to_revenue": 6.6,
+    "dividend_yield_pct": 0.97,
     "payout_ratio_pct": 59.4,
     "trailing_eps": 101.01,
     "forward_eps": 117.6,
@@ -95,33 +96,33 @@
     "weinstein": {
       "stage": "Stage 3: Topping",
       "stage_number": 3,
-      "sub_stage": "Pullback Testing MA",
+      "sub_stage": "Distribution / Consolidation",
       "ma_period_primary": "30-week",
-      "price": 3291.2,
-      "ma30w": 3391.0,
-      "ma30w_pct_diff": -2.94,
-      "ma30w_slope_4w_pct": 1.07,
-      "ma50d": 3328.49,
-      "ma50d_pct_diff": -1.12,
-      "ma200d": 3258.13,
-      "ma200d_pct_diff": 1.01,
-      "rsi14": 46.6,
+      "price": 3326.8,
+      "ma30w": 3392.18,
+      "ma30w_pct_diff": -1.93,
+      "ma30w_slope_4w_pct": 1.11,
+      "ma50d": 3327.84,
+      "ma50d_pct_diff": -0.03,
+      "ma200d": 3259.81,
+      "ma200d_pct_diff": 2.06,
+      "rsi14": 50.7,
       "cross_status": "Golden Cross",
       "cross_since": "2026-01-05",
       "fifty_two_week_high": 3796.0,
-      "fifty_two_week_low": 2545.8,
-      "pct_from_52w_high": -13.3,
-      "pct_from_52w_low": 29.28,
-      "rs_3m_vs_nifty_pct": -20.81,
-      "rs_6m_vs_nifty_pct": -5.2,
-      "rs_12m_vs_nifty_pct": 15.6,
+      "fifty_two_week_low": 2586.5,
+      "pct_from_52w_high": -12.36,
+      "pct_from_52w_low": 28.62,
+      "rs_3m_vs_nifty_pct": -18.95,
+      "rs_6m_vs_nifty_pct": -3.31,
+      "rs_12m_vs_nifty_pct": 17.55,
       "volume_ratio_20w": 0.52,
       "breakout_level": 3796.0,
-      "support_level": 3258.13,
+      "support_level": 3259.81,
       "reasoning": [
-        "Price slipped -2.9% below a still-rising 30-week MA (+1.07%).",
-        "6M relative return is -5.2% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 46.6 (neutral).",
+        "30-week MA is flattening (+1.11% 4-wk slope) while price trades within 12.4% of 52-wk high.",
+        "6M relative return is -3.3% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 50.7 (neutral).",
         "Golden Cross active since 2026-01-05."
       ]
     }
@@ -136,59 +137,58 @@
     ],
     "cons": [
       "Price action shows Stage 3 topping/consolidation around the 30-week MA.",
-      "Lagging Nifty 50 over 6M (-5.2% relative).",
-      "Trading 13.3% below its 52-week high (overhead supply)."
+      "Trading 12.4% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 32.58,
+      "current": 32.94,
       "denominator": 101.01,
-      "zone": "Rich",
+      "zone": "Expensive",
       "q10": 11.91,
       "q30": 14.68,
       "q50": 23.59,
       "q70": 27.22,
-      "q90": 32.74,
+      "q90": 32.79,
       "price_at_q10": 1203.03,
       "price_at_q30": 1482.83,
       "price_at_q50": 2382.83,
       "price_at_q70": 2749.49,
-      "price_at_q90": 3307.07
+      "price_at_q90": 3312.12
     },
     "pb": {
       "label": "Price / Book",
-      "current": 8.46,
+      "current": 8.55,
       "denominator": 388.9,
-      "zone": "Rich",
+      "zone": "Expensive",
       "q10": 3.09,
       "q30": 3.81,
       "q50": 6.13,
       "q70": 7.07,
-      "q90": 8.5,
+      "q90": 8.52,
       "price_at_q10": 1201.7,
       "price_at_q30": 1481.71,
       "price_at_q50": 2383.96,
       "price_at_q70": 2749.52,
-      "price_at_q90": 3305.65
+      "price_at_q90": 3313.43
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 6.62,
+      "current": 6.69,
       "denominator": 497.33,
-      "zone": "Rich",
+      "zone": "Expensive",
       "q10": 2.42,
       "q30": 2.98,
       "q50": 4.79,
       "q70": 5.53,
-      "q90": 6.65,
+      "q90": 6.66,
       "price_at_q10": 1203.53,
       "price_at_q30": 1482.04,
       "price_at_q50": 2382.2,
       "price_at_q70": 2750.22,
-      "price_at_q90": 3307.23
+      "price_at_q90": 3312.2
     },
     "series": [
       {
@@ -717,13 +717,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 3291.2
+        "close": 3326.8
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.98,
+    "current_yield_pct": 0.97,
     "payout_ratio_pct": 59.4,
     "streak_years": 10,
     "cagr_3y_pct": 8.6,
@@ -2830,16 +2830,16 @@
     {
       "date": "2027-01-01",
       "open": 3312.8,
-      "high": 3328.0,
+      "high": 3353.5,
       "low": 3260.0,
-      "close": 3291.2,
-      "volume": 103029,
-      "ma30w": 3391.0,
-      "ma50d": 3328.49,
-      "ma200d": 3258.13,
-      "nifty_close": 25274.85,
-      "rs_norm": 107.66,
-      "nifty500_close": 23656.8
+      "close": 3326.8,
+      "volume": 275445,
+      "ma30w": 3392.18,
+      "ma50d": 3327.84,
+      "ma200d": 3259.81,
+      "nifty_close": 25078.65,
+      "rs_norm": 109.67,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2854,7 +2854,7 @@
   "annual_returns": {
     "prev_year_close": 2922.428,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2894,7 +2894,7 @@
       },
       {
         "year": 2026,
-        "pct": 12.62,
+        "pct": 13.84,
         "ytd": true
       }
     ]

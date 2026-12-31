@@ -14,29 +14,30 @@
     "website": "https://mmtclimited.com",
     "employees": 245,
     "business_summary": "MMTC Limited operates as a trading company in Asia, Europe, Africa, the Middle East, Latin America, and North America. It operates through Minerals, Precious Metals, Metals, Agro Products, Coal & Hydrocarbon, Fertilizer, and General Trade/others segments. The company engages in the export of minerals; and import of precious metals, non-ferrous metals, fertilizers, agro products, coal and hydrocarbon, etc. It also trades in minerals, metals, fertilizers, agro products, coal and hydrocarbons, bullion, jewellery, and other commodities. MMTC Limited was incorporated in 1963 and is based in New Delhi, India.",
-    "fetched_at": "2026-12-30T22:45:03.994560+00:00",
+    "fetched_at": "2026-12-31T03:24:12.208210+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 50.71,
-    "previous_close": 50.6,
-    "market_cap_cr": 7606.5,
-    "enterprise_value_cr": 5685.83,
+    "current_price": 49.38,
+    "previous_close": 50.71,
+    "market_cap_cr": 7407.0,
+    "enterprise_value_cr": 5486.33,
     "shares_outstanding_cr": 150.0,
     "fifty_two_week_high": 78.35,
     "fifty_two_week_low": 47.6,
-    "pct_from_52w_high": -35.28,
-    "pct_from_52w_low": 6.53,
+    "pct_from_52w_high": -36.98,
+    "pct_from_52w_low": 3.74,
     "beta": 0.68,
-    "trailing_pe": 25.23,
+    "trailing_pe": 24.57,
     "forward_pe": null,
-    "price_to_book": 3.32,
-    "price_to_sales": 2230.65,
-    "ev_to_ebitda": -32.24,
-    "ev_to_revenue": 1667.4,
+    "price_to_book": 3.23,
+    "price_to_sales": 2172.14,
+    "ev_to_ebitda": -31.11,
+    "ev_to_revenue": 1608.89,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 2.01,
@@ -96,31 +97,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 50.71,
-      "ma30w": 58.94,
-      "ma30w_pct_diff": -13.96,
-      "ma30w_slope_4w_pct": -3.09,
-      "ma50d": 51.98,
-      "ma50d_pct_diff": -2.44,
-      "ma200d": 60.09,
-      "ma200d_pct_diff": -15.61,
-      "rsi14": 47.8,
+      "price": 49.38,
+      "ma30w": 58.9,
+      "ma30w_pct_diff": -16.16,
+      "ma30w_slope_4w_pct": -3.16,
+      "ma50d": 51.83,
+      "ma50d_pct_diff": -4.73,
+      "ma200d": 60.05,
+      "ma200d_pct_diff": -17.77,
+      "rsi14": 41.7,
       "cross_status": "Death Cross",
       "cross_since": "2026-09-18",
       "fifty_two_week_high": 78.35,
       "fifty_two_week_low": 47.6,
-      "pct_from_52w_high": -35.28,
-      "pct_from_52w_low": 6.53,
-      "rs_3m_vs_nifty_pct": -22.63,
-      "rs_6m_vs_nifty_pct": -28.61,
-      "rs_12m_vs_nifty_pct": -20.65,
+      "pct_from_52w_high": -36.98,
+      "pct_from_52w_low": 3.74,
+      "rs_3m_vs_nifty_pct": -24.13,
+      "rs_6m_vs_nifty_pct": -29.78,
+      "rs_12m_vs_nifty_pct": -21.88,
       "volume_ratio_20w": 6.79,
       "breakout_level": 78.35,
-      "support_level": 60.09,
+      "support_level": 60.05,
       "reasoning": [
-        "Price is -14.0% below a falling 30-week MA (-3.09% 4-wk slope).",
-        "6M relative return is -28.6% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 47.8 (neutral).",
+        "Price is -16.2% below a falling 30-week MA (-3.16% 4-wk slope).",
+        "6M relative return is -29.8% vs. Nifty 50 (underperforming).",
+        "14-day RSI sits at 41.7 (neutral).",
         "Death Cross active since 2026-09-18."
       ]
     }
@@ -134,17 +135,17 @@
       "Low leverage (Debt/Equity 0.0%)."
     ],
     "cons": [
-      "Weak technical structure (Stage 4: Declining; -14.0% vs. 30-wk MA).",
-      "Lagging Nifty 50 over 6M (-28.6% relative).",
-      "Trailed Nifty 50 over 12M (-20.6% relative).",
-      "Trading 35.3% below its 52-week high (overhead supply)."
+      "Weak technical structure (Stage 4: Declining; -16.2% vs. 30-wk MA).",
+      "Lagging Nifty 50 over 6M (-29.8% relative).",
+      "Trailed Nifty 50 over 12M (-21.9% relative).",
+      "Trading 37.0% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 25.23,
+      "current": 24.57,
       "denominator": 2.01,
       "zone": "Fair",
       "q10": 17.02,
@@ -160,7 +161,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 3.32,
+      "current": 3.23,
       "denominator": 15.29,
       "zone": "Fair",
       "q10": 2.24,
@@ -176,7 +177,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 2230.65,
+      "current": 2172.14,
       "denominator": 0.02,
       "zone": "Fair",
       "q10": 1504.62,
@@ -717,7 +718,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 50.71
+        "close": 49.38
       }
     ]
   },
@@ -2831,15 +2832,15 @@
       "date": "2027-01-01",
       "open": 50.5,
       "high": 51.37,
-      "low": 49.27,
-      "close": 50.71,
-      "volume": 6701665,
-      "ma30w": 58.94,
-      "ma50d": 51.98,
-      "ma200d": 60.09,
-      "nifty_close": 25274.85,
-      "rs_norm": 66.95,
-      "nifty500_close": 23656.8
+      "low": 49.0,
+      "close": 49.38,
+      "volume": 7877087,
+      "ma30w": 58.9,
+      "ma50d": 51.83,
+      "ma200d": 60.05,
+      "nifty_close": 25078.65,
+      "rs_norm": 65.7,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2854,7 +2855,7 @@
   "annual_returns": {
     "prev_year_close": 67.3,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2894,7 +2895,7 @@
       },
       {
         "year": 2026,
-        "pct": -24.65,
+        "pct": -26.63,
         "ytd": true
       }
     ]

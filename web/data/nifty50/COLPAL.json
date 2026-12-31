@@ -14,30 +14,31 @@
     "website": "https://www.colgatepalmolive.co.in",
     "employees": 2276,
     "business_summary": "Colgate-Palmolive (India) Limited manufactures and trades in personal and oral care products in India. The company offers toothpastes, toothpowder, toothbrushes, mouth wash, serum, rinses, whitening products, hand washes, and shower gels under the Colgate and Palmolive brand name. It also offers soaps, cosmetics, and toiletries. In addition, the company exports its products. Colgate-Palmolive (India) Limited was incorporated in 1937 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-30T22:44:58.708999+00:00",
+    "fetched_at": "2026-12-31T03:23:58.726889+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 1593.8,
-    "previous_close": 1603.0,
-    "market_cap_cr": 43351.36,
-    "enterprise_value_cr": 41769.78,
+    "current_price": 1577.4,
+    "previous_close": 1593.8,
+    "market_cap_cr": 42905.28,
+    "enterprise_value_cr": 41323.7,
     "shares_outstanding_cr": 27.2,
     "fifty_two_week_high": 2301.6,
     "fifty_two_week_low": 1563.9,
-    "pct_from_52w_high": -30.75,
-    "pct_from_52w_low": 1.91,
+    "pct_from_52w_high": -31.47,
+    "pct_from_52w_low": 0.86,
     "beta": 0.5,
-    "trailing_pe": 31.83,
-    "forward_pe": 27.72,
-    "price_to_book": 26.8,
-    "price_to_sales": 6.84,
-    "ev_to_ebitda": 22.05,
-    "ev_to_revenue": 6.59,
-    "dividend_yield_pct": 3.01,
+    "trailing_pe": 31.5,
+    "forward_pe": 27.43,
+    "price_to_book": 26.52,
+    "price_to_sales": 6.77,
+    "ev_to_ebitda": 21.81,
+    "ev_to_revenue": 6.52,
+    "dividend_yield_pct": 3.04,
     "payout_ratio_pct": 95.87,
     "trailing_eps": 50.07,
     "forward_eps": 57.5,
@@ -97,31 +98,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 1593.8,
-      "ma30w": 1844.21,
-      "ma30w_pct_diff": -13.58,
-      "ma30w_slope_4w_pct": -3.05,
-      "ma50d": 1700.47,
-      "ma50d_pct_diff": -6.27,
-      "ma200d": 1914.98,
-      "ma200d_pct_diff": -16.77,
-      "rsi14": 33.1,
+      "price": 1577.4,
+      "ma30w": 1843.66,
+      "ma30w_pct_diff": -14.44,
+      "ma30w_slope_4w_pct": -3.08,
+      "ma50d": 1696.4,
+      "ma50d_pct_diff": -7.01,
+      "ma200d": 1911.84,
+      "ma200d_pct_diff": -17.49,
+      "rsi14": 31.3,
       "cross_status": "Death Cross",
       "cross_since": "2024-12-18",
       "fifty_two_week_high": 2301.6,
       "fifty_two_week_low": 1563.9,
-      "pct_from_52w_high": -30.75,
-      "pct_from_52w_low": 1.91,
-      "rs_3m_vs_nifty_pct": -20.86,
-      "rs_6m_vs_nifty_pct": -26.28,
-      "rs_12m_vs_nifty_pct": -19.75,
+      "pct_from_52w_high": -31.47,
+      "pct_from_52w_low": 0.86,
+      "rs_3m_vs_nifty_pct": -20.93,
+      "rs_6m_vs_nifty_pct": -26.27,
+      "rs_12m_vs_nifty_pct": -19.78,
       "volume_ratio_20w": 0.81,
       "breakout_level": 2301.6,
-      "support_level": 1914.98,
+      "support_level": 1911.84,
       "reasoning": [
-        "Price is -13.6% below a falling 30-week MA (-3.05% 4-wk slope).",
+        "Price is -14.4% below a falling 30-week MA (-3.08% 4-wk slope).",
         "6M relative return is -26.3% vs. Nifty 50 (underperforming).",
-        "14-day RSI sits at 33.1 (neutral).",
+        "14-day RSI sits at 31.3 (neutral).",
         "Death Cross active since 2024-12-18."
       ]
     }
@@ -132,12 +133,12 @@
       "High net profitability (21.3% net margin).",
       "Positive trailing free cash flow (₹1,335 Cr).",
       "Low leverage (Debt/Equity 3.0%).",
-      "Meaningful dividend yield (3.01%)."
+      "Meaningful dividend yield (3.04%)."
     ],
     "cons": [
       "Sluggish revenue growth (-0.1% YoY).",
       "Contracting earnings (-7.8% YoY).",
-      "Weak technical structure (Stage 4: Declining; -13.6% vs. 30-wk MA).",
+      "Weak technical structure (Stage 4: Declining; -14.4% vs. 30-wk MA).",
       "Lagging Nifty 50 over 6M (-26.3% relative).",
       "Trailed Nifty 50 over 12M (-19.8% relative)."
     ]
@@ -146,7 +147,7 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 31.83,
+      "current": 31.5,
       "denominator": 50.07,
       "zone": "Cheap",
       "q10": 30.29,
@@ -162,7 +163,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 26.8,
+      "current": 26.52,
       "denominator": 59.48,
       "zone": "Cheap",
       "q10": 25.5,
@@ -178,7 +179,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 6.84,
+      "current": 6.77,
       "denominator": 233.01,
       "zone": "Cheap",
       "q10": 6.51,
@@ -719,13 +720,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 1593.8
+        "close": 1577.4
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 3.01,
+    "current_yield_pct": 3.04,
     "payout_ratio_pct": 95.87,
     "streak_years": 10,
     "cagr_3y_pct": 3.7,
@@ -2832,16 +2833,16 @@
     {
       "date": "2027-01-01",
       "open": 1601.2,
-      "high": 1614.3,
-      "low": 1579.7,
-      "close": 1593.8,
-      "volume": 672886,
-      "ma30w": 1844.21,
-      "ma50d": 1700.47,
-      "ma200d": 1914.98,
-      "nifty_close": 25274.85,
-      "rs_norm": 52.2,
-      "nifty500_close": 23656.8
+      "high": 1615.9,
+      "low": 1572.0,
+      "close": 1577.4,
+      "volume": 1013422,
+      "ma30w": 1843.66,
+      "ma50d": 1696.4,
+      "ma200d": 1911.84,
+      "nifty_close": 25078.65,
+      "rs_norm": 52.06,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2856,7 +2857,7 @@
   "annual_returns": {
     "prev_year_close": 2034.6942,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2896,7 +2897,7 @@
       },
       {
         "year": 2026,
-        "pct": -21.67,
+        "pct": -22.47,
         "ytd": true
       }
     ]

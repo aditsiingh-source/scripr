@@ -14,30 +14,31 @@
     "website": "https://www.tdps.co.in",
     "employees": 970,
     "business_summary": "TD Power Systems Limited, together with its subsidiaries, manufactures and sells AC generators and electric motors in India and internationally. The company offers steam turbine, gas turbine, hydro turbine, gas engine, and diesel engine generators; and induction, traction, and synchronous motors; and hydro, and diesel power plants, as well as geothermal and wind applications. It also provides design and manufacturing services; spares and refurbishment services; and after-sales services. The company's products are used in data centers, renewable energy, oil and gas, thermal power, railways, steel, marine, pulp and paper, sugar and ethanol, textiles, irrigation, and cement plants applications. TD Power Systems Limited was incorporated in 1999 and is headquartered in Bengaluru, India.",
-    "fetched_at": "2026-12-30T22:45:07.754822+00:00",
+    "fetched_at": "2026-12-31T03:24:21.708891+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
+    "price_as_of": "2026-12-30"
   },
   "market": {
-    "current_price": 606.65,
-    "previous_close": 613.65,
-    "market_cap_cr": 19497.73,
-    "enterprise_value_cr": 19079.22,
+    "current_price": 579.65,
+    "previous_close": 606.65,
+    "market_cap_cr": 18629.95,
+    "enterprise_value_cr": 18211.44,
     "shares_outstanding_cr": 32.14,
     "fifty_two_week_high": 856.1,
     "fifty_two_week_low": 301.2,
-    "pct_from_52w_high": -29.14,
-    "pct_from_52w_low": 101.41,
+    "pct_from_52w_high": -32.29,
+    "pct_from_52w_low": 92.45,
     "beta": 0.71,
-    "trailing_pe": 54.85,
-    "forward_pe": 38.52,
-    "price_to_book": 14.21,
-    "price_to_sales": 7.76,
-    "ev_to_ebitda": 40.34,
-    "ev_to_revenue": 7.59,
-    "dividend_yield_pct": 0.19,
+    "trailing_pe": 52.41,
+    "forward_pe": 36.8,
+    "price_to_book": 13.57,
+    "price_to_sales": 7.41,
+    "ev_to_ebitda": 38.51,
+    "ev_to_revenue": 7.25,
+    "dividend_yield_pct": 0.2,
     "payout_ratio_pct": 9.7,
     "trailing_eps": 11.06,
     "forward_eps": 15.75,
@@ -92,35 +93,35 @@
       ]
     },
     "weinstein": {
-      "stage": "Stage 1: Basing",
-      "stage_number": 1,
-      "sub_stage": "Accumulation Range",
+      "stage": "Stage 4: Declining",
+      "stage_number": 4,
+      "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 606.65,
-      "ma30w": 664.7,
-      "ma30w_pct_diff": -8.73,
-      "ma30w_slope_4w_pct": -0.54,
-      "ma50d": 653.77,
-      "ma50d_pct_diff": -7.21,
-      "ma200d": 624.83,
-      "ma200d_pct_diff": -2.91,
-      "rsi14": 40.7,
+      "price": 579.65,
+      "ma30w": 663.8,
+      "ma30w_pct_diff": -12.68,
+      "ma30w_slope_4w_pct": -0.67,
+      "ma50d": 650.66,
+      "ma50d_pct_diff": -10.91,
+      "ma200d": 625.53,
+      "ma200d_pct_diff": -7.33,
+      "rsi14": 35.1,
       "cross_status": "Golden Cross",
       "cross_since": "2025-05-21",
       "fifty_two_week_high": 856.1,
       "fifty_two_week_low": 301.2,
-      "pct_from_52w_high": -29.14,
-      "pct_from_52w_low": 101.41,
-      "rs_3m_vs_nifty_pct": -36.14,
-      "rs_6m_vs_nifty_pct": 6.99,
-      "rs_12m_vs_nifty_pct": 81.19,
+      "pct_from_52w_high": -32.29,
+      "pct_from_52w_low": 92.45,
+      "rs_3m_vs_nifty_pct": -38.68,
+      "rs_6m_vs_nifty_pct": 2.85,
+      "rs_12m_vs_nifty_pct": 74.05,
       "volume_ratio_20w": 0.34,
       "breakout_level": 856.1,
-      "support_level": 624.83,
+      "support_level": 625.53,
       "reasoning": [
-        "30-week MA is flat (-0.54% 4-wk slope) with price chopping -8.7% vs. MA.",
-        "6M relative return is +7.0% vs. Nifty 50 (outperforming).",
-        "14-day RSI sits at 40.7 (neutral).",
+        "Price is -12.7% below a falling 30-week MA (-0.67% 4-wk slope).",
+        "6M relative return is +2.9% vs. Nifty 50 (outperforming).",
+        "14-day RSI sits at 35.1 (neutral).",
         "Golden Cross active since 2025-05-21."
       ]
     }
@@ -134,59 +135,60 @@
       "Low leverage (Debt/Equity 0.0%)."
     ],
     "cons": [
-      "Rich trailing valuation (54.9x P/E) leaves less margin of safety.",
-      "Trading 29.1% below its 52-week high (overhead supply)."
+      "Rich trailing valuation (52.4x P/E) leaves less margin of safety.",
+      "Weak technical structure (Stage 4: Declining; -12.7% vs. 30-wk MA).",
+      "Trading 32.3% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 54.85,
+      "current": 52.41,
       "denominator": 11.06,
       "zone": "Rich",
       "q10": 4.32,
       "q30": 10.77,
       "q50": 15.61,
       "q70": 22.48,
-      "q90": 55.11,
+      "q90": 55.01,
       "price_at_q10": 47.78,
       "price_at_q30": 119.12,
       "price_at_q50": 172.65,
       "price_at_q70": 248.63,
-      "price_at_q90": 609.52
+      "price_at_q90": 608.41
     },
     "pb": {
       "label": "Price / Book",
-      "current": 14.21,
+      "current": 13.57,
       "denominator": 42.7,
       "zone": "Rich",
       "q10": 1.12,
       "q30": 2.79,
       "q50": 4.04,
       "q70": 5.82,
-      "q90": 14.27,
+      "q90": 14.25,
       "price_at_q10": 47.82,
       "price_at_q30": 119.13,
       "price_at_q50": 172.51,
       "price_at_q70": 248.51,
-      "price_at_q90": 609.33
+      "price_at_q90": 608.48
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 7.76,
+      "current": 7.41,
       "denominator": 78.2,
       "zone": "Rich",
       "q10": 0.61,
       "q30": 1.52,
       "q50": 2.21,
       "q70": 3.18,
-      "q90": 7.79,
+      "q90": 7.78,
       "price_at_q10": 47.7,
       "price_at_q30": 118.86,
       "price_at_q50": 172.81,
       "price_at_q70": 248.67,
-      "price_at_q90": 609.15
+      "price_at_q90": 608.37
     },
     "series": [
       {
@@ -715,13 +717,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 606.65
+        "close": 579.65
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.19,
+    "current_yield_pct": 0.2,
     "payout_ratio_pct": 9.7,
     "streak_years": 10,
     "cagr_3y_pct": 17.0,
@@ -2837,15 +2839,15 @@
       "date": "2027-01-01",
       "open": 622.0,
       "high": 628.4,
-      "low": 604.05,
-      "close": 606.65,
-      "volume": 2459263,
-      "ma30w": 664.7,
-      "ma50d": 653.77,
-      "ma200d": 624.83,
-      "nifty_close": 25274.85,
-      "rs_norm": 274.28,
-      "nifty500_close": 23656.8
+      "low": 577.0,
+      "close": 579.65,
+      "volume": 6953534,
+      "ma30w": 663.8,
+      "ma50d": 650.66,
+      "ma200d": 625.53,
+      "nifty_close": 25078.65,
+      "rs_norm": 264.12,
+      "nifty500_close": 23443.05
     }
   ],
   "ownership": {
@@ -2860,7 +2862,7 @@
   "annual_returns": {
     "prev_year_close": 341.6829,
     "cur_year": 2026,
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "years": [
       {
         "year": 2017,
@@ -2900,7 +2902,7 @@
       },
       {
         "year": 2026,
-        "pct": 77.55,
+        "pct": 69.65,
         "ytd": true
       }
     ]
