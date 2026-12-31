@@ -14,26 +14,26 @@
     "website": "https://www.sbicard.com",
     "employees": 4218,
     "business_summary": "SBI Cards and Payment Services Limited, a non-banking financial company, provides credit cards to individual and corporate customers in India. The company offers corporate, central travel, utility, and corporate purchase and virtual cards. It also acts as a corporate insurance agent for selling insurance policies to credit card customers. The company was incorporated in 1998 and is headquartered in Gurugram, India. SBI Cards and Payment Services Limited operates as a subsidiary of State Bank of India.",
-    "fetched_at": "2026-12-31T03:24:18.977521+00:00",
+    "fetched_at": "2026-12-31T15:23:45.569076+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-30"
+    "price_as_of": "2026-12-31"
   },
   "market": {
-    "current_price": 520.7,
-    "previous_close": 530.0,
-    "market_cap_cr": 49555.02,
+    "current_price": 522.0,
+    "previous_close": 520.7,
+    "market_cap_cr": 49678.74,
     "enterprise_value_cr": 95286.57,
     "shares_outstanding_cr": 95.17,
     "fifty_two_week_high": 906.4,
-    "fifty_two_week_low": 518.55,
-    "pct_from_52w_high": -42.55,
-    "pct_from_52w_low": 0.41,
+    "fifty_two_week_low": 516.6,
+    "pct_from_52w_high": -42.41,
+    "pct_from_52w_low": 1.05,
     "beta": 0.22,
-    "trailing_pe": 19.0,
-    "forward_pe": 14.42,
+    "trailing_pe": 19.05,
+    "forward_pe": 14.46,
     "price_to_book": 2.89,
     "price_to_sales": 2.45,
     "ev_to_ebitda": null,
@@ -97,31 +97,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 520.7,
-      "ma30w": 598.09,
-      "ma30w_pct_diff": -12.94,
-      "ma30w_slope_4w_pct": -1.55,
-      "ma50d": 559.46,
-      "ma50d_pct_diff": -6.93,
-      "ma200d": 616.73,
-      "ma200d_pct_diff": -15.57,
-      "rsi14": 31.1,
+      "price": 522.0,
+      "ma30w": 598.13,
+      "ma30w_pct_diff": -12.73,
+      "ma30w_slope_4w_pct": -1.54,
+      "ma50d": 558.62,
+      "ma50d_pct_diff": -6.56,
+      "ma200d": 615.74,
+      "ma200d_pct_diff": -15.22,
+      "rsi14": 32.1,
       "cross_status": "Death Cross",
       "cross_since": "2025-12-26",
       "fifty_two_week_high": 906.4,
-      "fifty_two_week_low": 518.55,
-      "pct_from_52w_high": -42.55,
-      "pct_from_52w_low": 0.41,
-      "rs_3m_vs_nifty_pct": -14.56,
-      "rs_6m_vs_nifty_pct": -15.27,
-      "rs_12m_vs_nifty_pct": -39.57,
+      "fifty_two_week_low": 516.6,
+      "pct_from_52w_high": -42.41,
+      "pct_from_52w_low": 1.05,
+      "rs_3m_vs_nifty_pct": -15.24,
+      "rs_6m_vs_nifty_pct": -15.92,
+      "rs_12m_vs_nifty_pct": -40.28,
       "volume_ratio_20w": 0.53,
       "breakout_level": 906.4,
-      "support_level": 616.73,
+      "support_level": 615.74,
       "reasoning": [
-        "Price is -12.9% below a falling 30-week MA (-1.55% 4-wk slope).",
-        "6M relative return is -15.3% vs. Nifty 500 (underperforming).",
-        "14-day RSI sits at 31.1 (neutral).",
+        "Price is -12.7% below a falling 30-week MA (-1.54% 4-wk slope).",
+        "6M relative return is -15.9% vs. Nifty 500 (underperforming).",
+        "14-day RSI sits at 32.1 (neutral).",
         "Death Cross active since 2025-12-26."
       ]
     }
@@ -131,20 +131,20 @@
       "Strong return on equity (ROE 16.3%).",
       "Healthy top-line momentum (+10.1% YoY total income growth).",
       "High net profitability (19.9% TTM net margin).",
-      "Analyst consensus mean target implies +24.5% upside."
+      "Analyst consensus mean target implies +24.2% upside."
     ],
     "cons": [
-      "Weak technical structure (Stage 4: Declining; -12.9% vs. 30-wk MA).",
-      "Lagging Nifty 500 over 6M (-15.3% relative).",
-      "Trailed Nifty 500 over 12M (-39.6% relative).",
-      "Trading 42.5% below its 52-week high (overhead supply)."
+      "Weak technical structure (Stage 4: Declining; -12.7% vs. 30-wk MA).",
+      "Lagging Nifty 500 over 6M (-15.9% relative).",
+      "Trailed Nifty 500 over 12M (-40.3% relative).",
+      "Trading 42.4% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 19.0,
+      "current": 19.05,
       "denominator": 27.4,
       "zone": "Cheap",
       "q10": 23.3,
@@ -717,7 +717,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 520.7
+        "close": 522.0
       }
     ]
   },
@@ -2811,15 +2811,15 @@
       "date": "2027-01-01",
       "open": 538.0,
       "high": 540.0,
-      "low": 518.55,
-      "close": 520.7,
-      "volume": 5242614,
-      "ma30w": 598.09,
-      "ma50d": 559.46,
-      "ma200d": 616.73,
-      "nifty_close": 25078.65,
-      "rs_norm": 67.33,
-      "nifty500_close": 23443.05
+      "low": 516.6,
+      "close": 522.0,
+      "volume": 5815391,
+      "ma30w": 598.13,
+      "ma50d": 558.62,
+      "ma200d": 615.74,
+      "nifty_close": 25309.9,
+      "rs_norm": 66.88,
+      "nifty500_close": 23642.85
     }
   ],
   "ownership": {
@@ -2834,7 +2834,7 @@
   "annual_returns": {
     "prev_year_close": 872.892,
     "cur_year": 2026,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "years": [
       {
         "year": 2020,
@@ -2862,7 +2862,7 @@
       },
       {
         "year": 2026,
-        "pct": -40.35,
+        "pct": -40.2,
         "ytd": true
       }
     ]

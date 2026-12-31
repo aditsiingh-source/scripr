@@ -14,31 +14,31 @@
     "website": "https://www.ceat.com",
     "employees": 10222,
     "business_summary": "CEAT Limited manufactures automotive tyres, tubes, and flaps in India and internationally. The company offers a range of tyres for rubber tires and tubes for scooters, bikes, two and three wheelers, cars, buses, LCVs, trucks, and tractors, as well as agricultural and industrial radial tyres. It also exports its products. The company was formerly known as CEAT Tyres of India Limited and changed its name to CEAT Limited in 1990. The company was founded in 1924 and is headquartered in Mumbai, India. CEAT Limited operates as a subsidiary of RPG Enterprises Limited.",
-    "fetched_at": "2026-12-31T03:23:57.432723+00:00",
+    "fetched_at": "2026-12-31T15:23:22.520237+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-30"
+    "price_as_of": "2026-12-31"
   },
   "market": {
-    "current_price": 3407.0,
-    "previous_close": 3430.3,
-    "market_cap_cr": 13730.21,
-    "enterprise_value_cr": 17755.21,
+    "current_price": 3430.6,
+    "previous_close": 3407.0,
+    "market_cap_cr": 13825.32,
+    "enterprise_value_cr": 17850.32,
     "shares_outstanding_cr": 4.03,
     "fifty_two_week_high": 4128.3,
     "fifty_two_week_low": 3012.6,
-    "pct_from_52w_high": -17.47,
-    "pct_from_52w_low": 13.09,
+    "pct_from_52w_high": -16.9,
+    "pct_from_52w_low": 13.88,
     "beta": 0.46,
-    "trailing_pe": 26.64,
-    "forward_pe": 15.28,
-    "price_to_book": 2.77,
+    "trailing_pe": 26.82,
+    "forward_pe": 15.39,
+    "price_to_book": 2.79,
     "price_to_sales": 0.79,
-    "ev_to_ebitda": 9.56,
+    "ev_to_ebitda": 9.61,
     "ev_to_revenue": 1.02,
-    "dividend_yield_pct": 1.03,
+    "dividend_yield_pct": 1.02,
     "payout_ratio_pct": 27.38,
     "trailing_eps": 127.89,
     "forward_eps": 222.98,
@@ -82,7 +82,7 @@
         "earnings_growth_yoy_pct": -39.6,
         "operating_margin_pct": 7.13,
         "profit_margin_pct": 2.96,
-        "dividend_yield_pct": 1.03,
+        "dividend_yield_pct": 1.02,
         "payout_ratio_pct": 27.38,
         "is_financial": false,
         "positive_fcf": true,
@@ -99,32 +99,32 @@
       "stage_number": 1,
       "sub_stage": "Accumulation Range",
       "ma_period_primary": "30-week",
-      "price": 3407.0,
-      "ma30w": 3467.01,
-      "ma30w_pct_diff": -1.73,
-      "ma30w_slope_4w_pct": 1.27,
-      "ma50d": 3449.85,
-      "ma50d_pct_diff": -1.24,
-      "ma200d": 3450.44,
-      "ma200d_pct_diff": -1.26,
-      "rsi14": 42.2,
-      "cross_status": "Death Cross",
-      "cross_since": "2026-04-07",
+      "price": 3430.6,
+      "ma30w": 3467.79,
+      "ma30w_pct_diff": -1.07,
+      "ma30w_slope_4w_pct": 1.29,
+      "ma50d": 3452.56,
+      "ma50d_pct_diff": -0.64,
+      "ma200d": 3451.01,
+      "ma200d_pct_diff": -0.59,
+      "rsi14": 44.3,
+      "cross_status": "Golden Cross",
+      "cross_since": "2026-12-31",
       "fifty_two_week_high": 4128.3,
       "fifty_two_week_low": 3012.6,
-      "pct_from_52w_high": -17.47,
-      "pct_from_52w_low": 13.09,
-      "rs_3m_vs_nifty_pct": -2.77,
-      "rs_6m_vs_nifty_pct": -12.29,
-      "rs_12m_vs_nifty_pct": -8.52,
+      "pct_from_52w_high": -16.9,
+      "pct_from_52w_low": 13.88,
+      "rs_3m_vs_nifty_pct": -2.96,
+      "rs_6m_vs_nifty_pct": -12.54,
+      "rs_12m_vs_nifty_pct": -8.74,
       "volume_ratio_20w": 0.61,
       "breakout_level": 4128.3,
-      "support_level": 3450.44,
+      "support_level": 3451.01,
       "reasoning": [
-        "30-week MA is flat (+1.27% 4-wk slope) with price chopping -1.7% vs. MA.",
-        "6M relative return is -12.3% vs. Nifty 500 (underperforming).",
-        "14-day RSI sits at 42.2 (neutral).",
-        "Death Cross active since 2026-04-07."
+        "30-week MA is flat (+1.29% 4-wk slope) with price chopping -1.1% vs. MA.",
+        "6M relative return is -12.5% vs. Nifty 500 (underperforming).",
+        "14-day RSI sits at 44.3 (neutral).",
+        "Golden Cross active since 2026-12-31."
       ]
     }
   },
@@ -132,21 +132,21 @@
     "pros": [
       "Healthy top-line momentum (+18.6% YoY revenue growth).",
       "Strong earnings growth (+47.7% YoY).",
-      "Analyst consensus mean target implies +14.1% upside."
+      "Analyst consensus mean target implies +13.3% upside."
     ],
     "cons": [
       "Negative trailing free cash flow (₹-877 Cr).",
       "Thin TTM net profit margin (3.0%).",
-      "Lagging Nifty 500 over 6M (-12.3% relative).",
-      "Trailed Nifty 500 over 12M (-8.5% relative).",
-      "Trading 17.5% below its 52-week high (overhead supply)."
+      "Lagging Nifty 500 over 6M (-12.5% relative).",
+      "Trailed Nifty 500 over 12M (-8.7% relative).",
+      "Trading 16.9% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 26.64,
+      "current": 26.82,
       "denominator": 127.89,
       "zone": "Rich",
       "q10": 9.29,
@@ -162,7 +162,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 2.77,
+      "current": 2.79,
       "denominator": 1230.95,
       "zone": "Rich",
       "q10": 0.97,
@@ -719,13 +719,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 3407.0
+        "close": 3430.6
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.03,
+    "current_yield_pct": 1.02,
     "payout_ratio_pct": 27.38,
     "streak_years": 10,
     "cagr_3y_pct": 42.9,
@@ -2833,15 +2833,15 @@
       "date": "2027-01-01",
       "open": 3527.9,
       "high": 3527.9,
-      "low": 3389.8,
-      "close": 3407.0,
-      "volume": 92618,
-      "ma30w": 3467.01,
-      "ma50d": 3449.85,
-      "ma200d": 3450.44,
-      "nifty_close": 25078.65,
-      "rs_norm": 103.21,
-      "nifty500_close": 23443.05
+      "low": 3360.0,
+      "close": 3430.6,
+      "volume": 149579,
+      "ma30w": 3467.79,
+      "ma50d": 3452.56,
+      "ma200d": 3451.01,
+      "nifty_close": 25309.9,
+      "rs_norm": 102.98,
+      "nifty500_close": 23642.85
     }
   ],
   "ownership": {
@@ -2856,7 +2856,7 @@
   "annual_returns": {
     "prev_year_close": 3847.9238,
     "cur_year": 2026,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "years": [
       {
         "year": 2017,
@@ -2896,7 +2896,7 @@
       },
       {
         "year": 2026,
-        "pct": -11.46,
+        "pct": -10.85,
         "ytd": true
       }
     ]

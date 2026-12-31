@@ -14,31 +14,31 @@
     "website": "https://www.hbl.in",
     "employees": 2455,
     "business_summary": "HBL Engineering Limited manufactures and sells batteries and electronic equipment in India and internationally. It operates through Industrial batteries, Defense and Aviation batteries, and Electronics segments. The company offers lead acid batteries, nickel-cadmium batteries, silver zinc batteries, and lithium batteries. It also provides rail signaling electronics, electronic fuzes for ammunition, train collision avoidance systems, train management system, and electric drive trains. The company serves system integrators, EPC's, railway, aviation, and defense companies, as well as government sector. The company was formerly HBL Power Systems Limited and changed its name to HBL Engineering Limited in November 2024. The company was founded in 1977 and is headquartered in Hyderabad, India. HBL Engineering Limited is a subsidiary of Aluru Family Private Trust.",
-    "fetched_at": "2026-12-31T03:24:04.572158+00:00",
+    "fetched_at": "2026-12-31T15:23:30.023746+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-30"
+    "price_as_of": "2026-12-31"
   },
   "market": {
-    "current_price": 761.0,
-    "previous_close": 740.25,
-    "market_cap_cr": 21094.92,
-    "enterprise_value_cr": 20551.56,
+    "current_price": 738.4,
+    "previous_close": 761.0,
+    "market_cap_cr": 20468.45,
+    "enterprise_value_cr": 19925.09,
     "shares_outstanding_cr": 27.72,
     "fifty_two_week_high": 984.9,
     "fifty_two_week_low": 613.0,
-    "pct_from_52w_high": -22.73,
-    "pct_from_52w_low": 24.14,
+    "pct_from_52w_high": -25.03,
+    "pct_from_52w_low": 20.46,
     "beta": 0.08,
-    "trailing_pe": 35.96,
+    "trailing_pe": 34.9,
     "forward_pe": null,
-    "price_to_book": 8.47,
-    "price_to_sales": 7.06,
-    "ev_to_ebitda": 27.49,
-    "ev_to_revenue": 6.88,
-    "dividend_yield_pct": 0.39,
+    "price_to_book": 8.22,
+    "price_to_sales": 6.85,
+    "ev_to_ebitda": 26.65,
+    "ev_to_revenue": 6.67,
+    "dividend_yield_pct": 0.4,
     "payout_ratio_pct": 14.17,
     "trailing_eps": 21.16,
     "forward_eps": null,
@@ -82,7 +82,7 @@
         "earnings_growth_yoy_pct": -50.2,
         "operating_margin_pct": 23.46,
         "profit_margin_pct": 19.61,
-        "dividend_yield_pct": 0.39,
+        "dividend_yield_pct": 0.4,
         "payout_ratio_pct": 14.17,
         "is_financial": false,
         "positive_fcf": true,
@@ -93,35 +93,35 @@
       ]
     },
     "weinstein": {
-      "stage": "Stage 1: Basing",
-      "stage_number": 1,
-      "sub_stage": "Accumulation Range",
+      "stage": "Stage 4: Declining",
+      "stage_number": 4,
+      "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 761.0,
-      "ma30w": 755.72,
-      "ma30w_pct_diff": 0.7,
-      "ma30w_slope_4w_pct": -0.91,
-      "ma50d": 768.5,
-      "ma50d_pct_diff": -0.98,
-      "ma200d": 749.93,
-      "ma200d_pct_diff": 1.48,
-      "rsi14": 56.4,
+      "price": 738.4,
+      "ma30w": 754.97,
+      "ma30w_pct_diff": -2.19,
+      "ma30w_slope_4w_pct": -1.0,
+      "ma50d": 766.61,
+      "ma50d_pct_diff": -3.68,
+      "ma200d": 750.37,
+      "ma200d_pct_diff": -1.6,
+      "rsi14": 48.9,
       "cross_status": "Golden Cross",
       "cross_since": "2026-11-05",
       "fifty_two_week_high": 984.9,
       "fifty_two_week_low": 613.0,
-      "pct_from_52w_high": -22.73,
-      "pct_from_52w_low": 24.14,
-      "rs_3m_vs_nifty_pct": -1.38,
-      "rs_6m_vs_nifty_pct": -1.04,
-      "rs_12m_vs_nifty_pct": -13.25,
+      "pct_from_52w_high": -25.03,
+      "pct_from_52w_low": 20.46,
+      "rs_3m_vs_nifty_pct": -5.43,
+      "rs_6m_vs_nifty_pct": -4.85,
+      "rs_12m_vs_nifty_pct": -16.67,
       "volume_ratio_20w": 0.21,
       "breakout_level": 984.9,
-      "support_level": 755.72,
+      "support_level": 750.37,
       "reasoning": [
-        "30-week MA is flat (-0.91% 4-wk slope) with price chopping +0.7% vs. MA.",
-        "6M relative return is -1.0% vs. Nifty 500 (in line with).",
-        "14-day RSI sits at 56.4 (neutral).",
+        "Price is -2.2% below a falling 30-week MA (-1.00% 4-wk slope).",
+        "6M relative return is -4.8% vs. Nifty 500 (underperforming).",
+        "14-day RSI sits at 48.9 (neutral).",
         "Golden Cross active since 2026-11-05."
       ]
     }
@@ -135,15 +135,16 @@
       "Positive trailing free cash flow (₹301 Cr)."
     ],
     "cons": [
-      "Trailed Nifty 500 over 12M (-13.2% relative).",
-      "Trading 22.7% below its 52-week high (overhead supply)."
+      "Weak technical structure (Stage 4: Declining; -2.2% vs. 30-wk MA).",
+      "Trailed Nifty 500 over 12M (-16.7% relative).",
+      "Trading 25.0% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 35.96,
+      "current": 34.9,
       "denominator": 21.16,
       "zone": "Rich",
       "q10": 4.14,
@@ -159,7 +160,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 8.47,
+      "current": 8.22,
       "denominator": 89.83,
       "zone": "Rich",
       "q10": 0.98,
@@ -175,7 +176,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 7.06,
+      "current": 6.85,
       "denominator": 107.78,
       "zone": "Rich",
       "q10": 0.81,
@@ -716,13 +717,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 761.0
+        "close": 738.4
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.39,
+    "current_yield_pct": 0.4,
     "payout_ratio_pct": 14.17,
     "streak_years": 10,
     "cagr_3y_pct": 88.2,
@@ -2833,14 +2834,14 @@
       "open": 724.0,
       "high": 761.0,
       "low": 710.2,
-      "close": 761.0,
-      "volume": 3556506,
-      "ma30w": 755.72,
-      "ma50d": 768.5,
-      "ma200d": 749.93,
-      "nifty_close": 25078.65,
-      "rs_norm": 124.98,
-      "nifty500_close": 23443.05
+      "close": 738.4,
+      "volume": 4049820,
+      "ma30w": 754.97,
+      "ma50d": 766.61,
+      "ma200d": 750.37,
+      "nifty_close": 25309.9,
+      "rs_norm": 120.16,
+      "nifty500_close": 23642.85
     }
   ],
   "ownership": {
@@ -2855,7 +2856,7 @@
   "annual_returns": {
     "prev_year_close": 933.8394,
     "cur_year": 2026,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "years": [
       {
         "year": 2017,
@@ -2895,7 +2896,7 @@
       },
       {
         "year": 2026,
-        "pct": -18.51,
+        "pct": -20.93,
         "ytd": true
       }
     ]

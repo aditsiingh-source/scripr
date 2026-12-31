@@ -14,31 +14,31 @@
     "website": "https://www.lichousing.com",
     "employees": 2384,
     "business_summary": "LIC Housing Finance Limited, a housing finance company, provides loans for the purchase, construction, repair, and renovation of houses/buildings in India. The company offers public, green, and corporate deposits; home loans to residents and non-residents Indians, as well as to pensioners; plot loans, home improvement and renovation, construction, and home extension loans; refinance; construction finance and term loans for builders and developers; and loans for staff quarters and other lines of credit for corporates. It also provides loans against properties for companies and individuals; loans against rental securitization; and loans to professionals. In addition, the company develops, establishes, and operates assisted living community centers for elderly citizens; manages, advises, and administers private equity funds, including venture capital and alternate investment funds; offers asset management and trusteeship services; and markets housing loan, life and general insurance products, mutual funds, fixed deposits, and credit cards. LIC Housing Finance Limited was incorporated in 1989 and is based in Mumbai, India.",
-    "fetched_at": "2026-12-31T03:24:11.358699+00:00",
+    "fetched_at": "2026-12-31T15:23:37.336351+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-30"
+    "price_as_of": "2026-12-31"
   },
   "market": {
-    "current_price": 545.05,
-    "previous_close": 560.05,
-    "market_cap_cr": 29983.2,
+    "current_price": 558.0,
+    "previous_close": 545.05,
+    "market_cap_cr": 30695.58,
     "enterprise_value_cr": 306122.22,
     "shares_outstanding_cr": 55.01,
     "fifty_two_week_high": 625.8,
     "fifty_two_week_low": 458.9,
-    "pct_from_52w_high": -12.9,
-    "pct_from_52w_low": 18.77,
+    "pct_from_52w_high": -10.83,
+    "pct_from_52w_low": 21.6,
     "beta": 0.22,
-    "trailing_pe": 5.08,
-    "forward_pe": 4.89,
-    "price_to_book": 0.68,
-    "price_to_sales": 1.04,
+    "trailing_pe": 5.21,
+    "forward_pe": 5.01,
+    "price_to_book": 0.7,
+    "price_to_sales": 1.07,
     "ev_to_ebitda": null,
     "ev_to_revenue": 10.67,
-    "dividend_yield_pct": 1.84,
+    "dividend_yield_pct": 1.8,
     "payout_ratio_pct": 9.33,
     "trailing_eps": 107.19,
     "forward_eps": 111.39,
@@ -82,7 +82,7 @@
         "earnings_growth_yoy_pct": 11.7,
         "operating_margin_pct": 82.91,
         "profit_margin_pct": 65.83,
-        "dividend_yield_pct": 1.84,
+        "dividend_yield_pct": 1.8,
         "payout_ratio_pct": 9.33,
         "is_financial": true,
         "positive_fcf": null,
@@ -98,31 +98,31 @@
       "stage_number": 3,
       "sub_stage": "Distribution / Consolidation",
       "ma_period_primary": "30-week",
-      "price": 545.05,
-      "ma30w": 547.01,
-      "ma30w_pct_diff": -0.36,
-      "ma30w_slope_4w_pct": 0.56,
-      "ma50d": 560.39,
-      "ma50d_pct_diff": -2.74,
-      "ma200d": 542.47,
-      "ma200d_pct_diff": 0.48,
-      "rsi14": 42.4,
+      "price": 558.0,
+      "ma30w": 547.44,
+      "ma30w_pct_diff": 1.93,
+      "ma30w_slope_4w_pct": 0.64,
+      "ma50d": 561.13,
+      "ma50d_pct_diff": -0.56,
+      "ma200d": 542.75,
+      "ma200d_pct_diff": 2.81,
+      "rsi14": 47.2,
       "cross_status": "Golden Cross",
       "cross_since": "2026-10-28",
       "fifty_two_week_high": 625.8,
       "fifty_two_week_low": 458.9,
-      "pct_from_52w_high": -12.9,
-      "pct_from_52w_low": 18.77,
-      "rs_3m_vs_nifty_pct": -8.41,
-      "rs_6m_vs_nifty_pct": -1.15,
-      "rs_12m_vs_nifty_pct": 3.35,
+      "pct_from_52w_high": -10.83,
+      "pct_from_52w_low": 21.6,
+      "rs_3m_vs_nifty_pct": -6.97,
+      "rs_6m_vs_nifty_pct": 0.35,
+      "rs_12m_vs_nifty_pct": 4.95,
       "volume_ratio_20w": 0.7,
       "breakout_level": 625.8,
-      "support_level": 542.47,
+      "support_level": 547.44,
       "reasoning": [
-        "30-week MA is flattening (+0.56% 4-wk slope) while price trades within 12.9% of 52-wk high.",
-        "6M relative return is -1.1% vs. Nifty 500 (in line with).",
-        "14-day RSI sits at 42.4 (neutral).",
+        "30-week MA is flattening (+0.64% 4-wk slope) while price trades within 10.8% of 52-wk high.",
+        "6M relative return is +0.3% vs. Nifty 500 (in line with).",
+        "14-day RSI sits at 47.2 (neutral).",
         "Golden Cross active since 2026-10-28."
       ]
     }
@@ -133,15 +133,14 @@
     ],
     "cons": [
       "Sluggish revenue growth (+2.6% YoY).",
-      "Price action shows Stage 3 topping/consolidation around the 30-week MA.",
-      "Trading 12.9% below its 52-week high (overhead supply)."
+      "Price action shows Stage 3 topping/consolidation around the 30-week MA."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 5.08,
+      "current": 5.21,
       "denominator": 107.19,
       "zone": "Fair",
       "q10": 3.42,
@@ -157,7 +156,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 0.68,
+      "current": 0.7,
       "denominator": 797.81,
       "zone": "Fair",
       "q10": 0.46,
@@ -173,7 +172,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.04,
+      "current": 1.07,
       "denominator": 521.68,
       "zone": "Fair",
       "q10": 0.7,
@@ -714,13 +713,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 545.05
+        "close": 558.0
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.84,
+    "current_yield_pct": 1.8,
     "payout_ratio_pct": 9.33,
     "streak_years": 10,
     "cagr_3y_pct": 5.6,
@@ -2828,15 +2827,15 @@
       "date": "2027-01-01",
       "open": 572.25,
       "high": 580.85,
-      "low": 545.05,
-      "close": 545.05,
-      "volume": 4518129,
-      "ma30w": 547.01,
-      "ma50d": 560.39,
-      "ma200d": 542.47,
-      "nifty_close": 25078.65,
-      "rs_norm": 91.77,
-      "nifty500_close": 23443.05
+      "low": 544.95,
+      "close": 558.0,
+      "volume": 5200157,
+      "ma30w": 547.44,
+      "ma50d": 561.13,
+      "ma200d": 542.75,
+      "nifty_close": 25309.9,
+      "rs_norm": 93.1,
+      "nifty500_close": 23642.85
     }
   ],
   "ownership": {
@@ -2851,7 +2850,7 @@
   "annual_returns": {
     "prev_year_close": 534.8119,
     "cur_year": 2026,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "years": [
       {
         "year": 2017,
@@ -2891,7 +2890,7 @@
       },
       {
         "year": 2026,
-        "pct": 1.91,
+        "pct": 4.34,
         "ytd": true
       }
     ]

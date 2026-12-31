@@ -14,29 +14,29 @@
     "website": "https://www.hdfcfund.com",
     "employees": 1713,
     "business_summary": "HDFC Asset Management Company Limited is a publicly owned investment manager. The firm launches and manages equity, fixed income, and balanced mutual funds for its clients. It manages equity, fixed income, balanced, and real estate portfolios. The firm invests in public equity and fixed income markets. The firm employs fundamental analysis to make its investments. HDFC Asset Management Company Limited was founded on December 10,1999 and is based in Mumbai, Maharashtra. HDFC Asset Management Company Limited operates as a subsidiary of HDFC Bank Limited.",
-    "fetched_at": "2026-12-31T03:23:45.773897+00:00",
+    "fetched_at": "2026-12-31T15:23:11.454262+00:00",
     "universe": "NIFTYNEXT50",
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-30"
+    "price_as_of": "2026-12-31"
   },
   "market": {
-    "current_price": 2639.0,
-    "previous_close": 2671.0,
-    "market_cap_cr": 113292.27,
+    "current_price": 2686.3,
+    "previous_close": 2639.0,
+    "market_cap_cr": 115322.86,
     "enterprise_value_cr": 112307.31,
     "shares_outstanding_cr": 42.93,
     "fifty_two_week_high": 2901.5,
     "fifty_two_week_low": 2205.6,
-    "pct_from_52w_high": -9.05,
-    "pct_from_52w_low": 19.65,
+    "pct_from_52w_high": -7.42,
+    "pct_from_52w_low": 21.79,
     "beta": 0.49,
-    "trailing_pe": 38.11,
-    "forward_pe": 30.6,
-    "price_to_book": 13.13,
-    "price_to_sales": 23.12,
+    "trailing_pe": 38.8,
+    "forward_pe": 31.15,
+    "price_to_book": 13.37,
+    "price_to_sales": 23.53,
     "ev_to_ebitda": 28.41,
     "ev_to_revenue": 22.91,
-    "dividend_yield_pct": 2.04,
+    "dividend_yield_pct": 2.0,
     "payout_ratio_pct": 77.99,
     "trailing_eps": 69.24,
     "forward_eps": 86.25,
@@ -80,7 +80,7 @@
         "earnings_growth_yoy_pct": 4.2,
         "operating_margin_pct": 80.14,
         "profit_margin_pct": 60.76,
-        "dividend_yield_pct": 2.04,
+        "dividend_yield_pct": 2.0,
         "payout_ratio_pct": 77.99,
         "is_financial": true,
         "positive_fcf": null,
@@ -96,31 +96,31 @@
       "stage_number": 3,
       "sub_stage": "Distribution / Consolidation",
       "ma_period_primary": "30-week",
-      "price": 2639.0,
-      "ma30w": 2551.03,
-      "ma30w_pct_diff": 3.45,
-      "ma30w_slope_4w_pct": 0.04,
-      "ma50d": 2581.93,
-      "ma50d_pct_diff": 2.21,
-      "ma200d": 2561.52,
-      "ma200d_pct_diff": 3.02,
-      "rsi14": 48.8,
+      "price": 2686.3,
+      "ma30w": 2552.61,
+      "ma30w_pct_diff": 5.24,
+      "ma30w_slope_4w_pct": 0.1,
+      "ma50d": 2587.69,
+      "ma50d_pct_diff": 3.81,
+      "ma200d": 2562.65,
+      "ma200d_pct_diff": 4.83,
+      "rsi14": 54.1,
       "cross_status": "Golden Cross",
       "cross_since": "2026-12-24",
       "fifty_two_week_high": 2901.5,
       "fifty_two_week_low": 2205.6,
-      "pct_from_52w_high": -9.05,
-      "pct_from_52w_low": 19.65,
-      "rs_3m_vs_nifty_pct": 9.43,
-      "rs_6m_vs_nifty_pct": -4.83,
-      "rs_12m_vs_nifty_pct": 4.68,
+      "pct_from_52w_high": -7.42,
+      "pct_from_52w_low": 21.79,
+      "rs_3m_vs_nifty_pct": 10.61,
+      "rs_6m_vs_nifty_pct": -3.97,
+      "rs_12m_vs_nifty_pct": 5.71,
       "volume_ratio_20w": 0.72,
       "breakout_level": 2901.5,
-      "support_level": 2551.03,
+      "support_level": 2552.61,
       "reasoning": [
-        "30-week MA is flattening (+0.04% 4-wk slope) while price trades within 9.1% of 52-wk high.",
-        "6M relative return is -4.8% vs. Nifty 500 (underperforming).",
-        "14-day RSI sits at 48.8 (neutral).",
+        "30-week MA is flattening (+0.10% 4-wk slope) while price trades within 7.4% of 52-wk high.",
+        "6M relative return is -4.0% vs. Nifty 500 (underperforming).",
+        "14-day RSI sits at 54.1 (neutral).",
         "Golden Cross active since 2026-12-24."
       ]
     }
@@ -131,10 +131,10 @@
       "Healthy top-line momentum (+17.8% YoY total income growth).",
       "Strong earnings growth (+16.2% YoY).",
       "High net profitability (60.8% TTM net margin).",
-      "Meaningful dividend yield (2.04%)."
+      "Meaningful dividend yield (2.00%)."
     ],
     "cons": [
-      "Elevated bank/financial valuation (13.13x P/B).",
+      "Elevated bank/financial valuation (13.37x P/B).",
       "Price action shows Stage 3 topping/consolidation around the 30-week MA."
     ]
   },
@@ -142,7 +142,7 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 38.11,
+      "current": 38.8,
       "denominator": 69.24,
       "zone": "Rich",
       "q10": 13.7,
@@ -158,7 +158,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 13.13,
+      "current": 13.37,
       "denominator": 200.96,
       "zone": "Rich",
       "q10": 4.72,
@@ -174,7 +174,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 23.12,
+      "current": 23.53,
       "denominator": 114.17,
       "zone": "Rich",
       "q10": 8.31,
@@ -715,13 +715,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 2639.0
+        "close": 2686.3
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 2.04,
+    "current_yield_pct": 2.0,
     "payout_ratio_pct": 77.99,
     "streak_years": 8,
     "cagr_3y_pct": 31.0,
@@ -2836,14 +2836,14 @@
       "open": 2621.0,
       "high": 2713.8,
       "low": 2600.5,
-      "close": 2639.0,
-      "volume": 1858510,
-      "ma30w": 2551.03,
-      "ma50d": 2581.93,
-      "ma200d": 2561.52,
-      "nifty_close": 25078.65,
-      "rs_norm": 128.26,
-      "nifty500_close": 23443.05
+      "close": 2686.3,
+      "volume": 2148584,
+      "ma30w": 2552.61,
+      "ma50d": 2587.69,
+      "ma200d": 2562.65,
+      "nifty_close": 25309.9,
+      "rs_norm": 129.37,
+      "nifty500_close": 23642.85
     }
   ],
   "ownership": {
@@ -2858,7 +2858,7 @@
   "annual_returns": {
     "prev_year_close": 2600.3254,
     "cur_year": 2026,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "years": [
       {
         "year": 2018,
@@ -2894,7 +2894,7 @@
       },
       {
         "year": 2026,
-        "pct": 1.49,
+        "pct": 3.31,
         "ytd": true
       }
     ]

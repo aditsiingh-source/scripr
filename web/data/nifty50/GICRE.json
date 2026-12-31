@@ -14,26 +14,26 @@
     "website": "https://www.gicre.in",
     "employees": 418,
     "business_summary": "General Insurance Corporation of India engages in the provision of reinsurance services in India and internationally. It provides property, energy, marine, engineering, liability, spares, health, agriculture/weather, motor and workmen compensation, aviation, life, marine hull, cargo and offshore energy, credit, and miscellaneous products. The company was incorporated in 1972 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-31T03:24:02.710504+00:00",
+    "fetched_at": "2026-12-31T15:23:28.382252+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-30"
+    "price_as_of": "2026-12-31"
   },
   "market": {
-    "current_price": 313.3,
-    "previous_close": 316.55,
-    "market_cap_cr": 54965.35,
+    "current_price": 313.65,
+    "previous_close": 313.3,
+    "market_cap_cr": 55026.76,
     "enterprise_value_cr": 24379.88,
     "shares_outstanding_cr": 175.44,
     "fifty_two_week_high": 417.95,
     "fifty_two_week_low": 308.0,
-    "pct_from_52w_high": -25.04,
-    "pct_from_52w_low": 1.72,
+    "pct_from_52w_high": -24.96,
+    "pct_from_52w_low": 1.83,
     "beta": 0.36,
-    "trailing_pe": 6.13,
-    "forward_pe": 5.5,
+    "trailing_pe": 6.14,
+    "forward_pe": 5.51,
     "price_to_book": 0.55,
     "price_to_sales": 0.99,
     "ev_to_ebitda": 2.38,
@@ -98,31 +98,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 313.3,
-      "ma30w": 343.57,
-      "ma30w_pct_diff": -8.81,
+      "price": 313.65,
+      "ma30w": 343.58,
+      "ma30w_pct_diff": -8.71,
       "ma30w_slope_4w_pct": -2.31,
-      "ma50d": 330.47,
-      "ma50d_pct_diff": -5.2,
-      "ma200d": 356.45,
-      "ma200d_pct_diff": -12.11,
-      "rsi14": 31.2,
+      "ma50d": 330.2,
+      "ma50d_pct_diff": -5.01,
+      "ma200d": 356.19,
+      "ma200d_pct_diff": -11.94,
+      "rsi14": 31.8,
       "cross_status": "Death Cross",
       "cross_since": "2026-07-13",
       "fifty_two_week_high": 417.95,
       "fifty_two_week_low": 308.0,
-      "pct_from_52w_high": -25.04,
-      "pct_from_52w_low": 1.72,
-      "rs_3m_vs_nifty_pct": -6.99,
-      "rs_6m_vs_nifty_pct": -14.57,
-      "rs_12m_vs_nifty_pct": -14.42,
+      "pct_from_52w_high": -24.96,
+      "pct_from_52w_low": 1.83,
+      "rs_3m_vs_nifty_pct": -7.79,
+      "rs_6m_vs_nifty_pct": -15.33,
+      "rs_12m_vs_nifty_pct": -15.18,
       "volume_ratio_20w": 0.49,
       "breakout_level": 417.95,
-      "support_level": 356.45,
+      "support_level": 356.19,
       "reasoning": [
-        "Price is -8.8% below a falling 30-week MA (-2.31% 4-wk slope).",
-        "6M relative return is -14.6% vs. Nifty 500 (underperforming).",
-        "14-day RSI sits at 31.2 (neutral).",
+        "Price is -8.7% below a falling 30-week MA (-2.31% 4-wk slope).",
+        "6M relative return is -15.3% vs. Nifty 500 (underperforming).",
+        "14-day RSI sits at 31.8 (neutral).",
         "Death Cross active since 2026-07-13."
       ]
     }
@@ -131,13 +131,13 @@
     "pros": [
       "Strong earnings growth (+30.0% YoY).",
       "Meaningful dividend yield (4.23%).",
-      "Analyst consensus mean target implies +42.2% upside."
+      "Analyst consensus mean target implies +42.0% upside."
     ],
     "cons": [
       "Muted capital efficiency (ROE 9.4%).",
-      "Weak technical structure (Stage 4: Declining; -8.8% vs. 30-wk MA).",
-      "Lagging Nifty 500 over 6M (-14.6% relative).",
-      "Trailed Nifty 500 over 12M (-14.4% relative).",
+      "Weak technical structure (Stage 4: Declining; -8.7% vs. 30-wk MA).",
+      "Lagging Nifty 500 over 6M (-15.3% relative).",
+      "Trailed Nifty 500 over 12M (-15.2% relative).",
       "Trading 25.0% below its 52-week high (overhead supply)."
     ]
   },
@@ -145,7 +145,7 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 6.13,
+      "current": 6.14,
       "denominator": 51.12,
       "zone": "Fair",
       "q10": 2.41,
@@ -718,7 +718,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 313.3
+        "close": 313.65
       }
     ]
   },
@@ -2825,15 +2825,15 @@
       "date": "2027-01-01",
       "open": 320.5,
       "high": 321.05,
-      "low": 311.2,
-      "close": 313.3,
-      "volume": 558264,
-      "ma30w": 343.57,
-      "ma50d": 330.47,
-      "ma200d": 356.45,
-      "nifty_close": 25078.65,
-      "rs_norm": 68.15,
-      "nifty500_close": 23443.05
+      "low": 310.85,
+      "close": 313.65,
+      "volume": 702140,
+      "ma30w": 343.58,
+      "ma50d": 330.2,
+      "ma200d": 356.19,
+      "nifty_close": 25309.9,
+      "rs_norm": 67.6,
+      "nifty500_close": 23642.85
     }
   ],
   "ownership": {
@@ -2848,7 +2848,7 @@
   "annual_returns": {
     "prev_year_close": 365.4294,
     "cur_year": 2026,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "years": [
       {
         "year": 2017,
@@ -2888,7 +2888,7 @@
       },
       {
         "year": 2026,
-        "pct": -14.27,
+        "pct": -14.17,
         "ytd": true
       }
     ]

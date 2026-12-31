@@ -14,31 +14,31 @@
     "website": "https://www.lalpathlabs.com",
     "employees": 5206,
     "business_summary": "Dr. Lal PathLabs Limited operates laboratories for carrying out pathological investigations in India and internationally. The company provides pathological investigations of various branches of bio-chemistry, hematology, histopathology, microbiology, electrophoresis, immuno-chemistry, immunology, virology, cytology, and other pathological and radiological investigations. It also offers phlebotomist training programs. The company was founded in 1949 and is based in Gurugram, India.",
-    "fetched_at": "2026-12-31T03:24:00.543417+00:00",
+    "fetched_at": "2026-12-31T15:23:25.720547+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-30"
+    "price_as_of": "2026-12-31"
   },
   "market": {
-    "current_price": 1964.6,
-    "previous_close": 1942.4,
-    "market_cap_cr": 32848.11,
-    "enterprise_value_cr": 31474.61,
+    "current_price": 1980.2,
+    "previous_close": 1964.6,
+    "market_cap_cr": 33108.94,
+    "enterprise_value_cr": 31735.44,
     "shares_outstanding_cr": 16.72,
     "fifty_two_week_high": 2079.0,
     "fifty_two_week_low": 1272.6,
-    "pct_from_52w_high": -5.5,
-    "pct_from_52w_low": 54.38,
+    "pct_from_52w_high": -4.75,
+    "pct_from_52w_low": 55.6,
     "beta": 0.19,
-    "trailing_pe": 56.34,
-    "forward_pe": 42.94,
-    "price_to_book": 11.95,
-    "price_to_sales": 10.83,
-    "ev_to_ebitda": 36.95,
-    "ev_to_revenue": 10.37,
-    "dividend_yield_pct": 0.89,
+    "trailing_pe": 56.79,
+    "forward_pe": 43.28,
+    "price_to_book": 12.05,
+    "price_to_sales": 10.91,
+    "ev_to_ebitda": 37.26,
+    "ev_to_revenue": 10.46,
+    "dividend_yield_pct": 0.88,
     "payout_ratio_pct": 45.88,
     "trailing_eps": 34.87,
     "forward_eps": 45.75,
@@ -82,7 +82,7 @@
         "earnings_growth_yoy_pct": 27.4,
         "operating_margin_pct": 23.76,
         "profit_margin_pct": 19.23,
-        "dividend_yield_pct": 0.89,
+        "dividend_yield_pct": 0.88,
         "payout_ratio_pct": 45.88,
         "is_financial": false,
         "positive_fcf": true,
@@ -98,31 +98,31 @@
       "stage_number": 2,
       "sub_stage": "Mid-Trend",
       "ma_period_primary": "30-week",
-      "price": 1964.6,
-      "ma30w": 1876.78,
-      "ma30w_pct_diff": 4.68,
-      "ma30w_slope_4w_pct": 2.76,
-      "ma50d": 1965.86,
-      "ma50d_pct_diff": -0.06,
-      "ma200d": 1753.73,
-      "ma200d_pct_diff": 12.02,
-      "rsi14": 47.2,
+      "price": 1980.2,
+      "ma30w": 1877.3,
+      "ma30w_pct_diff": 5.48,
+      "ma30w_slope_4w_pct": 2.79,
+      "ma50d": 1968.26,
+      "ma50d_pct_diff": 0.61,
+      "ma200d": 1756.81,
+      "ma200d_pct_diff": 12.72,
+      "rsi14": 50.8,
       "cross_status": "Golden Cross",
       "cross_since": "2026-06-11",
       "fifty_two_week_high": 2079.0,
       "fifty_two_week_low": 1272.6,
-      "pct_from_52w_high": -5.5,
-      "pct_from_52w_low": 54.38,
-      "rs_3m_vs_nifty_pct": -5.61,
-      "rs_6m_vs_nifty_pct": 15.65,
-      "rs_12m_vs_nifty_pct": 38.63,
+      "pct_from_52w_high": -4.75,
+      "pct_from_52w_low": 55.6,
+      "rs_3m_vs_nifty_pct": -5.71,
+      "rs_6m_vs_nifty_pct": 15.72,
+      "rs_12m_vs_nifty_pct": 38.88,
       "volume_ratio_20w": 0.58,
       "breakout_level": 2079.0,
-      "support_level": 1876.78,
+      "support_level": 1877.3,
       "reasoning": [
-        "Price is +4.7% above a rising 30-week MA (+2.76% 4-wk slope).",
+        "Price is +5.5% above a rising 30-week MA (+2.79% 4-wk slope).",
         "6M relative return is +15.7% vs. Nifty 500 (outperforming).",
-        "14-day RSI sits at 47.2 (neutral).",
+        "14-day RSI sits at 50.8 (neutral).",
         "Golden Cross active since 2026-06-11."
       ]
     }
@@ -136,14 +136,14 @@
       "Low leverage (Debt/Equity 8.4%)."
     ],
     "cons": [
-      "Rich trailing valuation (56.3x P/E) leaves less margin of safety."
+      "Rich trailing valuation (56.8x P/E) leaves less margin of safety."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 56.34,
+      "current": 56.79,
       "denominator": 34.87,
       "zone": "Expensive",
       "q10": 29.81,
@@ -159,7 +159,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 11.95,
+      "current": 12.05,
       "denominator": 164.36,
       "zone": "Expensive",
       "q10": 6.32,
@@ -175,7 +175,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 10.83,
+      "current": 10.91,
       "denominator": 181.47,
       "zone": "Expensive",
       "q10": 5.73,
@@ -716,13 +716,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 1964.6
+        "close": 1980.2
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.89,
+    "current_yield_pct": 0.88,
     "payout_ratio_pct": 45.88,
     "streak_years": 10,
     "cagr_3y_pct": 42.9,
@@ -2829,16 +2829,16 @@
     {
       "date": "2027-01-01",
       "open": 1941.2,
-      "high": 1977.5,
+      "high": 1985.5,
       "low": 1906.5,
-      "close": 1964.6,
-      "volume": 574901,
-      "ma30w": 1876.78,
-      "ma50d": 1965.86,
-      "ma200d": 1753.73,
-      "nifty_close": 25078.65,
-      "rs_norm": 125.37,
-      "nifty500_close": 23443.05
+      "close": 1980.2,
+      "volume": 672583,
+      "ma30w": 1877.3,
+      "ma50d": 1968.26,
+      "ma200d": 1756.81,
+      "nifty_close": 25309.9,
+      "rs_norm": 125.21,
+      "nifty500_close": 23642.85
     }
   ],
   "ownership": {
@@ -2853,7 +2853,7 @@
   "annual_returns": {
     "prev_year_close": 1459.4646,
     "cur_year": 2026,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "years": [
       {
         "year": 2017,
@@ -2893,7 +2893,7 @@
       },
       {
         "year": 2026,
-        "pct": 34.61,
+        "pct": 35.68,
         "ytd": true
       }
     ]

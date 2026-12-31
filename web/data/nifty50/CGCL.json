@@ -14,31 +14,31 @@
     "website": "https://www.capriloans.in",
     "employees": 9747,
     "business_summary": "Capri Global Capital Limited, a non-banking financial company, provides financial services in India. It offers home loans; micro, small, and medium enterprises (MSME) loans; construction finance; small business loans; loans against property; and gold loans, as well as indirect lending, car loan distribution, and insurance distribution services. The company was formerly known as Money Matters Financial Services Limited and changed its name to Capri Global Capital Limited in July 2013. The company was incorporated in 1994 and is based in Mumbai, India.",
-    "fetched_at": "2026-12-31T03:23:57.001113+00:00",
+    "fetched_at": "2026-12-31T15:23:22.120134+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-30"
+    "price_as_of": "2026-12-31"
   },
   "market": {
-    "current_price": 215.05,
-    "previous_close": 215.19,
-    "market_cap_cr": 24135.06,
+    "current_price": 232.78,
+    "previous_close": 215.05,
+    "market_cap_cr": 26124.9,
     "enterprise_value_cr": 48411.97,
     "shares_outstanding_cr": 112.23,
     "fifty_two_week_high": 287.45,
     "fifty_two_week_low": 151.1,
-    "pct_from_52w_high": -25.19,
-    "pct_from_52w_low": 42.32,
+    "pct_from_52w_high": -19.02,
+    "pct_from_52w_low": 54.06,
     "beta": 0.01,
-    "trailing_pe": 15.85,
-    "forward_pe": 9.85,
-    "price_to_book": 2.6,
-    "price_to_sales": 4.04,
+    "trailing_pe": 17.15,
+    "forward_pe": 10.66,
+    "price_to_book": 2.81,
+    "price_to_sales": 4.38,
     "ev_to_ebitda": null,
     "ev_to_revenue": 8.11,
-    "dividend_yield_pct": 0.09,
+    "dividend_yield_pct": 0.08,
     "payout_ratio_pct": 1.47,
     "trailing_eps": 13.57,
     "forward_eps": 21.83,
@@ -82,7 +82,7 @@
         "earnings_growth_yoy_pct": 77.5,
         "operating_margin_pct": 48.25,
         "profit_margin_pct": 36.36,
-        "dividend_yield_pct": 0.09,
+        "dividend_yield_pct": 0.08,
         "payout_ratio_pct": 1.47,
         "is_financial": true,
         "positive_fcf": null,
@@ -98,31 +98,31 @@
       "stage_number": 3,
       "sub_stage": "Pullback Testing MA",
       "ma_period_primary": "30-week",
-      "price": 215.05,
-      "ma30w": 239.11,
-      "ma30w_pct_diff": -10.06,
-      "ma30w_slope_4w_pct": 2.27,
-      "ma50d": 233.88,
-      "ma50d_pct_diff": -8.05,
-      "ma200d": 221.8,
-      "ma200d_pct_diff": -3.04,
-      "rsi14": 42.4,
+      "price": 232.78,
+      "ma30w": 239.7,
+      "ma30w_pct_diff": -2.89,
+      "ma30w_slope_4w_pct": 2.52,
+      "ma50d": 233.58,
+      "ma50d_pct_diff": -0.34,
+      "ma200d": 222.18,
+      "ma200d_pct_diff": 4.77,
+      "rsi14": 51.3,
       "cross_status": "Golden Cross",
       "cross_since": "2026-06-04",
       "fifty_two_week_high": 287.45,
       "fifty_two_week_low": 151.1,
-      "pct_from_52w_high": -25.19,
-      "pct_from_52w_low": 42.32,
-      "rs_3m_vs_nifty_pct": -18.28,
-      "rs_6m_vs_nifty_pct": -15.14,
-      "rs_12m_vs_nifty_pct": 17.0,
+      "pct_from_52w_high": -19.02,
+      "pct_from_52w_low": 54.06,
+      "rs_3m_vs_nifty_pct": -11.86,
+      "rs_6m_vs_nifty_pct": -8.97,
+      "rs_12m_vs_nifty_pct": 25.79,
       "volume_ratio_20w": 5.09,
       "breakout_level": 287.45,
-      "support_level": 221.8,
+      "support_level": 222.18,
       "reasoning": [
-        "Price slipped -10.1% below a still-rising 30-week MA (+2.27%).",
-        "6M relative return is -15.1% vs. Nifty 500 (underperforming).",
-        "14-day RSI sits at 42.4 (neutral).",
+        "Price slipped -2.9% below a still-rising 30-week MA (+2.52%).",
+        "6M relative return is -9.0% vs. Nifty 500 (underperforming).",
+        "14-day RSI sits at 51.3 (neutral).",
         "Golden Cross active since 2026-06-04."
       ]
     }
@@ -132,35 +132,35 @@
       "Strong return on equity (ROE 17.9%).",
       "Strong earnings growth (+98.3% YoY).",
       "High net profitability (36.4% TTM net margin).",
-      "Analyst consensus mean target implies +21.6% upside."
+      "Analyst consensus mean target implies +12.3% upside."
     ],
     "cons": [
       "Price action shows Stage 3 topping/consolidation around the 30-week MA.",
-      "Lagging Nifty 500 over 6M (-15.1% relative).",
-      "Trading 25.2% below its 52-week high (overhead supply)."
+      "Lagging Nifty 500 over 6M (-9.0% relative).",
+      "Trading 19.0% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 15.85,
+      "current": 17.15,
       "denominator": 13.57,
       "zone": "Fair",
       "q10": 12.62,
       "q30": 14.67,
-      "q50": 17.18,
+      "q50": 17.19,
       "q70": 47.82,
       "q90": 55.01,
       "price_at_q10": 171.25,
       "price_at_q30": 199.07,
-      "price_at_q50": 233.13,
+      "price_at_q50": 233.27,
       "price_at_q70": 648.92,
       "price_at_q90": 746.49
     },
     "pb": {
       "label": "Price / Book",
-      "current": 2.6,
+      "current": 2.81,
       "denominator": 82.75,
       "zone": "Fair",
       "q10": 2.07,
@@ -176,17 +176,17 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 4.04,
+      "current": 4.38,
       "denominator": 53.17,
       "zone": "Fair",
       "q10": 3.22,
       "q30": 3.74,
-      "q50": 4.38,
+      "q50": 4.39,
       "q70": 12.2,
       "q90": 14.04,
       "price_at_q10": 171.21,
       "price_at_q30": 198.86,
-      "price_at_q50": 232.89,
+      "price_at_q50": 233.42,
       "price_at_q70": 648.68,
       "price_at_q90": 746.52
     },
@@ -717,13 +717,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 215.05
+        "close": 232.78
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.09,
+    "current_yield_pct": 0.08,
     "payout_ratio_pct": 1.47,
     "streak_years": 10,
     "cagr_3y_pct": 18.6,
@@ -2830,16 +2830,16 @@
     {
       "date": "2027-01-01",
       "open": 214.92,
-      "high": 223.56,
+      "high": 248.7,
       "low": 208.36,
-      "close": 215.05,
-      "volume": 37290261,
-      "ma30w": 239.11,
-      "ma50d": 233.88,
-      "ma200d": 221.8,
-      "nifty_close": 25078.65,
-      "rs_norm": 109.84,
-      "nifty500_close": 23443.05
+      "close": 232.78,
+      "volume": 51571032,
+      "ma30w": 239.7,
+      "ma50d": 233.58,
+      "ma200d": 222.18,
+      "nifty_close": 25309.9,
+      "rs_norm": 117.81,
+      "nifty500_close": 23642.85
     }
   ],
   "ownership": {
@@ -2854,7 +2854,7 @@
   "annual_returns": {
     "prev_year_close": 185.0837,
     "cur_year": 2026,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "years": [
       {
         "year": 2017,
@@ -2894,7 +2894,7 @@
       },
       {
         "year": 2026,
-        "pct": 16.19,
+        "pct": 25.77,
         "ytd": true
       }
     ]

@@ -14,29 +14,29 @@
     "website": "https://www.persistent.com",
     "employees": null,
     "business_summary": "Persistent Systems Limited provides software products, services, and technology solutions in India, North America, and internationally. It operates through Banking, Financial Services and Insurance (BFSI); Healthcare & Life Sciences; and Technology Companies and Emerging Verticals segments. The company provides Persistent GenAI Hub, a generative artificial intelligence (AI) solution; consulting services for business strategy and transformation; software engineering services to architect, design, develop, and manage software product lifecycle; and CX transformation solutions, such as CX strategy, Salesforce cloud implementation, CX platform integration, customer analytics and insights, and Salesforce industry solutions and accelerators. It also offers hybrid and multi-cloud transformation, data center modernization, persistent intelligent IT operations, cloud advisory, service management, service desk, digital workplace, and management and sustenance services, as well as CloudOps, a multi-cloud intelligent operations framework; business process management, robotic process automation, low code application development, and conversational AI solutions; and application modernization, maintenance and support, portfolio rationalization, application, and platform development solutions. It serves customers in the banking, financial services, insurance, healthcare, life sciences, consumer tech, industrial, software and hi-tech, and telecom and media sectors. The company has a research collaboration with the Indian Institute of Management Ahmedabad to introduce the 'AI Value compass to bring discipline and measurable outcomes to enterprise AI investments. Persistent Systems Limited was incorporated in 1990 and is based in Pune, India.",
-    "fetched_at": "2026-12-31T03:24:16.508593+00:00",
+    "fetched_at": "2026-12-31T15:23:43.240959+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-30"
+    "price_as_of": "2026-12-31"
   },
   "market": {
-    "current_price": 6139.0,
-    "previous_close": 6108.0,
-    "market_cap_cr": 101047.94,
-    "enterprise_value_cr": 99341.28,
+    "current_price": 6136.0,
+    "previous_close": 6139.0,
+    "market_cap_cr": 100998.56,
+    "enterprise_value_cr": 99291.9,
     "shares_outstanding_cr": 16.46,
     "fifty_two_week_high": 6599.0,
     "fifty_two_week_low": 4244.5,
-    "pct_from_52w_high": -6.97,
-    "pct_from_52w_low": 44.63,
+    "pct_from_52w_high": -7.02,
+    "pct_from_52w_low": 44.56,
     "beta": 0.05,
-    "trailing_pe": 53.7,
-    "forward_pe": 35.12,
+    "trailing_pe": 53.67,
+    "forward_pe": 35.1,
     "price_to_book": 11.27,
     "price_to_sales": 6.01,
-    "ev_to_ebitda": 36.49,
+    "ev_to_ebitda": 36.47,
     "ev_to_revenue": 5.91,
     "dividend_yield_pct": 0.65,
     "payout_ratio_pct": 34.98,
@@ -99,31 +99,31 @@
       "stage_number": 2,
       "sub_stage": "Mid-Trend",
       "ma_period_primary": "30-week",
-      "price": 6139.0,
-      "ma30w": 5632.47,
-      "ma30w_pct_diff": 8.99,
-      "ma30w_slope_4w_pct": 3.09,
-      "ma50d": 6108.23,
-      "ma50d_pct_diff": 0.5,
-      "ma200d": 5416.4,
-      "ma200d_pct_diff": 13.34,
-      "rsi14": 47.3,
+      "price": 6136.0,
+      "ma30w": 5632.37,
+      "ma30w_pct_diff": 8.94,
+      "ma30w_slope_4w_pct": 3.08,
+      "ma50d": 6116.13,
+      "ma50d_pct_diff": 0.32,
+      "ma200d": 5423.16,
+      "ma200d_pct_diff": 13.14,
+      "rsi14": 47.2,
       "cross_status": "Golden Cross",
       "cross_since": "2026-09-17",
       "fifty_two_week_high": 6599.0,
       "fifty_two_week_low": 4244.5,
-      "pct_from_52w_high": -6.97,
-      "pct_from_52w_low": 44.63,
-      "rs_3m_vs_nifty_pct": -0.81,
-      "rs_6m_vs_nifty_pct": 21.07,
-      "rs_12m_vs_nifty_pct": -4.23,
+      "pct_from_52w_high": -7.02,
+      "pct_from_52w_low": 44.56,
+      "rs_3m_vs_nifty_pct": -1.78,
+      "rs_6m_vs_nifty_pct": 20.15,
+      "rs_12m_vs_nifty_pct": -5.13,
       "volume_ratio_20w": 0.4,
       "breakout_level": 6599.0,
-      "support_level": 5632.47,
+      "support_level": 5632.37,
       "reasoning": [
-        "Price is +9.0% above a rising 30-week MA (+3.09% 4-wk slope).",
-        "6M relative return is +21.1% vs. Nifty 500 (outperforming).",
-        "14-day RSI sits at 47.3 (neutral).",
+        "Price is +8.9% above a rising 30-week MA (+3.08% 4-wk slope).",
+        "6M relative return is +20.1% vs. Nifty 500 (outperforming).",
+        "14-day RSI sits at 47.2 (neutral).",
         "Golden Cross active since 2026-09-17."
       ]
     }
@@ -145,7 +145,7 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 53.7,
+      "current": 53.67,
       "denominator": 114.32,
       "zone": "Expensive",
       "q10": 16.59,
@@ -718,7 +718,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 6139.0
+        "close": 6136.0
       }
     ]
   },
@@ -2833,14 +2833,14 @@
       "open": 6030.0,
       "high": 6287.5,
       "low": 5982.0,
-      "close": 6139.0,
-      "volume": 1239086,
-      "ma30w": 5632.47,
-      "ma50d": 6108.23,
-      "ma200d": 5416.4,
-      "nifty_close": 25078.65,
-      "rs_norm": 90.76,
-      "nifty500_close": 23443.05
+      "close": 6136.0,
+      "volume": 1439257,
+      "ma30w": 5632.37,
+      "ma50d": 6116.13,
+      "ma200d": 5423.16,
+      "nifty_close": 25309.9,
+      "rs_norm": 89.89,
+      "nifty500_close": 23642.85
     }
   ],
   "ownership": {
@@ -2855,7 +2855,7 @@
   "annual_returns": {
     "prev_year_close": 6245.3281,
     "cur_year": 2026,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "years": [
       {
         "year": 2017,
@@ -2895,7 +2895,7 @@
       },
       {
         "year": 2026,
-        "pct": -1.7,
+        "pct": -1.75,
         "ytd": true
       }
     ]

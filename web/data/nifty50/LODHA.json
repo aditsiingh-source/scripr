@@ -14,31 +14,31 @@
     "website": "https://www.lodhagroup.com",
     "employees": 5783,
     "business_summary": "Lodha Developers Limited, through its subsidiaries, engages in the development of real estate properties in India. It is involved in the development of residential, office, and retail properties, as well as leasing of retail and office spaces. The company also develops warehousing, logistics, light industrial facilities, and digital infrastructure parks. In addition, it offers financing, support, e-commerce application, and facility management services. The company was formerly known as Macrotech Developers Limited and changed its name to Lodha Developers Limited in June 2025. Lodha Developers Limited was founded in 1980 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-31T03:24:12.041998+00:00",
+    "fetched_at": "2026-12-31T15:23:38.053127+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-30"
+    "price_as_of": "2026-12-31"
   },
   "market": {
-    "current_price": 1220.1,
-    "previous_close": 1200.0,
-    "market_cap_cr": 121924.59,
-    "enterprise_value_cr": 128281.89,
+    "current_price": 1280.0,
+    "previous_close": 1220.1,
+    "market_cap_cr": 127910.4,
+    "enterprise_value_cr": 134267.7,
     "shares_outstanding_cr": 99.93,
     "fifty_two_week_high": 1344.95,
     "fifty_two_week_low": 650.8,
-    "pct_from_52w_high": -9.28,
-    "pct_from_52w_low": 87.48,
+    "pct_from_52w_high": -4.83,
+    "pct_from_52w_low": 96.68,
     "beta": 0.72,
-    "trailing_pe": 28.08,
-    "forward_pe": 23.98,
-    "price_to_book": 4.82,
-    "price_to_sales": 6.47,
-    "ev_to_ebitda": 20.57,
-    "ev_to_revenue": 6.81,
-    "dividend_yield_pct": 0.35,
+    "trailing_pe": 29.46,
+    "forward_pe": 25.15,
+    "price_to_book": 5.06,
+    "price_to_sales": 6.79,
+    "ev_to_ebitda": 21.53,
+    "ev_to_revenue": 7.12,
+    "dividend_yield_pct": 0.33,
     "payout_ratio_pct": 9.79,
     "trailing_eps": 43.45,
     "forward_eps": 50.89,
@@ -82,7 +82,7 @@
         "earnings_growth_yoy_pct": 28.6,
         "operating_margin_pct": 31.87,
         "profit_margin_pct": 23.08,
-        "dividend_yield_pct": 0.35,
+        "dividend_yield_pct": 0.33,
         "payout_ratio_pct": 9.79,
         "is_financial": false,
         "positive_fcf": true,
@@ -99,31 +99,31 @@
       "stage_number": 2,
       "sub_stage": "Mid-Trend",
       "ma_period_primary": "30-week",
-      "price": 1220.1,
-      "ma30w": 1147.73,
-      "ma30w_pct_diff": 6.31,
-      "ma30w_slope_4w_pct": 3.84,
-      "ma50d": 1170.34,
-      "ma50d_pct_diff": 4.25,
-      "ma200d": 1056.78,
-      "ma200d_pct_diff": 15.45,
-      "rsi14": 51.1,
+      "price": 1280.0,
+      "ma30w": 1149.73,
+      "ma30w_pct_diff": 11.33,
+      "ma30w_slope_4w_pct": 4.02,
+      "ma50d": 1174.77,
+      "ma50d_pct_diff": 8.96,
+      "ma200d": 1058.74,
+      "ma200d_pct_diff": 20.9,
+      "rsi14": 60.4,
       "cross_status": "Golden Cross",
       "cross_since": "2026-07-30",
       "fifty_two_week_high": 1344.95,
       "fifty_two_week_low": 650.8,
-      "pct_from_52w_high": -9.28,
-      "pct_from_52w_low": 87.48,
-      "rs_3m_vs_nifty_pct": 7.38,
-      "rs_6m_vs_nifty_pct": -0.46,
-      "rs_12m_vs_nifty_pct": 15.06,
+      "pct_from_52w_high": -4.83,
+      "pct_from_52w_low": 96.68,
+      "rs_3m_vs_nifty_pct": 12.09,
+      "rs_6m_vs_nifty_pct": 3.59,
+      "rs_12m_vs_nifty_pct": 19.85,
       "volume_ratio_20w": 0.69,
       "breakout_level": 1344.95,
-      "support_level": 1147.73,
+      "support_level": 1149.73,
       "reasoning": [
-        "Price is +6.3% above a rising 30-week MA (+3.84% 4-wk slope).",
-        "6M relative return is -0.5% vs. Nifty 500 (in line with).",
-        "14-day RSI sits at 51.1 (neutral).",
+        "Price is +11.3% above a rising 30-week MA (+4.02% 4-wk slope).",
+        "6M relative return is +3.6% vs. Nifty 500 (outperforming).",
+        "14-day RSI sits at 60.4 (neutral).",
         "Golden Cross active since 2026-07-30."
       ]
     }
@@ -144,7 +144,7 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 28.08,
+      "current": 29.46,
       "denominator": 43.45,
       "zone": "Rich",
       "q10": 11.61,
@@ -160,7 +160,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 4.82,
+      "current": 5.06,
       "denominator": 253.12,
       "zone": "Rich",
       "q10": 1.99,
@@ -176,7 +176,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 6.47,
+      "current": 6.79,
       "denominator": 188.63,
       "zone": "Rich",
       "q10": 2.68,
@@ -717,13 +717,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 1220.1
+        "close": 1280.0
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.35,
+    "current_yield_pct": 0.33,
     "payout_ratio_pct": 9.79,
     "streak_years": 4,
     "cagr_3y_pct": 62.0,
@@ -2800,16 +2800,16 @@
     {
       "date": "2027-01-01",
       "open": 1187.0,
-      "high": 1277.6,
+      "high": 1280.0,
       "low": 1175.9,
-      "close": 1220.1,
-      "volume": 4883768,
-      "ma30w": 1147.73,
-      "ma50d": 1170.34,
-      "ma200d": 1056.78,
-      "nifty_close": 25078.65,
-      "rs_norm": 88.8,
-      "nifty500_close": 23443.05
+      "close": 1280.0,
+      "volume": 6806800,
+      "ma30w": 1149.73,
+      "ma50d": 1174.77,
+      "ma200d": 1058.74,
+      "nifty_close": 25309.9,
+      "rs_norm": 92.31,
+      "nifty500_close": 23642.85
     }
   ],
   "ownership": {
@@ -2824,7 +2824,7 @@
   "annual_returns": {
     "prev_year_close": 1081.8992,
     "cur_year": 2026,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "years": [
       {
         "year": 2021,
@@ -2848,7 +2848,7 @@
       },
       {
         "year": 2026,
-        "pct": 12.77,
+        "pct": 18.31,
         "ytd": true
       }
     ]

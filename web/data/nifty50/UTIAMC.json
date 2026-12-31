@@ -14,31 +14,31 @@
     "website": "https://www.utiwms.com",
     "employees": 1248,
     "business_summary": "UTI Asset Management Company (P) Ltd. is a privately owned investment manager. It manages mutual funds for its clients. The firm invests in money market, fixed income, and public equity markets of India. It employs in-house research while making its investments. UTI Asset Management Company (P) Ltd. was incorporated on November 14, 2002 and is based in Mumbai, India.",
-    "fetched_at": "2026-12-31T03:24:23.746408+00:00",
+    "fetched_at": "2026-12-31T15:23:51.135634+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-30"
+    "price_as_of": "2026-12-31"
   },
   "market": {
-    "current_price": 800.7,
-    "previous_close": 804.15,
-    "market_cap_cr": 10289.0,
+    "current_price": 808.95,
+    "previous_close": 800.7,
+    "market_cap_cr": 10395.01,
     "enterprise_value_cr": 10093.98,
     "shares_outstanding_cr": 12.85,
     "fifty_two_week_high": 1143.9,
     "fifty_two_week_low": 781.8,
-    "pct_from_52w_high": -30.0,
-    "pct_from_52w_low": 2.42,
+    "pct_from_52w_high": -29.28,
+    "pct_from_52w_low": 3.47,
     "beta": 0.41,
-    "trailing_pe": 21.45,
-    "forward_pe": 14.34,
-    "price_to_book": 2.33,
-    "price_to_sales": 5.4,
+    "trailing_pe": 21.67,
+    "forward_pe": 14.48,
+    "price_to_book": 2.36,
+    "price_to_sales": 5.46,
     "ev_to_ebitda": 11.93,
     "ev_to_revenue": 5.3,
-    "dividend_yield_pct": 4.99,
+    "dividend_yield_pct": 4.94,
     "payout_ratio_pct": 107.12,
     "trailing_eps": 37.33,
     "forward_eps": 55.85,
@@ -82,7 +82,7 @@
         "earnings_growth_yoy_pct": 17.3,
         "operating_margin_pct": 47.67,
         "profit_margin_pct": 28.0,
-        "dividend_yield_pct": 4.99,
+        "dividend_yield_pct": 4.94,
         "payout_ratio_pct": 107.12,
         "is_financial": true,
         "positive_fcf": null,
@@ -98,31 +98,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 800.7,
-      "ma30w": 880.96,
-      "ma30w_pct_diff": -9.11,
-      "ma30w_slope_4w_pct": -1.94,
-      "ma50d": 832.41,
-      "ma50d_pct_diff": -3.81,
-      "ma200d": 908.2,
-      "ma200d_pct_diff": -11.84,
-      "rsi14": 33.4,
+      "price": 808.95,
+      "ma30w": 881.24,
+      "ma30w_pct_diff": -8.2,
+      "ma30w_slope_4w_pct": -1.91,
+      "ma50d": 831.19,
+      "ma50d_pct_diff": -2.68,
+      "ma200d": 907.5,
+      "ma200d_pct_diff": -10.86,
+      "rsi14": 40.1,
       "cross_status": "Death Cross",
       "cross_since": "2025-12-18",
       "fifty_two_week_high": 1143.9,
       "fifty_two_week_low": 781.8,
-      "pct_from_52w_high": -30.0,
-      "pct_from_52w_low": 2.42,
-      "rs_3m_vs_nifty_pct": -15.98,
-      "rs_6m_vs_nifty_pct": -20.68,
-      "rs_12m_vs_nifty_pct": -25.76,
+      "pct_from_52w_high": -29.28,
+      "pct_from_52w_low": 3.47,
+      "rs_3m_vs_nifty_pct": -15.96,
+      "rs_6m_vs_nifty_pct": -20.71,
+      "rs_12m_vs_nifty_pct": -25.85,
       "volume_ratio_20w": 0.63,
       "breakout_level": 1143.9,
-      "support_level": 908.2,
+      "support_level": 907.5,
       "reasoning": [
-        "Price is -9.1% below a falling 30-week MA (-1.94% 4-wk slope).",
+        "Price is -8.2% below a falling 30-week MA (-1.91% 4-wk slope).",
         "6M relative return is -20.7% vs. Nifty 500 (underperforming).",
-        "14-day RSI sits at 33.4 (neutral).",
+        "14-day RSI sits at 40.1 (neutral).",
         "Death Cross active since 2025-12-18."
       ]
     }
@@ -130,22 +130,22 @@
   "pros_and_cons": {
     "pros": [
       "High net profitability (28.0% TTM net margin).",
-      "Meaningful dividend yield (4.99%).",
-      "Analyst consensus mean target implies +22.4% upside."
+      "Meaningful dividend yield (4.94%).",
+      "Analyst consensus mean target implies +21.2% upside."
     ],
     "cons": [
       "Sluggish revenue growth (-8.3% YoY).",
       "Contracting earnings (-44.8% YoY).",
-      "Weak technical structure (Stage 4: Declining; -9.1% vs. 30-wk MA).",
+      "Weak technical structure (Stage 4: Declining; -8.2% vs. 30-wk MA).",
       "Lagging Nifty 500 over 6M (-20.7% relative).",
-      "Trailed Nifty 500 over 12M (-25.8% relative)."
+      "Trailed Nifty 500 over 12M (-25.9% relative)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 21.45,
+      "current": 21.67,
       "denominator": 37.33,
       "zone": "Cheap",
       "q10": 18.45,
@@ -161,7 +161,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 2.33,
+      "current": 2.36,
       "denominator": 343.25,
       "zone": "Cheap",
       "q10": 2.01,
@@ -177,7 +177,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 5.4,
+      "current": 5.46,
       "denominator": 148.29,
       "zone": "Cheap",
       "q10": 4.65,
@@ -718,13 +718,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 800.7
+        "close": 808.95
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 4.99,
+    "current_yield_pct": 4.94,
     "payout_ratio_pct": 107.12,
     "streak_years": 7,
     "cagr_3y_pct": 22.1,
@@ -2817,15 +2817,15 @@
       "date": "2027-01-01",
       "open": 806.25,
       "high": 814.75,
-      "low": 796.0,
-      "close": 800.7,
-      "volume": 232298,
-      "ma30w": 880.96,
-      "ma50d": 832.41,
-      "ma200d": 908.2,
-      "nifty_close": 25078.65,
-      "rs_norm": 62.76,
-      "nifty500_close": 23443.05
+      "low": 794.05,
+      "close": 808.95,
+      "volume": 259096,
+      "ma30w": 881.24,
+      "ma50d": 831.19,
+      "ma200d": 907.5,
+      "nifty_close": 25309.9,
+      "rs_norm": 62.83,
+      "nifty500_close": 23642.85
     }
   ],
   "ownership": {
@@ -2840,7 +2840,7 @@
   "annual_returns": {
     "prev_year_close": 1083.8206,
     "cur_year": 2026,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "years": [
       {
         "year": 2020,
@@ -2868,7 +2868,7 @@
       },
       {
         "year": 2026,
-        "pct": -26.12,
+        "pct": -25.36,
         "ytd": true
       }
     ]
