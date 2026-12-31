@@ -27,7 +27,7 @@ import {
   getStockHook,
   shortCompanyName,
 } from "@/lib/story";
-import type { StockDetail } from "@/lib/types";
+import type { StockDetail, ValuationBand } from "@/lib/types";
 
 const STEP_LABELS = [
   "Cover",
@@ -110,6 +110,34 @@ function fmtShortPct(pct: number): string {
 
 function fmtMultAxis(val: number): string {
   return `${val < 10 ? val.toFixed(1) : val.toFixed(0)}×`;
+}
+
+function estimateBandPercentile(val: number, b: ValuationBand): number {
+  const pts: [number, number][] = [
+    [b.q10, 10],
+    [b.q30, 30],
+    [b.q50, 50],
+    [b.q70, 70],
+    [b.q90, 90],
+  ];
+  if (val <= b.q10) {
+    const slope = (b.q30 - b.q10) / 20 || 1;
+    return Math.max(2, Math.round(10 - (b.q10 - val) / slope));
+  }
+  if (val >= b.q90) {
+    const slope = (b.q90 - b.q70) / 20 || 1;
+    return Math.min(98, Math.round(90 + (val - b.q90) / slope));
+  }
+  for (let i = 0; i < pts.length - 1; i++) {
+    const [x0, p0] = pts[i];
+    const [x1, p1] = pts[i + 1];
+    if (val >= x0 && val <= x1) {
+      const span = x1 - x0;
+      if (span <= 0) return p0;
+      return Math.round(p0 + ((val - x0) / span) * (p1 - p0));
+    }
+  }
+  return 50;
 }
 
 function buildLinearPath(pts: number[], w: number, h: number, padY = 10): string {
@@ -690,9 +718,6 @@ export function OnePagerSnapshot({
           <h2 className="font-display text-2xl sm:text-[30px] font-semibold tracking-[-0.025em] text-[var(--text-primary)]">
             Snapshot Slides
           </h2>
-          <p className="mt-1 text-xs sm:text-[13px] text-[var(--text-muted)]">
-            A calm 9-card visual brief ready to read or download.
-          </p>
         </div>
 
         <div className="hidden sm:flex items-center gap-1.5">
@@ -993,13 +1018,13 @@ export function OnePagerSnapshot({
         <article className={cardShell} style={gridBgStyle}>
           <StepperHeader activeLabel="Map" />
 
-          <div className="my-1.5 flex min-h-0 flex-1 flex-col justify-center gap-1.5 overflow-hidden">
+          <div className="my-1 flex min-h-0 flex-1 flex-col justify-between gap-1 overflow-hidden">
             <div className="shrink-0">
-              <h3 className="font-display text-[19px] sm:text-[22px] font-bold tracking-[-0.03em] text-[var(--text-primary)] leading-tight">
+              <h3 className="truncate font-display text-[17px] sm:text-[20px] font-bold tracking-[-0.03em] text-[var(--text-primary)] leading-tight">
                 Where {info.shortName} operates
               </h3>
               {footprint?.note && (
-                <p className="mt-0.5 text-[9.5px] sm:text-[10.5px] leading-[1.32] text-[var(--text-secondary)] line-clamp-2">
+                <p className="mt-0.5 text-[9.5px] sm:text-[10px] leading-[1.3] text-[var(--text-secondary)] line-clamp-2">
                   {footprint.note}
                 </p>
               )}
@@ -1011,20 +1036,22 @@ export function OnePagerSnapshot({
               const hqCoords = INDIA_HQ_CITIES[footprint.hqCity] ?? [130, 220];
               return (
                 <>
-                  <div className="flex w-full items-center justify-center">
+                  <div className="flex w-full flex-1 min-h-0 items-center justify-center">
                     <svg
-                      viewBox={`0 0 ${INDIA_MAP_VIEWBOX.width} ${INDIA_MAP_VIEWBOX.height}`}
-                      className="block w-[166px] sm:w-[178px] h-auto shrink-0"
+                      viewBox={`-3 -3 ${INDIA_MAP_VIEWBOX.width + 6} ${INDIA_MAP_VIEWBOX.height + 6}`}
+                      className="block w-[176px] sm:w-[194px] h-auto shrink-0"
                       role="img"
                       aria-label={`India map for ${info.shortName}`}
                     >
+                      {/* Crisp 1px light-grey outer international border silhouette (snapshots only; inner half covered by filled states) */}
                       <g
                         fill="none"
-                        stroke="var(--border-strong)"
-                        strokeWidth="1.2"
+                        stroke="color-mix(in srgb, var(--text-primary) 36%, var(--bg-canvas))"
+                        strokeWidth="3.6"
                         strokeLinejoin="round"
+                        strokeLinecap="round"
                       >
-                        {INDIA_STATES.map((st) => (
+                        {INDIA_STATES.filter((st) => st.code !== "LD").map((st) => (
                           <path key={`o-${st.code}-${st.name}`} d={st.d} />
                         ))}
                       </g>
@@ -1040,11 +1067,11 @@ export function OnePagerSnapshot({
                               isMain
                                 ? "var(--signal-bull)"
                                 : isSec
-                                  ? "color-mix(in srgb, var(--signal-bull) 36%, var(--bg-elevated))"
-                                  : "var(--bg-elevated)"
+                                  ? "color-mix(in srgb, var(--signal-bull) 44%, var(--bg-canvas))"
+                                  : "color-mix(in srgb, var(--text-primary) 13%, var(--bg-canvas))"
                             }
                             stroke="var(--bg-canvas)"
-                            strokeWidth={isMain ? 0.9 : 0.6}
+                            strokeWidth={isMain ? 1.15 : 0.85}
                             strokeLinejoin="round"
                           />
                         );
@@ -1054,7 +1081,7 @@ export function OnePagerSnapshot({
                           d="M 0 0 C -2 -4.5 -8.5 -10.5 -8.5 -16 A 8.5 8.5 0 1 1 8.5 -16 C 8.5 -10.5 2 -4.5 0 0 Z"
                           fill="#ef4444"
                           stroke="var(--bg-canvas)"
-                          strokeWidth="1.2"
+                          strokeWidth="1.4"
                         />
                         <circle cx="0" cy="-16" r="3" fill="#ffffff" />
                       </g>
@@ -1071,7 +1098,7 @@ export function OnePagerSnapshot({
                         className="h-2 w-2 shrink-0 rounded-[2px]"
                         style={{
                           backgroundColor:
-                            "color-mix(in srgb, var(--signal-bull) 38%, var(--bg-elevated))",
+                            "color-mix(in srgb, var(--signal-bull) 44%, var(--bg-canvas))",
                         }}
                       />
                       Smaller Hub
@@ -1118,75 +1145,106 @@ export function OnePagerSnapshot({
               )}
             </div>
 
-            {info.displayRevSegments.length > 0 ? (
-              <div className={`${subCard} flex flex-1 flex-col justify-between p-2.5 sm:p-3.5 gap-2.5`}>
-                {/* Horizontal proportional bar */}
-                <div className="flex h-6 sm:h-7 w-full shrink-0 overflow-hidden rounded-[6px] gap-[2px]">
-                  {info.displayRevSegments.map((seg) => (
-                    <div
-                      key={seg.key}
-                      style={{
-                        flexGrow: seg.flexGrow,
-                        flexBasis: 0,
-                        backgroundColor: seg.color,
-                      }}
-                      className="flex items-center justify-center px-1"
-                    >
-                      {seg.pct >= 13 && (
-                        <span
-                          className={`font-mono text-[9px] sm:text-[10px] font-bold tabular-nums leading-none ${seg.textClass}`}
-                        >
-                          {seg.pct.toFixed(0)}%
-                        </span>
-                      )}
-                    </div>
-                  ))}
-                </div>
+            {info.displayRevSegments.length > 0 ? (() => {
+              const topSegs = info.displayRevSegments.filter((s) => s.key !== "profit");
+              const profitSeg = info.displayRevSegments.find((s) => s.key === "profit");
 
-                {/* Clean 5-row max breakdown (zero wrapping, zero clipping) */}
-                <div className="flex flex-1 flex-col justify-between divide-y divide-[var(--border-subtle)]">
-                  {info.displayRevSegments.map((seg) => {
-                    const isProfit = seg.key === "profit";
-                    return (
-                      <div
-                        key={seg.key}
-                        className="flex items-center justify-between gap-2 py-1 sm:py-1.5"
-                      >
-                        <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
-                          <span
-                            className="h-2.5 w-2.5 shrink-0 rounded-[2px]"
-                            style={{ backgroundColor: seg.color }}
-                          />
-                          <span
-                            className={`text-[10px] sm:text-[11.5px] whitespace-nowrap ${
-                              isProfit
-                                ? "font-bold text-[var(--signal-bull)]"
-                                : "truncate font-medium text-[var(--text-secondary)]"
-                            }`}
-                          >
-                            {isProfit ? "Profit" : seg.label}
-                          </span>
-                        </div>
-                        <div className="flex shrink-0 items-baseline gap-2 sm:gap-2.5 font-mono tabular-nums whitespace-nowrap">
-                          <span
-                            className={`text-[10.5px] sm:text-[12px] font-bold ${
-                              isProfit
-                                ? "text-[var(--signal-bull)]"
-                                : "text-[var(--text-primary)]"
-                            }`}
-                          >
-                            {seg.pct.toFixed(1)}%
-                          </span>
-                          <span className="text-[9px] sm:text-[10px] text-[var(--text-muted)]">
-                            {fmtCompactMcap(seg.amountCr)}
-                          </span>
-                        </div>
-                      </div>
-                    );
-                  })}
+              const renderCard = (seg: (typeof info.displayRevSegments)[number]) => (
+                <div
+                  key={seg.key}
+                  className="flex w-full items-center justify-end gap-2 rounded-[6px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-right"
+                >
+                  <div className="min-w-0">
+                    <p className="text-[10.5px] sm:text-[11.5px] font-semibold text-[var(--text-primary)] leading-tight truncate">
+                      {seg.label}
+                    </p>
+                    <p className="mt-0.5 text-[8px] sm:text-[8.5px] text-[var(--text-muted)] leading-tight truncate">
+                      {seg.note}
+                    </p>
+                  </div>
+                  <span
+                    className="h-2.5 w-2.5 shrink-0 rounded-[2px]"
+                    style={{ backgroundColor: seg.color }}
+                  />
                 </div>
-              </div>
-            ) : (
+              );
+
+              return (
+                <div className="flex flex-1 min-h-0 flex-col gap-1.5">
+                  <div className="grid flex-1 min-h-0 grid-cols-[94px_minmax(0,1fr)] sm:grid-cols-[112px_minmax(0,1fr)] gap-x-2.5 sm:gap-x-3 gap-y-1.5 items-stretch">
+                    {/* Row 1, Col 1: Vertical expense bar stack */}
+                    {topSegs.length > 0 && (
+                      <div className="flex h-full min-h-0 w-full flex-col gap-[2px] overflow-hidden rounded-t-[6px]">
+                        {topSegs.map((seg) => (
+                          <div
+                            key={seg.key}
+                            style={{
+                              flexGrow: seg.flexGrow,
+                              flexBasis: 0,
+                              backgroundColor: seg.color,
+                            }}
+                            className="flex min-h-[18px] sm:min-h-[22px] w-full items-center justify-center px-1"
+                          >
+                            <span
+                              className={`font-display text-[10px] sm:text-[11.5px] font-bold leading-none tabular-nums whitespace-nowrap ${seg.textClass}`}
+                            >
+                              {seg.pct.toFixed(1)}%
+                            </span>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+
+                    {/* Row 1, Col 2: Right-aligned expense detail cards */}
+                    {topSegs.length > 0 && (
+                      <div className="flex h-full min-h-0 min-w-0 flex-col justify-between gap-1.5">
+                        {topSegs.map(renderCard)}
+                      </div>
+                    )}
+
+                    {/* Row 2, Col 1: Net Profit vertical block */}
+                    {profitSeg && (
+                      <div
+                        style={{
+                          backgroundColor: profitSeg.color,
+                          minHeight: `${Math.max(40, Math.min(64, Math.round(profitSeg.pct * 1.9)))}px`,
+                        }}
+                        className="flex w-full flex-col items-center justify-center rounded-b-[6px] px-1 py-1.5"
+                      >
+                        <span
+                          className={`font-display text-[11px] sm:text-[12.5px] font-bold leading-none tabular-nums whitespace-nowrap ${profitSeg.textClass}`}
+                        >
+                          {profitSeg.pct.toFixed(1)}%
+                        </span>
+                        <span
+                          className={`mt-0.5 text-[8.5px] sm:text-[9.5px] font-bold leading-none whitespace-nowrap ${profitSeg.textClass}`}
+                        >
+                          Profit
+                        </span>
+                      </div>
+                    )}
+
+                    {/* Row 2, Col 2: Net Profit detail card */}
+                    {profitSeg && (
+                      <div className="flex min-w-0 items-center">
+                        {renderCard(profitSeg)}
+                      </div>
+                    )}
+                  </div>
+
+                  {info.revenueSplit && !info.revenueSplit.isProfit && (
+                    <div className="flex shrink-0 items-center justify-between gap-2 rounded-[6px] border border-[#ef4444]/40 bg-[#ef4444]/10 px-2.5 py-1 text-[9.5px]">
+                      <span className="font-semibold text-[var(--signal-bear)]">
+                        Net Loss: −{info.revenueSplit.lossPct.toFixed(1)}%
+                      </span>
+                      <span className="font-mono tabular-nums text-[var(--text-secondary)]">
+                        {fmtCompactMcap(info.revenueSplit.netCr)}
+                      </span>
+                    </div>
+                  )}
+                </div>
+              );
+            })() : (
               <div className={`${subCard} flex flex-1 items-center justify-center p-4 text-xs text-[var(--text-muted)]`}>
                 Revenue split unavailable.
               </div>
@@ -1266,11 +1324,15 @@ export function OnePagerSnapshot({
                   </svg>
                 )}
                 <div className="mt-1 flex items-center justify-between gap-1 font-mono text-[7px] sm:text-[8px] text-[var(--text-muted)]">
-                  <span className="whitespace-nowrap">{info.firstYear ?? ""}</span>
+                  <span className="whitespace-nowrap">
+                    {info.firstYear && info.lastYear && info.firstYear !== info.lastYear
+                      ? `${info.firstYear}–${info.lastYear}`
+                      : (info.lastYear ?? info.firstYear ?? "")}
+                  </span>
                   <span className="whitespace-nowrap font-semibold text-[var(--text-secondary)]">
                     {info.revGrowth !== null
                       ? `${info.revGrowth > 0 ? "+" : ""}${info.revGrowth.toFixed(1)}% YoY`
-                      : info.lastYear ?? ""}
+                      : ""}
                   </span>
                 </div>
               </div>
@@ -1336,9 +1398,13 @@ export function OnePagerSnapshot({
                   </svg>
                 )}
                 <div className="mt-1 flex items-center justify-between gap-1 font-mono text-[7px] sm:text-[8px] text-[var(--text-muted)]">
-                  <span className="whitespace-nowrap">{info.firstYear ?? ""}</span>
+                  <span className="whitespace-nowrap">
+                    {info.firstYear && info.lastYear && info.firstYear !== info.lastYear
+                      ? `${info.firstYear}–${info.lastYear}`
+                      : (info.lastYear ?? info.firstYear ?? "")}
+                  </span>
                   <span className="whitespace-nowrap font-semibold text-[var(--text-secondary)]">
-                    {info.margin !== null ? `${info.margin.toFixed(1)}% margin` : info.lastYear ?? ""}
+                    {info.margin !== null ? `${info.margin.toFixed(1)}% margin` : ""}
                   </span>
                 </div>
               </div>
@@ -1608,25 +1674,45 @@ export function OnePagerSnapshot({
               </div>
 
               {info.pe !== null && info.peBand ? (() => {
-                const maxScale = Math.max(info.pe, info.peBand.q90, info.peBand.q50 * 1.4, 1);
-                const curW = Math.min(100, (info.pe / maxScale) * 100);
-                const medX = Math.min(96, (info.peBand.q50 / maxScale) * 100);
-                const belowMed = info.pe <= info.peBand.q50;
+                const peTrackPos = Math.max(
+                  4,
+                  Math.min(96, estimateBandPercentile(info.pe, info.peBand))
+                );
                 return (
-                  <div className="relative pt-1">
-                    <div className="h-2 w-full rounded-full bg-[var(--bg-elevated)] overflow-hidden">
+                  <div className="rounded-[8px] border border-[var(--border-subtle)] bg-[var(--bg-canvas)]/60 px-3 py-2.5">
+                    <div className="relative h-2 rounded-full">
                       <div
-                        className="h-full rounded-full"
+                        className="h-full w-full rounded-full"
                         style={{
-                          width: `${curW}%`,
-                          backgroundColor: belowMed ? "var(--signal-bull)" : "#eab308",
+                          background:
+                            "linear-gradient(90deg, #43B36A 0%, #D9AD45 50%, #E05252 100%)",
                         }}
                       />
+                      <div
+                        className="pointer-events-none absolute top-1/2 -translate-x-1/2 -translate-y-1/2"
+                        style={{ left: `${peTrackPos}%` }}
+                      >
+                        <span className="block h-4 w-4 rounded-full bg-[var(--text-primary)] ring-2 ring-[var(--bg-surface)]" />
+                      </div>
                     </div>
-                    <span
-                      style={{ left: `${medX}%` }}
-                      className="absolute top-0 h-3.5 w-[2px] -translate-x-1/2 rounded-full bg-[var(--text-primary)]"
-                    />
+
+                    <div className="mt-2 grid grid-cols-5 text-[8px] sm:text-[9px] font-mono tabular-nums text-[var(--text-muted)]">
+                      <div className="text-left text-[var(--text-secondary)] font-medium whitespace-nowrap">
+                        {info.peBand.q10.toFixed(1)}×
+                      </div>
+                      <div className="text-center text-[var(--text-secondary)] font-medium whitespace-nowrap">
+                        {info.peBand.q30.toFixed(1)}×
+                      </div>
+                      <div className="text-center text-[var(--text-primary)] font-bold whitespace-nowrap">
+                        {info.peBand.q50.toFixed(1)}×
+                      </div>
+                      <div className="text-center text-[var(--text-secondary)] font-medium whitespace-nowrap">
+                        {info.peBand.q70.toFixed(1)}×
+                      </div>
+                      <div className="text-right text-[var(--text-secondary)] font-medium whitespace-nowrap">
+                        {info.peBand.q90.toFixed(1)}×
+                      </div>
+                    </div>
                   </div>
                 );
               })() : null}
@@ -2144,10 +2230,10 @@ export function OnePagerSnapshot({
           )}
           <span>
             {downloading
-              ? "Preparing 9 PNGs..."
+              ? "Preparing slides..."
               : downloaded
-                ? "Saved all 9 slides"
-                : "Download all 9 slides"}
+                ? "Saved all slides"
+                : "Download all slides"}
           </span>
         </button>
       </div>

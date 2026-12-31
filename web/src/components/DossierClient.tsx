@@ -587,6 +587,7 @@ export function DossierClient({
         <EditorialLifecyclePanel
           companyName={shortName}
           lifecycle={stage_analysis.lifecycle}
+          dividendYieldPct={market.dividend_yield_pct}
         />
 
         {/* Weinstein Price Wave + RSI Dial + Nifty Alpha */}
@@ -952,9 +953,11 @@ function Kpi({ label, value, sub }: { label: string; value: string; sub: string 
 function EditorialLifecyclePanel({
   companyName,
   lifecycle,
+  dividendYieldPct,
 }: {
   companyName: string;
   lifecycle: StockDetail["stage_analysis"]["lifecycle"];
+  dividendYieldPct?: number | null;
 }) {
   const phaseNum =
     lifecycle.phase_number ?? Math.max(1, LIFECYCLE_STAGES.indexOf(lifecycle.stage) + 1);
@@ -1029,7 +1032,7 @@ function EditorialLifecyclePanel({
             Net {fmtPct(mu.profit_margin_pct)}
           </span>
           <span className="rounded-full bg-[var(--bg-elevated)] border border-[var(--border-subtle)] px-2.5 py-0.5 text-[var(--text-secondary)]">
-            Yield {fmtPct(mu.dividend_yield_pct, false, 2)}
+            Yield {fmtPct(dividendYieldPct ?? mu.dividend_yield_pct, false, 2)}
           </span>
         </div>
 

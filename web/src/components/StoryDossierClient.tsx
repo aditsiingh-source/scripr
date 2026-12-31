@@ -464,13 +464,16 @@ export function StoryDossierClient({
         {(() => {
           const lc = stock.stage_analysis.lifecycle;
           const m = lc.metrics_used;
-          const revVal = m.revenue_growth_yoy_pct ?? stock.health.revenue_growth_yoy_pct;
+          const revVal = stock.health.revenue_growth_yoy_pct ?? m.revenue_growth_yoy_pct;
           const revGrowing = revVal !== null && revVal > 0;
-          const profMargin = m.profit_margin_pct ?? stock.health.profit_margin_pct;
+          const profMargin = stock.health.profit_margin_pct ?? m.profit_margin_pct;
           const latestAnnualProf = annualBars.length > 0 ? annualBars[annualBars.length - 1].profit : null;
           const isProfitable =
             (profMargin !== null && profMargin > 0) || (latestAnnualProf !== null && latestAnnualProf > 0);
-          const divYield = m.dividend_yield_pct ?? stock.market.dividend_yield_pct;
+          const divYield =
+            stock.market.dividend_yield_pct ??
+            stock.dividends?.current_yield_pct ??
+            m.dividend_yield_pct;
           const returningCap = divYield !== null && divYield > 0;
 
           const PHASE_META: { num: number; key: string; short: string; label: string; desc: string }[] = [
@@ -993,9 +996,14 @@ export function StoryDossierClient({
                     Dividend:
                   </p>
                   <p className="mt-2 font-display hero-tight text-4xl font-semibold text-[var(--text-primary)] tabular-nums">
-                    {stock.dividends.current_yield_pct !== null
-                      ? fmtPct(stock.dividends.current_yield_pct, false, 2)
-                      : "—"}
+                    {(() => {
+                      const liveYield =
+                        stock.market.dividend_yield_pct ??
+                        stock.dividends.current_yield_pct;
+                      return liveYield !== null
+                        ? fmtPct(liveYield, false, 2)
+                        : "—";
+                    })()}
                   </p>
                 </div>
 

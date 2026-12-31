@@ -1177,6 +1177,9 @@ def update_stock_prices_only(
         market["dividend_yield_pct"] = scaled_yield
         if dividends:
             dividends["current_yield_pct"] = scaled_yield
+        lc_metrics = (d.get("stage_analysis") or {}).get("lifecycle", {}).get("metrics_used")
+        if isinstance(lc_metrics, dict):
+            lc_metrics["dividend_yield_pct"] = scaled_yield
 
     rev_per_share = (ttm_rev / shares_cr) if (ttm_rev and shares_cr and shares_cr > 0) else None
     weinstein, price_history_weekly, valuation_bands = compute_technicals_and_weekly(
