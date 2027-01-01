@@ -92,9 +92,18 @@ export default function AboutPage() {
 
       {/* Editorial Hero */}
       <header className="mb-12 border-b border-[var(--border-subtle)] pb-10">
-        <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[var(--text-muted)]">
-          About scripr.in
-        </p>
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] uppercase tracking-[0.18em] text-[var(--text-muted)]">
+          <span>About scripr.in</span>
+          <span aria-hidden="true">·</span>
+          <a
+            href="https://x.com/aditsrao"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="normal-case tracking-normal text-[12px] text-[var(--text-secondary)] hover:text-[var(--text-primary)] underline decoration-[var(--border-strong)] underline-offset-4 transition-colors"
+          >
+            Made by @aditsrao
+          </a>
+        </div>
         <h1 className="mt-3 font-display text-[clamp(32px,6vw,52px)] font-semibold tracking-[-0.04em] leading-[1.03] text-[var(--text-primary)]">
           Fundamental analysis made for the clarity of your mind.
         </h1>
