@@ -14,28 +14,28 @@
     "website": "https://choiceindia.com",
     "employees": 5258,
     "business_summary": "Choice International Limited, together with its subsidiaries, provides various financial services in India. It operates through Broking & Distribution Services, Advisory Services, and NBFC Services segments. The company offers equity broking; wealth management, such as asset allocation, risk management, investment products, and estate planning; health, life, commercial, and vehicle insurance; solar, business, and vehicle loans, as well as loans against securities; and corporate advisory services, including investment and merchant banking, corporate finance, and IPO readiness services. It also provides business and transaction advisory; taxation; governance, risk, and compliance; corporate services; and research and survey, bid process management, policy formation and advisory, and monitoring and evaluation services. In addition, the company offers direct, indirect, and international taxation services; insurance and mutual fund distribution; and management consulting services, as well as operates Choice FinX trading app. The company was incorporated in 1993 and is based in Mumbai, India.",
-    "fetched_at": "2026-12-31T15:23:23.136982+00:00",
+    "fetched_at": "2027-01-01T18:27:27.144506+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-31"
+    "price_as_of": "2027-01-01"
   },
   "market": {
-    "current_price": 363.85,
-    "previous_close": 364.15,
-    "market_cap_cr": 16249.54,
+    "current_price": 360.4,
+    "previous_close": 363.85,
+    "market_cap_cr": 16095.46,
     "enterprise_value_cr": 16521.81,
     "shares_outstanding_cr": 44.66,
     "fifty_two_week_high": 430.25,
     "fifty_two_week_low": 284.35,
-    "pct_from_52w_high": -15.43,
-    "pct_from_52w_low": 27.96,
+    "pct_from_52w_high": -16.23,
+    "pct_from_52w_low": 26.75,
     "beta": -0.26,
-    "trailing_pe": 61.15,
-    "forward_pe": 24.21,
-    "price_to_book": 8.66,
-    "price_to_sales": 12.57,
+    "trailing_pe": 60.57,
+    "forward_pe": 23.98,
+    "price_to_book": 8.58,
+    "price_to_sales": 12.45,
     "ev_to_ebitda": null,
     "ev_to_revenue": 12.78,
     "dividend_yield_pct": 0.0,
@@ -98,31 +98,31 @@
       "stage_number": 3,
       "sub_stage": "Pullback Testing MA",
       "ma_period_primary": "30-week",
-      "price": 363.85,
-      "ma30w": 380.02,
-      "ma30w_pct_diff": -4.26,
-      "ma30w_slope_4w_pct": 1.48,
-      "ma50d": 372.96,
-      "ma50d_pct_diff": -2.44,
-      "ma200d": 366.28,
-      "ma200d_pct_diff": -0.66,
-      "rsi14": 36.8,
+      "price": 360.4,
+      "ma30w": 379.91,
+      "ma30w_pct_diff": -5.14,
+      "ma30w_slope_4w_pct": 1.46,
+      "ma50d": 372.83,
+      "ma50d_pct_diff": -3.33,
+      "ma200d": 366.42,
+      "ma200d_pct_diff": -1.64,
+      "rsi14": 34.2,
       "cross_status": "Golden Cross",
       "cross_since": "2026-08-04",
       "fifty_two_week_high": 430.25,
       "fifty_two_week_low": 284.35,
-      "pct_from_52w_high": -15.43,
-      "pct_from_52w_low": 27.96,
-      "rs_3m_vs_nifty_pct": -6.08,
-      "rs_6m_vs_nifty_pct": -14.11,
-      "rs_12m_vs_nifty_pct": -12.03,
-      "volume_ratio_20w": 0.67,
+      "pct_from_52w_high": -16.23,
+      "pct_from_52w_low": 26.75,
+      "rs_3m_vs_nifty_pct": -6.91,
+      "rs_6m_vs_nifty_pct": -14.81,
+      "rs_12m_vs_nifty_pct": -12.74,
+      "volume_ratio_20w": 0.58,
       "breakout_level": 430.25,
-      "support_level": 366.28,
+      "support_level": 366.42,
       "reasoning": [
-        "Price slipped -4.3% below a still-rising 30-week MA (+1.48%).",
-        "6M relative return is -14.1% vs. Nifty 500 (underperforming).",
-        "14-day RSI sits at 36.8 (neutral).",
+        "Price slipped -5.1% below a still-rising 30-week MA (+1.46%).",
+        "6M relative return is -14.8% vs. Nifty 500 (underperforming).",
+        "14-day RSI sits at 34.2 (neutral).",
         "Golden Cross active since 2026-08-04."
       ]
     }
@@ -135,18 +135,18 @@
       "High net profitability (19.7% TTM net margin)."
     ],
     "cons": [
-      "Rich trailing valuation (61.1x P/E) leaves less margin of safety.",
-      "Elevated bank/financial valuation (8.66x P/B).",
+      "Rich trailing valuation (60.6x P/E) leaves less margin of safety.",
+      "Elevated bank/financial valuation (8.58x P/B).",
       "Price action shows Stage 3 topping/consolidation around the 30-week MA.",
-      "Lagging Nifty 500 over 6M (-14.1% relative).",
-      "Trailed Nifty 500 over 12M (-12.0% relative)."
+      "Lagging Nifty 500 over 6M (-14.8% relative).",
+      "Trailed Nifty 500 over 12M (-12.7% relative)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 61.15,
+      "current": 60.57,
       "denominator": 5.95,
       "zone": "Rich",
       "q10": 9.83,
@@ -162,7 +162,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 8.66,
+      "current": 8.58,
       "denominator": 42.02,
       "zone": "Rich",
       "q10": 1.39,
@@ -178,7 +178,7 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 12.57,
+      "current": 12.45,
       "denominator": 28.95,
       "zone": "Rich",
       "q10": 2.02,
@@ -691,7 +691,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 363.85
+        "close": 360.4
       }
     ]
   },
@@ -2756,15 +2756,15 @@
       "date": "2027-01-01",
       "open": 365.95,
       "high": 370.8,
-      "low": 357.35,
-      "close": 363.85,
-      "volume": 2683699,
-      "ma30w": 380.02,
-      "ma50d": 372.96,
-      "ma200d": 366.28,
-      "nifty_close": 25309.9,
-      "rs_norm": 128.91,
-      "nifty500_close": 23642.85
+      "low": 357.05,
+      "close": 360.4,
+      "volume": 2951749,
+      "ma30w": 379.91,
+      "ma50d": 372.83,
+      "ma200d": 366.42,
+      "nifty_close": 25275.5,
+      "rs_norm": 127.86,
+      "nifty500_close": 23613.1
     }
   ],
   "ownership": {
@@ -2777,9 +2777,9 @@
     "others_pct": 0.0
   },
   "annual_returns": {
-    "prev_year_close": 425.15,
-    "cur_year": 2026,
-    "as_of": "2026-12-31",
+    "prev_year_close": 363.85,
+    "cur_year": 2027,
+    "as_of": "2027-01-01",
     "years": [
       {
         "year": 2022,
@@ -2799,7 +2799,11 @@
       },
       {
         "year": 2026,
-        "pct": -14.42,
+        "pct": -14.42
+      },
+      {
+        "year": 2027,
+        "pct": -0.95,
         "ytd": true
       }
     ]

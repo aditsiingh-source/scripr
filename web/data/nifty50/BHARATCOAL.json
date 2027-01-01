@@ -14,27 +14,27 @@
     "website": "https://bcclweb.in",
     "employees": 30361,
     "business_summary": "Bharat Coking Coal Limited produces and sells coal in India. The company offers coking coal, non-coking coal, and washed coking and power coal products, as well as rejects and slurries. Its products are used in power, steel, cement, fertilizer, and glass manufacturing applications. The company serves the power and non-power sectors. The company was incorporated in 1972 and is based in Dhanbad, India. Bharat Coking Coal Limited operates as a subsidiary of Coal India Limited.",
-    "fetched_at": "2026-12-31T15:23:19.840046+00:00",
+    "fetched_at": "2027-01-01T18:27:26.135581+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-31"
+    "price_as_of": "2027-01-01"
   },
   "market": {
-    "current_price": 27.19,
-    "previous_close": 27.38,
+    "current_price": 29.33,
+    "previous_close": 27.19,
     "market_cap_cr": null,
     "enterprise_value_cr": 14208.04,
     "shares_outstanding_cr": null,
     "fifty_two_week_high": 45.09,
     "fifty_two_week_low": 26.42,
-    "pct_from_52w_high": -39.7,
-    "pct_from_52w_low": 2.91,
+    "pct_from_52w_high": -34.95,
+    "pct_from_52w_low": 11.01,
     "beta": null,
-    "trailing_pe": 209.15,
+    "trailing_pe": 225.62,
     "forward_pe": null,
-    "price_to_book": 2.14,
+    "price_to_book": 2.31,
     "price_to_sales": null,
     "ev_to_ebitda": -12.04,
     "ev_to_revenue": 0.98,
@@ -97,31 +97,31 @@
       "stage_number": 4,
       "sub_stage": "Deep Downtrend",
       "ma_period_primary": "30-week",
-      "price": 27.19,
-      "ma30w": 33.14,
-      "ma30w_pct_diff": -17.95,
-      "ma30w_slope_4w_pct": -4.19,
-      "ma50d": 30.17,
-      "ma50d_pct_diff": -9.88,
-      "ma200d": 33.79,
-      "ma200d_pct_diff": -19.53,
-      "rsi14": 27.7,
+      "price": 29.33,
+      "ma30w": 33.21,
+      "ma30w_pct_diff": -11.68,
+      "ma30w_slope_4w_pct": -3.99,
+      "ma50d": 30.13,
+      "ma50d_pct_diff": -2.66,
+      "ma200d": 33.77,
+      "ma200d_pct_diff": -13.15,
+      "rsi14": 50.3,
       "cross_status": "Death Cross",
       "cross_since": "2026-11-11",
       "fifty_two_week_high": 45.09,
       "fifty_two_week_low": 26.42,
-      "pct_from_52w_high": -39.7,
-      "pct_from_52w_low": 2.91,
-      "rs_3m_vs_nifty_pct": -20.75,
-      "rs_6m_vs_nifty_pct": -28.87,
+      "pct_from_52w_high": -34.95,
+      "pct_from_52w_low": 11.01,
+      "rs_3m_vs_nifty_pct": -13.74,
+      "rs_6m_vs_nifty_pct": -23.05,
       "rs_12m_vs_nifty_pct": null,
-      "volume_ratio_20w": 3.69,
+      "volume_ratio_20w": 2.48,
       "breakout_level": 45.09,
-      "support_level": 33.79,
+      "support_level": 33.77,
       "reasoning": [
-        "Price is -17.9% below a falling 30-week MA (-4.19% 4-wk slope).",
-        "6M relative return is -28.9% vs. Nifty 500 (underperforming).",
-        "14-day RSI sits at 27.7 (oversold).",
+        "Price is -11.7% below a falling 30-week MA (-3.99% 4-wk slope).",
+        "6M relative return is -23.1% vs. Nifty 500 (underperforming).",
+        "14-day RSI sits at 50.3 (neutral).",
         "Death Cross active since 2026-11-11."
       ]
     }
@@ -134,7 +134,7 @@
       "Muted capital efficiency (ROE 1.1%).",
       "Sluggish revenue growth (-14.3% YoY).",
       "Contracting earnings (-89.7% YoY).",
-      "Rich trailing valuation (209.2x P/E) leaves less margin of safety.",
+      "Rich trailing valuation (225.6x P/E) leaves less margin of safety.",
       "Thin TTM net profit margin (0.4%)."
     ]
   },
@@ -142,7 +142,7 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 209.15,
+      "current": 225.62,
       "denominator": 0.13,
       "zone": "Cheap",
       "q10": 229.75,
@@ -158,7 +158,7 @@
     },
     "pb": {
       "label": "Price / Book",
-      "current": 2.14,
+      "current": 2.31,
       "denominator": 12.71,
       "zone": "Cheap",
       "q10": 2.35,
@@ -276,7 +276,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 27.19
+        "close": 29.33
       }
     ]
   },
@@ -1218,16 +1218,16 @@
     {
       "date": "2027-01-01",
       "open": 28.5,
-      "high": 28.6,
+      "high": 30.15,
       "low": 26.42,
-      "close": 27.19,
-      "volume": 20771430,
-      "ma30w": 33.14,
-      "ma50d": 30.17,
-      "ma200d": 33.79,
-      "nifty_close": 25309.9,
-      "rs_norm": 73.62,
-      "nifty500_close": 23642.85
+      "close": 29.33,
+      "volume": 80628567,
+      "ma30w": 33.21,
+      "ma50d": 30.13,
+      "ma200d": 33.77,
+      "nifty_close": 25275.5,
+      "rs_norm": 79.53,
+      "nifty500_close": 23613.1
     }
   ],
   "ownership": {
@@ -1242,7 +1242,7 @@
   "annual_returns": {
     "prev_year_close": 28.24,
     "cur_year": 2027,
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "years": [
       {
         "year": 2026,
@@ -1256,6 +1256,11 @@
       {
         "year": 2026,
         "pct": -3.72,
+        "ytd": true
+      },
+      {
+        "year": 2027,
+        "pct": 3.86,
         "ytd": true
       }
     ]

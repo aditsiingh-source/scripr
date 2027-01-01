@@ -14,30 +14,30 @@
     "website": "https://www.vedantapower.com",
     "employees": null,
     "business_summary": "Vedanta Power Limited builds, owns, and operates a coal based thermal power plant in Punjab. Vedanta Power Limited was formerly known as Talwandi Sabo Power Limited and changed its name to Vedanta Power Limited in June 2026. The company was incorporated in 2007 and is based in Mumbai, India. Vedanta Power Limited operates independently of Vedanta Limited as of May 1, 2026. As of November 25, 2026, Vedanta Power Limited operates as a subsidiary of Power Finance Corporation Limited.",
-    "fetched_at": "2026-12-31T15:23:51.746971+00:00",
+    "fetched_at": "2027-01-01T18:27:36.900092+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-31"
+    "price_as_of": "2027-01-01"
   },
   "market": {
-    "current_price": 33.39,
-    "previous_close": 32.37,
-    "market_cap_cr": 13036.12,
-    "enterprise_value_cr": 20572.12,
+    "current_price": 34.83,
+    "previous_close": 33.39,
+    "market_cap_cr": 13598.33,
+    "enterprise_value_cr": 21134.33,
     "shares_outstanding_cr": 390.42,
     "fifty_two_week_high": 49.88,
     "fifty_two_week_low": 27.5,
-    "pct_from_52w_high": -33.06,
-    "pct_from_52w_low": 21.42,
+    "pct_from_52w_high": -30.17,
+    "pct_from_52w_low": 26.65,
     "beta": null,
     "trailing_pe": null,
     "forward_pe": null,
-    "price_to_book": 1.0,
-    "price_to_sales": 1.37,
-    "ev_to_ebitda": 19.27,
-    "ev_to_revenue": 2.16,
+    "price_to_book": 1.04,
+    "price_to_sales": 1.43,
+    "ev_to_ebitda": 19.8,
+    "ev_to_revenue": 2.22,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": null,
     "trailing_eps": -1.09,
@@ -98,29 +98,29 @@
       "stage_number": null,
       "sub_stage": "",
       "ma_period_primary": "30-week",
-      "price": 33.39,
+      "price": 34.83,
       "ma30w": null,
       "ma30w_pct_diff": null,
       "ma30w_slope_4w_pct": null,
-      "ma50d": 33.37,
-      "ma50d_pct_diff": 0.06,
+      "ma50d": 33.43,
+      "ma50d_pct_diff": 4.19,
       "ma200d": null,
       "ma200d_pct_diff": null,
-      "rsi14": 51.0,
+      "rsi14": 59.6,
       "cross_status": "N/A",
       "cross_since": null,
       "fifty_two_week_high": 49.88,
       "fifty_two_week_low": 27.5,
-      "pct_from_52w_high": -33.06,
-      "pct_from_52w_low": 21.42,
-      "rs_3m_vs_nifty_pct": -2.42,
-      "rs_6m_vs_nifty_pct": -21.44,
+      "pct_from_52w_high": -30.17,
+      "pct_from_52w_low": 26.65,
+      "rs_3m_vs_nifty_pct": 2.27,
+      "rs_6m_vs_nifty_pct": -17.87,
       "rs_12m_vs_nifty_pct": null,
-      "volume_ratio_20w": 0.43,
+      "volume_ratio_20w": 0.79,
       "breakout_level": 49.88,
       "support_level": null,
       "reasoning": [
-        "6M relative return is -21.4% vs. Nifty 500 (underperforming)."
+        "6M relative return is -17.9% vs. Nifty 500 (underperforming)."
       ]
     }
   },
@@ -132,8 +132,8 @@
     "cons": [
       "Muted capital efficiency (ROE 0.9%).",
       "Thin TTM net profit margin (0.6%).",
-      "Lagging Nifty 500 over 6M (-21.4% relative).",
-      "Trading 33.1% below its 52-week high (overhead supply)."
+      "Lagging Nifty 500 over 6M (-17.9% relative).",
+      "Trading 30.2% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
@@ -200,7 +200,7 @@
       },
       {
         "date": "2027-01-01",
-        "close": 33.39
+        "close": 34.83
       }
     ]
   },
@@ -833,16 +833,16 @@
     {
       "date": "2027-01-01",
       "open": 31.25,
-      "high": 33.65,
+      "high": 35.14,
       "low": 30.53,
-      "close": 33.39,
-      "volume": 64874663,
+      "close": 34.83,
+      "volume": 88451076,
       "ma30w": null,
-      "ma50d": 33.37,
+      "ma50d": 33.43,
       "ma200d": null,
-      "nifty_close": 25309.9,
-      "rs_norm": 77.21,
-      "nifty500_close": 23642.85
+      "nifty_close": 25275.5,
+      "rs_norm": 80.65,
+      "nifty500_close": 23613.1
     }
   ],
   "ownership": {
@@ -857,7 +857,7 @@
   "annual_returns": {
     "prev_year_close": 32.87,
     "cur_year": 2027,
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "years": [
       {
         "year": 2026,
@@ -871,6 +871,11 @@
       {
         "year": 2026,
         "pct": 1.58,
+        "ytd": true
+      },
+      {
+        "year": 2027,
+        "pct": 5.96,
         "ytd": true
       }
     ]

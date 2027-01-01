@@ -14,31 +14,31 @@
     "website": "https://www.ajantapharma.com",
     "employees": 10421,
     "business_summary": "Ajanta Pharma Limited, together with its subsidiaries, a pharmaceutical formulation company engages in the development, manufacture, and marketing of specialty pharmaceutical finished dosages. The company offers chronic and acute therapies; branded generic products; and a range of dosage forms, including tablets, capsules, eye drops, dry powder suspension, injectables, inhalers, ointments, creams, and liquids. It also serves various therapeutic areas comprising cardiology, dermatology, ophthalmology, gynaecology, nephrology, and pain management. The company operates in India, Africa, Asia, the United States, and internationally. Ajanta Pharma Limited was founded in 1973 and is headquartered in Mumbai, India.",
-    "fetched_at": "2026-12-31T15:23:16.644986+00:00",
+    "fetched_at": "2027-01-01T18:27:25.031904+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
     "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-31"
+    "price_as_of": "2027-01-01"
   },
   "market": {
-    "current_price": 3324.6,
-    "previous_close": 3326.8,
-    "market_cap_cr": 41557.5,
-    "enterprise_value_cr": 41031.63,
+    "current_price": 3265.4,
+    "previous_close": 3324.6,
+    "market_cap_cr": 40817.5,
+    "enterprise_value_cr": 40291.63,
     "shares_outstanding_cr": 12.5,
     "fifty_two_week_high": 3796.0,
-    "fifty_two_week_low": 2622.2,
-    "pct_from_52w_high": -12.42,
-    "pct_from_52w_low": 26.79,
+    "fifty_two_week_low": 2647.2,
+    "pct_from_52w_high": -13.98,
+    "pct_from_52w_low": 23.35,
     "beta": 0.24,
-    "trailing_pe": 32.91,
-    "forward_pe": 28.27,
-    "price_to_book": 8.55,
-    "price_to_sales": 6.68,
-    "ev_to_ebitda": 23.67,
-    "ev_to_revenue": 6.6,
-    "dividend_yield_pct": 0.97,
+    "trailing_pe": 32.33,
+    "forward_pe": 27.77,
+    "price_to_book": 8.4,
+    "price_to_sales": 6.57,
+    "ev_to_ebitda": 23.24,
+    "ev_to_revenue": 6.48,
+    "dividend_yield_pct": 0.99,
     "payout_ratio_pct": 59.4,
     "trailing_eps": 101.01,
     "forward_eps": 117.6,
@@ -82,7 +82,7 @@
         "earnings_growth_yoy_pct": 49.2,
         "operating_margin_pct": 25.26,
         "profit_margin_pct": 20.31,
-        "dividend_yield_pct": 0.97,
+        "dividend_yield_pct": 0.99,
         "payout_ratio_pct": 59.4,
         "is_financial": false,
         "positive_fcf": true,
@@ -96,33 +96,33 @@
     "weinstein": {
       "stage": "Stage 3: Topping",
       "stage_number": 3,
-      "sub_stage": "Distribution / Consolidation",
+      "sub_stage": "Pullback Testing MA",
       "ma_period_primary": "30-week",
-      "price": 3324.6,
-      "ma30w": 3392.11,
-      "ma30w_pct_diff": -1.99,
-      "ma30w_slope_4w_pct": 1.1,
-      "ma50d": 3327.75,
-      "ma50d_pct_diff": -0.09,
-      "ma200d": 3261.75,
-      "ma200d_pct_diff": 1.93,
-      "rsi14": 50.5,
+      "price": 3265.4,
+      "ma30w": 3390.14,
+      "ma30w_pct_diff": -3.68,
+      "ma30w_slope_4w_pct": 1.04,
+      "ma50d": 3327.08,
+      "ma50d_pct_diff": -1.85,
+      "ma200d": 3263.08,
+      "ma200d_pct_diff": 0.07,
+      "rsi14": 43.9,
       "cross_status": "Golden Cross",
       "cross_since": "2026-01-05",
       "fifty_two_week_high": 3796.0,
-      "fifty_two_week_low": 2622.2,
-      "pct_from_52w_high": -12.42,
-      "pct_from_52w_low": 26.79,
-      "rs_3m_vs_nifty_pct": -10.63,
-      "rs_6m_vs_nifty_pct": -1.98,
-      "rs_12m_vs_nifty_pct": 19.51,
-      "volume_ratio_20w": 0.52,
+      "fifty_two_week_low": 2647.2,
+      "pct_from_52w_high": -13.98,
+      "pct_from_52w_low": 23.35,
+      "rs_3m_vs_nifty_pct": -12.23,
+      "rs_6m_vs_nifty_pct": -3.62,
+      "rs_12m_vs_nifty_pct": 17.49,
+      "volume_ratio_20w": 0.86,
       "breakout_level": 3796.0,
-      "support_level": 3261.75,
+      "support_level": 3263.08,
       "reasoning": [
-        "30-week MA is flattening (+1.10% 4-wk slope) while price trades within 12.4% of 52-wk high.",
-        "6M relative return is -2.0% vs. Nifty 500 (in line with).",
-        "14-day RSI sits at 50.5 (neutral).",
+        "Price slipped -3.7% below a still-rising 30-week MA (+1.04%).",
+        "6M relative return is -3.6% vs. Nifty 500 (underperforming).",
+        "14-day RSI sits at 43.9 (neutral).",
         "Golden Cross active since 2026-01-05."
       ]
     }
@@ -137,593 +137,589 @@
     ],
     "cons": [
       "Price action shows Stage 3 topping/consolidation around the 30-week MA.",
-      "Trading 12.4% below its 52-week high (overhead supply)."
+      "Trading 14.0% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 32.91,
+      "current": 32.33,
       "denominator": 101.01,
-      "zone": "Expensive",
+      "zone": "Rich",
       "q10": 11.91,
-      "q30": 14.68,
-      "q50": 23.59,
-      "q70": 27.22,
-      "q90": 32.79,
+      "q30": 14.64,
+      "q50": 23.6,
+      "q70": 27.37,
+      "q90": 32.75,
       "price_at_q10": 1203.03,
-      "price_at_q30": 1482.83,
-      "price_at_q50": 2382.83,
-      "price_at_q70": 2749.49,
-      "price_at_q90": 3312.12
+      "price_at_q30": 1478.79,
+      "price_at_q50": 2383.84,
+      "price_at_q70": 2764.64,
+      "price_at_q90": 3308.08
     },
     "pb": {
       "label": "Price / Book",
-      "current": 8.55,
+      "current": 8.4,
       "denominator": 388.9,
-      "zone": "Expensive",
+      "zone": "Rich",
       "q10": 3.09,
-      "q30": 3.81,
+      "q30": 3.8,
       "q50": 6.13,
-      "q70": 7.07,
-      "q90": 8.52,
+      "q70": 7.11,
+      "q90": 8.51,
       "price_at_q10": 1201.7,
-      "price_at_q30": 1481.71,
+      "price_at_q30": 1477.82,
       "price_at_q50": 2383.96,
-      "price_at_q70": 2749.52,
-      "price_at_q90": 3313.43
+      "price_at_q70": 2765.08,
+      "price_at_q90": 3309.54
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 6.68,
+      "current": 6.57,
       "denominator": 497.33,
-      "zone": "Expensive",
+      "zone": "Rich",
       "q10": 2.42,
-      "q30": 2.98,
+      "q30": 2.97,
       "q50": 4.79,
-      "q70": 5.53,
-      "q90": 6.66,
+      "q70": 5.56,
+      "q90": 6.65,
       "price_at_q10": 1203.53,
-      "price_at_q30": 1482.04,
+      "price_at_q30": 1477.06,
       "price_at_q50": 2382.2,
-      "price_at_q70": 2750.22,
-      "price_at_q90": 3312.2
+      "price_at_q70": 2765.14,
+      "price_at_q90": 3307.23
     },
     "series": [
       {
-        "date": "2021-12-31",
-        "close": 1490.37
+        "date": "2022-01-07",
+        "close": 1520.23
       },
       {
-        "date": "2022-01-14",
-        "close": 1538.07
+        "date": "2022-01-21",
+        "close": 1475.97
       },
       {
-        "date": "2022-01-28",
-        "close": 1451.9
+        "date": "2022-02-04",
+        "close": 1412.1
       },
       {
-        "date": "2022-02-11",
-        "close": 1376.6
+        "date": "2022-02-18",
+        "close": 1315.53
       },
       {
-        "date": "2022-02-25",
-        "close": 1158.23
+        "date": "2022-03-04",
+        "close": 1138.8
       },
       {
-        "date": "2022-03-11",
-        "close": 1154.27
+        "date": "2022-03-18",
+        "close": 1293.67
       },
       {
-        "date": "2022-03-25",
-        "close": 1262.9
+        "date": "2022-04-01",
+        "close": 1183.97
       },
       {
-        "date": "2022-04-08",
-        "close": 1152.4
+        "date": "2022-04-15",
+        "close": 1149.53
       },
       {
-        "date": "2022-04-22",
-        "close": 1179.93
+        "date": "2022-04-29",
+        "close": 1147.4
       },
       {
-        "date": "2022-05-06",
-        "close": 1150.27
+        "date": "2022-05-13",
+        "close": 1142.03
       },
       {
-        "date": "2022-05-20",
-        "close": 1156.37
+        "date": "2022-05-27",
+        "close": 1148.23
       },
       {
-        "date": "2022-06-03",
-        "close": 1167.4
+        "date": "2022-06-10",
+        "close": 1196.5
       },
       {
-        "date": "2022-06-17",
-        "close": 1203.17
+        "date": "2022-06-24",
+        "close": 1247.35
       },
       {
-        "date": "2022-07-01",
-        "close": 1260.95
+        "date": "2022-07-08",
+        "close": 1201.1
       },
       {
-        "date": "2022-07-15",
-        "close": 1206.7
+        "date": "2022-07-22",
+        "close": 1302.3
       },
       {
-        "date": "2022-07-29",
-        "close": 1278.6
+        "date": "2022-08-05",
+        "close": 1279.8
       },
       {
-        "date": "2022-08-12",
-        "close": 1278.4
+        "date": "2022-08-19",
+        "close": 1297.15
       },
       {
-        "date": "2022-08-26",
-        "close": 1333.25
+        "date": "2022-09-02",
+        "close": 1354.1
       },
       {
-        "date": "2022-09-09",
-        "close": 1393.8
+        "date": "2022-09-16",
+        "close": 1279.95
       },
       {
-        "date": "2022-09-23",
-        "close": 1269.35
+        "date": "2022-09-30",
+        "close": 1272.45
       },
       {
-        "date": "2022-10-07",
-        "close": 1260.35
+        "date": "2022-10-14",
+        "close": 1275.95
       },
       {
-        "date": "2022-10-21",
-        "close": 1232.35
+        "date": "2022-10-28",
+        "close": 1310.5
       },
       {
-        "date": "2022-11-04",
-        "close": 1256.2
+        "date": "2022-11-11",
+        "close": 1257.75
       },
       {
-        "date": "2022-11-18",
-        "close": 1246.95
+        "date": "2022-11-25",
+        "close": 1232.15
       },
       {
-        "date": "2022-12-02",
-        "close": 1252.8
+        "date": "2022-12-09",
+        "close": 1229.65
       },
       {
-        "date": "2022-12-16",
-        "close": 1186.85
+        "date": "2022-12-23",
+        "close": 1240.35
       },
       {
-        "date": "2022-12-30",
-        "close": 1211.95
+        "date": "2023-01-06",
+        "close": 1187.2
       },
       {
-        "date": "2023-01-13",
-        "close": 1177.8
+        "date": "2023-01-20",
+        "close": 1159.95
       },
       {
-        "date": "2023-01-27",
-        "close": 1184.35
+        "date": "2023-02-03",
+        "close": 1174.75
       },
       {
-        "date": "2023-02-10",
-        "close": 1208.05
+        "date": "2023-02-17",
+        "close": 1193.4
       },
       {
-        "date": "2023-02-24",
-        "close": 1171.7
+        "date": "2023-03-03",
+        "close": 1174.9
       },
       {
-        "date": "2023-03-10",
-        "close": 1219.9
+        "date": "2023-03-17",
+        "close": 1171.3
       },
       {
-        "date": "2023-03-24",
-        "close": 1184.3
+        "date": "2023-03-31",
+        "close": 1208.8
       },
       {
-        "date": "2023-04-07",
-        "close": 1272.25
+        "date": "2023-04-14",
+        "close": 1254.9
       },
       {
-        "date": "2023-04-21",
-        "close": 1299.45
+        "date": "2023-04-28",
+        "close": 1312.6
       },
       {
-        "date": "2023-05-05",
-        "close": 1298.45
+        "date": "2023-05-12",
+        "close": 1262.95
       },
       {
-        "date": "2023-05-19",
-        "close": 1301.35
+        "date": "2023-05-26",
+        "close": 1293.0
       },
       {
-        "date": "2023-06-02",
-        "close": 1322.75
+        "date": "2023-06-09",
+        "close": 1455.1
       },
       {
-        "date": "2023-06-16",
-        "close": 1468.9
+        "date": "2023-06-23",
+        "close": 1462.9
       },
       {
-        "date": "2023-06-30",
-        "close": 1479.15
+        "date": "2023-07-07",
+        "close": 1421.3
       },
       {
-        "date": "2023-07-14",
-        "close": 1444.15
+        "date": "2023-07-21",
+        "close": 1411.7
       },
       {
-        "date": "2023-07-28",
-        "close": 1615.75
+        "date": "2023-08-04",
+        "close": 1747.0
       },
       {
-        "date": "2023-08-11",
-        "close": 1725.95
+        "date": "2023-08-18",
+        "close": 1769.9
       },
       {
-        "date": "2023-08-25",
-        "close": 1694.65
+        "date": "2023-09-01",
+        "close": 1718.35
       },
       {
-        "date": "2023-09-08",
-        "close": 1731.6
+        "date": "2023-09-15",
+        "close": 1711.1
       },
       {
-        "date": "2023-09-22",
-        "close": 1705.9
+        "date": "2023-09-29",
+        "close": 1799.9
       },
       {
-        "date": "2023-10-06",
-        "close": 1747.45
+        "date": "2023-10-13",
+        "close": 1777.75
       },
       {
-        "date": "2023-10-20",
-        "close": 1753.5
+        "date": "2023-10-27",
+        "close": 1755.9
       },
       {
-        "date": "2023-11-03",
-        "close": 1825.8
+        "date": "2023-11-10",
+        "close": 1887.85
       },
       {
-        "date": "2023-11-17",
-        "close": 1921.4
+        "date": "2023-11-24",
+        "close": 1957.95
       },
       {
-        "date": "2023-12-01",
-        "close": 1963.0
+        "date": "2023-12-08",
+        "close": 1926.95
       },
       {
-        "date": "2023-12-15",
-        "close": 1897.5
+        "date": "2023-12-22",
+        "close": 1968.2
       },
       {
-        "date": "2023-12-29",
-        "close": 2083.65
+        "date": "2024-01-05",
+        "close": 2235.1
       },
       {
-        "date": "2024-01-12",
-        "close": 2177.6
+        "date": "2024-01-19",
+        "close": 2201.0
       },
       {
-        "date": "2024-01-26",
-        "close": 2185.05
+        "date": "2024-02-02",
+        "close": 2168.4
       },
       {
-        "date": "2024-02-09",
-        "close": 2166.05
+        "date": "2024-02-16",
+        "close": 2152.45
       },
       {
-        "date": "2024-02-23",
-        "close": 2125.85
+        "date": "2024-03-01",
+        "close": 2126.85
       },
       {
-        "date": "2024-03-08",
-        "close": 2091.1
+        "date": "2024-03-15",
+        "close": 2122.2
       },
       {
-        "date": "2024-03-22",
-        "close": 2152.3
+        "date": "2024-03-29",
+        "close": 2230.85
       },
       {
-        "date": "2024-04-05",
-        "close": 2181.6
+        "date": "2024-04-12",
+        "close": 2115.3
       },
       {
-        "date": "2024-04-19",
-        "close": 2085.4
+        "date": "2024-04-26",
+        "close": 2193.5
       },
       {
-        "date": "2024-05-03",
-        "close": 2383.85
+        "date": "2024-05-10",
+        "close": 2377.4
       },
       {
-        "date": "2024-05-17",
-        "close": 2381.05
+        "date": "2024-05-24",
+        "close": 2422.65
       },
       {
-        "date": "2024-05-31",
-        "close": 2333.15
+        "date": "2024-06-07",
+        "close": 2420.7
       },
       {
-        "date": "2024-06-14",
-        "close": 2378.6
+        "date": "2024-06-21",
+        "close": 2345.85
       },
       {
-        "date": "2024-06-28",
-        "close": 2287.2
+        "date": "2024-07-05",
+        "close": 2266.6
       },
       {
-        "date": "2024-07-12",
-        "close": 2201.85
+        "date": "2024-07-19",
+        "close": 2287.6
       },
       {
-        "date": "2024-07-26",
-        "close": 2401.65
+        "date": "2024-08-02",
+        "close": 2828.5
       },
       {
-        "date": "2024-08-09",
-        "close": 2998.85
+        "date": "2024-08-16",
+        "close": 2995.3
       },
       {
-        "date": "2024-08-23",
-        "close": 3103.35
+        "date": "2024-08-30",
+        "close": 3243.55
       },
       {
-        "date": "2024-09-06",
-        "close": 3350.35
+        "date": "2024-09-13",
+        "close": 3325.5
       },
       {
-        "date": "2024-09-20",
-        "close": 3131.5
+        "date": "2024-09-27",
+        "close": 3333.05
       },
       {
-        "date": "2024-10-04",
-        "close": 3324.75
+        "date": "2024-10-11",
+        "close": 3345.35
       },
       {
-        "date": "2024-10-18",
-        "close": 3199.55
+        "date": "2024-10-25",
+        "close": 2969.3
       },
       {
-        "date": "2024-11-01",
-        "close": 3086.15
+        "date": "2024-11-08",
+        "close": 2864.2
       },
       {
-        "date": "2024-11-15",
-        "close": 2859.85
+        "date": "2024-11-22",
+        "close": 2960.05
       },
       {
-        "date": "2024-11-29",
-        "close": 3022.55
+        "date": "2024-12-06",
+        "close": 2864.8
       },
       {
-        "date": "2024-12-13",
-        "close": 2807.45
+        "date": "2024-12-20",
+        "close": 2866.45
       },
       {
-        "date": "2024-12-27",
-        "close": 3044.0
+        "date": "2025-01-03",
+        "close": 2873.75
       },
       {
-        "date": "2025-01-10",
-        "close": 2834.2
+        "date": "2025-01-17",
+        "close": 2864.95
       },
       {
-        "date": "2025-01-24",
-        "close": 2796.55
+        "date": "2025-01-31",
+        "close": 2694.45
       },
       {
-        "date": "2025-02-07",
-        "close": 2691.7
+        "date": "2025-02-14",
+        "close": 2560.25
       },
       {
-        "date": "2025-02-21",
-        "close": 2606.5
+        "date": "2025-02-28",
+        "close": 2485.95
       },
       {
-        "date": "2025-03-07",
-        "close": 2562.85
+        "date": "2025-03-14",
+        "close": 2538.25
       },
       {
-        "date": "2025-03-21",
-        "close": 2714.1
+        "date": "2025-03-28",
+        "close": 2623.0
       },
       {
-        "date": "2025-04-04",
-        "close": 2485.25
+        "date": "2025-04-11",
+        "close": 2565.4
       },
       {
-        "date": "2025-04-18",
-        "close": 2694.6
+        "date": "2025-04-25",
+        "close": 2676.0
       },
       {
-        "date": "2025-05-02",
-        "close": 2590.9
+        "date": "2025-05-09",
+        "close": 2537.9
       },
       {
-        "date": "2025-05-16",
-        "close": 2603.6
+        "date": "2025-05-23",
+        "close": 2574.9
       },
       {
-        "date": "2025-05-30",
-        "close": 2510.8
+        "date": "2025-06-06",
+        "close": 2571.3
       },
       {
-        "date": "2025-06-13",
-        "close": 2634.2
+        "date": "2025-06-20",
+        "close": 2588.2
       },
       {
-        "date": "2025-06-27",
-        "close": 2520.7
+        "date": "2025-07-04",
+        "close": 2695.5
       },
       {
-        "date": "2025-07-11",
-        "close": 2626.5
+        "date": "2025-07-18",
+        "close": 2772.8
       },
       {
-        "date": "2025-07-25",
-        "close": 2784.3
+        "date": "2025-08-01",
+        "close": 2695.2
       },
       {
-        "date": "2025-08-08",
-        "close": 2605.5
+        "date": "2025-08-15",
+        "close": 2685.9
       },
       {
-        "date": "2025-08-22",
-        "close": 2638.5
+        "date": "2025-08-29",
+        "close": 2477.6
       },
       {
-        "date": "2025-09-05",
-        "close": 2614.1
+        "date": "2025-09-12",
+        "close": 2579.1
       },
       {
-        "date": "2025-09-19",
-        "close": 2544.6
+        "date": "2025-09-26",
+        "close": 2465.2
       },
       {
-        "date": "2025-10-03",
-        "close": 2401.8
+        "date": "2025-10-10",
+        "close": 2434.2
       },
       {
-        "date": "2025-10-17",
-        "close": 2438.5
+        "date": "2025-10-24",
+        "close": 2414.4
       },
       {
-        "date": "2025-10-31",
-        "close": 2465.3
+        "date": "2025-11-07",
+        "close": 2524.2
       },
       {
-        "date": "2025-11-14",
-        "close": 2523.2
+        "date": "2025-11-21",
+        "close": 2485.7
       },
       {
-        "date": "2025-11-28",
-        "close": 2560.8
+        "date": "2025-12-05",
+        "close": 2640.6
       },
       {
-        "date": "2025-12-12",
-        "close": 2659.8
+        "date": "2025-12-19",
+        "close": 2632.6
       },
       {
-        "date": "2025-12-26",
-        "close": 2681.6
+        "date": "2026-01-02",
+        "close": 2949.2
       },
       {
-        "date": "2026-01-09",
-        "close": 2764.6
+        "date": "2026-01-16",
+        "close": 2680.9
       },
       {
-        "date": "2026-01-23",
-        "close": 2699.6
+        "date": "2026-01-30",
+        "close": 2781.9
       },
       {
-        "date": "2026-02-06",
-        "close": 2852.7
+        "date": "2026-02-13",
+        "close": 2920.1
       },
       {
-        "date": "2026-02-20",
-        "close": 2939.4
+        "date": "2026-02-27",
+        "close": 2993.9
       },
       {
-        "date": "2026-03-06",
-        "close": 2992.0
+        "date": "2026-03-13",
+        "close": 3030.6
       },
       {
-        "date": "2026-03-20",
-        "close": 2904.7
+        "date": "2026-03-27",
+        "close": 2807.9
       },
       {
-        "date": "2026-04-03",
-        "close": 2791.2
+        "date": "2026-04-10",
+        "close": 2806.0
       },
       {
-        "date": "2026-04-17",
-        "close": 2790.2
+        "date": "2026-04-24",
+        "close": 2765.3
       },
       {
-        "date": "2026-05-01",
-        "close": 2822.7
+        "date": "2026-05-08",
+        "close": 3035.0
       },
       {
-        "date": "2026-05-15",
-        "close": 3177.2
+        "date": "2026-05-22",
+        "close": 3107.5
       },
       {
-        "date": "2026-05-29",
-        "close": 2928.9
+        "date": "2026-06-05",
+        "close": 2976.5
       },
       {
-        "date": "2026-06-12",
-        "close": 3131.0
+        "date": "2026-06-19",
+        "close": 3065.2
       },
       {
-        "date": "2026-06-26",
-        "close": 3180.4
+        "date": "2026-07-03",
+        "close": 3326.3
       },
       {
-        "date": "2026-07-10",
-        "close": 3348.6
+        "date": "2026-07-17",
+        "close": 3419.4
       },
       {
-        "date": "2026-07-24",
-        "close": 3369.5
+        "date": "2026-07-31",
+        "close": 3465.2
       },
       {
-        "date": "2026-08-07",
-        "close": 3489.2
+        "date": "2026-08-14",
+        "close": 3672.8
       },
       {
-        "date": "2026-08-21",
-        "close": 3639.8
+        "date": "2026-08-28",
+        "close": 3557.0
       },
       {
-        "date": "2026-09-04",
-        "close": 3464.8
+        "date": "2026-09-11",
+        "close": 3533.4
       },
       {
-        "date": "2026-09-18",
-        "close": 3563.6
+        "date": "2026-09-25",
+        "close": 3547.8
       },
       {
-        "date": "2026-10-02",
-        "close": 3581.0
+        "date": "2026-10-09",
+        "close": 3410.1
       },
       {
-        "date": "2026-10-16",
-        "close": 3329.0
+        "date": "2026-10-23",
+        "close": 3283.9
       },
       {
-        "date": "2026-10-30",
-        "close": 3508.8
+        "date": "2026-11-06",
+        "close": 3307.7
       },
       {
-        "date": "2026-11-13",
-        "close": 3284.0
+        "date": "2026-11-20",
+        "close": 3317.7
       },
       {
-        "date": "2026-11-27",
-        "close": 3360.6
+        "date": "2026-12-04",
+        "close": 3305.7
       },
       {
-        "date": "2026-12-11",
-        "close": 3306.1
-      },
-      {
-        "date": "2026-12-25",
-        "close": 3312.8
+        "date": "2026-12-18",
+        "close": 3357.3
       },
       {
         "date": "2027-01-01",
-        "close": 3324.6
+        "close": 3265.4
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.97,
+    "current_yield_pct": 0.99,
     "payout_ratio_pct": 59.4,
     "streak_years": 10,
     "cagr_3y_pct": 8.6,
@@ -2831,15 +2827,15 @@
       "date": "2027-01-01",
       "open": 3312.8,
       "high": 3355.4,
-      "low": 3260.0,
-      "close": 3324.6,
-      "volume": 378998,
-      "ma30w": 3392.11,
-      "ma50d": 3327.75,
-      "ma200d": 3261.75,
-      "nifty_close": 25309.9,
-      "rs_norm": 108.6,
-      "nifty500_close": 23642.85
+      "low": 3254.0,
+      "close": 3265.4,
+      "volume": 433546,
+      "ma30w": 3390.14,
+      "ma50d": 3327.08,
+      "ma200d": 3263.08,
+      "nifty_close": 25275.5,
+      "rs_norm": 106.81,
+      "nifty500_close": 23613.1
     }
   ],
   "ownership": {
@@ -2852,14 +2848,10 @@
     "others_pct": 0.0
   },
   "annual_returns": {
-    "prev_year_close": 2922.428,
-    "cur_year": 2026,
-    "as_of": "2026-12-31",
+    "prev_year_close": 3324.6,
+    "cur_year": 2027,
+    "as_of": "2027-01-01",
     "years": [
-      {
-        "year": 2017,
-        "pct": -16.02
-      },
       {
         "year": 2018,
         "pct": -23.65
@@ -2894,7 +2886,11 @@
       },
       {
         "year": 2026,
-        "pct": 13.76,
+        "pct": 13.76
+      },
+      {
+        "year": 2027,
+        "pct": -1.78,
         "ytd": true
       }
     ]
