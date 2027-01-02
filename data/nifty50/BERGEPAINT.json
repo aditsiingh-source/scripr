@@ -14,18 +14,17 @@
     "website": "https://www.bergerpaints.com",
     "employees": 5105,
     "business_summary": "Berger Paints India Limited manufactures and sells paints in India and internationally. The company offers interior wall coatings, including designer finishes, interior emulsions, and ceiling paints; exterior wall coatings comprising exterior emulsions and textures, and roof and floor coatings; putty and cement paints; solvent, interior, exterior, metal, and wood primers; enamels; wood finishes; waterproofing solutions; and tiling solutions. It also provides acrylic, silicate, and mineral plasters; thermal insulation adhesives; mortars; ready to use coat, wood effect, ribbed effect, concrete effect, and 3D effect; gel adhesives for ceramic tile flooring. The company was formerly known as British Paints (India) Limited and changed its name to Berger Paints India Limited in December 1983. The company was incorporated in 1923 and is based in Kolkata, India. Berger Paints India Limited operates as a subsidiary of U. K. Paints India Private Limited.",
-    "fetched_at": "2027-01-01T18:27:26.114159+00:00",
+    "fetched_at": "2027-01-02T11:45:59.134075+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 423.1,
     "previous_close": 419.35,
-    "market_cap_cr": 49333.46,
-    "enterprise_value_cr": 49284.74,
+    "market_cap_cr": 49333.58,
+    "enterprise_value_cr": 49300.27,
     "shares_outstanding_cr": 116.6,
     "fifty_two_week_high": 565.9,
     "fifty_two_week_low": 391.1,
@@ -33,15 +32,15 @@
     "pct_from_52w_low": 8.18,
     "beta": 0.43,
     "trailing_pe": 40.18,
-    "forward_pe": 33.0,
+    "forward_pe": 33.04,
     "price_to_book": 6.97,
     "price_to_sales": 3.9,
     "ev_to_ebitda": 26.75,
     "ev_to_revenue": 3.9,
-    "dividend_yield_pct": 0.94,
+    "dividend_yield_pct": 0.95,
     "payout_ratio_pct": 37.99,
     "trailing_eps": 10.53,
-    "forward_eps": 12.82,
+    "forward_eps": 12.81,
     "book_value_per_share": 60.7,
     "analyst_target_mean": 552.68,
     "analyst_target_high": 655.0,
@@ -82,14 +81,14 @@
         "earnings_growth_yoy_pct": 5.1,
         "operating_margin_pct": 12.24,
         "profit_margin_pct": 9.71,
-        "dividend_yield_pct": 0.94,
+        "dividend_yield_pct": 0.95,
         "payout_ratio_pct": 37.99,
         "is_financial": false,
         "positive_fcf": true,
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~0.94% yield) with steady growth (3.98%).",
+        "Mature dividend profile (~0.95% yield) with steady growth (3.98%).",
         "Payout ratio sits near ~38.0% of earnings."
       ]
     },
@@ -187,9 +186,9 @@
       "q70": 5.14,
       "q90": 5.42,
       "price_at_q10": 464.91,
-      "price_at_q30": 492.01,
-      "price_at_q50": 527.77,
-      "price_at_q70": 557.03,
+      "price_at_q30": 492.0,
+      "price_at_q50": 527.76,
+      "price_at_q70": 557.02,
       "price_at_q90": 587.37
     },
     "series": [
@@ -721,7 +720,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.94,
+    "current_yield_pct": 0.95,
     "payout_ratio_pct": 37.99,
     "streak_years": 10,
     "cagr_3y_pct": 14.4,
@@ -785,19 +784,19 @@
     {
       "name": "Mr. Abhijit  Roy",
       "title": "CEO, MD & Executive Director",
-      "age": 60,
+      "age": 61,
       "total_pay_cr": 10.55
     },
     {
       "name": "Mr. Kanwardip Singh Dhingra",
       "title": "Non-Executive Non-Independent Vice-Chairman",
-      "age": 43,
+      "age": 44,
       "total_pay_cr": 0.79
     },
     {
       "name": "Mr. Kaushik  Ghosh",
       "title": "VP & CFO",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": null
     },
     {
@@ -809,7 +808,7 @@
     {
       "name": "Mr. Sujyoti  Mukherjee",
       "title": "Vice President of Finance & Accounts",
-      "age": 60,
+      "age": 61,
       "total_pay_cr": null
     },
     {
@@ -821,7 +820,7 @@
     {
       "name": "Mr. Aniruddha  Sen",
       "title": "Senior Vice President of Legal & Corporate Affairs",
-      "age": 65,
+      "age": 66,
       "total_pay_cr": 1.09
     },
     {
@@ -978,7 +977,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 1.77
+        "diluted_eps": 1.77,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -987,7 +994,15 @@
         "operating_income": 370.95,
         "ebitda": 519.66,
         "net_income": 271.16,
-        "diluted_eps": 2.33
+        "diluted_eps": 2.33,
+        "interest_expense": 14.1,
+        "tax_provision": 80.88,
+        "depreciation": 100.02,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.17
       },
       {
         "period": "2026-03-31",
@@ -996,7 +1011,15 @@
         "operating_income": 380.63,
         "ebitda": 514.3,
         "net_income": 334.77,
-        "diluted_eps": 2.87
+        "diluted_eps": 2.87,
+        "interest_expense": 11.6,
+        "tax_provision": 103.24,
+        "depreciation": 101.04,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.48
       },
       {
         "period": "2026-06-30",
@@ -1005,7 +1028,15 @@
         "operating_income": 504.38,
         "ebitda": 658.11,
         "net_income": 404.34,
-        "diluted_eps": 3.47
+        "diluted_eps": 3.47,
+        "interest_expense": 12.46,
+        "tax_provision": 137.58,
+        "depreciation": 103.06,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.67
       },
       {
         "period": "2026-09-30",
@@ -1014,7 +1045,15 @@
         "operating_income": 262.09,
         "ebitda": 410.44,
         "net_income": 216.88,
-        "diluted_eps": 1.86
+        "diluted_eps": 1.86,
+        "interest_expense": 16.54,
+        "tax_provision": 68.22,
+        "depreciation": 108.58,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.21
       }
     ]
   },
@@ -2848,53 +2887,5 @@
     "govt_pct": 0.0,
     "public_pct": 8.38,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 419.35,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 18.7
-      },
-      {
-        "year": 2019,
-        "pct": 58.71
-      },
-      {
-        "year": 2020,
-        "pct": 51.04
-      },
-      {
-        "year": 2021,
-        "pct": 0.96
-      },
-      {
-        "year": 2022,
-        "pct": -24.34
-      },
-      {
-        "year": 2023,
-        "pct": 25.38
-      },
-      {
-        "year": 2024,
-        "pct": -23.79
-      },
-      {
-        "year": 2025,
-        "pct": 15.24
-      },
-      {
-        "year": 2026,
-        "pct": -19.38
-      },
-      {
-        "year": 2027,
-        "pct": 0.89,
-        "ytd": true
-      }
-    ]
   }
 }

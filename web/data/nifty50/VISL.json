@@ -14,18 +14,17 @@
     "website": "https://www.vedantaironandsteel.com",
     "employees": null,
     "business_summary": "Vedanta Iron and Steel Limited engages in the exploration, mining, and processing of iron ore in India and West Africa. It offers iron ores, TMT bars, ductile iron pipes, wire rods, steel billets, metallurgical coke, pig iron, and cement. The company was founded in 1954 and is based in Panjim, India. Vedanta Iron and Steel Limited operates as a subsidiary of Vedanta Resources Limited.",
-    "fetched_at": "2027-01-01T18:27:36.868783+00:00",
+    "fetched_at": "2027-01-02T11:54:08.418049+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 21.35,
     "previous_close": 20.34,
-    "market_cap_cr": 8335.47,
-    "enterprise_value_cr": 12485.47,
+    "market_cap_cr": 8335.37,
+    "enterprise_value_cr": 12577.81,
     "shares_outstanding_cr": 390.42,
     "fifty_two_week_high": 44.78,
     "fifty_two_week_low": 18.88,
@@ -37,7 +36,7 @@
     "price_to_book": 1.42,
     "price_to_sales": 0.68,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 1.02,
+    "ev_to_revenue": 51.97,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": null,
     "trailing_eps": -6.29,
@@ -216,13 +215,13 @@
     {
       "name": "Mr. Pankaj Kumar Sharma",
       "title": "Whole time Director & CEO",
-      "age": 49,
+      "age": 50,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Navin Kumar Jaju",
       "title": "Chief Financial Officer",
-      "age": 43,
+      "age": 44,
       "total_pay_cr": null
     },
     {
@@ -339,7 +338,15 @@
         "operating_income": 128.0,
         "ebitda": 572.0,
         "net_income": -142.0,
-        "diluted_eps": -0.36
+        "diluted_eps": -0.36,
+        "interest_expense": 461.0,
+        "tax_provision": 79.0,
+        "depreciation": 199.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 3.0
       },
       {
         "period": "2025-09-30",
@@ -348,7 +355,15 @@
         "operating_income": -169.0,
         "ebitda": 192.0,
         "net_income": -465.0,
-        "diluted_eps": -1.19
+        "diluted_eps": -1.19,
+        "interest_expense": 431.0,
+        "tax_provision": 51.0,
+        "depreciation": 204.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 12.0
       },
       {
         "period": "2026-06-30",
@@ -357,7 +372,15 @@
         "operating_income": 283.0,
         "ebitda": 597.0,
         "net_income": 122.0,
-        "diluted_eps": 0.31
+        "diluted_eps": 0.31,
+        "interest_expense": 207.0,
+        "tax_provision": 54.0,
+        "depreciation": 225.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 1.0
       },
       {
         "period": "2026-09-30",
@@ -366,7 +389,15 @@
         "operating_income": -170.0,
         "ebitda": 106.0,
         "net_income": -311.0,
-        "diluted_eps": -0.8
+        "diluted_eps": -0.8,
+        "interest_expense": 171.0,
+        "tax_provision": 4.0,
+        "depreciation": 218.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 13.0
       }
     ]
   },
@@ -769,7 +800,7 @@
       "high": 21.35,
       "low": 18.88,
       "close": 21.35,
-      "volume": 61809742,
+      "volume": 61816050,
       "ma30w": null,
       "ma50d": 24.25,
       "ma200d": null,
@@ -786,31 +817,5 @@
     "govt_pct": 0.06,
     "public_pct": 30.03,
     "others_pct": 0.16
-  },
-  "annual_returns": {
-    "prev_year_close": 20.7,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2026,
-        "pct": -19.05
-      },
-      {
-        "year": 2027,
-        "pct": -0.0,
-        "ytd": true
-      },
-      {
-        "year": 2026,
-        "pct": -1.74,
-        "ytd": true
-      },
-      {
-        "year": 2027,
-        "pct": 3.14,
-        "ytd": true
-      }
-    ]
   }
 }

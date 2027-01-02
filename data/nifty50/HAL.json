@@ -14,16 +14,17 @@
     "website": "https://hal-india.co.in",
     "employees": 35566,
     "business_summary": "Hindustan Aeronautics Limited engages in the design, development, manufacture, repair, overhaul, upgrade, and servicing of aircraft, helicopters, aero-engines, avionics, accessories, and aerospace structures in India and internationally. It serves national and international defense customers, as well as civil customers. Hindustan Aeronautics Limited was incorporated in 1963 and is based in Bengaluru, India.",
-    "fetched_at": "2027-01-01T18:27:23.315511+00:00",
+    "fetched_at": "2027-01-02T11:43:49.216865+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 5380.5,
     "previous_close": 5433.0,
-    "market_cap_cr": 359847.84,
-    "enterprise_value_cr": 312406.76,
+    "market_cap_cr": 359834.37,
+    "enterprise_value_cr": 312440.47,
     "shares_outstanding_cr": 66.88,
     "fifty_two_week_high": 5965.0,
     "fifty_two_week_low": 3479.1,
@@ -36,7 +37,7 @@
     "price_to_sales": 10.35,
     "ev_to_ebitda": 37.22,
     "ev_to_revenue": 8.99,
-    "dividend_yield_pct": 0.83,
+    "dividend_yield_pct": 0.84,
     "payout_ratio_pct": 31.39,
     "trailing_eps": 143.36,
     "forward_eps": 173.84,
@@ -80,14 +81,14 @@
         "earnings_growth_yoy_pct": 15.9,
         "operating_margin_pct": 20.67,
         "profit_margin_pct": 27.58,
-        "dividend_yield_pct": 0.83,
+        "dividend_yield_pct": 0.84,
         "payout_ratio_pct": 31.39,
         "is_financial": false,
         "positive_fcf": true,
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~0.79% yield) with steady growth (7.11%).",
+        "Mature dividend profile (~0.84% yield) with steady growth (7.11%).",
         "Payout ratio sits near ~31.4% of earnings."
       ]
     },
@@ -174,18 +175,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 10.35,
-      "denominator": 519.88,
+      "denominator": 519.87,
       "zone": "Expensive",
       "q10": 1.82,
       "q30": 3.62,
       "q50": 7.45,
       "q70": 8.58,
       "q90": 9.44,
-      "price_at_q10": 946.18,
-      "price_at_q30": 1881.97,
-      "price_at_q50": 3873.11,
-      "price_at_q70": 4460.58,
-      "price_at_q90": 4907.67
+      "price_at_q10": 946.16,
+      "price_at_q30": 1881.93,
+      "price_at_q50": 3873.03,
+      "price_at_q70": 4460.48,
+      "price_at_q90": 4907.57
     },
     "series": [
       {
@@ -716,7 +717,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.83,
+    "current_yield_pct": 0.84,
     "payout_ratio_pct": 31.39,
     "streak_years": 8,
     "cagr_3y_pct": 37.0,
@@ -776,19 +777,19 @@
     {
       "name": "Dr. Barenya  Senapati",
       "title": "CFO, Director of Finance & Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 0.65
     },
     {
       "name": "Mr. Shailesh  Bansal",
       "title": "Company Secretary & Compliance Officer",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": 0.55
     },
     {
       "name": "Mr. M.G.  Balasubrahmanya",
       "title": "Director of HR & Whole Time Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 0.73
     },
     {
@@ -963,7 +964,15 @@
         "operating_income": 1334.22,
         "ebitda": 2229.23,
         "net_income": 1669.07,
-        "diluted_eps": 24.96
+        "diluted_eps": 24.96,
+        "interest_expense": 0.36,
+        "tax_provision": 557.93,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.02
       },
       {
         "period": "2025-12-31",
@@ -972,7 +981,15 @@
         "operating_income": 1564.61,
         "ebitda": 2491.19,
         "net_income": 1866.68,
-        "diluted_eps": 27.91
+        "diluted_eps": 27.91,
+        "interest_expense": 0.98,
+        "tax_provision": 620.15,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.02
       },
       {
         "period": "2026-03-31",
@@ -981,7 +998,15 @@
         "operating_income": 4429.02,
         "ebitda": 5592.81,
         "net_income": 4196.08,
-        "diluted_eps": 62.74
+        "diluted_eps": 62.74,
+        "interest_expense": 4.15,
+        "tax_provision": 1387.79,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.04
       },
       {
         "period": "2026-06-30",
@@ -990,7 +1015,15 @@
         "operating_income": 1227.29,
         "ebitda": 2139.14,
         "net_income": 1589.68,
-        "diluted_eps": 23.77
+        "diluted_eps": 23.77,
+        "interest_expense": 0.35,
+        "tax_provision": 544.67,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.02
       },
       {
         "period": "2026-09-30",
@@ -999,7 +1032,15 @@
         "operating_income": 1484.5,
         "ebitda": 2569.32,
         "net_income": 1935.67,
-        "diluted_eps": 28.94
+        "diluted_eps": 28.94,
+        "interest_expense": 0.36,
+        "tax_provision": 630.41,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.03
       }
     ]
   },
@@ -2816,7 +2857,7 @@
       "high": 5679.5,
       "low": 5247.5,
       "close": 5380.5,
-      "volume": 4697275,
+      "volume": 4697350,
       "ma30w": 4861.38,
       "ma50d": 5171.92,
       "ma200d": 4661.71,
@@ -2833,53 +2874,5 @@
     "govt_pct": 0.08,
     "public_pct": 6.38,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 5433.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -26.13
-      },
-      {
-        "year": 2019,
-        "pct": -7.06
-      },
-      {
-        "year": 2020,
-        "pct": 25.68
-      },
-      {
-        "year": 2021,
-        "pct": 44.74
-      },
-      {
-        "year": 2022,
-        "pct": 115.68
-      },
-      {
-        "year": 2023,
-        "pct": 123.98
-      },
-      {
-        "year": 2024,
-        "pct": 51.52
-      },
-      {
-        "year": 2025,
-        "pct": 6.15
-      },
-      {
-        "year": 2026,
-        "pct": 24.25
-      },
-      {
-        "year": 2027,
-        "pct": -0.97,
-        "ytd": true
-      }
-    ]
   }
 }

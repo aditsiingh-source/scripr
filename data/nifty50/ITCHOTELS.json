@@ -14,18 +14,17 @@
     "website": "https://www.itchotels.com",
     "employees": 3038,
     "business_summary": "ITC Hotels Limited owns, operates, and manages hotels and resorts in India and internationally. The company operates under the ITC Hotels, Mementos, Storii, EPIQ Collection, Welcomhotel, Fortune Hotels, and WelcomHeritage brands. It also owns and operates golf club under the Classic Golf & Country Club name. The company was founded in 1975 and is based in Gurugram, India.",
-    "fetched_at": "2027-01-01T18:27:30.259664+00:00",
+    "fetched_at": "2027-01-02T11:49:09.301912+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 203.69,
     "previous_close": 201.05,
-    "market_cap_cr": 42434.74,
-    "enterprise_value_cr": 40721.14,
+    "market_cap_cr": 42435.3,
+    "enterprise_value_cr": 40542.51,
     "shares_outstanding_cr": 208.33,
     "fifty_two_week_high": 207.35,
     "fifty_two_week_low": 137.3,
@@ -33,11 +32,11 @@
     "pct_from_52w_low": 48.35,
     "beta": null,
     "trailing_pe": 45.47,
-    "forward_pe": 33.89,
+    "forward_pe": 33.88,
     "price_to_book": 3.6,
     "price_to_sales": 9.48,
-    "ev_to_ebitda": 26.08,
-    "ev_to_revenue": 9.1,
+    "ev_to_ebitda": 25.97,
+    "ev_to_revenue": 9.06,
     "dividend_yield_pct": 0.49,
     "payout_ratio_pct": 22.37,
     "trailing_eps": 4.48,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 219.38,
     "analyst_target_high": 250.0,
     "analyst_target_low": 201.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 16
   },
   "health": {
@@ -177,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 9.48,
-      "denominator": 21.48,
+      "current": 9.49,
+      "denominator": 21.46,
       "zone": "Rich",
       "q10": 7.22,
-      "q30": 7.68,
-      "q50": 8.58,
-      "q70": 9.44,
-      "q90": 10.52,
-      "price_at_q10": 155.07,
-      "price_at_q30": 164.95,
-      "price_at_q50": 184.28,
-      "price_at_q70": 202.75,
-      "price_at_q90": 225.95
+      "q30": 7.69,
+      "q50": 8.59,
+      "q70": 9.45,
+      "q90": 10.53,
+      "price_at_q10": 154.94,
+      "price_at_q30": 165.03,
+      "price_at_q50": 184.34,
+      "price_at_q70": 202.8,
+      "price_at_q90": 225.97
     },
     "series": [
       {
@@ -419,31 +418,31 @@
     {
       "name": "Mr. Anil  Chadha",
       "title": "MD & Director",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 4.19
     },
     {
       "name": "Mr. Ashish  Thakar",
       "title": "Chief Financial Officer",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Diwaker  Dinesh",
       "title": "Company Secretary & Compliance Officer",
-      "age": 38,
+      "age": 39,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Sanjay  Bose",
       "title": "Executive Vice President of HR and L&D",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Amandeep Singh Sarna",
       "title": "Chief Digital & Information Officer",
-      "age": 47,
+      "age": 48,
       "total_pay_cr": null
     },
     {
@@ -455,7 +454,7 @@
     {
       "name": "Mr. Arif Musa Patel",
       "title": "Chief Commercial Officer",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": null
     },
     {
@@ -562,7 +561,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 0.64
+        "diluted_eps": 0.64,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -571,7 +578,15 @@
         "operating_income": 362.85,
         "ebitda": 517.53,
         "net_income": 235.13,
-        "diluted_eps": 1.13
+        "diluted_eps": 1.13,
+        "interest_expense": 2.19,
+        "tax_provision": 90.3,
+        "depreciation": 104.21,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.7
       },
       {
         "period": "2026-03-31",
@@ -580,7 +595,15 @@
         "operating_income": 360.52,
         "ebitda": 522.48,
         "net_income": 315.89,
-        "diluted_eps": 1.52
+        "diluted_eps": 1.52,
+        "interest_expense": 2.17,
+        "tax_provision": 100.93,
+        "depreciation": 105.78,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.54
       },
       {
         "period": "2026-06-30",
@@ -589,7 +612,15 @@
         "operating_income": 188.02,
         "ebitda": 354.5,
         "net_income": 180.25,
-        "diluted_eps": 0.87
+        "diluted_eps": 0.87,
+        "interest_expense": 2.0,
+        "tax_provision": 66.29,
+        "depreciation": 104.3,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.66
       },
       {
         "period": "2026-09-30",
@@ -598,7 +629,15 @@
         "operating_income": 225.0,
         "ebitda": 392.62,
         "net_income": 201.02,
-        "diluted_eps": 0.96
+        "diluted_eps": 0.96,
+        "interest_expense": 2.19,
+        "tax_provision": 75.33,
+        "depreciation": 112.45,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.63
       }
     ]
   },
@@ -2009,7 +2048,7 @@
       "high": 205.89,
       "low": 193.91,
       "close": 203.69,
-      "volume": 21876072,
+      "volume": 21877388,
       "ma30w": 172.49,
       "ma50d": 186.03,
       "ma200d": 167.32,
@@ -2026,25 +2065,5 @@
     "govt_pct": 0.02,
     "public_pct": 24.95,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 201.05,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2025,
-        "pct": 21.93
-      },
-      {
-        "year": 2026,
-        "pct": 1.85
-      },
-      {
-        "year": 2027,
-        "pct": 1.31,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,18 +14,17 @@
     "website": "https://mmtclimited.com",
     "employees": 245,
     "business_summary": "MMTC Limited operates as a trading company in Asia, Europe, Africa, the Middle East, Latin America, and North America. It operates through Minerals, Precious Metals, Metals, Agro Products, Coal & Hydrocarbon, Fertilizer, and General Trade/others segments. The company engages in the export of minerals; and import of precious metals, non-ferrous metals, fertilizers, agro products, coal and hydrocarbon, etc. It also trades in minerals, metals, fertilizers, agro products, coal and hydrocarbons, bullion, jewellery, and other commodities. MMTC Limited was incorporated in 1963 and is based in New Delhi, India.",
-    "fetched_at": "2027-01-01T18:27:32.342152+00:00",
+    "fetched_at": "2027-01-02T11:50:42.770998+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 49.61,
     "previous_close": 49.46,
     "market_cap_cr": 7441.5,
-    "enterprise_value_cr": 5520.83,
+    "enterprise_value_cr": 5424.53,
     "shares_outstanding_cr": 150.0,
     "fifty_two_week_high": 78.35,
     "fifty_two_week_low": 47.6,
@@ -35,9 +34,9 @@
     "trailing_pe": 24.68,
     "forward_pe": null,
     "price_to_book": 3.24,
-    "price_to_sales": 2182.26,
-    "ev_to_ebitda": -31.31,
-    "ev_to_revenue": 1619.01,
+    "price_to_sales": 117.58,
+    "ev_to_ebitda": -30.76,
+    "ev_to_revenue": 1870.53,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 2.01,
@@ -50,7 +49,7 @@
     "analyst_count": null
   },
   "health": {
-    "revenue_ttm_cr": 3.41,
+    "revenue_ttm_cr": 63.29,
     "revenue_growth_yoy_pct": 26.8,
     "earnings_growth_yoy_pct": 347.2,
     "gross_margin_pct": -129.31,
@@ -177,14 +176,14 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 2182.26,
+      "current": 2480.5,
       "denominator": 0.02,
       "zone": "Fair",
-      "q10": 1504.4,
-      "q30": 2126.83,
-      "q50": 2575.51,
-      "q70": 2949.41,
-      "q90": 3451.76,
+      "q10": 1710.0,
+      "q30": 2417.5,
+      "q50": 2927.5,
+      "q70": 3352.5,
+      "q90": 3923.5,
       "price_at_q10": 34.2,
       "price_at_q30": 48.35,
       "price_at_q50": 58.55,
@@ -784,13 +783,13 @@
     {
       "name": "Mr. Jatinderjit Singh Mann",
       "title": "Director of Marketing & Director",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": 0.08
     },
     {
       "name": "Mr. Nitin Kumar Yadav I.A.S.",
       "title": "Managing Director & Chairman",
-      "age": 49,
+      "age": 50,
       "total_pay_cr": null
     },
     {
@@ -977,7 +976,15 @@
         "operating_income": -23.02,
         "ebitda": 52.54,
         "net_income": 170.81,
-        "diluted_eps": 1.14
+        "diluted_eps": 1.14,
+        "interest_expense": 0.02,
+        "tax_provision": 258.74,
+        "depreciation": 0.97,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -986,7 +993,15 @@
         "operating_income": -23.96,
         "ebitda": 47.33,
         "net_income": 46.27,
-        "diluted_eps": 0.31
+        "diluted_eps": 0.31,
+        "interest_expense": 0.31,
+        "tax_provision": -0.57,
+        "depreciation": 0.95,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -995,7 +1010,15 @@
         "operating_income": -115.71,
         "ebitda": 16.26,
         "net_income": 126.04,
-        "diluted_eps": 0.84
+        "diluted_eps": 0.84,
+        "interest_expense": 0.23,
+        "tax_provision": -16.15,
+        "depreciation": 2.21,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1004,7 +1027,15 @@
         "operating_income": -20.89,
         "ebitda": 135.86,
         "net_income": 104.24,
-        "diluted_eps": 0.69
+        "diluted_eps": 0.69,
+        "interest_expense": 0.05,
+        "tax_provision": 30.82,
+        "depreciation": 0.7,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1013,7 +1044,15 @@
         "operating_income": -20.25,
         "ebitda": 32.78,
         "net_income": 25.17,
-        "diluted_eps": 0.17
+        "diluted_eps": 0.17,
+        "interest_expense": 0.11,
+        "tax_provision": 1.48,
+        "depreciation": 0.68,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2830,7 +2869,7 @@
       "high": 51.37,
       "low": 48.82,
       "close": 49.61,
-      "volume": 9446249,
+      "volume": 9446251,
       "ma30w": 58.91,
       "ma50d": 51.58,
       "ma200d": 59.99,
@@ -2847,53 +2886,5 @@
     "govt_pct": 0.0,
     "public_pct": 8.23,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 49.46,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -38.94
-      },
-      {
-        "year": 2019,
-        "pct": -33.02
-      },
-      {
-        "year": 2020,
-        "pct": 43.22
-      },
-      {
-        "year": 2021,
-        "pct": 58.04
-      },
-      {
-        "year": 2022,
-        "pct": -14.58
-      },
-      {
-        "year": 2023,
-        "pct": 58.2
-      },
-      {
-        "year": 2024,
-        "pct": 24.58
-      },
-      {
-        "year": 2025,
-        "pct": -9.66
-      },
-      {
-        "year": 2026,
-        "pct": -26.51
-      },
-      {
-        "year": 2027,
-        "pct": 0.3,
-        "ytd": true
-      }
-    ]
   }
 }

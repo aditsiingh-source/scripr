@@ -14,18 +14,17 @@
     "website": "https://www.abdindia.com",
     "employees": 929,
     "business_summary": "Allied Blenders and Distillers Limited produces and sells alcoholic beverages in India and internationally. The company offers whisky, brandy, rum, vodka, and gin under the Arthaus, Officer's Choice, Sterling Reserve Blend 7, ICONiQ Winter, X&O Barrel, Srishti, Officer's Choice Blue, Sterling Reserve, Officer's Choice Star, Kyron, Jolly Roger, Class 21, and Zoya brand names. It also provides packaged drinking water under the Officer's Choice Blue, Sterling Reserve, and ICONiQ White brand names. Allied Blenders and Distillers Limited was founded in 1988 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:25.095550+00:00",
+    "fetched_at": "2027-01-02T11:45:11.207175+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 839.7,
     "previous_close": 850.25,
-    "market_cap_cr": 23486.41,
-    "enterprise_value_cr": 24765.76,
+    "market_cap_cr": 23487.26,
+    "enterprise_value_cr": 24754.09,
     "shares_outstanding_cr": 27.97,
     "fifty_two_week_high": 916.75,
     "fifty_two_week_low": 382.1,
@@ -36,9 +35,9 @@
     "forward_pe": 54.28,
     "price_to_book": 14.29,
     "price_to_sales": 3.04,
-    "ev_to_ebitda": 44.4,
-    "ev_to_revenue": 3.2,
-    "dividend_yield_pct": 0.65,
+    "ev_to_ebitda": 44.38,
+    "ev_to_revenue": 5.98,
+    "dividend_yield_pct": 0.64,
     "payout_ratio_pct": 66.17,
     "trailing_eps": 8.16,
     "forward_eps": 15.47,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 821.62,
     "analyst_target_high": 975.0,
     "analyst_target_low": 685.0,
-    "analyst_recommendation": "none",
+    "analyst_recommendation": "strong_buy",
     "analyst_count": 13
   },
   "health": {
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 14.8,
         "operating_margin_pct": 11.45,
         "profit_margin_pct": 5.52,
-        "dividend_yield_pct": 0.65,
+        "dividend_yield_pct": 0.64,
         "payout_ratio_pct": 66.17,
         "is_financial": false,
         "positive_fcf": true,
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.04,
-      "denominator": 276.62,
+      "current": 5.63,
+      "denominator": 149.2,
       "zone": "Expensive",
-      "q10": 1.16,
-      "q30": 1.41,
-      "q50": 1.78,
-      "q70": 2.15,
-      "q90": 2.46,
-      "price_at_q10": 320.88,
-      "price_at_q30": 390.03,
-      "price_at_q50": 492.38,
-      "price_at_q70": 594.73,
-      "price_at_q90": 680.48
+      "q10": 2.15,
+      "q30": 2.61,
+      "q50": 3.3,
+      "q70": 3.99,
+      "q90": 4.55,
+      "price_at_q10": 320.78,
+      "price_at_q30": 389.41,
+      "price_at_q50": 492.36,
+      "price_at_q70": 595.31,
+      "price_at_q90": 678.86
     },
     "series": [
       {
@@ -459,7 +458,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.65,
+    "current_yield_pct": 0.64,
     "payout_ratio_pct": 66.17,
     "streak_years": 2,
     "cagr_3y_pct": null,
@@ -483,13 +482,13 @@
     {
       "name": "Ms. Resham Chhabria Jeetendra Hemdev",
       "title": "Vice Chairperson",
-      "age": 48,
+      "age": 49,
       "total_pay_cr": 3.7
     },
     {
       "name": "Mr. Shekhar  Ramamurthy",
       "title": "Executive Deputy Chairman",
-      "age": 64,
+      "age": 65,
       "total_pay_cr": 6.99
     },
     {
@@ -507,13 +506,13 @@
     {
       "name": "Mr. Arun  Barik",
       "title": "Executive Director",
-      "age": 63,
+      "age": 64,
       "total_pay_cr": 3.47
     },
     {
       "name": "Mr. Jayantt Bhalchandra Manmadkar B.Com(Hons), CA, CS, ICWA",
       "title": "Group Finance Director",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": null
     },
     {
@@ -684,7 +683,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 2.23
+        "diluted_eps": 2.23,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -693,7 +700,15 @@
         "operating_income": 117.26,
         "ebitda": 136.92,
         "net_income": 66.48,
-        "diluted_eps": 2.38
+        "diluted_eps": 2.38,
+        "interest_expense": 26.18,
+        "tax_provision": 25.36,
+        "depreciation": 18.45,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 2.74
       },
       {
         "period": "2026-03-31",
@@ -702,7 +717,15 @@
         "operating_income": 140.45,
         "ebitda": 182.05,
         "net_income": 40.97,
-        "diluted_eps": 1.46
+        "diluted_eps": 1.46,
+        "interest_expense": 51.18,
+        "tax_provision": 64.93,
+        "depreciation": 28.66,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 3.35
       },
       {
         "period": "2026-06-30",
@@ -711,7 +734,15 @@
         "operating_income": 92.68,
         "ebitda": 120.11,
         "net_income": 49.22,
-        "diluted_eps": 1.76
+        "diluted_eps": 1.76,
+        "interest_expense": 29.48,
+        "tax_provision": 22.42,
+        "depreciation": 22.79,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 3.8
       },
       {
         "period": "2026-09-30",
@@ -720,7 +751,15 @@
         "operating_income": 120.74,
         "ebitda": 143.17,
         "net_income": 71.52,
-        "diluted_eps": 2.56
+        "diluted_eps": 2.56,
+        "interest_expense": 27.59,
+        "tax_provision": 28.14,
+        "depreciation": 18.42,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 2.5
       }
     ]
   },
@@ -2554,29 +2593,5 @@
     "govt_pct": 0.0,
     "public_pct": 10.01,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 850.25,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2024,
-        "pct": 27.15
-      },
-      {
-        "year": 2025,
-        "pct": 33.69
-      },
-      {
-        "year": 2026,
-        "pct": 47.86
-      },
-      {
-        "year": 2027,
-        "pct": -1.24,
-        "ytd": true
-      }
-    ]
   }
 }

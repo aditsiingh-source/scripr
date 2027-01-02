@@ -14,39 +14,38 @@
     "website": "https://www.kfintech.com",
     "employees": 6044,
     "business_summary": "KFin Technologies Limited operates as a corporate registrar and transfer agency in India, the United States, Canada, and internationally. The company offers digital onboarding & KYC services, registrar and transfer agency, investor service centres, distributor services, investor and distributor engagement tools, compliance and regulatory reporting, infrastructure support, call centre support, analytics and reporting solutions, chatbot services, and back-office services, SaaS based end-to-end transaction management, channel management, compliance solutions, and data analytics services. It also provides fund administration and accounting, order management system, cloud-powered data aggregation and analytics platform, automated cloud-based reporting solution, virtual branch platform, distributor-initiated transaction, risk reporting solution, IT infrastructure services, web hosting, mobility solutions, and branch support services. In addition, the company offers issuer solutions, including folio creation and maintenance, corporate actions processing, compliance/regulatory reporting, recordkeeping, MIS/decision support, e-Voting, e-AGM, e-Vault, Insider trading compliance, AML / PML screening, check, and other platform solutions, as well as KYC Solutions. KFin Technologies Limited was incorporated in 2017 and is headquartered in Hyderabad, India.",
-    "fetched_at": "2027-01-01T18:27:31.788246+00:00",
+    "fetched_at": "2027-01-02T11:50:17.555877+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 999.0,
     "previous_close": 995.0,
-    "market_cap_cr": 17272.71,
-    "enterprise_value_cr": 16278.19,
+    "market_cap_cr": 17275.75,
+    "enterprise_value_cr": 16877.65,
     "shares_outstanding_cr": 17.29,
     "fifty_two_week_high": 1115.8,
     "fifty_two_week_low": 784.0,
     "pct_from_52w_high": -10.47,
     "pct_from_52w_low": 27.42,
     "beta": -0.22,
-    "trailing_pe": 49.73,
+    "trailing_pe": 48.78,
     "forward_pe": 35.72,
     "price_to_book": 10.64,
     "price_to_sales": 11.7,
-    "ev_to_ebitda": 31.0,
-    "ev_to_revenue": 11.02,
-    "dividend_yield_pct": 1.21,
+    "ev_to_ebitda": 32.14,
+    "ev_to_revenue": 11.31,
+    "dividend_yield_pct": 1.2,
     "payout_ratio_pct": 59.7,
-    "trailing_eps": 20.09,
+    "trailing_eps": 20.48,
     "forward_eps": 27.97,
     "book_value_per_share": 93.89,
     "analyst_target_mean": 1107.33,
     "analyst_target_high": 1350.0,
     "analyst_target_low": 897.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 18
   },
   "health": {
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 7.4,
         "operating_margin_pct": 31.7,
         "profit_margin_pct": 23.36,
-        "dividend_yield_pct": 1.21,
+        "dividend_yield_pct": 1.2,
         "payout_ratio_pct": 59.7,
         "is_financial": true,
         "positive_fcf": null,
@@ -135,7 +134,7 @@
       "Outperforming Nifty 500 over 6M (+9.7% relative)."
     ],
     "cons": [
-      "Rich trailing valuation (49.7x P/E) leaves less margin of safety.",
+      "Rich trailing valuation (48.8x P/E) leaves less margin of safety.",
       "Elevated bank/financial valuation (10.64x P/B)."
     ]
   },
@@ -143,19 +142,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 49.73,
-      "denominator": 20.09,
+      "current": 48.78,
+      "denominator": 20.48,
       "zone": "Fair",
-      "q10": 17.0,
-      "q30": 32.08,
-      "q50": 45.18,
-      "q70": 50.72,
-      "q90": 56.49,
-      "price_at_q10": 341.53,
-      "price_at_q30": 644.49,
+      "q10": 16.68,
+      "q30": 31.47,
+      "q50": 44.32,
+      "q70": 49.76,
+      "q90": 55.42,
+      "price_at_q10": 341.61,
+      "price_at_q30": 644.51,
       "price_at_q50": 907.67,
-      "price_at_q70": 1018.96,
-      "price_at_q90": 1134.88
+      "price_at_q70": 1019.08,
+      "price_at_q90": 1135.0
     },
     "pb": {
       "label": "Price / Book",
@@ -175,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 11.7,
-      "denominator": 85.4,
+      "current": 11.55,
+      "denominator": 86.47,
       "zone": "Fair",
-      "q10": 4.0,
-      "q30": 7.55,
-      "q50": 10.63,
-      "q70": 11.93,
-      "q90": 13.29,
-      "price_at_q10": 341.59,
-      "price_at_q30": 644.76,
-      "price_at_q50": 907.79,
-      "price_at_q70": 1018.8,
-      "price_at_q90": 1134.95
+      "q10": 3.95,
+      "q30": 7.45,
+      "q50": 10.5,
+      "q70": 11.78,
+      "q90": 13.12,
+      "price_at_q10": 341.56,
+      "price_at_q30": 644.2,
+      "price_at_q50": 907.93,
+      "price_at_q70": 1018.62,
+      "price_at_q90": 1134.49
     },
     "series": [
       {
@@ -618,7 +617,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.21,
+    "current_yield_pct": 1.2,
     "payout_ratio_pct": 59.7,
     "streak_years": 3,
     "cagr_3y_pct": null,
@@ -647,13 +646,13 @@
     {
       "name": "Mr. Venkata Satya Naga Sreekanth Nadella",
       "title": "MD, CEO & Whole Time Director",
-      "age": 47,
+      "age": 48,
       "total_pay_cr": 5.58
     },
     {
       "name": "Mr. Vivek Narayan Mathur",
       "title": "CFO & Whole Time Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": null
     },
     {
@@ -683,7 +682,7 @@
     {
       "name": "Mr. Sujay  Puthran",
       "title": "Chief People Officer",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": null
     },
     {
@@ -848,7 +847,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 5.38
+        "diluted_eps": 5.38,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -857,7 +864,15 @@
         "operating_income": 128.36,
         "ebitda": 158.21,
         "net_income": 91.99,
-        "diluted_eps": 5.3
+        "diluted_eps": 5.3,
+        "interest_expense": 1.18,
+        "tax_provision": 33.22,
+        "depreciation": 23.27,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -866,7 +881,15 @@
         "operating_income": 101.53,
         "ebitda": 143.06,
         "net_income": 81.15,
-        "diluted_eps": 4.67
+        "diluted_eps": 4.67,
+        "interest_expense": 1.33,
+        "tax_provision": 29.59,
+        "depreciation": 26.95,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -875,7 +898,15 @@
         "operating_income": 94.67,
         "ebitda": 132.09,
         "net_income": 75.21,
-        "diluted_eps": 4.34
+        "diluted_eps": 4.34,
+        "interest_expense": 1.37,
+        "tax_provision": 28.2,
+        "depreciation": 27.31,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -884,7 +915,15 @@
         "operating_income": 132.62,
         "ebitda": 168.97,
         "net_income": 100.34,
-        "diluted_eps": 5.78
+        "diluted_eps": 5.78,
+        "interest_expense": 1.58,
+        "tax_provision": 38.64,
+        "depreciation": 28.41,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2718,33 +2757,5 @@
     "govt_pct": 0.0,
     "public_pct": 28.32,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 995.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2023,
-        "pct": 40.12
-      },
-      {
-        "year": 2024,
-        "pct": 206.73
-      },
-      {
-        "year": 2025,
-        "pct": -26.01
-      },
-      {
-        "year": 2026,
-        "pct": -6.8
-      },
-      {
-        "year": 2027,
-        "pct": 0.4,
-        "ytd": true
-      }
-    ]
   }
 }

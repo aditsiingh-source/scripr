@@ -14,18 +14,17 @@
     "website": "https://www.nmdc.co.in",
     "employees": 5730,
     "business_summary": "NMDC Limited, together with its subsidiaries, explores for and produces iron ore in India and internationally. It operates through Iron Ore, Trading of HR Coil, and All Other Segments (Pellets, Other Mineral, Products, Services & Others). The company also explores for lithium, copper, rock phosphate, limestone, beach sand, coking and non-coking coal, magnesite, diamond, tungsten, nickel, gold, base metals, and rare earth metals. In addition, it produces and sells hot rolled coil and pellets; and generates and distributes solar and wind power. The company exports its products. NMDC Limited was incorporated in 1958 and is headquartered in Hyderabad, India.",
-    "fetched_at": "2027-01-01T18:27:33.054190+00:00",
+    "fetched_at": "2027-01-02T11:51:14.624216+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 63.23,
     "previous_close": 63.79,
-    "market_cap_cr": 55590.55,
-    "enterprise_value_cr": 47929.09,
+    "market_cap_cr": 55590.66,
+    "enterprise_value_cr": 47879.13,
     "shares_outstanding_cr": 879.18,
     "fifty_two_week_high": 97.49,
     "fifty_two_week_low": 61.8,
@@ -116,7 +115,7 @@
       "rs_3m_vs_nifty_pct": -19.92,
       "rs_6m_vs_nifty_pct": -26.68,
       "rs_12m_vs_nifty_pct": -22.05,
-      "volume_ratio_20w": 1.02,
+      "volume_ratio_20w": 1.03,
       "breakout_level": 97.49,
       "support_level": 80.04,
       "reasoning": [
@@ -179,18 +178,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 1.72,
-      "denominator": 36.84,
+      "denominator": 36.86,
       "zone": "Fair",
       "q10": 0.96,
       "q30": 1.12,
       "q50": 1.84,
       "q70": 2.07,
       "q90": 2.3,
-      "price_at_q10": 35.36,
-      "price_at_q30": 41.26,
-      "price_at_q50": 67.78,
-      "price_at_q70": 76.26,
-      "price_at_q90": 84.73
+      "price_at_q10": 35.39,
+      "price_at_q30": 41.28,
+      "price_at_q50": 67.82,
+      "price_at_q70": 76.3,
+      "price_at_q90": 84.78
     },
     "series": [
       {
@@ -785,31 +784,31 @@
     {
       "name": "Mr. Amitava  Mukherjee",
       "title": "MD & Chairman",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 0.69
     },
     {
       "name": "Mr. Anurag  Kapil",
       "title": "Director of Finance & Director",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Vinay  Kumar",
       "title": "Technical Director & Director",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 0.82
     },
     {
       "name": "Mr. Krishna Kumar Thakur",
       "title": "Director of Personnel & Director",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": 0.02
     },
     {
       "name": "Mr. Joydeep  Dasgupta",
       "title": "Director of Personnel, Director of Production & Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 0.77
     },
     {
@@ -986,7 +985,15 @@
         "operating_income": 1883.27,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 1.93
+        "diluted_eps": 1.93,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -995,7 +1002,15 @@
         "operating_income": 2037.21,
         "ebitda": 2516.77,
         "net_income": 1756.59,
-        "diluted_eps": 2.0
+        "diluted_eps": 2.0,
+        "interest_expense": 34.96,
+        "tax_provision": 627.69,
+        "depreciation": 106.97,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.7
       },
       {
         "period": "2026-03-31",
@@ -1004,7 +1019,15 @@
         "operating_income": 2491.9,
         "ebitda": 3075.88,
         "net_income": 2027.23,
-        "diluted_eps": 2.31
+        "diluted_eps": 2.31,
+        "interest_expense": 51.41,
+        "tax_provision": 855.08,
+        "depreciation": 151.62,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.06
       },
       {
         "period": "2026-06-30",
@@ -1013,7 +1036,15 @@
         "operating_income": 2365.41,
         "ebitda": 2815.72,
         "net_income": 1976.33,
-        "diluted_eps": 2.25
+        "diluted_eps": 2.25,
+        "interest_expense": 21.61,
+        "tax_provision": 685.25,
+        "depreciation": 103.02,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.1
       },
       {
         "period": "2026-09-30",
@@ -1022,7 +1053,15 @@
         "operating_income": 1789.63,
         "ebitda": 2433.95,
         "net_income": 1668.53,
-        "diluted_eps": 1.9
+        "diluted_eps": 1.9,
+        "interest_expense": 25.26,
+        "tax_provision": 593.84,
+        "depreciation": 150.4,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.15
       }
     ]
   },
@@ -2839,7 +2878,7 @@
       "high": 65.28,
       "low": 61.8,
       "close": 63.23,
-      "volume": 70741156,
+      "volume": 71418681,
       "ma30w": 77.05,
       "ma50d": 67.53,
       "ma200d": 80.04,
@@ -2856,53 +2895,5 @@
     "govt_pct": 0.0,
     "public_pct": 11.78,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 63.79,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -28.55
-      },
-      {
-        "year": 2019,
-        "pct": 46.85
-      },
-      {
-        "year": 2020,
-        "pct": -3.75
-      },
-      {
-        "year": 2021,
-        "pct": 34.65
-      },
-      {
-        "year": 2022,
-        "pct": 26.26
-      },
-      {
-        "year": 2023,
-        "pct": 80.17
-      },
-      {
-        "year": 2024,
-        "pct": -0.07
-      },
-      {
-        "year": 2025,
-        "pct": 31.06
-      },
-      {
-        "year": 2026,
-        "pct": -21.19
-      },
-      {
-        "year": 2027,
-        "pct": -0.88,
-        "ytd": true
-      }
-    ]
   }
 }

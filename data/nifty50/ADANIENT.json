@@ -14,16 +14,17 @@
     "website": "https://www.adanienterprises.com",
     "employees": 10463,
     "business_summary": "Adani Enterprises Limited, together with its subsidiaries, operates in the new energy ecosystem, data center, airports, roads, copper and PVC, and other sectors in India and internationally. It operates through the Integrated Resources Management (IRM), Mining Services, Commercial Mining, New Energy Ecosystem, Airport, Road, copper, and Others segments. The company engages in the integrated ecosystem for manufacturing green hydrogen, including solar cells, modules, and wind turbine generators; construction, operation, and maintenance of airports and road assets; commercial mining activities; supply of bunker fuels to shipping vessels; manufacture and supply of defense equipment; copper cathodes and cast rods; digital labs; and copper smelting and refinery, as well metals manufacturing. It also provides procurement and logistics services for minerals, as well as mining services. In addition, the company is involved in the sourcing, storage, and marketing of apples, grapes, pomegranates, stone fruits, digital mandi, and frozen peas; wastewater treatment, recycling, reuse projects; the operation of a news network; and Infrastructure Development and Water Resource Management. Further, it holds a portfolio of small arms, ammunition, unmanned aerial vehicles, counter-drone systems, missiles, and aircraft services. It also provides education, training and skill development. Additionally, the company is involved in the development, maintenance and management of the project. The company has strategic alliance with Jabil Inc. to build AI data center infrastructure platform in India. Adani Enterprises Limited was formerly known as Adani Exports Ltd. and changed its name to Adani Enterprises Limited in September 2006. The company was founded in 1988 and is headquartered in Ahmedabad, India.",
-    "fetched_at": "2027-01-01T18:27:20.899583+00:00",
+    "fetched_at": "2027-01-02T11:42:00.025648+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2237.0,
     "previous_close": 2248.5,
-    "market_cap_cr": 302643.73,
-    "enterprise_value_cr": 399284.81,
+    "market_cap_cr": 302827.75,
+    "enterprise_value_cr": 404455.76,
     "shares_outstanding_cr": 135.29,
     "fifty_two_week_high": 3245.0,
     "fifty_two_week_low": 1753.0,
@@ -33,9 +34,9 @@
     "trailing_pe": 47.69,
     "forward_pe": 39.76,
     "price_to_book": 3.08,
-    "price_to_sales": 2.38,
-    "ev_to_ebitda": 23.05,
-    "ev_to_revenue": 3.13,
+    "price_to_sales": 0.08,
+    "ev_to_ebitda": 23.35,
+    "ev_to_revenue": 3.17,
     "dividend_yield_pct": 0.06,
     "payout_ratio_pct": 2.77,
     "trailing_eps": 46.91,
@@ -44,11 +45,11 @@
     "analyst_target_mean": 3332.67,
     "analyst_target_high": 3830.0,
     "analyst_target_low": 2850.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 6
   },
   "health": {
-    "revenue_ttm_cr": 127398.5,
+    "revenue_ttm_cr": 3811744.88,
     "revenue_growth_yoy_pct": 2.6,
     "earnings_growth_yoy_pct": 31.6,
     "gross_margin_pct": 39.47,
@@ -173,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 2.38,
-      "denominator": 941.67,
+      "current": 2.24,
+      "denominator": 996.9,
       "zone": "Cheap",
-      "q10": 2.01,
-      "q30": 2.42,
-      "q50": 2.66,
-      "q70": 3.12,
-      "q90": 3.42,
-      "price_at_q10": 1892.76,
-      "price_at_q30": 2278.84,
-      "price_at_q50": 2504.84,
-      "price_at_q70": 2938.01,
-      "price_at_q90": 3220.51
+      "q10": 1.9,
+      "q30": 2.29,
+      "q50": 2.51,
+      "q70": 2.95,
+      "q90": 3.23,
+      "price_at_q10": 1894.11,
+      "price_at_q30": 2282.9,
+      "price_at_q50": 2502.22,
+      "price_at_q70": 2940.86,
+      "price_at_q90": 3219.99
     },
     "series": [
       {
@@ -780,19 +781,19 @@
     {
       "name": "Mr. Gautambhai Shantilal Adani S.Y. B.Com",
       "title": "Executive Chairman",
-      "age": 63,
+      "age": 64,
       "total_pay_cr": 11.37
     },
     {
       "name": "Mr. Rajeshbhai Shantilal Adani B.Com.",
       "title": "MD & Director",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": 11.99
     },
     {
       "name": "Dr. Vinay Prakash Goel",
       "title": "CEO of Natural Resources & Executive Director",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": 48.36
     },
     {
@@ -810,19 +811,19 @@
     {
       "name": "Mr. Jatinkumar Rameshchandra Jalundhwala B.Com LLB FCS",
       "title": "Joint President of Legal, Compliance Officer & Company Secretary",
-      "age": 65,
+      "age": 66,
       "total_pay_cr": 5.48
     },
     {
       "name": "Dr. Malay Rameshchandra Mahadevia",
       "title": "Group Director of HR",
-      "age": 62,
+      "age": 63,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Vneet S. Jaain",
       "title": "MD of Adani Green Energy Ltd",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": null
     }
   ],
@@ -973,7 +974,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 3303.71,
-        "diluted_eps": 27.46
+        "diluted_eps": 27.46,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -110.72
       },
       {
         "period": "2025-12-31",
@@ -982,7 +991,15 @@
         "operating_income": 2269.93,
         "ebitda": 3057.97,
         "net_income": 5627.02,
-        "diluted_eps": 46.12
+        "diluted_eps": 46.12,
+        "interest_expense": 1758.13,
+        "tax_provision": 1405.11,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -99.55
       },
       {
         "period": "2026-03-31",
@@ -991,7 +1008,15 @@
         "operating_income": 1627.5,
         "ebitda": 2634.39,
         "net_income": -220.71,
-        "diluted_eps": -1.71
+        "diluted_eps": -1.71,
+        "interest_expense": 1905.57,
+        "tax_provision": 853.72,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -53.92
       },
       {
         "period": "2026-06-30",
@@ -1000,7 +1025,15 @@
         "operating_income": 3093.29,
         "ebitda": 3708.9,
         "net_income": -1160.23,
-        "diluted_eps": -8.91
+        "diluted_eps": -8.91,
+        "interest_expense": 2414.26,
+        "tax_provision": 219.04,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 301.31
       },
       {
         "period": "2026-09-30",
@@ -1009,7 +1042,15 @@
         "operating_income": 3490.95,
         "ebitda": 4369.6,
         "net_income": 1492.04,
-        "diluted_eps": 11.05
+        "diluted_eps": 11.05,
+        "interest_expense": 2367.58,
+        "tax_provision": 947.32,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 271.05
       }
     ]
   },
@@ -2826,7 +2867,7 @@
       "high": 2290.7,
       "low": 2205.0,
       "close": 2237.0,
-      "volume": 5707062,
+      "volume": 5707135,
       "ma30w": 2823.33,
       "ma50d": 2538.19,
       "ma200d": 2690.11,
@@ -2843,53 +2884,5 @@
     "govt_pct": 0.0,
     "public_pct": 6.75,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2248.5,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 68.81
-      },
-      {
-        "year": 2019,
-        "pct": 36.95
-      },
-      {
-        "year": 2020,
-        "pct": 137.46
-      },
-      {
-        "year": 2021,
-        "pct": 248.27
-      },
-      {
-        "year": 2022,
-        "pct": 125.8
-      },
-      {
-        "year": 2023,
-        "pct": -26.13
-      },
-      {
-        "year": 2024,
-        "pct": -9.95
-      },
-      {
-        "year": 2025,
-        "pct": -11.06
-      },
-      {
-        "year": 2026,
-        "pct": -1.33
-      },
-      {
-        "year": 2027,
-        "pct": -0.51,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,18 +14,17 @@
     "website": "https://www.tejasnetworks.com",
     "employees": 2229,
     "business_summary": "Tejas Networks Limited provides telecom and data networking-related products and services in India and internationally. It offers radio access networks, fiber broadband access, satcom solutions, optical aggregation, switching and routing, direct-to-mobile broadcast solutions, metro core and backbone, packet transport networks, network management systems, and mobile packet core products. The company also designs, manufactures, and sells wireless and wireline networking products, including 4G/5G radio access (LTE/NR), converged 4G/5G core, fiber-to-home and fiber-to enterprise (GPON/XGSPON), optical transmission (DWDM/ PTN/OTN), carrier switching and routing (Ethernet, IP/MPLS), satellite, and broadcast networking products; and designs and develops software products that enable remote configuration, monitoring, provisioning and management. In addition, it provides network build, consultancy, nurture, and managed services. It serves communications service providers for both mobile and fixed broadband, internet service providers, broadband bandwidth providers, utility companies, defense, and government entities. The company was formerly known as Tejas Networks India Limited and changed its name to Tejas Networks Limited in March 2008. Tejas Networks Limited was incorporated in 2000 and is headquartered in Bengaluru, India.",
-    "fetched_at": "2027-01-01T18:27:36.154818+00:00",
+    "fetched_at": "2027-01-02T11:53:35.252888+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 398.35,
     "previous_close": 402.3,
-    "market_cap_cr": 7090.63,
-    "enterprise_value_cr": 11609.53,
+    "market_cap_cr": 7092.56,
+    "enterprise_value_cr": 11613.1,
     "shares_outstanding_cr": 17.8,
     "fifty_two_week_high": 644.75,
     "fifty_two_week_low": 294.0,
@@ -38,7 +37,7 @@
     "price_to_sales": 4.9,
     "ev_to_ebitda": -16.64,
     "ev_to_revenue": 8.02,
-    "dividend_yield_pct": 0.63,
+    "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 25.25,
     "trailing_eps": -45.99,
     "forward_eps": null,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": null,
         "operating_margin_pct": -58.77,
         "profit_margin_pct": -56.45,
-        "dividend_yield_pct": 0.63,
+        "dividend_yield_pct": 0.0,
         "payout_ratio_pct": 25.25,
         "is_financial": false,
         "positive_fcf": false,
@@ -159,19 +158,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 4.9,
-      "denominator": 81.31,
+      "current": 4.89,
+      "denominator": 81.47,
       "zone": "Cheap",
-      "q10": 5.13,
-      "q30": 6.37,
-      "q50": 7.77,
-      "q70": 9.54,
-      "q90": 14.79,
-      "price_at_q10": 417.12,
-      "price_at_q30": 517.95,
-      "price_at_q50": 631.78,
-      "price_at_q70": 775.7,
-      "price_at_q90": 1202.58
+      "q10": 5.12,
+      "q30": 6.36,
+      "q50": 7.75,
+      "q70": 9.52,
+      "q90": 14.77,
+      "price_at_q10": 417.13,
+      "price_at_q30": 518.15,
+      "price_at_q50": 631.39,
+      "price_at_q70": 775.59,
+      "price_at_q90": 1203.31
     },
     "series": [
       {
@@ -701,14 +700,14 @@
     ]
   },
   "dividends": {
-    "has_dividends": true,
-    "current_yield_pct": 0.63,
+    "has_dividends": false,
+    "current_yield_pct": 0.0,
     "payout_ratio_pct": 25.25,
-    "streak_years": 1,
+    "streak_years": 0,
     "cagr_3y_pct": null,
     "cagr_5y_pct": null,
     "latest_hike_pct": 150.0,
-    "status_label": "Consistent Payer",
+    "status_label": "No Recent Dividend",
     "annual_dps": [
       {
         "year": 2019,
@@ -726,13 +725,13 @@
     {
       "name": "Mr. Arnob  Roy",
       "title": "Co-Founder, MD, CEO & Executive Director",
-      "age": 62,
+      "age": 63,
       "total_pay_cr": 5.29
     },
     {
       "name": "Dr. Kumar N. Sivarajan",
       "title": "Co-Founder & CTO",
-      "age": 59,
+      "age": 60,
       "total_pay_cr": 2.33
     },
     {
@@ -768,7 +767,7 @@
     {
       "name": "Mr. Rajiv K. Mahajan",
       "title": "Senior Vice President",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 0.94
     }
   ],
@@ -919,7 +918,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": -17.38
+        "diluted_eps": -17.38,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -928,7 +935,15 @@
         "operating_income": -114.12,
         "ebitda": -126.72,
         "net_income": -196.55,
-        "diluted_eps": -11.09
+        "diluted_eps": -11.09,
+        "interest_expense": 71.7,
+        "tax_provision": -106.32,
+        "depreciation": 104.45,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -937,7 +952,15 @@
         "operating_income": -219.03,
         "ebitda": -107.92,
         "net_income": -211.34,
-        "diluted_eps": -11.9
+        "diluted_eps": -11.9,
+        "interest_expense": 72.04,
+        "tax_provision": -69.46,
+        "depreciation": 100.84,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -946,7 +969,15 @@
         "operating_income": -194.71,
         "ebitda": -91.39,
         "net_income": -202.24,
-        "diluted_eps": -11.37
+        "diluted_eps": -11.37,
+        "interest_expense": 85.07,
+        "tax_provision": -68.57,
+        "depreciation": 94.35,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -955,7 +986,15 @@
         "operating_income": -198.12,
         "ebitda": -98.87,
         "net_income": -206.94,
-        "diluted_eps": -11.62
+        "diluted_eps": -11.62,
+        "interest_expense": 86.53,
+        "tax_provision": -69.94,
+        "depreciation": 91.48,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2772,7 +2811,7 @@
       "high": 420.65,
       "low": 384.0,
       "close": 398.35,
-      "volume": 13850059,
+      "volume": 13851233,
       "ma30w": 490.4,
       "ma50d": 409.71,
       "ma200d": 480.18,
@@ -2789,53 +2828,5 @@
     "govt_pct": 0.0,
     "public_pct": 35.98,
     "others_pct": 0.1
-  },
-  "annual_returns": {
-    "prev_year_close": 402.3,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -49.3
-      },
-      {
-        "year": 2019,
-        "pct": -54.75
-      },
-      {
-        "year": 2020,
-        "pct": 53.97
-      },
-      {
-        "year": 2021,
-        "pct": 202.16
-      },
-      {
-        "year": 2022,
-        "pct": 38.05
-      },
-      {
-        "year": 2023,
-        "pct": 50.38
-      },
-      {
-        "year": 2024,
-        "pct": 37.47
-      },
-      {
-        "year": 2025,
-        "pct": -61.95
-      },
-      {
-        "year": 2026,
-        "pct": -11.24
-      },
-      {
-        "year": 2027,
-        "pct": -0.98,
-        "ytd": true
-      }
-    ]
   }
 }

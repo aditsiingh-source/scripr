@@ -14,18 +14,17 @@
     "website": "https://www.godrejproperties.com",
     "employees": 5124,
     "business_summary": "Godrej Properties Limited, together with its subsidiaries, engages primarily in the business of real estate construction, development, hospitality, and other related activities in India. It develops residential and commercial projects. Godrej Properties Limited was incorporated in 1985 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:29.241695+00:00",
+    "fetched_at": "2027-01-02T11:48:23.646346+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1765.8,
     "previous_close": 1767.9,
-    "market_cap_cr": 53185.9,
-    "enterprise_value_cr": 61577.06,
+    "market_cap_cr": 53190.58,
+    "enterprise_value_cr": 61748.48,
     "shares_outstanding_cr": 30.12,
     "fifty_two_week_high": 2180.0,
     "fifty_two_week_low": 1434.0,
@@ -36,9 +35,9 @@
     "forward_pe": 15.23,
     "price_to_book": 2.75,
     "price_to_sales": 8.31,
-    "ev_to_ebitda": -139.25,
-    "ev_to_revenue": 9.62,
-    "dividend_yield_pct": 0.56,
+    "ev_to_ebitda": -139.64,
+    "ev_to_revenue": 9.65,
+    "dividend_yield_pct": 0.57,
     "payout_ratio_pct": 22.33,
     "trailing_eps": 44.8,
     "forward_eps": 115.94,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 2207.86,
     "analyst_target_high": 3000.0,
     "analyst_target_low": 1325.0,
-    "analyst_recommendation": "buy",
+    "analyst_recommendation": "none",
     "analyst_count": 22
   },
   "health": {
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": -61.9,
         "operating_margin_pct": -8.46,
         "profit_margin_pct": 21.09,
-        "dividend_yield_pct": 0.56,
+        "dividend_yield_pct": 0.57,
         "payout_ratio_pct": 22.33,
         "is_financial": false,
         "positive_fcf": false,
@@ -185,10 +184,10 @@
       "q70": 10.03,
       "q90": 13.37,
       "price_at_q10": 1272.34,
-      "price_at_q30": 1569.72,
-      "price_at_q50": 1850.1,
-      "price_at_q70": 2130.49,
-      "price_at_q90": 2839.94
+      "price_at_q30": 1569.71,
+      "price_at_q50": 1850.09,
+      "price_at_q70": 2130.47,
+      "price_at_q90": 2839.92
     },
     "series": [
       {
@@ -719,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.56,
+    "current_yield_pct": 0.57,
     "payout_ratio_pct": 22.33,
     "streak_years": 1,
     "cagr_3y_pct": 75.2,
@@ -768,19 +767,19 @@
     {
       "name": "Mr. Pirojsha Adi Godrej",
       "title": "Executive Chairman",
-      "age": 45,
+      "age": 46,
       "total_pay_cr": 24.56
     },
     {
       "name": "Mr. Gaurav  Pandey",
       "title": "MD, CEO & Director",
-      "age": 41,
+      "age": 42,
       "total_pay_cr": 23.21
     },
     {
       "name": "Mr. Rajendra  Khetawat",
       "title": "Chief Financial Officer",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": 2.93
     },
     {
@@ -969,7 +968,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 13.45
+        "diluted_eps": 13.45,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -978,7 +985,15 @@
         "operating_income": -214.31,
         "ebitda": 338.39,
         "net_income": 195.16,
-        "diluted_eps": 6.48
+        "diluted_eps": 6.48,
+        "interest_expense": 31.03,
+        "tax_provision": 60.84,
+        "depreciation": 31.57,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 1.29
       },
       {
         "period": "2026-03-31",
@@ -987,7 +1002,15 @@
         "operating_income": 486.62,
         "ebitda": 958.68,
         "net_income": 649.88,
-        "diluted_eps": 21.58
+        "diluted_eps": 21.58,
+        "interest_expense": 51.63,
+        "tax_provision": 223.96,
+        "depreciation": 35.62,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 4.44
       },
       {
         "period": "2026-06-30",
@@ -996,7 +1019,15 @@
         "operating_income": -315.09,
         "ebitda": 545.37,
         "net_income": 350.1,
-        "diluted_eps": 11.62
+        "diluted_eps": 11.62,
+        "interest_expense": 35.54,
+        "tax_provision": 130.33,
+        "depreciation": 30.12,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.72
       },
       {
         "period": "2026-09-30",
@@ -1005,7 +1036,15 @@
         "operating_income": -504.16,
         "ebitda": 171.17,
         "net_income": 154.15,
-        "diluted_eps": 5.12
+        "diluted_eps": 5.12,
+        "interest_expense": 37.41,
+        "tax_provision": -47.09,
+        "depreciation": 35.38,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 8.68
       }
     ]
   },
@@ -2822,7 +2861,7 @@
       "high": 1815.0,
       "low": 1722.6,
       "close": 1765.8,
-      "volume": 1758841,
+      "volume": 1758853,
       "ma30w": 1845.55,
       "ma50d": 1795.72,
       "ma200d": 1810.43,
@@ -2839,53 +2878,5 @@
     "govt_pct": 0.0,
     "public_pct": 14.27,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1767.9,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -1.91
-      },
-      {
-        "year": 2019,
-        "pct": 42.07
-      },
-      {
-        "year": 2020,
-        "pct": 47.89
-      },
-      {
-        "year": 2021,
-        "pct": 31.15
-      },
-      {
-        "year": 2022,
-        "pct": -34.57
-      },
-      {
-        "year": 2023,
-        "pct": 64.4
-      },
-      {
-        "year": 2024,
-        "pct": 35.8
-      },
-      {
-        "year": 2025,
-        "pct": -24.34
-      },
-      {
-        "year": 2026,
-        "pct": -14.12
-      },
-      {
-        "year": 2027,
-        "pct": -0.12,
-        "ytd": true
-      }
-    ]
   }
 }

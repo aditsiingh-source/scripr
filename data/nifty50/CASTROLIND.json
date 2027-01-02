@@ -14,18 +14,17 @@
     "website": "https://www.castrol.com/en_in/india/home.html",
     "employees": 632,
     "business_summary": "Castrol India Limited manufactures and markets automotive and industrial lubricants in India and internationally. The company offers engine and transmission oils, brake fluids, coolants, cleaners, and greases; EV transmission fluids, thermal fluids, and greases; and brake fluid chain lubricants, fork oils, gear oils, coolants, diesel exhaust fluids, hydraulic fluids, rust preventives, cleaners, and forming oils. The company offers its products under the Castor EDGE, Castrol's MAGNATEC, Castrol GTX, Castrol ON, Castrol Activ, Castrol POWER1, Castrol GO!, Castrol VECTON, Castrol CRB, and Castrol RX brands. It serves automotive, aerospace, Data centre and IT cooling, machinery manufacturing, power generation, oil and gas, robotics, wind, marine, and other industries. The company was founded in 1910 and is based in Mumbai, India. Castrol India Limited operates as a subsidiary of Castrol Limited.",
-    "fetched_at": "2027-01-01T18:27:26.887208+00:00",
+    "fetched_at": "2027-01-02T11:46:36.460913+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 190.21,
     "previous_close": 191.18,
-    "market_cap_cr": 18813.67,
-    "enterprise_value_cr": 18003.94,
+    "market_cap_cr": 18814.1,
+    "enterprise_value_cr": 18037.09,
     "shares_outstanding_cr": 98.91,
     "fifty_two_week_high": 203.4,
     "fifty_two_week_low": 170.1,
@@ -36,9 +35,9 @@
     "forward_pe": 16.69,
     "price_to_book": 9.87,
     "price_to_sales": 2.85,
-    "ev_to_ebitda": 12.53,
+    "ev_to_ebitda": 12.55,
     "ev_to_revenue": 2.73,
-    "dividend_yield_pct": 6.04,
+    "dividend_yield_pct": 6.05,
     "payout_ratio_pct": 112.61,
     "trailing_eps": 10.21,
     "forward_eps": 11.4,
@@ -82,14 +81,14 @@
         "earnings_growth_yoy_pct": -22.6,
         "operating_margin_pct": 20.58,
         "profit_margin_pct": 15.32,
-        "dividend_yield_pct": 6.04,
+        "dividend_yield_pct": 6.57,
         "payout_ratio_pct": 112.61,
         "is_financial": false,
         "positive_fcf": true,
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~6.60% yield) with steady growth (6.22%).",
+        "Mature dividend profile (~6.57% yield) with steady growth (6.22%).",
         "Payout ratio sits near ~112.6% of earnings."
       ]
     },
@@ -130,7 +129,7 @@
   "pros_and_cons": {
     "pros": [
       "Low leverage (Debt/Equity 2.8%).",
-      "Meaningful dividend yield (6.04%)."
+      "Meaningful dividend yield (6.05%)."
     ],
     "cons": [
       "Price action shows Stage 3 topping/consolidation around the 30-week MA."
@@ -173,18 +172,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 2.85,
-      "denominator": 66.64,
+      "denominator": 66.72,
       "zone": "Fair",
       "q10": 1.69,
       "q30": 1.96,
       "q50": 2.78,
-      "q70": 2.96,
-      "q90": 3.26,
-      "price_at_q10": 112.62,
-      "price_at_q30": 130.61,
-      "price_at_q50": 185.26,
-      "price_at_q70": 197.25,
-      "price_at_q90": 217.25
+      "q70": 2.95,
+      "q90": 3.25,
+      "price_at_q10": 112.76,
+      "price_at_q30": 130.77,
+      "price_at_q50": 185.48,
+      "price_at_q70": 196.82,
+      "price_at_q90": 216.84
     },
     "series": [
       {
@@ -715,7 +714,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 6.04,
+    "current_yield_pct": 6.05,
     "payout_ratio_pct": 112.61,
     "streak_years": 10,
     "cagr_3y_pct": 20.9,
@@ -779,7 +778,7 @@
     {
       "name": "Mr. Saugata  Basuray",
       "title": "MD & Wholetime Director",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": 3.92
     },
     {
@@ -972,7 +971,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 2.3
+        "diluted_eps": 2.3,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -981,7 +988,15 @@
         "operating_income": 343.36,
         "ebitda": 356.99,
         "net_income": 244.67,
-        "diluted_eps": 2.47
+        "diluted_eps": 2.47,
+        "interest_expense": 2.28,
+        "tax_provision": 87.51,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -990,7 +1005,15 @@
         "operating_income": 301.64,
         "ebitda": 324.98,
         "net_income": 242.18,
-        "diluted_eps": 2.45
+        "diluted_eps": 2.45,
+        "interest_expense": 1.87,
+        "tax_provision": 80.93,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -999,7 +1022,15 @@
         "operating_income": 463.73,
         "ebitda": 477.73,
         "net_income": 347.7,
-        "diluted_eps": 3.51
+        "diluted_eps": 3.51,
+        "interest_expense": 1.7,
+        "tax_provision": 128.33,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1008,7 +1039,15 @@
         "operating_income": 231.7,
         "ebitda": 245.1,
         "net_income": 176.37,
-        "diluted_eps": 1.78
+        "diluted_eps": 1.78,
+        "interest_expense": 1.72,
+        "tax_provision": 67.01,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2825,7 +2864,7 @@
       "high": 191.73,
       "low": 188.5,
       "close": 190.21,
-      "volume": 6058685,
+      "volume": 6058695,
       "ma30w": 189.83,
       "ma50d": 191.09,
       "ma200d": 187.46,
@@ -2842,53 +2881,5 @@
     "govt_pct": 0.43,
     "public_pct": 25.26,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 191.18,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -21.18
-      },
-      {
-        "year": 2019,
-        "pct": -9.46
-      },
-      {
-        "year": 2020,
-        "pct": -0.98
-      },
-      {
-        "year": 2021,
-        "pct": 5.11
-      },
-      {
-        "year": 2022,
-        "pct": 5.84
-      },
-      {
-        "year": 2023,
-        "pct": 53.28
-      },
-      {
-        "year": 2024,
-        "pct": 16.8
-      },
-      {
-        "year": 2025,
-        "pct": 0.35
-      },
-      {
-        "year": 2026,
-        "pct": 6.14
-      },
-      {
-        "year": 2027,
-        "pct": -0.51,
-        "ytd": true
-      }
-    ]
   }
 }

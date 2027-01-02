@@ -154,8 +154,70 @@
   "financials": {
     "annual_income_cr": [],
     "annual_balance_cr": [],
-    "annual_cashflow_cr": [],
-    "quarterly_income_cr": []
+    "annual_cashflow_cr": [
+      {
+        "period": "2023-03-31",
+        "operating_cash_flow": 1073.24,
+        "capex": -216.35,
+        "free_cash_flow": 856.89,
+        "dividends_paid": null,
+        "stock_repurchases": null
+      },
+      {
+        "period": "2024-03-31",
+        "operating_cash_flow": 1215.27,
+        "capex": -398.41,
+        "free_cash_flow": 816.86,
+        "dividends_paid": null,
+        "stock_repurchases": null
+      },
+      {
+        "period": "2025-03-31",
+        "operating_cash_flow": 1595.89,
+        "capex": -458.22,
+        "free_cash_flow": 1137.67,
+        "dividends_paid": null,
+        "stock_repurchases": null
+      }
+    ],
+    "quarterly_income_cr": [
+      {
+        "period": "2025-06-30",
+        "revenue": 623.0,
+        "gross_profit": null,
+        "operating_income": 519.0,
+        "ebitda": 519.0,
+        "net_income": 254.0,
+        "diluted_eps": null
+      },
+      {
+        "period": "2026-03-31",
+        "revenue": -0.0,
+        "gross_profit": null,
+        "operating_income": -0.0,
+        "ebitda": -0.0,
+        "net_income": -0.0,
+        "diluted_eps": null
+      },
+      {
+        "period": "2026-06-30",
+        "revenue": 437.0,
+        "gross_profit": null,
+        "operating_income": 364.0,
+        "ebitda": 364.0,
+        "net_income": 59.0,
+        "diluted_eps": 0.17
+      },
+      {
+        "period": "2026-09-30",
+        "revenue": 765.0,
+        "gross_profit": null,
+        "operating_income": 646.0,
+        "ebitda": 646.0,
+        "net_income": 400.0,
+        "diluted_eps": 1.17
+      }
+    ]
   },
   "price_history_weekly": [
     {

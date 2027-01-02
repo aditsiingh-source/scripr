@@ -14,16 +14,17 @@
     "website": "https://www.adanienergysolutions.com",
     "employees": 3514,
     "business_summary": "Adani Energy Solutions Limited, together with its subsidiaries, generates, transmits, and distributes power in India. It operates through the Transmission; Distribution; Smart Meter; Trading; and Others segments. The company is involved in the establishment, commission, setting up, operation, and maintenance of electric power transmission systems; development, ownership, and operation of transmission lines; trade of bullion and other commodities; and laying of optical ground wire fibers on transmission lines to telecom solutions to telecom companies, internet service providers, and long-distance communication operators. It also provides electricity meters to optimize real-time insights of electricity usage. The company was formerly known as Adani Transmission Limited and changed its name to Adani Energy Solutions Limited in July 2023. The company was incorporated in 2013 and is headquartered in Ahmedabad, India. Adani Energy Solutions Limited operates as a subsidiary of S.B. Adani Family Trust.",
-    "fetched_at": "2027-01-01T18:27:22.643137+00:00",
+    "fetched_at": "2027-01-02T11:43:19.963886+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1236.0,
     "previous_close": 1231.3,
-    "market_cap_cr": 151162.8,
-    "enterprise_value_cr": 198602.48,
+    "market_cap_cr": 151157.17,
+    "enterprise_value_cr": 197140.02,
     "shares_outstanding_cr": 122.3,
     "fifty_two_week_high": 1789.0,
     "fifty_two_week_low": 803.1,
@@ -34,8 +35,8 @@
     "forward_pe": 29.08,
     "price_to_book": 4.74,
     "price_to_sales": 4.45,
-    "ev_to_ebitda": 18.82,
-    "ev_to_revenue": 5.85,
+    "ev_to_ebitda": 18.68,
+    "ev_to_revenue": 5.8,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 30.87,
@@ -44,7 +45,7 @@
     "analyst_target_mean": 1669.5,
     "analyst_target_high": 1980.0,
     "analyst_target_low": 1450.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 10
   },
   "health": {
@@ -174,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 4.45,
-      "denominator": 277.67,
+      "current": 4.37,
+      "denominator": 282.73,
       "zone": "Fair",
-      "q10": 2.83,
-      "q30": 3.27,
-      "q50": 3.7,
-      "q70": 4.93,
-      "q90": 9.57,
-      "price_at_q10": 785.82,
-      "price_at_q30": 907.99,
-      "price_at_q50": 1027.39,
-      "price_at_q70": 1368.93,
-      "price_at_q90": 2657.34
+      "q10": 2.78,
+      "q30": 3.21,
+      "q50": 3.63,
+      "q70": 4.84,
+      "q90": 9.4,
+      "price_at_q10": 785.99,
+      "price_at_q30": 907.56,
+      "price_at_q50": 1026.31,
+      "price_at_q70": 1368.41,
+      "price_at_q90": 2657.66
     },
     "series": [
       {
@@ -730,13 +731,13 @@
     {
       "name": "Mr. Gautambhai Shantilal Adani S.Y. B.Com",
       "title": "Founder & Executive Chairman",
-      "age": 63,
+      "age": 64,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Kandarp  Patel",
       "title": "CEO & Whole-time Director",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": null
     },
     {
@@ -766,13 +767,13 @@
     {
       "name": "Mr. Rajeshbhai Shantilal Adani B.Com.",
       "title": "Executive Director",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Anil Kumar Sardana AICWA, B.E., PGDBM",
       "title": "MD & Executive Director",
-      "age": 66,
+      "age": 67,
       "total_pay_cr": null
     }
   ],
@@ -931,7 +932,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 4.44
+        "diluted_eps": 4.44,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -940,7 +949,15 @@
         "operating_income": 1839.55,
         "ebitda": 2210.19,
         "net_income": 552.31,
-        "diluted_eps": 4.6
+        "diluted_eps": 4.6,
+        "interest_expense": 912.95,
+        "tax_provision": 226.17,
+        "depreciation": 496.19,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -21.75
       },
       {
         "period": "2026-03-31",
@@ -949,7 +966,15 @@
         "operating_income": 1637.2,
         "ebitda": 2372.14,
         "net_income": 683.78,
-        "diluted_eps": 5.69
+        "diluted_eps": 5.69,
+        "interest_expense": 954.26,
+        "tax_provision": 240.98,
+        "depreciation": 507.81,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -38.87
       },
       {
         "period": "2026-06-30",
@@ -958,7 +983,15 @@
         "operating_income": 2423.1,
         "ebitda": 3178.12,
         "net_income": 1149.06,
-        "diluted_eps": 9.57
+        "diluted_eps": 9.57,
+        "interest_expense": 1151.73,
+        "tax_provision": 155.91,
+        "depreciation": 585.35,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -87.5
       },
       {
         "period": "2026-09-30",
@@ -967,7 +1000,15 @@
         "operating_income": 2500.14,
         "ebitda": 3548.06,
         "net_income": 1322.85,
-        "diluted_eps": 11.01
+        "diluted_eps": 11.01,
+        "interest_expense": 1180.33,
+        "tax_provision": -1274.25,
+        "depreciation": 600.58,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -41.07
       }
     ]
   },
@@ -2784,7 +2825,7 @@
       "high": 1267.5,
       "low": 1202.0,
       "close": 1236.0,
-      "volume": 11145806,
+      "volume": 11145939,
       "ma30w": 1448.63,
       "ma50d": 1348.15,
       "ma200d": 1393.9,
@@ -2801,53 +2842,5 @@
     "govt_pct": 0.0,
     "public_pct": 3.44,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1231.3,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -10.73
-      },
-      {
-        "year": 2019,
-        "pct": 73.19
-      },
-      {
-        "year": 2020,
-        "pct": 25.31
-      },
-      {
-        "year": 2021,
-        "pct": 300.89
-      },
-      {
-        "year": 2022,
-        "pct": 48.73
-      },
-      {
-        "year": 2023,
-        "pct": -59.61
-      },
-      {
-        "year": 2024,
-        "pct": -21.47
-      },
-      {
-        "year": 2025,
-        "pct": 28.82
-      },
-      {
-        "year": 2026,
-        "pct": 16.39
-      },
-      {
-        "year": 2027,
-        "pct": 0.38,
-        "ytd": true
-      }
-    ]
   }
 }

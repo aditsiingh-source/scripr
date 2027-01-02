@@ -14,18 +14,17 @@
     "website": "https://vedantaaluminium.com",
     "employees": 6212,
     "business_summary": "Vedanta Aluminium Metal Limited engages in the production of metallurgical grade alumina and aluminium products. The company provides aluminium ingots, foundry alloys, billets, slabs, wire rods, flip coils, and rolled and other products under the VEDANTAL brand. It also operates an independent power plant with a capacity of 3015 megawatts. The company's products are used in aerospace, aviation, defence, transportation, electricity distribution, packaging, and other sectors. Vedanta Aluminium Metal Limited was incorporated in 2023 and is based in New Delhi, India.",
-    "fetched_at": "2027-01-01T18:27:24.113557+00:00",
+    "fetched_at": "2027-01-02T11:44:27.300281+00:00",
     "universe": "NIFTYNEXT50",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 344.95,
     "previous_close": 346.25,
-    "market_cap_cr": 134675.38,
-    "enterprise_value_cr": 163811.38,
+    "market_cap_cr": 134673.86,
+    "enterprise_value_cr": 174660.81,
     "shares_outstanding_cr": 390.42,
     "fifty_two_week_high": 537.0,
     "fifty_two_week_low": 334.0,
@@ -33,15 +32,15 @@
     "pct_from_52w_low": 3.28,
     "beta": null,
     "trailing_pe": 20.33,
-    "forward_pe": 6.14,
+    "forward_pe": 6.07,
     "price_to_book": 5.85,
     "price_to_sales": 1.81,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 2.2,
+    "ev_to_revenue": 13.18,
     "dividend_yield_pct": 2.32,
     "payout_ratio_pct": 47.14,
     "trailing_eps": 16.97,
-    "forward_eps": 56.18,
+    "forward_eps": 56.84,
     "book_value_per_share": 58.95,
     "analyst_target_mean": 493.0,
     "analyst_target_high": 550.0,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 117.6,
         "operating_margin_pct": 80.09,
         "profit_margin_pct": 50.11,
-        "dividend_yield_pct": 2.32,
+        "dividend_yield_pct": 4.64,
         "payout_ratio_pct": 47.14,
         "is_financial": false,
         "positive_fcf": false,
@@ -221,7 +220,14 @@
       }
     ]
   },
-  "officers": [],
+  "officers": [
+    {
+      "name": "Mr. Rahul  Arora",
+      "title": "Interim Chief Financial Officer",
+      "age": null,
+      "total_pay_cr": null
+    }
+  ],
   "financials": {
     "annual_income_cr": [
       {
@@ -336,7 +342,15 @@
         "operating_income": 3685.0,
         "ebitda": 4594.0,
         "net_income": 1781.0,
-        "diluted_eps": 4.56
+        "diluted_eps": 4.56,
+        "interest_expense": 1000.0,
+        "tax_provision": 731.0,
+        "depreciation": 701.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -381.0
       },
       {
         "period": "2025-09-30",
@@ -345,7 +359,15 @@
         "operating_income": 4845.0,
         "ebitda": 5681.0,
         "net_income": 2373.0,
-        "diluted_eps": 6.08
+        "diluted_eps": 6.08,
+        "interest_expense": 949.0,
+        "tax_provision": 1021.0,
+        "depreciation": 699.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -639.0
       },
       {
         "period": "2026-06-30",
@@ -354,7 +376,15 @@
         "operating_income": 9524.0,
         "ebitda": 10608.0,
         "net_income": 5629.0,
-        "diluted_eps": 14.39
+        "diluted_eps": 14.39,
+        "interest_expense": 1001.0,
+        "tax_provision": 2235.0,
+        "depreciation": 775.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -968.0
       },
       {
         "period": "2026-09-30",
@@ -363,7 +393,15 @@
         "operating_income": 9311.0,
         "ebitda": 10460.0,
         "net_income": 5167.0,
-        "diluted_eps": 13.21
+        "diluted_eps": 13.21,
+        "interest_expense": 911.0,
+        "tax_provision": 2075.0,
+        "depreciation": 802.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1020.0
       }
     ]
   },
@@ -766,7 +804,7 @@
       "high": 354.8,
       "low": 335.0,
       "close": 344.95,
-      "volume": 23351608,
+      "volume": 23351953,
       "ma30w": null,
       "ma50d": 369.05,
       "ma200d": null,
@@ -783,31 +821,5 @@
     "govt_pct": 0.07,
     "public_pct": 17.0,
     "others_pct": 0.16
-  },
-  "annual_returns": {
-    "prev_year_close": 341.35,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2026,
-        "pct": -24.13
-      },
-      {
-        "year": 2027,
-        "pct": -0.21,
-        "ytd": true
-      },
-      {
-        "year": 2026,
-        "pct": 1.44,
-        "ytd": true
-      },
-      {
-        "year": 2027,
-        "pct": 1.05,
-        "ytd": true
-      }
-    ]
   }
 }

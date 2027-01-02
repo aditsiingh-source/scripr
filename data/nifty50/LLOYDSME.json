@@ -14,19 +14,18 @@
     "website": "https://lloyds.in",
     "employees": 4194,
     "business_summary": "Lloyds Metals and Energy Limited manufactures and sells sponge iron and iron ore in India and the Isle of Man. The company operates through four segments: Mining, Steel and related value added products, Mine Developer and Operator (MDO), and Others. It offers wire rods, round and TMT bars, as well as flat steel products. The company is also involved in the generation of power; and trading of pellets. Lloyds Metals and Energy Limited was incorporated in 1977 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:32.239117+00:00",
+    "fetched_at": "2027-01-02T11:50:38.401919+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1453.1,
     "previous_close": 1490.6,
-    "market_cap_cr": 81780.47,
-    "enterprise_value_cr": 102768.16,
-    "shares_outstanding_cr": 56.28,
+    "market_cap_cr": 81956.88,
+    "enterprise_value_cr": 105245.53,
+    "shares_outstanding_cr": 56.4,
     "fifty_two_week_high": 2125.0,
     "fifty_two_week_low": 1042.9,
     "pct_from_52w_high": -31.62,
@@ -35,10 +34,10 @@
     "trailing_pe": 15.57,
     "forward_pe": 9.94,
     "price_to_book": 5.05,
-    "price_to_sales": 3.46,
-    "ev_to_ebitda": 11.51,
-    "ev_to_revenue": 4.35,
-    "dividend_yield_pct": 0.06,
+    "price_to_sales": 3.47,
+    "ev_to_ebitda": 11.79,
+    "ev_to_revenue": 4.4,
+    "dividend_yield_pct": 0.07,
     "payout_ratio_pct": 1.06,
     "trailing_eps": 93.32,
     "forward_eps": 146.18,
@@ -82,11 +81,11 @@
         "earnings_growth_yoy_pct": 77.9,
         "operating_margin_pct": 33.67,
         "profit_margin_pct": 21.93,
-        "dividend_yield_pct": 0.06,
+        "dividend_yield_pct": 0.07,
         "payout_ratio_pct": 1.06,
         "is_financial": false,
         "positive_fcf": false,
-        "margin_expanding": true
+        "margin_expanding": false
       },
       "reasoning": [
         "High revenue growth (+70.5%) well above mature blue-chip averages."
@@ -178,19 +177,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.46,
-      "denominator": 419.53,
+      "current": 3.35,
+      "denominator": 434.23,
       "zone": "Rich",
-      "q10": 1.36,
-      "q30": 1.82,
-      "q50": 2.91,
-      "q70": 3.31,
-      "q90": 4.25,
-      "price_at_q10": 570.56,
-      "price_at_q30": 763.54,
-      "price_at_q50": 1220.83,
-      "price_at_q70": 1388.64,
-      "price_at_q90": 1783.0
+      "q10": 1.31,
+      "q30": 1.75,
+      "q50": 2.81,
+      "q70": 3.2,
+      "q90": 4.1,
+      "price_at_q10": 568.84,
+      "price_at_q30": 759.9,
+      "price_at_q50": 1220.19,
+      "price_at_q70": 1389.54,
+      "price_at_q90": 1780.34
     },
     "series": [
       {
@@ -561,7 +560,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.06,
+    "current_yield_pct": 0.07,
     "payout_ratio_pct": 1.06,
     "streak_years": 3,
     "cagr_3y_pct": null,
@@ -590,19 +589,19 @@
     {
       "name": "Mr. Rajesh Rajnarayan Gupta B.Com.",
       "title": "MD & Executive Director",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": 2.4
     },
     {
       "name": "Mr. Balasubramanian  Prabhakaran",
       "title": "MD & Executive Promoter Director",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": 2.4
     },
     {
       "name": "Mr. Riyaz Ahmed Shaikh",
       "title": "Director of Finance & Chief Finance Officer",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     },
     {
@@ -614,13 +613,13 @@
     {
       "name": "Mr. Madhur Rajesh Gupta",
       "title": "Executive Director",
-      "age": 34,
+      "age": 35,
       "total_pay_cr": 2.16
     },
     {
       "name": "Mr. Soundararajan  Venkateswaran",
       "title": "Executive Director of Operations & Executive Director",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 2.06
     },
     {
@@ -638,6 +637,23 @@
   ],
   "financials": {
     "annual_income_cr": [
+      {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
+      },
       {
         "period": "2023-03-31",
         "revenue": 3392.31,
@@ -783,7 +799,15 @@
         "operating_income": 859.62,
         "ebitda": 1084.09,
         "net_income": 556.04,
-        "diluted_eps": 10.33
+        "diluted_eps": 10.33,
+        "interest_expense": 175.8,
+        "tax_provision": 188.84,
+        "depreciation": 168.38,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 4.97
       },
       {
         "period": "2025-12-31",
@@ -792,7 +816,15 @@
         "operating_income": 1573.66,
         "ebitda": 1854.49,
         "net_income": 1047.39,
-        "diluted_eps": 18.78
+        "diluted_eps": 18.78,
+        "interest_expense": 152.37,
+        "tax_provision": 427.01,
+        "depreciation": 185.55,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -42.17
       },
       {
         "period": "2026-03-31",
@@ -801,7 +833,15 @@
         "operating_income": 2320.95,
         "ebitda": 2579.07,
         "net_income": 1419.5,
-        "diluted_eps": 25.79
+        "diluted_eps": 25.79,
+        "interest_expense": 167.56,
+        "tax_provision": 657.06,
+        "depreciation": 224.35,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -110.6
       },
       {
         "period": "2026-06-30",
@@ -810,7 +850,15 @@
         "operating_income": 2519.94,
         "ebitda": 2942.43,
         "net_income": 1726.59,
-        "diluted_eps": 30.38
+        "diluted_eps": 30.38,
+        "interest_expense": 275.53,
+        "tax_provision": 671.49,
+        "depreciation": 261.52,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -7.3
       },
       {
         "period": "2026-09-30",
@@ -819,7 +867,15 @@
         "operating_income": 1577.61,
         "ebitda": 1815.93,
         "net_income": 1045.62,
-        "diluted_eps": 18.38
+        "diluted_eps": 18.38,
+        "interest_expense": 278.68,
+        "tax_provision": 288.05,
+        "depreciation": 225.96,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 22.38
       }
     ]
   },
@@ -2636,7 +2692,7 @@
       "high": 1608.0,
       "low": 1440.0,
       "close": 1453.1,
-      "volume": 5946590,
+      "volume": 5946752,
       "ma30w": 1774.44,
       "ma50d": 1654.23,
       "ma200d": 1722.04,
@@ -2653,33 +2709,5 @@
     "govt_pct": 0.0,
     "public_pct": 34.25,
     "others_pct": 0.05
-  },
-  "annual_returns": {
-    "prev_year_close": 1490.6,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2023,
-        "pct": 7.36
-      },
-      {
-        "year": 2024,
-        "pct": 140.61
-      },
-      {
-        "year": 2025,
-        "pct": -6.34
-      },
-      {
-        "year": 2026,
-        "pct": 10.58
-      },
-      {
-        "year": 2027,
-        "pct": -2.52,
-        "ytd": true
-      }
-    ]
   }
 }

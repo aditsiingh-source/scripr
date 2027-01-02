@@ -14,18 +14,17 @@
     "website": "https://india-pharma.gsk.com",
     "employees": 3103,
     "business_summary": "GlaxoSmithKline Pharmaceuticals Limited manufactures, distributes, and trades in pharmaceuticals in India and internationally. The company offers adult and pediatric vaccines, such as Shingrix, Havrix, Fluarix Tetra, Varilrix, Infanrix Hexa, Boostrix, Synflorix, Menveo, and Priorix. It also provides respiratory specialty medicines, such as NUCALA for severe eosinophilic asthma, eosinophilic granulomatosis with polyangiitis, and hypereosinophilic syndrome; Trelegy Ellipta for the treatment of chronic obstructive pulmonary disease; and Seretide. In addition, the company offers general medicines, including Augmentin, an oral antibiotic for respiratory tract infections, surgical prophylaxis, dental infections, and skin infections; Ceftum, an anti-infective medicine; Calpol and Calpol T for pain management; Eltroxin for the treatment of hypothyroidism; Neosporin, Betnovate, T-bact, Physiogel, Tenovate, and Flutivate for dermatology indications; and CobadexCZS and CCM, which are mineral, vitamins, and nutrition products. Further, it provides oncology medicines, including Jemperli and Zejula. The company was formerly known as SmithKline Beecham Pharmaceuticals India Ltd. and changed its name to GlaxoSmithKline Pharmaceuticals Limited in 2001. The company was incorporated in 1924 and is headquartered in Mumbai, India. GlaxoSmithKline Pharmaceuticals Limited operates as a subsidiary of GSK plc.",
-    "fetched_at": "2027-01-01T18:27:29.036692+00:00",
+    "fetched_at": "2027-01-02T11:48:14.297106+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2876.2,
     "previous_close": 2898.8,
-    "market_cap_cr": 48722.83,
-    "enterprise_value_cr": 46543.55,
+    "market_cap_cr": 48724.56,
+    "enterprise_value_cr": 46537.72,
     "shares_outstanding_cr": 16.94,
     "fifty_two_week_high": 3120.7,
     "fifty_two_week_low": 2088.1,
@@ -38,7 +37,7 @@
     "price_to_sales": 11.72,
     "ev_to_ebitda": 33.32,
     "ev_to_revenue": 11.19,
-    "dividend_yield_pct": 1.99,
+    "dividend_yield_pct": 1.98,
     "payout_ratio_pct": 84.22,
     "trailing_eps": 67.68,
     "forward_eps": 79.15,
@@ -82,14 +81,14 @@
         "earnings_growth_yoy_pct": 30.5,
         "operating_margin_pct": 32.71,
         "profit_margin_pct": 27.57,
-        "dividend_yield_pct": 1.99,
+        "dividend_yield_pct": 1.98,
         "payout_ratio_pct": 84.22,
         "is_financial": false,
         "positive_fcf": true,
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~2.07% yield) with steady growth (5.53%).",
+        "Mature dividend profile (~1.98% yield) with steady growth (5.53%).",
         "Payout ratio sits near ~84.2% of earnings."
       ]
     },
@@ -175,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 11.72,
-      "denominator": 245.49,
+      "current": 11.69,
+      "denominator": 246.08,
       "zone": "Expensive",
-      "q10": 5.44,
-      "q30": 6.29,
-      "q50": 9.2,
-      "q70": 10.47,
-      "q90": 11.53,
-      "price_at_q10": 1335.46,
-      "price_at_q30": 1544.12,
-      "price_at_q50": 2258.49,
-      "price_at_q70": 2570.26,
-      "price_at_q90": 2830.48
+      "q10": 5.43,
+      "q30": 6.28,
+      "q50": 9.18,
+      "q70": 10.44,
+      "q90": 11.51,
+      "price_at_q10": 1336.21,
+      "price_at_q30": 1545.38,
+      "price_at_q50": 2259.01,
+      "price_at_q70": 2569.08,
+      "price_at_q90": 2832.38
     },
     "series": [
       {
@@ -718,7 +717,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.99,
+    "current_yield_pct": 1.98,
     "payout_ratio_pct": 84.22,
     "streak_years": 10,
     "cagr_3y_pct": 21.2,
@@ -975,7 +974,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 15.07
+        "diluted_eps": 15.07,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -984,7 +991,15 @@
         "operating_income": 351.02,
         "ebitda": 403.46,
         "net_income": 295.62,
-        "diluted_eps": 17.45
+        "diluted_eps": 17.45,
+        "interest_expense": 1.19,
+        "tax_provision": 104.31,
+        "depreciation": 20.32,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -993,7 +1008,15 @@
         "operating_income": 337.76,
         "ebitda": 386.88,
         "net_income": 277.86,
-        "diluted_eps": 16.4
+        "diluted_eps": 16.4,
+        "interest_expense": 0.61,
+        "tax_provision": 95.24,
+        "depreciation": 13.17,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1002,7 +1025,15 @@
         "operating_income": 279.66,
         "ebitda": 339.26,
         "net_income": 237.18,
-        "diluted_eps": 14.0
+        "diluted_eps": 14.0,
+        "interest_expense": 0.97,
+        "tax_provision": 85.27,
+        "depreciation": 15.84,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1011,7 +1042,15 @@
         "operating_income": 387.05,
         "ebitda": 474.85,
         "net_income": 335.88,
-        "diluted_eps": 19.83
+        "diluted_eps": 19.83,
+        "interest_expense": 0.49,
+        "tax_provision": 123.46,
+        "depreciation": 15.02,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2845,53 +2884,5 @@
     "govt_pct": 0.0,
     "public_pct": 11.77,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2898.8,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 17.95
-      },
-      {
-        "year": 2019,
-        "pct": 13.05
-      },
-      {
-        "year": 2020,
-        "pct": 2.68
-      },
-      {
-        "year": 2021,
-        "pct": 11.12
-      },
-      {
-        "year": 2022,
-        "pct": -20.29
-      },
-      {
-        "year": 2023,
-        "pct": 47.21
-      },
-      {
-        "year": 2024,
-        "pct": 20.09
-      },
-      {
-        "year": 2025,
-        "pct": 12.28
-      },
-      {
-        "year": 2026,
-        "pct": 19.68
-      },
-      {
-        "year": 2027,
-        "pct": -0.78,
-        "ytd": true
-      }
-    ]
   }
 }

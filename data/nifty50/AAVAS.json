@@ -14,36 +14,35 @@
     "website": "https://www.aavas.in",
     "employees": 7649,
     "business_summary": "Aavas Financiers Limited provides housing finance services to low- and middle-income customers in semi-urban and rural areas in India. The company offers home loans for flats, houses, and bungalows; home construction loans for residential houses; resale property purchase loans, and home improvement loans, including loans for tiling or flooring, plaster or painting, etc. It also provides loans against property; micro, small, and medium enterprise loans; and home loan balance transfer, as well as cash salaried plus loans and small ticket size loans. The company was formerly known as AU Housing Finance Limited and changed its name to Aavas Financiers Limited in May 2017. Aavas Financiers Limited was incorporated in 2011 and is based in Jaipur, India.",
-    "fetched_at": "2027-01-01T18:27:24.577389+00:00",
+    "fetched_at": "2027-01-02T11:44:48.063578+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1142.1,
     "previous_close": 1113.7,
-    "market_cap_cr": 9056.85,
-    "enterprise_value_cr": 23425.6,
+    "market_cap_cr": 9057.93,
+    "enterprise_value_cr": 23642.1,
     "shares_outstanding_cr": 7.93,
     "fifty_two_week_high": 1544.9,
     "fifty_two_week_low": 1045.1,
     "pct_from_52w_high": -26.07,
     "pct_from_52w_low": 9.28,
     "beta": 0.58,
-    "trailing_pe": 12.92,
+    "trailing_pe": 12.99,
     "forward_pe": 10.16,
     "price_to_book": 1.68,
     "price_to_sales": 3.2,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 8.27,
+    "ev_to_revenue": 14.34,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
-    "trailing_eps": 88.41,
+    "trailing_eps": 87.91,
     "forward_eps": 112.46,
     "book_value_per_share": 680.76,
-    "analyst_target_mean": 1567.76,
+    "analyst_target_mean": 1564.43,
     "analyst_target_high": 2456.0,
     "analyst_target_low": 1166.0,
     "analyst_recommendation": "buy",
@@ -130,7 +129,7 @@
     "pros": [
       "Healthy top-line momentum (+14.0% YoY total income growth).",
       "High net profitability (42.7% TTM net margin).",
-      "Analyst consensus mean target implies +37.3% upside."
+      "Analyst consensus mean target implies +37.0% upside."
     ],
     "cons": [
       "Weak technical structure (Stage 4: Declining; -9.6% vs. 30-wk MA).",
@@ -143,19 +142,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 12.92,
-      "denominator": 88.41,
+      "current": 12.99,
+      "denominator": 87.91,
       "zone": "Cheap",
-      "q10": 14.55,
-      "q30": 16.86,
-      "q50": 18.75,
-      "q70": 20.85,
-      "q90": 24.73,
-      "price_at_q10": 1286.37,
-      "price_at_q30": 1490.59,
-      "price_at_q50": 1657.69,
-      "price_at_q70": 1843.35,
-      "price_at_q90": 2186.38
+      "q10": 14.64,
+      "q30": 16.96,
+      "q50": 18.86,
+      "q70": 20.97,
+      "q90": 24.87,
+      "price_at_q10": 1287.0,
+      "price_at_q30": 1490.95,
+      "price_at_q50": 1657.98,
+      "price_at_q70": 1843.47,
+      "price_at_q90": 2186.32
     },
     "pb": {
       "label": "Price / Book",
@@ -175,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.2,
-      "denominator": 357.36,
+      "current": 5.49,
+      "denominator": 208.01,
       "zone": "Cheap",
-      "q10": 3.6,
-      "q30": 4.17,
-      "q50": 4.64,
-      "q70": 5.16,
-      "q90": 6.12,
-      "price_at_q10": 1286.51,
-      "price_at_q30": 1490.21,
-      "price_at_q50": 1658.17,
-      "price_at_q70": 1844.0,
-      "price_at_q90": 2187.07
+      "q10": 6.19,
+      "q30": 7.17,
+      "q50": 7.97,
+      "q70": 8.86,
+      "q90": 10.51,
+      "price_at_q10": 1287.58,
+      "price_at_q30": 1491.43,
+      "price_at_q50": 1657.84,
+      "price_at_q70": 1842.97,
+      "price_at_q90": 2186.19
     },
     "series": [
       {
@@ -749,13 +748,13 @@
     {
       "name": "Mr. Mukesh  Agarwal",
       "title": "Senior Vice President of Accounts",
-      "age": 49,
+      "age": 50,
       "total_pay_cr": null
     },
     {
       "name": "Ms. Jijy  Oommen",
       "title": "Chief Technology Officer",
-      "age": 47,
+      "age": 48,
       "total_pay_cr": null
     },
     {
@@ -924,7 +923,15 @@
         "operating_income": 142.92,
         "ebitda": 85.75,
         "net_income": 163.93,
-        "diluted_eps": 20.55
+        "diluted_eps": 20.55,
+        "interest_expense": null,
+        "tax_provision": 47.29,
+        "depreciation": 10.71,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -933,7 +940,15 @@
         "operating_income": 154.93,
         "ebitda": 102.06,
         "net_income": 170.05,
-        "diluted_eps": 21.32
+        "diluted_eps": 21.32,
+        "interest_expense": null,
+        "tax_provision": 49.28,
+        "depreciation": 11.11,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -942,7 +957,15 @@
         "operating_income": 149.59,
         "ebitda": 80.52,
         "net_income": 181.67,
-        "diluted_eps": 22.78
+        "diluted_eps": 22.78,
+        "interest_expense": null,
+        "tax_provision": 49.09,
+        "depreciation": 11.95,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -951,7 +974,15 @@
         "operating_income": 165.84,
         "ebitda": 123.01,
         "net_income": 171.27,
-        "diluted_eps": 21.51
+        "diluted_eps": 21.51,
+        "interest_expense": null,
+        "tax_provision": 48.84,
+        "depreciation": 11.05,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -960,7 +991,15 @@
         "operating_income": 172.02,
         "ebitda": 121.08,
         "net_income": 181.52,
-        "diluted_eps": 22.8
+        "diluted_eps": 22.8,
+        "interest_expense": null,
+        "tax_provision": 54.08,
+        "depreciation": 12.17,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2777,7 +2816,7 @@
       "high": 1153.3,
       "low": 1076.1,
       "close": 1142.1,
-      "volume": 408693,
+      "volume": 408749,
       "ma30w": 1263.74,
       "ma50d": 1107.14,
       "ma200d": 1275.18,
@@ -2794,53 +2833,5 @@
     "govt_pct": 0.0,
     "public_pct": 13.53,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1113.7,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 7.61
-      },
-      {
-        "year": 2019,
-        "pct": 142.6
-      },
-      {
-        "year": 2020,
-        "pct": -15.65
-      },
-      {
-        "year": 2021,
-        "pct": 52.04
-      },
-      {
-        "year": 2022,
-        "pct": -29.44
-      },
-      {
-        "year": 2023,
-        "pct": -16.99
-      },
-      {
-        "year": 2024,
-        "pct": 11.04
-      },
-      {
-        "year": 2025,
-        "pct": -15.16
-      },
-      {
-        "year": 2026,
-        "pct": -22.84
-      },
-      {
-        "year": 2027,
-        "pct": 2.55,
-        "ytd": true
-      }
-    ]
   }
 }

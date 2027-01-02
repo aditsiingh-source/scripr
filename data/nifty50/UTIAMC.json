@@ -14,18 +14,17 @@
     "website": "https://www.utiwms.com",
     "employees": 1248,
     "business_summary": "UTI Asset Management Company (P) Ltd. is a privately owned investment manager. It manages mutual funds for its clients. The firm invests in money market, fixed income, and public equity markets of India. It employs in-house research while making its investments. UTI Asset Management Company (P) Ltd. was incorporated on November 14, 2002 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:36.691117+00:00",
+    "fetched_at": "2027-01-02T11:53:59.781365+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 796.6,
     "previous_close": 808.95,
-    "market_cap_cr": 10236.31,
-    "enterprise_value_cr": 10093.98,
+    "market_cap_cr": 10239.63,
+    "enterprise_value_cr": 9969.9,
     "shares_outstanding_cr": 12.85,
     "fifty_two_week_high": 1143.9,
     "fifty_two_week_low": 781.8,
@@ -36,8 +35,8 @@
     "forward_pe": 14.26,
     "price_to_book": 2.32,
     "price_to_sales": 5.37,
-    "ev_to_ebitda": 11.93,
-    "ev_to_revenue": 5.3,
+    "ev_to_ebitda": 11.78,
+    "ev_to_revenue": 5.81,
     "dividend_yield_pct": 5.02,
     "payout_ratio_pct": 107.12,
     "trailing_eps": 37.33,
@@ -89,7 +88,7 @@
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~4.96% yield) with steady growth (10.26%).",
+        "Mature dividend profile (~5.02% yield) with steady growth (10.26%).",
         "Payout ratio sits near ~107.1% of earnings."
       ]
     },
@@ -177,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 5.37,
-      "denominator": 148.29,
+      "current": 5.96,
+      "denominator": 133.61,
       "zone": "Cheap",
-      "q10": 4.64,
-      "q30": 5.5,
-      "q50": 6.18,
-      "q70": 6.83,
-      "q90": 8.69,
-      "price_at_q10": 688.06,
-      "price_at_q30": 815.59,
-      "price_at_q50": 916.42,
-      "price_at_q70": 1012.81,
-      "price_at_q90": 1288.63
+      "q10": 5.15,
+      "q30": 6.1,
+      "q50": 6.86,
+      "q70": 7.58,
+      "q90": 9.64,
+      "price_at_q10": 688.09,
+      "price_at_q30": 815.02,
+      "price_at_q50": 916.56,
+      "price_at_q70": 1012.76,
+      "price_at_q90": 1288.0
     },
     "series": [
       {
@@ -769,7 +768,7 @@
     {
       "name": "Mr. Vetri Murugan Subramaniam",
       "title": "Chief Investment Officer, MD & CEO",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 26.64
     },
     {
@@ -787,7 +786,7 @@
     {
       "name": "Mr. Lalit  Nambiar",
       "title": "Senior Vice President, Head of Research and Fund Manager of Equities",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": null
     },
     {
@@ -962,7 +961,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 8.77
+        "diluted_eps": 8.77,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -971,7 +978,15 @@
         "operating_income": 167.25,
         "ebitda": 195.87,
         "net_income": 120.97,
-        "diluted_eps": 9.39
+        "diluted_eps": 9.39,
+        "interest_expense": 3.33,
+        "tax_provision": 40.46,
+        "depreciation": 12.67,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -16.84
       },
       {
         "period": "2026-03-31",
@@ -980,7 +995,15 @@
         "operating_income": 134.07,
         "ebitda": 174.46,
         "net_income": -66.71,
-        "diluted_eps": -5.19
+        "diluted_eps": -5.19,
+        "interest_expense": 3.19,
+        "tax_provision": 34.64,
+        "depreciation": 13.22,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -15.27
       },
       {
         "period": "2026-06-30",
@@ -989,7 +1012,15 @@
         "operating_income": 164.73,
         "ebitda": 197.16,
         "net_income": 293.86,
-        "diluted_eps": 22.84
+        "diluted_eps": 22.84,
+        "interest_expense": 3.28,
+        "tax_provision": 74.08,
+        "depreciation": 13.07,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -998,7 +1029,15 @@
         "operating_income": 176.85,
         "ebitda": 206.32,
         "net_income": 132.31,
-        "diluted_eps": 10.29
+        "diluted_eps": 10.29,
+        "interest_expense": 3.27,
+        "tax_provision": 42.89,
+        "depreciation": 13.11,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2815,7 +2854,7 @@
       "high": 817.9,
       "low": 794.05,
       "close": 796.6,
-      "volume": 939183,
+      "volume": 939203,
       "ma30w": 880.83,
       "ma50d": 829.78,
       "ma200d": 906.58,
@@ -2832,45 +2871,5 @@
     "govt_pct": 0.0,
     "public_pct": 34.17,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 808.95,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2020,
-        "pct": 12.21
-      },
-      {
-        "year": 2021,
-        "pct": 93.19
-      },
-      {
-        "year": 2022,
-        "pct": -15.53
-      },
-      {
-        "year": 2023,
-        "pct": 3.41
-      },
-      {
-        "year": 2024,
-        "pct": 64.15
-      },
-      {
-        "year": 2025,
-        "pct": -14.42
-      },
-      {
-        "year": 2026,
-        "pct": -25.36
-      },
-      {
-        "year": 2027,
-        "pct": -1.53,
-        "ytd": true
-      }
-    ]
   }
 }

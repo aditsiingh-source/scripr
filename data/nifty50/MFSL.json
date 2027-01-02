@@ -14,18 +14,17 @@
     "website": "https://www.maxfinancialservices.com",
     "employees": 10,
     "business_summary": "Max Financial Services Limited, through its subsidiary, engages in life insurance business in India. It operates through Business Investments and Others, and Life Insurance segments. The company offers participating and nonparticipating and linked products covering life insurance and pension and health benefits, including riders for individual and group through individual agents, corporate agents, banks, brokers, and other channels. It is also involved in treasury investment activities; and provision of management advisory services. Max Financial Services Limited was incorporated in 1988 and is based in Noida, India.",
-    "fetched_at": "2027-01-01T18:27:32.650819+00:00",
+    "fetched_at": "2027-01-02T11:50:56.328100+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1393.3,
     "previous_close": 1407.4,
-    "market_cap_cr": 48082.78,
-    "enterprise_value_cr": 52038.42,
+    "market_cap_cr": 48084.84,
+    "enterprise_value_cr": 51122.6,
     "shares_outstanding_cr": 34.51,
     "fifty_two_week_high": 1892.5,
     "fifty_two_week_low": 1172.6,
@@ -33,11 +32,11 @@
     "pct_from_52w_low": 18.82,
     "beta": 0.7,
     "trailing_pe": 259.46,
-    "forward_pe": 168.88,
+    "forward_pe": 168.8,
     "price_to_book": 8.36,
     "price_to_sales": 0.93,
-    "ev_to_ebitda": 98.4,
-    "ev_to_revenue": 1.01,
+    "ev_to_ebitda": 96.67,
+    "ev_to_revenue": 0.99,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 5.37,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 1825.85,
     "analyst_target_high": 2150.0,
     "analyst_target_low": 1520.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 26
   },
   "health": {
@@ -174,19 +173,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 0.93,
-      "denominator": 1496.13,
+      "current": 0.92,
+      "denominator": 1506.83,
       "zone": "Fair",
       "q10": 0.47,
-      "q30": 0.58,
+      "q30": 0.57,
       "q50": 0.68,
-      "q70": 0.93,
-      "q90": 1.08,
-      "price_at_q10": 703.18,
-      "price_at_q30": 867.76,
-      "price_at_q50": 1017.37,
-      "price_at_q70": 1391.4,
-      "price_at_q90": 1615.82
+      "q70": 0.92,
+      "q90": 1.07,
+      "price_at_q10": 708.21,
+      "price_at_q30": 858.89,
+      "price_at_q50": 1024.64,
+      "price_at_q70": 1386.28,
+      "price_at_q90": 1612.31
     },
     "series": [
       {
@@ -761,19 +760,19 @@
     {
       "name": "Mr. Analjit  Singh BA, BS, MBA",
       "title": "Founder & Non-Executive Chairman",
-      "age": 71,
+      "age": 72,
       "total_pay_cr": 0.1
     },
     {
       "name": "Mr. Venkatraman  Krishnan",
       "title": "Manager",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": 1.89
     },
     {
       "name": "Mr. Nishant  Kumar",
       "title": "Chief Financial Officer",
-      "age": 42,
+      "age": 43,
       "total_pay_cr": null
     },
     {
@@ -785,7 +784,7 @@
     {
       "name": "Ramachandra Vishnu Pai",
       "title": "Manager of Administration",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": null
     },
     {
@@ -797,7 +796,7 @@
     {
       "name": "Ms. Simardeep  Kaur",
       "title": "General Manager of Human Capital",
-      "age": 44,
+      "age": 45,
       "total_pay_cr": null
     },
     {
@@ -962,7 +961,15 @@
         "operating_income": 42.04,
         "ebitda": null,
         "net_income": 4.12,
-        "diluted_eps": 0.12
+        "diluted_eps": 0.12,
+        "interest_expense": 35.74,
+        "tax_provision": 0.39,
+        "depreciation": 76.86,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.75
       },
       {
         "period": "2025-12-31",
@@ -971,7 +978,15 @@
         "operating_income": 85.99,
         "ebitda": null,
         "net_income": 36.56,
-        "diluted_eps": 1.06
+        "diluted_eps": 1.06,
+        "interest_expense": 35.93,
+        "tax_provision": 5.31,
+        "depreciation": 0.52,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -8.2
       },
       {
         "period": "2026-03-31",
@@ -980,7 +995,15 @@
         "operating_income": -2.94,
         "ebitda": null,
         "net_income": -26.35,
-        "diluted_eps": -0.75
+        "diluted_eps": -0.75,
+        "interest_expense": 35.13,
+        "tax_provision": -4.87,
+        "depreciation": 0.49,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 5.17
       },
       {
         "period": "2026-06-30",
@@ -989,7 +1012,15 @@
         "operating_income": 177.9,
         "ebitda": null,
         "net_income": 95.56,
-        "diluted_eps": 2.78
+        "diluted_eps": 2.78,
+        "interest_expense": 39.98,
+        "tax_provision": 19.63,
+        "depreciation": 55.26,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -22.73
       },
       {
         "period": "2026-09-30",
@@ -998,7 +1029,15 @@
         "operating_income": 163.39,
         "ebitda": null,
         "net_income": 79.92,
-        "diluted_eps": 2.33
+        "diluted_eps": 2.33,
+        "interest_expense": 54.62,
+        "tax_provision": 8.47,
+        "depreciation": 103.72,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -20.38
       }
     ]
   },
@@ -2832,53 +2871,5 @@
     "govt_pct": 0.0,
     "public_pct": 6.43,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1407.4,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -25.51
-      },
-      {
-        "year": 2019,
-        "pct": 27.8
-      },
-      {
-        "year": 2020,
-        "pct": 22.5
-      },
-      {
-        "year": 2021,
-        "pct": 41.88
-      },
-      {
-        "year": 2022,
-        "pct": -30.89
-      },
-      {
-        "year": 2023,
-        "pct": 40.86
-      },
-      {
-        "year": 2024,
-        "pct": 16.29
-      },
-      {
-        "year": 2025,
-        "pct": 50.57
-      },
-      {
-        "year": 2026,
-        "pct": -15.77
-      },
-      {
-        "year": 2027,
-        "pct": -1.0,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,37 +14,38 @@
     "website": "https://www.divislabs.com",
     "employees": 11565,
     "business_summary": "Divi's Laboratories Limited engages in the manufacture and sale of generic active pharmaceutical ingredients (APIs), intermediates, and nutraceuticals in India, North America, Asia, Europe, and internationally. The company also undertakes custom synthesis contract manufacturing services of APIs and intermediates; and supplies a range of carotenoids, such as astaxanthin, beta-carotene, lycopene, canthaxanthin, apocarotenal, and vitamins used in the food, beverage, dietary supplement, pet food, and feed industries. It also exports its products. The company was formerly known as Divi's Research Center and changed its name to Divi's Laboratories Limited in 1994. Divi's Laboratories Limited was incorporated in 1990 and is based in Hyderabad, India.",
-    "fetched_at": "2027-01-01T18:27:23.179945+00:00",
+    "fetched_at": "2027-01-02T11:43:43.025146+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 13097.0,
     "previous_close": 13080.0,
-    "market_cap_cr": 347725.35,
-    "enterprise_value_cr": 345495.35,
+    "market_cap_cr": 347684.18,
+    "enterprise_value_cr": 345153.37,
     "shares_outstanding_cr": 26.55,
     "fifty_two_week_high": 13298.0,
     "fifty_two_week_low": 5647.5,
     "pct_from_52w_high": -1.51,
     "pct_from_52w_low": 131.91,
     "beta": 0.14,
-    "trailing_pe": 103.35,
+    "trailing_pe": 101.02,
     "forward_pe": 73.63,
     "price_to_book": 19.3,
     "price_to_sales": 28.52,
-    "ev_to_ebitda": 74.31,
-    "ev_to_revenue": 28.34,
-    "dividend_yield_pct": 0.22,
+    "ev_to_ebitda": 74.24,
+    "ev_to_revenue": 28.31,
+    "dividend_yield_pct": 0.23,
     "payout_ratio_pct": 23.67,
-    "trailing_eps": 126.73,
+    "trailing_eps": 129.65,
     "forward_eps": 177.87,
     "book_value_per_share": 678.52,
     "analyst_target_mean": 11346.14,
     "analyst_target_high": 15500.0,
     "analyst_target_low": 7305.0,
-    "analyst_recommendation": "buy",
+    "analyst_recommendation": "none",
     "analyst_count": 28
   },
   "health": {
@@ -80,7 +81,7 @@
         "earnings_growth_yoy_pct": 63.6,
         "operating_margin_pct": 33.95,
         "profit_margin_pct": 27.59,
-        "dividend_yield_pct": 0.22,
+        "dividend_yield_pct": 0.23,
         "payout_ratio_pct": 23.67,
         "is_financial": false,
         "positive_fcf": true,
@@ -133,7 +134,7 @@
       "Low leverage (Debt/Equity 0.0%)."
     ],
     "cons": [
-      "Rich trailing valuation (103.3x P/E) leaves less margin of safety.",
+      "Rich trailing valuation (101.0x P/E) leaves less margin of safety.",
       "Negative trailing free cash flow (₹-1,322 Cr).",
       "Trading above analyst consensus mean target (-13.4%)."
     ]
@@ -142,19 +143,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 103.35,
-      "denominator": 126.73,
+      "current": 101.02,
+      "denominator": 129.65,
       "zone": "Expensive",
-      "q10": 26.92,
-      "q30": 29.24,
-      "q50": 36.27,
-      "q70": 48.13,
-      "q90": 54.34,
-      "price_at_q10": 3411.57,
-      "price_at_q30": 3705.59,
-      "price_at_q50": 4596.5,
-      "price_at_q70": 6099.51,
-      "price_at_q90": 6886.51
+      "q10": 26.32,
+      "q30": 28.58,
+      "q50": 35.45,
+      "q70": 47.05,
+      "q90": 53.12,
+      "price_at_q10": 3412.39,
+      "price_at_q30": 3705.4,
+      "price_at_q50": 4596.09,
+      "price_at_q70": 6100.03,
+      "price_at_q90": 6887.01
     },
     "pb": {
       "label": "Price / Book",
@@ -174,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 28.52,
-      "denominator": 459.17,
+      "current": 28.51,
+      "denominator": 459.37,
       "zone": "Expensive",
       "q10": 7.43,
       "q30": 8.07,
       "q50": 10.01,
       "q70": 13.28,
-      "q90": 15.0,
-      "price_at_q10": 3411.64,
-      "price_at_q30": 3705.51,
-      "price_at_q50": 4596.31,
-      "price_at_q70": 6097.8,
-      "price_at_q90": 6887.57
+      "q90": 14.99,
+      "price_at_q10": 3413.12,
+      "price_at_q30": 3707.12,
+      "price_at_q50": 4598.29,
+      "price_at_q70": 6100.43,
+      "price_at_q90": 6885.96
     },
     "series": [
       {
@@ -717,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.22,
+    "current_yield_pct": 0.23,
     "payout_ratio_pct": 23.67,
     "streak_years": 10,
     "cagr_3y_pct": 0.0,
@@ -781,37 +782,37 @@
     {
       "name": "Dr. Kiran Satchandra Divi B. Pharm., M.Pharm",
       "title": "CEO & Whole-Time Director",
-      "age": 49,
+      "age": 50,
       "total_pay_cr": 34.84
     },
     {
       "name": "Mr. Venkata Ramana Nimmagadda B.Sc.(Chem)",
       "title": "Executive Director",
-      "age": 67,
+      "age": 68,
       "total_pay_cr": 51.2
     },
     {
       "name": "Dr. Murali Krishna Prasad Divi M. Pharm, Ph.D.",
       "title": "MD & Executive Director",
-      "age": 74,
+      "age": 75,
       "total_pay_cr": 100.26
     },
     {
       "name": "Dr. Devendra Rao Sureddy M.Sc.",
       "title": "Whole-Time Director (Manufacturing)",
-      "age": 63,
+      "age": 64,
       "total_pay_cr": 3.26
     },
     {
       "name": "Ms. Nilima Prasad Divi",
       "title": "Chief Control Officer, Director of Commercial & Whole-Time Director",
-      "age": 43,
+      "age": 44,
       "total_pay_cr": 34.78
     },
     {
       "name": "Mr. Venkatesa Perumallu Pasumarthy B.Com., F.C.A.",
       "title": "Chief Financial Officer",
-      "age": 64,
+      "age": 65,
       "total_pay_cr": null
     },
     {
@@ -974,7 +975,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 25.97
+        "diluted_eps": 25.97,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -983,7 +992,15 @@
         "operating_income": 772.0,
         "ebitda": 978.0,
         "net_income": 583.0,
-        "diluted_eps": 21.98
+        "diluted_eps": 21.98,
+        "interest_expense": 6.0,
+        "tax_provision": 197.0,
+        "depreciation": 118.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -992,7 +1009,15 @@
         "operating_income": 814.0,
         "ebitda": 1089.0,
         "net_income": 751.0,
-        "diluted_eps": 28.31
+        "diluted_eps": 28.31,
+        "interest_expense": 6.0,
+        "tax_provision": 212.0,
+        "depreciation": 120.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -1001,7 +1026,15 @@
         "operating_income": 1122.0,
         "ebitda": 1319.0,
         "net_income": 902.0,
-        "diluted_eps": 33.95
+        "diluted_eps": 33.95,
+        "interest_expense": 6.0,
+        "tax_provision": 278.0,
+        "depreciation": 133.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -1010,7 +1043,15 @@
         "operating_income": 1424.0,
         "ebitda": 1660.0,
         "net_income": 1127.0,
-        "diluted_eps": 42.49
+        "diluted_eps": 42.49,
+        "interest_expense": 13.0,
+        "tax_provision": 378.0,
+        "depreciation": 142.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2827,7 +2868,7 @@
       "high": 13298.0,
       "low": 12736.0,
       "close": 13097.0,
-      "volume": 4196084,
+      "volume": 4196126,
       "ma30w": 9448.45,
       "ma50d": 11594.44,
       "ma200d": 8526.1,
@@ -2844,53 +2885,5 @@
     "govt_pct": 0.09,
     "public_pct": 8.58,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 13080.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 34.0
-      },
-      {
-        "year": 2019,
-        "pct": 26.96
-      },
-      {
-        "year": 2020,
-        "pct": 111.35
-      },
-      {
-        "year": 2021,
-        "pct": 22.04
-      },
-      {
-        "year": 2022,
-        "pct": -26.48
-      },
-      {
-        "year": 2023,
-        "pct": 15.3
-      },
-      {
-        "year": 2024,
-        "pct": 55.88
-      },
-      {
-        "year": 2025,
-        "pct": 6.17
-      },
-      {
-        "year": 2026,
-        "pct": 105.46
-      },
-      {
-        "year": 2027,
-        "pct": 0.13,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,18 +14,17 @@
     "website": "https://www.nhpcindia.com",
     "employees": 4634,
     "business_summary": "NHPC Limited, together with its subsidiaries, engages in the generation, sale, and trading of electricity through hydro, wind, and solar power stations in India and Nepal. It also owns and operates power stations. In addition, the company offers consultancy, project execution, and maintenance services in the areas of design and engineering; geotechnical investigations; renovation and modernization of hydropower projects; procurement; project management and supervision; construction management; and operation and maintenance of power plants, rural road projects, and rural electrification projects. The company supplies electricity to various distribution companies, including state electricity distribution companies, state power departments, and private distribution companies. It exports its products and services. NHPC Limited was incorporated in 1975 and is based in Faridabad, India.",
-    "fetched_at": "2027-01-01T18:27:32.982556+00:00",
+    "fetched_at": "2027-01-02T11:51:11.116142+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 76.73,
     "previous_close": 77.5,
-    "market_cap_cr": 77075.29,
-    "enterprise_value_cr": 132396.76,
+    "market_cap_cr": 77075.55,
+    "enterprise_value_cr": 139515.2,
     "shares_outstanding_cr": 1004.5,
     "fifty_two_week_high": 86.83,
     "fifty_two_week_low": 68.79,
@@ -36,9 +35,9 @@
     "forward_pe": 12.38,
     "price_to_book": 1.76,
     "price_to_sales": 5.78,
-    "ev_to_ebitda": 19.07,
-    "ev_to_revenue": 9.93,
-    "dividend_yield_pct": 2.11,
+    "ev_to_ebitda": 20.1,
+    "ev_to_revenue": 10.47,
+    "dividend_yield_pct": 2.1,
     "payout_ratio_pct": 37.44,
     "trailing_eps": 4.3,
     "forward_eps": 6.2,
@@ -82,14 +81,14 @@
         "earnings_growth_yoy_pct": 51.0,
         "operating_margin_pct": 35.41,
         "profit_margin_pct": 32.45,
-        "dividend_yield_pct": 2.11,
+        "dividend_yield_pct": 2.1,
         "payout_ratio_pct": 37.44,
         "is_financial": false,
         "positive_fcf": false,
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~2.11% yield) with steady growth (3.07%).",
+        "Mature dividend profile (~2.10% yield) with steady growth (3.07%).",
         "Payout ratio sits near ~37.4% of earnings."
       ]
     },
@@ -131,7 +130,7 @@
     "pros": [
       "Strong earnings growth (+25.2% YoY).",
       "High net profitability (32.5% TTM net margin).",
-      "Meaningful dividend yield (2.11%).",
+      "Meaningful dividend yield (2.10%).",
       "Analyst consensus mean target implies +12.6% upside."
     ],
     "cons": [
@@ -177,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 5.78,
-      "denominator": 13.27,
+      "current": 5.79,
+      "denominator": 13.25,
       "zone": "Fair",
-      "q10": 2.54,
-      "q30": 3.46,
+      "q10": 2.55,
+      "q30": 3.47,
       "q50": 5.76,
-      "q70": 6.14,
-      "q90": 7.0,
-      "price_at_q10": 33.7,
-      "price_at_q30": 45.91,
-      "price_at_q50": 76.42,
-      "price_at_q70": 81.46,
-      "price_at_q90": 92.87
+      "q70": 6.15,
+      "q90": 7.01,
+      "price_at_q10": 33.79,
+      "price_at_q30": 45.98,
+      "price_at_q50": 76.32,
+      "price_at_q70": 81.49,
+      "price_at_q90": 92.88
     },
     "series": [
       {
@@ -720,7 +719,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 2.11,
+    "current_yield_pct": 2.1,
     "payout_ratio_pct": 37.44,
     "streak_years": 10,
     "cagr_3y_pct": -4.5,
@@ -796,13 +795,13 @@
     {
       "name": "Mr. Suprakash  Adhikari",
       "title": "Additional Director & Director of Technical",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 0.92
     },
     {
       "name": "Mr. Sanjay Kumar Singh",
       "title": "Director of Projects & Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 0.75
     },
     {
@@ -826,7 +825,7 @@
     {
       "name": "Mr. A. K. Gupta",
       "title": "Chief Engineer of Electrical - O&M",
-      "age": 69,
+      "age": 70,
       "total_pay_cr": null
     }
   ],
@@ -977,7 +976,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 1.02
+        "diluted_eps": 1.02,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -986,7 +993,15 @@
         "operating_income": -245.01,
         "ebitda": 484.66,
         "net_income": 219.12,
-        "diluted_eps": 0.22
+        "diluted_eps": 0.22,
+        "interest_expense": 310.25,
+        "tax_provision": 573.28,
+        "depreciation": 456.61,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -101.48
       },
       {
         "period": "2026-03-31",
@@ -995,7 +1010,15 @@
         "operating_income": 553.92,
         "ebitda": 1501.73,
         "net_income": 1460.16,
-        "diluted_eps": 1.45
+        "diluted_eps": 1.45,
+        "interest_expense": 574.28,
+        "tax_provision": -1823.2,
+        "depreciation": 642.01,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -89.26
       },
       {
         "period": "2026-06-30",
@@ -1004,7 +1027,15 @@
         "operating_income": 1752.54,
         "ebitda": 2504.8,
         "net_income": 1095.87,
-        "diluted_eps": 1.09
+        "diluted_eps": 1.09,
+        "interest_expense": 605.76,
+        "tax_provision": 375.61,
+        "depreciation": 599.65,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -82.22
       },
       {
         "period": "2026-09-30",
@@ -1013,7 +1044,15 @@
         "operating_income": 2265.74,
         "ebitda": 3063.75,
         "net_income": 1549.09,
-        "diluted_eps": 1.54
+        "diluted_eps": 1.54,
+        "interest_expense": 556.17,
+        "tax_provision": 535.99,
+        "depreciation": 610.03,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -108.48
       }
     ]
   },
@@ -2830,7 +2869,7 @@
       "high": 78.53,
       "low": 75.75,
       "close": 76.73,
-      "volume": 27916387,
+      "volume": 27917155,
       "ma30w": 76.53,
       "ma50d": 76.79,
       "ma200d": 77.2,
@@ -2847,53 +2886,5 @@
     "govt_pct": 1.13,
     "public_pct": 10.04,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 77.5,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -17.59
-      },
-      {
-        "year": 2019,
-        "pct": 0.11
-      },
-      {
-        "year": 2020,
-        "pct": 2.71
-      },
-      {
-        "year": 2021,
-        "pct": 42.58
-      },
-      {
-        "year": 2022,
-        "pct": 36.23
-      },
-      {
-        "year": 2023,
-        "pct": 69.79
-      },
-      {
-        "year": 2024,
-        "pct": 31.27
-      },
-      {
-        "year": 2025,
-        "pct": 3.19
-      },
-      {
-        "year": 2026,
-        "pct": -5.39
-      },
-      {
-        "year": 2027,
-        "pct": -0.99,
-        "ytd": true
-      }
-    ]
   }
 }

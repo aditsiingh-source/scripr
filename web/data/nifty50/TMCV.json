@@ -14,16 +14,17 @@
     "website": "https://www.tatamotors.com",
     "employees": 20635,
     "business_summary": "Tata Motors Limited engages in the design, manufacture, and sale of automotive vehicles in India, South Korea, and internationally. The company offers pick-ups, trucks, buses, small commercial vehicles, and electric vehicles. It also provides related spare parts, accessories, and distribution and services of vehicles. The company was formerly known as TML Commercial Vehicles Limited and changed its name to Tata Motors Limited in October 2025. Tata Motors Limited was founded in 1961 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:23.955838+00:00",
+    "fetched_at": "2027-01-02T11:44:19.783348+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 400.7,
     "previous_close": 388.5,
-    "market_cap_cr": 147573.8,
-    "enterprise_value_cr": 139052.8,
+    "market_cap_cr": 147572.04,
+    "enterprise_value_cr": 139260.71,
     "shares_outstanding_cr": 368.29,
     "fifty_two_week_high": 509.0,
     "fifty_two_week_low": 357.05,
@@ -31,24 +32,24 @@
     "pct_from_52w_low": 12.23,
     "beta": null,
     "trailing_pe": 23.36,
-    "forward_pe": 17.07,
+    "forward_pe": 17.09,
     "price_to_book": 9.66,
     "price_to_sales": 1.57,
-    "ev_to_ebitda": 14.87,
+    "ev_to_ebitda": 14.89,
     "ev_to_revenue": 1.48,
     "dividend_yield_pct": 1.0,
     "payout_ratio_pct": 23.32,
     "trailing_eps": 17.15,
-    "forward_eps": 23.47,
+    "forward_eps": 23.45,
     "book_value_per_share": 41.47,
-    "analyst_target_mean": 509.71,
+    "analyst_target_mean": 509.27,
     "analyst_target_high": 645.0,
     "analyst_target_low": 416.0,
-    "analyst_recommendation": "none",
-    "analyst_count": 21
+    "analyst_recommendation": "strong_buy",
+    "analyst_count": 22
   },
   "health": {
-    "revenue_ttm_cr": 93951.0,
+    "revenue_ttm_cr": 93950.0,
     "revenue_growth_yoy_pct": 44.0,
     "earnings_growth_yoy_pct": -5.2,
     "gross_margin_pct": 31.02,
@@ -128,7 +129,7 @@
     "pros": [
       "Healthy top-line momentum (+44.0% YoY revenue growth).",
       "Low leverage (Debt/Equity 24.6%).",
-      "Analyst consensus mean target implies +27.2% upside."
+      "Analyst consensus mean target implies +27.1% upside."
     ],
     "cons": [
       "Contracting earnings (-5.2% YoY).",
@@ -175,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 1.57,
-      "denominator": 255.1,
+      "denominator": 255.13,
       "zone": "Cheap",
       "q10": 1.48,
       "q30": 1.6,
       "q50": 1.67,
       "q70": 1.72,
       "q90": 1.83,
-      "price_at_q10": 377.55,
-      "price_at_q30": 408.16,
-      "price_at_q50": 426.02,
-      "price_at_q70": 438.77,
-      "price_at_q90": 466.83
+      "price_at_q10": 377.59,
+      "price_at_q30": 408.21,
+      "price_at_q50": 426.07,
+      "price_at_q70": 438.82,
+      "price_at_q90": 466.89
     },
     "series": [
       {
@@ -336,13 +337,13 @@
     {
       "name": "Mr. Girish Arun Wagh",
       "title": "MD, CEO & Executive Director",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 6.59
     },
     {
       "name": "Mr. Gopal Venkata Ramanan",
       "title": "Chief Financial Officer",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 3.24
     },
     {
@@ -354,7 +355,7 @@
     {
       "name": "Mr. Ranjan  Kumar",
       "title": "General Counsel, Company Secretary & Compliance Officer",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": null
     },
     {
@@ -496,7 +497,15 @@
         "operating_income": 1274.0,
         "ebitda": 2204.0,
         "net_income": -867.0,
-        "diluted_eps": -2.35
+        "diluted_eps": -2.35,
+        "interest_expense": 256.0,
+        "tax_provision": 306.0,
+        "depreciation": 472.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2025-12-31",
@@ -505,7 +514,15 @@
         "operating_income": 1872.0,
         "ebitda": 2953.0,
         "net_income": 705.0,
-        "diluted_eps": 1.91
+        "diluted_eps": 1.91,
+        "interest_expense": 198.0,
+        "tax_provision": 220.0,
+        "depreciation": 483.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -514,7 +531,15 @@
         "operating_income": 2529.0,
         "ebitda": 3751.0,
         "net_income": 1793.0,
-        "diluted_eps": 4.87
+        "diluted_eps": 4.87,
+        "interest_expense": 166.0,
+        "tax_provision": 830.0,
+        "depreciation": 510.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -523,7 +548,15 @@
         "operating_income": 1416.0,
         "ebitda": 2557.0,
         "net_income": 2560.0,
-        "diluted_eps": 6.95
+        "diluted_eps": 6.95,
+        "interest_expense": 135.0,
+        "tax_provision": 414.0,
+        "depreciation": 508.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 4.0
       },
       {
         "period": "2026-09-30",
@@ -532,7 +565,15 @@
         "operating_income": 1850.0,
         "ebitda": 3127.0,
         "net_income": 1257.0,
-        "diluted_eps": 3.41
+        "diluted_eps": 3.41,
+        "interest_expense": 100.0,
+        "tax_provision": 744.0,
+        "depreciation": 539.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 3.0
       }
     ]
   },
@@ -1369,7 +1410,7 @@
       "high": 404.5,
       "low": 378.25,
       "close": 400.7,
-      "volume": 24993125,
+      "volume": 24993862,
       "ma30w": 428.25,
       "ma50d": 418.24,
       "ma200d": 421.97,
@@ -1386,25 +1427,5 @@
     "govt_pct": 0.05,
     "public_pct": 19.8,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 388.5,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2025,
-        "pct": 39.25
-      },
-      {
-        "year": 2026,
-        "pct": -11.16
-      },
-      {
-        "year": 2027,
-        "pct": 3.14,
-        "ytd": true
-      }
-    ]
   }
 }

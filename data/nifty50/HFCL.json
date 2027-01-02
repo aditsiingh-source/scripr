@@ -14,18 +14,17 @@
     "website": "https://www.hfcl.com",
     "employees": 1820,
     "business_summary": "HFCL Limited manufactures and sells telecom products in India and internationally. The company offers optical fiber cables, such as underground, aerial, microduct, FTTH, and micromodule cables; access solutions, including Wi-Fi access points, network switches, unlicensed band radios, IO canvas unified network management platform, and accessories; IP/MPLS routers; 5G product portfolio comprising access routers/cell site routers and pre-aggregation and aggregation routers; fiber optic cable and copper cable assemblies, high-density cabinets, fiber splice joint closures, ethernet cabling products, and active optical components; and defence solutions, including electro optics, electronic fuzes, ground surveillance radar, high-capacity radio relay, and software defined radios. It also provides network solutions for public telecommunications, defence and railway communications, and system integration services. The company was formerly known as Himachal Futuristic Communications Limited and changed its name to HFCL Limited in October 2019. HFCL Limited was incorporated in 1987 and is based in New Delhi, India.",
-    "fetched_at": "2027-01-01T18:27:29.577262+00:00",
+    "fetched_at": "2027-01-02T11:48:38.017957+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 163.7,
     "previous_close": 164.09,
-    "market_cap_cr": 25051.01,
-    "enterprise_value_cr": 26353.03,
+    "market_cap_cr": 25050.42,
+    "enterprise_value_cr": 26475.1,
     "shares_outstanding_cr": 153.03,
     "fifty_two_week_high": 282.25,
     "fifty_two_week_low": 59.82,
@@ -36,9 +35,9 @@
     "forward_pe": 19.72,
     "price_to_book": 4.44,
     "price_to_sales": 3.34,
-    "ev_to_ebitda": 17.21,
-    "ev_to_revenue": 3.52,
-    "dividend_yield_pct": 0.13,
+    "ev_to_ebitda": 17.3,
+    "ev_to_revenue": 3.53,
+    "dividend_yield_pct": 0.12,
     "payout_ratio_pct": 3.49,
     "trailing_eps": 5.73,
     "forward_eps": 8.3,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 235.0,
     "analyst_target_high": 320.0,
     "analyst_target_low": 150.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 2
   },
   "health": {
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 402.1,
         "operating_margin_pct": 18.62,
         "profit_margin_pct": 11.58,
-        "dividend_yield_pct": 0.13,
+        "dividend_yield_pct": 0.12,
         "payout_ratio_pct": 3.49,
         "is_financial": false,
         "positive_fcf": false,
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.34,
-      "denominator": 48.96,
+      "current": 3.32,
+      "denominator": 49.28,
       "zone": "Rich",
-      "q10": 1.33,
-      "q30": 1.46,
-      "q50": 1.62,
-      "q70": 2.05,
-      "q90": 3.68,
-      "price_at_q10": 65.11,
-      "price_at_q30": 71.48,
-      "price_at_q50": 79.31,
-      "price_at_q70": 100.36,
-      "price_at_q90": 180.16
+      "q10": 1.32,
+      "q30": 1.45,
+      "q50": 1.61,
+      "q70": 2.03,
+      "q90": 3.65,
+      "price_at_q10": 65.05,
+      "price_at_q30": 71.46,
+      "price_at_q50": 79.34,
+      "price_at_q70": 100.04,
+      "price_at_q90": 179.87
     },
     "series": [
       {
@@ -719,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.13,
+    "current_yield_pct": 0.12,
     "payout_ratio_pct": 3.49,
     "streak_years": 6,
     "cagr_3y_pct": 0.0,
@@ -773,25 +772,25 @@
     {
       "name": "Mr. Mahendra  Nahata",
       "title": "MD & Wholetime Director",
-      "age": 66,
+      "age": 67,
       "total_pay_cr": 17.37
     },
     {
       "name": "Mr. Manoj  Baid",
       "title": "President, Company Secretary & Compliance Officer",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Vijay Raj Jain",
       "title": "Chief Financial Officer",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Prakash Chand Gulgulia",
       "title": "Vice President of Finance & Accounts",
-      "age": 66,
+      "age": 67,
       "total_pay_cr": null
     },
     {
@@ -809,7 +808,7 @@
     {
       "name": "Mr. Jitendra Singh Chaudhary",
       "title": "Executive President of Communications",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": null
     },
     {
@@ -966,7 +965,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 67.86,
-        "diluted_eps": 0.47
+        "diluted_eps": 0.47,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -4.05
       },
       {
         "period": "2025-12-31",
@@ -975,7 +982,15 @@
         "operating_income": 184.33,
         "ebitda": 244.64,
         "net_income": 97.62,
-        "diluted_eps": 0.67
+        "diluted_eps": 0.67,
+        "interest_expense": 62.76,
+        "tax_provision": 35.74,
+        "depreciation": 43.77,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -4.75
       },
       {
         "period": "2026-03-31",
@@ -984,7 +999,15 @@
         "operating_income": 269.19,
         "ebitda": 336.16,
         "net_income": 178.5,
-        "diluted_eps": 1.21
+        "diluted_eps": 1.21,
+        "interest_expense": 62.78,
+        "tax_provision": 43.47,
+        "depreciation": 45.48,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -5.95
       },
       {
         "period": "2026-06-30",
@@ -993,7 +1016,15 @@
         "operating_income": 362.87,
         "ebitda": 445.25,
         "net_income": 228.6,
-        "diluted_eps": 1.49
+        "diluted_eps": 1.49,
+        "interest_expense": 62.48,
+        "tax_provision": 85.88,
+        "depreciation": 51.25,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -17.04
       },
       {
         "period": "2026-09-30",
@@ -1002,7 +1033,15 @@
         "operating_income": 576.82,
         "ebitda": 657.66,
         "net_income": 362.91,
-        "diluted_eps": 2.36
+        "diluted_eps": 2.36,
+        "interest_expense": 65.34,
+        "tax_provision": 144.38,
+        "depreciation": 53.72,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -31.3
       }
     ]
   },
@@ -2819,7 +2858,7 @@
       "high": 178.19,
       "low": 160.0,
       "close": 163.7,
-      "volume": 35853950,
+      "volume": 35870239,
       "ma30w": 210.46,
       "ma50d": 195.65,
       "ma200d": 183.56,
@@ -2836,53 +2875,5 @@
     "govt_pct": 0.0,
     "public_pct": 44.06,
     "others_pct": 0.01
-  },
-  "annual_returns": {
-    "prev_year_close": 164.09,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -26.15
-      },
-      {
-        "year": 2019,
-        "pct": -15.44
-      },
-      {
-        "year": 2020,
-        "pct": 45.92
-      },
-      {
-        "year": 2021,
-        "pct": 204.86
-      },
-      {
-        "year": 2022,
-        "pct": -6.25
-      },
-      {
-        "year": 2023,
-        "pct": 14.49
-      },
-      {
-        "year": 2024,
-        "pct": 36.12
-      },
-      {
-        "year": 2025,
-        "pct": -40.71
-      },
-      {
-        "year": 2026,
-        "pct": 142.5
-      },
-      {
-        "year": 2027,
-        "pct": -0.24,
-        "ytd": true
-      }
-    ]
   }
 }

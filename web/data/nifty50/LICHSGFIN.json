@@ -14,18 +14,17 @@
     "website": "https://www.lichousing.com",
     "employees": 2384,
     "business_summary": "LIC Housing Finance Limited, a housing finance company, provides loans for the purchase, construction, repair, and renovation of houses/buildings in India. The company offers public, green, and corporate deposits; home loans to residents and non-residents Indians, as well as to pensioners; plot loans, home improvement and renovation, construction, and home extension loans; refinance; construction finance and term loans for builders and developers; and loans for staff quarters and other lines of credit for corporates. It also provides loans against properties for companies and individuals; loans against rental securitization; and loans to professionals. In addition, the company develops, establishes, and operates assisted living community centers for elderly citizens; manages, advises, and administers private equity funds, including venture capital and alternate investment funds; offers asset management and trusteeship services; and markets housing loan, life and general insurance products, mutual funds, fixed deposits, and credit cards. LIC Housing Finance Limited was incorporated in 1989 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:32.012466+00:00",
+    "fetched_at": "2027-01-02T11:50:27.866460+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 551.35,
     "previous_close": 558.0,
-    "market_cap_cr": 30329.76,
-    "enterprise_value_cr": 306122.22,
+    "market_cap_cr": 30327.72,
+    "enterprise_value_cr": 304986.48,
     "shares_outstanding_cr": 55.01,
     "fifty_two_week_high": 625.8,
     "fifty_two_week_low": 458.9,
@@ -37,16 +36,16 @@
     "price_to_book": 0.69,
     "price_to_sales": 1.06,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 10.67,
-    "dividend_yield_pct": 1.82,
+    "ev_to_revenue": 34.05,
+    "dividend_yield_pct": 1.81,
     "payout_ratio_pct": 9.33,
     "trailing_eps": 107.19,
-    "forward_eps": 111.39,
+    "forward_eps": 111.32,
     "book_value_per_share": 797.81,
-    "analyst_target_mean": 599.44,
+    "analyst_target_mean": 602.04,
     "analyst_target_high": 760.0,
     "analyst_target_low": 415.0,
-    "analyst_recommendation": "none",
+    "analyst_recommendation": "buy",
     "analyst_count": 25
   },
   "health": {
@@ -69,12 +68,12 @@
   },
   "stage_analysis": {
     "lifecycle": {
-      "stage": "Operating Leverage",
-      "phase_number": 3,
+      "stage": "Capital Return",
+      "phase_number": 4,
       "recommended_focus": [
-        "Operating/net margin expansion",
-        "FCF conversion",
-        "ROIC / ROE"
+        "FCF yield",
+        "Dividend & buyback durability",
+        "P/E or P/B vs. ROE"
       ],
       "metrics_used": {
         "revenue_cagr_pct": 8.28,
@@ -82,15 +81,15 @@
         "earnings_growth_yoy_pct": 11.7,
         "operating_margin_pct": 82.91,
         "profit_margin_pct": 65.83,
-        "dividend_yield_pct": 1.82,
+        "dividend_yield_pct": 1.81,
         "payout_ratio_pct": 9.33,
         "is_financial": true,
         "positive_fcf": null,
         "margin_expanding": true
       },
       "reasoning": [
-        "Healthy compounding growth (+8.3%) with positive profitability.",
-        "Net margins expanded across the multi-year filing window."
+        "Mature dividend profile (~1.81% yield) with steady growth (8.28%).",
+        "Payout ratio sits near ~9.3% of earnings."
       ]
     },
     "weinstein": {
@@ -172,19 +171,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.06,
-      "denominator": 521.68,
+      "current": 3.39,
+      "denominator": 162.85,
       "zone": "Fair",
-      "q10": 0.7,
-      "q30": 0.8,
-      "q50": 1.03,
-      "q70": 1.1,
-      "q90": 1.23,
-      "price_at_q10": 365.18,
-      "price_at_q30": 417.34,
-      "price_at_q50": 537.33,
-      "price_at_q70": 573.85,
-      "price_at_q90": 641.67
+      "q10": 2.25,
+      "q30": 2.56,
+      "q50": 3.29,
+      "q70": 3.52,
+      "q90": 3.94,
+      "price_at_q10": 366.41,
+      "price_at_q30": 416.9,
+      "price_at_q50": 535.78,
+      "price_at_q70": 573.23,
+      "price_at_q90": 641.63
     },
     "series": [
       {
@@ -715,7 +714,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.82,
+    "current_yield_pct": 1.81,
     "payout_ratio_pct": 9.33,
     "streak_years": 10,
     "cagr_3y_pct": 5.6,
@@ -902,7 +901,7 @@
         "total_assets": 278558.97,
         "total_liabilities": 251371.11,
         "total_equity": 27184.67,
-        "total_debt": 233332.11,
+        "total_debt": 233960.05,
         "cash_and_equivalents": 843.77
       },
       {
@@ -910,7 +909,7 @@
         "total_assets": 291293.3,
         "total_liabilities": 259813.24,
         "total_equity": 31476.66,
-        "total_debt": 242768.98,
+        "total_debt": 243197.58,
         "cash_and_equivalents": 1508.86
       },
       {
@@ -972,7 +971,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 24.53
+        "diluted_eps": 24.53,
+        "interest_expense": 4995.16,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -981,7 +988,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 1398.02,
-        "diluted_eps": 25.42
+        "diluted_eps": 25.42,
+        "interest_expense": 4940.87,
+        "tax_provision": 364.15,
+        "depreciation": 33.55,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.25
       },
       {
         "period": "2026-03-31",
@@ -990,7 +1005,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 1492.54,
-        "diluted_eps": 27.13
+        "diluted_eps": 27.13,
+        "interest_expense": 4786.36,
+        "tax_provision": 440.84,
+        "depreciation": 30.94,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.09
       },
       {
         "period": "2026-06-30",
@@ -999,7 +1022,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 1498.85,
-        "diluted_eps": 27.25
+        "diluted_eps": 27.25,
+        "interest_expense": 4946.35,
+        "tax_provision": 402.15,
+        "depreciation": 30.15,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.18
       },
       {
         "period": "2026-09-30",
@@ -1008,7 +1039,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 1506.45,
-        "diluted_eps": 27.39
+        "diluted_eps": 27.39,
+        "interest_expense": 5022.76,
+        "tax_provision": 413.4,
+        "depreciation": 29.47,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.14
       }
     ]
   },
@@ -2825,7 +2864,7 @@
       "high": 580.85,
       "low": 544.95,
       "close": 551.35,
-      "volume": 8900381,
+      "volume": 8900548,
       "ma30w": 547.22,
       "ma50d": 561.93,
       "ma200d": 542.95,
@@ -2842,53 +2881,5 @@
     "govt_pct": 0.0,
     "public_pct": 14.19,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 558.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -12.31
-      },
-      {
-        "year": 2019,
-        "pct": -8.56
-      },
-      {
-        "year": 2020,
-        "pct": -11.79
-      },
-      {
-        "year": 2021,
-        "pct": -0.09
-      },
-      {
-        "year": 2022,
-        "pct": 14.29
-      },
-      {
-        "year": 2023,
-        "pct": 32.09
-      },
-      {
-        "year": 2024,
-        "pct": 15.2
-      },
-      {
-        "year": 2025,
-        "pct": -8.91
-      },
-      {
-        "year": 2026,
-        "pct": 4.34
-      },
-      {
-        "year": 2027,
-        "pct": -1.19,
-        "ytd": true
-      }
-    ]
   }
 }

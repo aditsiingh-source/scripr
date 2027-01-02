@@ -14,16 +14,17 @@
     "website": "https://www.hyundai.com/in",
     "employees": 6262,
     "business_summary": "Hyundai Motor India Limited engages in the manufacture and sale of passenger vehicles and parts in India and internationally. The company offers passenger vehicle models across sedans, hatchbacks, sports-utility vehicles (SUVs) and electric vehicles (EVs). The company provides motor vehicles, engine, and transmission and other parts, as well as provides related after-sales activities, and engineering services. It also exports its products to Latin America, Africa, the Middle East, and Europe. The company was incorporated in 1996 and is based in Gurugram, India. Hyundai Motor India Limited is a subsidiary of Hyundai Motor Company.",
-    "fetched_at": "2027-01-01T18:27:23.411304+00:00",
+    "fetched_at": "2027-01-02T11:43:54.123444+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1820.1,
     "previous_close": 1818.0,
-    "market_cap_cr": 147883.12,
-    "enterprise_value_cr": 140873.55,
+    "market_cap_cr": 147890.61,
+    "enterprise_value_cr": 140893.34,
     "shares_outstanding_cr": 81.25,
     "fifty_two_week_high": 2366.8,
     "fifty_two_week_low": 1658.0,
@@ -48,7 +49,7 @@
     "analyst_count": 29
   },
   "health": {
-    "revenue_ttm_cr": 74040.73,
+    "revenue_ttm_cr": 73920.33,
     "revenue_growth_yoy_pct": 2.3,
     "earnings_growth_yoy_pct": -3.7,
     "gross_margin_pct": 26.75,
@@ -87,7 +88,7 @@
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~1.14% yield) with steady growth (5.47%).",
+        "Mature dividend profile (~1.15% yield) with steady growth (5.47%).",
         "Payout ratio sits near ~37.3% of earnings."
       ]
     },
@@ -177,18 +178,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 2.0,
-      "denominator": 911.27,
+      "denominator": 911.28,
       "zone": "Cheap",
       "q10": 1.89,
       "q30": 2.03,
       "q50": 2.18,
       "q70": 2.4,
       "q90": 2.57,
-      "price_at_q10": 1722.3,
-      "price_at_q30": 1849.88,
-      "price_at_q50": 1986.57,
-      "price_at_q70": 2187.05,
-      "price_at_q90": 2341.97
+      "price_at_q10": 1722.32,
+      "price_at_q30": 1849.9,
+      "price_at_q50": 1986.59,
+      "price_at_q70": 2187.07,
+      "price_at_q90": 2341.99
     },
     "series": [
       {
@@ -451,18 +452,12 @@
     {
       "name": "Mr. Tarun  Garg",
       "title": "CEO, MD & Whole-time Director",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 7.92
     },
     {
-      "name": "Mr. Wangdo  Hur",
-      "title": "CFO, Business Head -Finance & Whole-Time director",
-      "age": 59,
-      "total_pay_cr": 4.94
-    },
-    {
       "name": "Mr. Dong Huwy Park",
-      "title": "COO & Whole- time Director",
+      "title": "COO & Whole- Time Director",
       "age": null,
       "total_pay_cr": 2.05
     },
@@ -471,6 +466,12 @@
       "title": "Company Secretary & Compliance Officer",
       "age": null,
       "total_pay_cr": 1.12
+    },
+    {
+      "name": "Mr. Ilsun  Yoon",
+      "title": "CFO & Whole-time Director",
+      "age": null,
+      "total_pay_cr": null
     },
     {
       "name": "Mr. K. S. Hariharan",
@@ -644,7 +645,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 19.35
+        "diluted_eps": 19.35,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -653,7 +662,15 @@
         "operating_income": 1449.58,
         "ebitda": 2262.0,
         "net_income": 1234.4,
-        "diluted_eps": 15.19
+        "diluted_eps": 15.19,
+        "interest_expense": 27.21,
+        "tax_provision": 431.63,
+        "depreciation": 568.76,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -662,7 +679,15 @@
         "operating_income": 1382.36,
         "ebitda": 2225.35,
         "net_income": 1255.63,
-        "diluted_eps": 15.45
+        "diluted_eps": 15.45,
+        "interest_expense": 37.87,
+        "tax_provision": 348.24,
+        "depreciation": 583.61,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -671,7 +696,15 @@
         "operating_income": 954.61,
         "ebitda": 1786.08,
         "net_income": 888.62,
-        "diluted_eps": 10.94
+        "diluted_eps": 10.94,
+        "interest_expense": 27.33,
+        "tax_provision": 313.03,
+        "depreciation": 557.1,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -680,7 +713,15 @@
         "operating_income": 1419.11,
         "ebitda": 2198.44,
         "net_income": 1196.16,
-        "diluted_eps": 14.72
+        "diluted_eps": 14.72,
+        "interest_expense": 25.24,
+        "tax_provision": 421.67,
+        "depreciation": 555.37,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2287,7 +2328,7 @@
       "high": 1881.0,
       "low": 1779.0,
       "close": 1820.1,
-      "volume": 3757431,
+      "volume": 3757675,
       "ma30w": 2038.62,
       "ma50d": 1972.51,
       "ma200d": 1981.78,
@@ -2304,29 +2345,5 @@
     "govt_pct": 0.05,
     "public_pct": 2.4,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1818.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2024,
-        "pct": -0.82
-      },
-      {
-        "year": 2025,
-        "pct": 25.22
-      },
-      {
-        "year": 2026,
-        "pct": -19.07
-      },
-      {
-        "year": 2027,
-        "pct": 0.12,
-        "ytd": true
-      }
-    ]
   }
 }

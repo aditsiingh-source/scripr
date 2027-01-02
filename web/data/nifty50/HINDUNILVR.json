@@ -14,16 +14,17 @@
     "website": "https://www.hul.co.in",
     "employees": 17477,
     "business_summary": "Hindustan Unilever Limited, a fast-moving consumer goods company, manufactures and sells food, home care, and personal care products in India and internationally. It operates through Home Care, Beauty & Wellbeing, Personal Care, Foods, and Others segments. The company offers detergent bars, detergent powders, detergent liquids, and scourers; skin care and hair care products; skin cleansing, oral care, bodywash, and deodorants; and culinary products, such as tomato based products, fruit based products, soups, etc., as well as tea, coffee, functional nutrition drinks, and lifestyle nutrition products. It is also involved in beauty salons, job work, real estate, and discharge trust business. Hindustan Unilever Limited was founded in 1888 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:21.622256+00:00",
+    "fetched_at": "2027-01-02T11:42:33.255601+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2134.8,
     "previous_close": 2122.0,
-    "market_cap_cr": 501592.61,
-    "enterprise_value_cr": 493458.61,
+    "market_cap_cr": 501590.79,
+    "enterprise_value_cr": 493923.91,
     "shares_outstanding_cr": 234.96,
     "fifty_two_week_high": 2479.6,
     "fifty_two_week_low": 1758.2,
@@ -33,22 +34,22 @@
     "trailing_pe": 47.4,
     "forward_pe": 39.98,
     "price_to_book": 10.28,
-    "price_to_sales": 7.34,
-    "ev_to_ebitda": 32.72,
+    "price_to_sales": 7.41,
+    "ev_to_ebitda": 32.74,
     "ev_to_revenue": 7.22,
     "dividend_yield_pct": 1.92,
     "payout_ratio_pct": 91.03,
     "trailing_eps": 45.04,
     "forward_eps": 53.4,
     "book_value_per_share": 207.75,
-    "analyst_target_mean": 2236.51,
+    "analyst_target_mean": 2243.66,
     "analyst_target_high": 2750.0,
     "analyst_target_low": 1800.0,
     "analyst_recommendation": "buy",
     "analyst_count": 35
   },
   "health": {
-    "revenue_ttm_cr": 68359.0,
+    "revenue_ttm_cr": 67697.0,
     "revenue_growth_yoy_pct": 5.1,
     "earnings_growth_yoy_pct": 41.2,
     "gross_margin_pct": 49.35,
@@ -87,7 +88,7 @@
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~1.87% yield) with steady growth (2.1%).",
+        "Mature dividend profile (~1.92% yield) with steady growth (2.1%).",
         "Payout ratio sits near ~91.0% of earnings."
       ]
     },
@@ -177,18 +178,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 7.34,
-      "denominator": 290.94,
+      "denominator": 290.92,
       "zone": "Cheap",
       "q10": 7.28,
       "q30": 7.92,
       "q50": 8.33,
       "q70": 8.69,
       "q90": 9.12,
-      "price_at_q10": 2118.04,
-      "price_at_q30": 2304.24,
-      "price_at_q50": 2423.52,
-      "price_at_q70": 2528.26,
-      "price_at_q90": 2653.36
+      "price_at_q10": 2117.9,
+      "price_at_q30": 2304.09,
+      "price_at_q50": 2423.36,
+      "price_at_q70": 2528.09,
+      "price_at_q90": 2653.19
     },
     "series": [
       {
@@ -783,19 +784,19 @@
     {
       "name": "Ms. Priya  Nair",
       "title": "CEO, MD & Director",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": 19.44
     },
     {
       "name": "Mr. Niranjan Kumar Gupta",
       "title": "CFO, Executive Director of Finance & Director",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": 7.08
     },
     {
       "name": "Mr. Bittianda Ponnappa Biddappa",
       "title": "Chief People, Transformation and Sustainability Officer & Executive Director",
-      "age": 59,
+      "age": 60,
       "total_pay_cr": 13.39
     },
     {
@@ -813,19 +814,19 @@
     {
       "name": "Dr. Vivek  Mittal",
       "title": "Executive Director of Legal & Corporate Affairs",
-      "age": 48,
+      "age": 49,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Srinandan  Sundaram",
       "title": "CEO of Unilever International",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": null
     },
     {
       "name": "Dr. Vibhav Ramrao Sanzgiri",
       "title": "Chief R&D Officer & Executive Director of R&D",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": null
     }
   ],
@@ -976,7 +977,15 @@
         "operating_income": 3463.0,
         "ebitda": 3929.0,
         "net_income": null,
-        "diluted_eps": 11.43
+        "diluted_eps": 11.43,
+        "interest_expense": 124.0,
+        "tax_provision": 911.0,
+        "depreciation": 322.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -985,7 +994,15 @@
         "operating_income": 3451.0,
         "ebitda": 3920.0,
         "net_income": 6607.0,
-        "diluted_eps": 28.12
+        "diluted_eps": 28.12,
+        "interest_expense": 88.0,
+        "tax_provision": 801.0,
+        "depreciation": 337.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 4.0
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1011,15 @@
         "operating_income": 3493.0,
         "ebitda": 4101.0,
         "net_income": 2992.0,
-        "diluted_eps": 12.72
+        "diluted_eps": 12.72,
+        "interest_expense": 76.0,
+        "tax_provision": 922.0,
+        "depreciation": 348.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -2.0
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1028,15 @@
         "operating_income": 3594.0,
         "ebitda": 4135.0,
         "net_income": 2673.0,
-        "diluted_eps": 11.38
+        "diluted_eps": 11.38,
+        "interest_expense": 75.0,
+        "tax_provision": 952.0,
+        "depreciation": 353.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -7.0
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1045,15 @@
         "operating_income": 3726.0,
         "ebitda": 4249.0,
         "net_income": 2790.0,
-        "diluted_eps": 11.87
+        "diluted_eps": 11.87,
+        "interest_expense": 74.0,
+        "tax_provision": 1018.0,
+        "depreciation": 363.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -6.0
       }
     ]
   },
@@ -2829,7 +2870,7 @@
       "high": 2166.6,
       "low": 2101.1,
       "close": 2134.8,
-      "volume": 5249581,
+      "volume": 5250040,
       "ma30w": 2050.77,
       "ma50d": 2063.44,
       "ma200d": 2091.15,
@@ -2846,53 +2887,5 @@
     "govt_pct": 0.07,
     "public_pct": 11.71,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2122.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 31.99
-      },
-      {
-        "year": 2019,
-        "pct": 9.53
-      },
-      {
-        "year": 2020,
-        "pct": 26.06
-      },
-      {
-        "year": 2021,
-        "pct": 0.18
-      },
-      {
-        "year": 2022,
-        "pct": 10.2
-      },
-      {
-        "year": 2023,
-        "pct": 5.64
-      },
-      {
-        "year": 2024,
-        "pct": -7.73
-      },
-      {
-        "year": 2025,
-        "pct": -0.62
-      },
-      {
-        "year": 2026,
-        "pct": -7.84
-      },
-      {
-        "year": 2027,
-        "pct": 0.6,
-        "ytd": true
-      }
-    ]
   }
 }

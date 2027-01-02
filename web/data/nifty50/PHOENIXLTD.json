@@ -14,18 +14,17 @@
     "website": "https://www.thephoenixmills.com",
     "employees": 2073,
     "business_summary": "The Phoenix Mills Limited engages in the operation and management of malls, construction of commercial and residential properties, and hotel business in India. The company operates in three segments: Property and Related Services, Hospitality services, and Residential Business. Its real estate asset portfolio consists of retail mall, commercial office, residential, and hospitality projects located in Mumbai, Chennai, Bengaluru, Pune, Kolkata, Lucknow, Bareilly, Agra, Ahmedabad, Indore, Surat, Chandigarh, Thane, and Coimbatore. The company owns and operates hotels under The St. Regis and Courtyard by Marriott brand name in Mumbai and Agra. It operates malls primarily under the Phoenix Palladium, Phoenix Avenue Of Stars, Phoenix MarketCity, Palladium, Phoenix United, Phoenix Palassio, Phoenix Paragon, Phoenix Citadel, Phoenix Grand Victoria, Phoenix Mall of Asia, and Phoenix Mall of the Millennium brand names. The Phoenix Mills Limited was incorporated in 1905 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:34.081179+00:00",
+    "fetched_at": "2027-01-02T11:52:00.861425+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2392.0,
     "previous_close": 2414.5,
-    "market_cap_cr": 85561.84,
-    "enterprise_value_cr": 90812.87,
+    "market_cap_cr": 85562.29,
+    "enterprise_value_cr": 92935.07,
     "shares_outstanding_cr": 35.77,
     "fifty_two_week_high": 2564.7,
     "fifty_two_week_low": 1465.6,
@@ -33,15 +32,15 @@
     "pct_from_52w_low": 63.21,
     "beta": 0.31,
     "trailing_pe": 65.53,
-    "forward_pe": 47.13,
+    "forward_pe": 47.08,
     "price_to_book": 9.4,
     "price_to_sales": 18.67,
-    "ev_to_ebitda": 32.82,
-    "ev_to_revenue": 19.82,
-    "dividend_yield_pct": 0.11,
+    "ev_to_ebitda": 33.58,
+    "ev_to_revenue": 20.28,
+    "dividend_yield_pct": 0.1,
     "payout_ratio_pct": 6.87,
     "trailing_eps": 36.5,
-    "forward_eps": 50.75,
+    "forward_eps": 50.81,
     "book_value_per_share": 254.5,
     "analyst_target_mean": 2198.68,
     "analyst_target_high": 2600.0,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 7.1,
         "operating_margin_pct": 52.61,
         "profit_margin_pct": 28.41,
-        "dividend_yield_pct": 0.11,
+        "dividend_yield_pct": 0.1,
         "payout_ratio_pct": 6.87,
         "is_financial": false,
         "positive_fcf": true,
@@ -177,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 18.67,
-      "denominator": 128.1,
+      "denominator": 128.15,
       "zone": "Expensive",
       "q10": 4.71,
       "q30": 6.3,
       "q50": 11.72,
-      "q70": 13.01,
-      "q90": 14.78,
-      "price_at_q10": 603.35,
-      "price_at_q30": 807.03,
-      "price_at_q50": 1501.33,
-      "price_at_q70": 1666.58,
-      "price_at_q90": 1893.32
+      "q70": 13.0,
+      "q90": 14.77,
+      "price_at_q10": 603.59,
+      "price_at_q30": 807.35,
+      "price_at_q50": 1501.92,
+      "price_at_q70": 1665.95,
+      "price_at_q90": 1892.78
     },
     "series": [
       {
@@ -719,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.11,
+    "current_yield_pct": 0.1,
     "payout_ratio_pct": 6.87,
     "streak_years": 6,
     "cagr_3y_pct": 0.0,
@@ -783,19 +782,19 @@
     {
       "name": "Mr. Shishir Ashok Shrivastava",
       "title": "Vice Chairman & MD",
-      "age": 49,
+      "age": 50,
       "total_pay_cr": 9.69
     },
     {
       "name": "Mr. Rajesh Ramesh Kulkarni",
       "title": "CEO of Projects Delivery and Architecture & Whole Time Director",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 5.23
     },
     {
       "name": "Ms. Rashmi  Sen",
       "title": "CEO of Malls & Whole Time Director",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": 4.21
     },
     {
@@ -976,7 +975,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 8.5
+        "diluted_eps": 8.5,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -985,7 +992,15 @@
         "operating_income": 570.01,
         "ebitda": 703.57,
         "net_income": 275.79,
-        "diluted_eps": 7.71
+        "diluted_eps": 7.71,
+        "interest_expense": 102.35,
+        "tax_provision": 121.82,
+        "depreciation": 86.28,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -90.37
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1009,15 @@
         "operating_income": 660.25,
         "ebitda": 810.77,
         "net_income": 403.35,
-        "diluted_eps": 11.39
+        "diluted_eps": 11.39,
+        "interest_expense": 97.41,
+        "tax_provision": 134.3,
+        "depreciation": 89.35,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -82.06
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1026,15 @@
         "operating_income": 546.03,
         "ebitda": 681.75,
         "net_income": 296.86,
-        "diluted_eps": 8.3
+        "diluted_eps": 8.3,
+        "interest_expense": 93.84,
+        "tax_provision": 98.85,
+        "depreciation": 95.51,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -97.64
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1043,15 @@
         "operating_income": 616.51,
         "ebitda": 746.6,
         "net_income": 325.71,
-        "diluted_eps": 9.1
+        "diluted_eps": 9.1,
+        "interest_expense": 103.16,
+        "tax_provision": 125.58,
+        "depreciation": 93.8,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -101.29
       }
     ]
   },
@@ -2829,7 +2868,7 @@
       "high": 2469.9,
       "low": 2279.4,
       "close": 2392.0,
-      "volume": 6440884,
+      "volume": 6441010,
       "ma30w": 2028.8,
       "ma50d": 2197.42,
       "ma200d": 1933.14,
@@ -2846,53 +2885,5 @@
     "govt_pct": 0.0,
     "public_pct": 3.84,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2414.5,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -6.54
-      },
-      {
-        "year": 2019,
-        "pct": 47.5
-      },
-      {
-        "year": 2020,
-        "pct": -8.35
-      },
-      {
-        "year": 2021,
-        "pct": 25.6
-      },
-      {
-        "year": 2022,
-        "pct": 44.61
-      },
-      {
-        "year": 2023,
-        "pct": 58.23
-      },
-      {
-        "year": 2024,
-        "pct": 40.48
-      },
-      {
-        "year": 2025,
-        "pct": 21.09
-      },
-      {
-        "year": 2026,
-        "pct": 27.02
-      },
-      {
-        "year": 2027,
-        "pct": -0.93,
-        "ytd": true
-      }
-    ]
   }
 }

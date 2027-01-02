@@ -14,36 +14,35 @@
     "website": "https://www.tcs.com",
     "employees": 584519,
     "business_summary": "Tata Consultancy Services Limited provides information technology (IT) and IT enabled services. It offers TCS ADD, a suite of AI powered life sciences platforms; TCS BaNCS, a financial services platform; TCS BFSI Platforms, a cloud-native, subscription-based as-a-service digital ecosystem for insurers and financial firms; TCS Chroma, a cloud-based AI-led hire-to-retire modular platform; TCS Customer Intelligence & Insights, an AI-powered, real-time customer data analytics solution; TCS ERP on Cloud, SAP transformation with AI-powered smart solutions; ignio, a cognitive automation software product; TCS iON, a learning ecosystem; and TCS HOBS, a cloud-native, catalog-centric platform with composable architecture and insights-led personalization capabilities. It also offers TCS Intelligent Urban Exchange for enterprises and smart cities; TCS OmniStore, a retail commerce platform; TCS Optumera, a strategic intelligence platform; TCS Tap, a platform for intelligent procurement; Quartz, a distributed ledger technology; TCS TwinX, a risk-free experimentation platform; TCS MasterCraft, an AI-driven cognitive automation product; Jile, an enterprise agile planning and delivery tool; TCS DigiBOLT, an end-to-end, organization-wide enterprise platform; and TCS AI WisdomNext, an enterprise grade GenAI platform. In addition, the company provides AI, data and analytics, cloud, cognitive business, consulting, cybersecurity, enterprise solutions, industrial autonomy and engineering, network solutions and services, TCS interactive, and sustainability services. It serves banking; capital markets; consumer packaged goods and distribution; communications, media, and information services; education; energy, resources, and utilities; healthcare; high tech; insurance; life sciences; manufacturing; public services; retail; and travel and logistics industries. The company was founded in 1968 and is based in Mumbai, India. The company operates as a subsidiary of Tata Sons Private Limited.",
-    "fetched_at": "2027-01-01T18:27:22.335956+00:00",
+    "fetched_at": "2027-01-02T11:43:05.700065+00:00",
     "universe": "NIFTY50",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2506.0,
     "previous_close": 2518.9,
-    "market_cap_cr": 906695.86,
-    "enterprise_value_cr": 867479.86,
-    "shares_outstanding_cr": 361.81,
+    "market_cap_cr": null,
+    "enterprise_value_cr": 868610.74,
+    "shares_outstanding_cr": null,
     "fifty_two_week_high": 3350.0,
     "fifty_two_week_low": 1976.8,
     "pct_from_52w_high": -25.19,
     "pct_from_52w_low": 26.77,
     "beta": 0.07,
     "trailing_pe": 17.57,
-    "forward_pe": 15.62,
+    "forward_pe": 15.68,
     "price_to_book": 7.62,
-    "price_to_sales": 3.2,
-    "ev_to_ebitda": 11.91,
-    "ev_to_revenue": 3.06,
+    "price_to_sales": null,
+    "ev_to_ebitda": 11.92,
+    "ev_to_revenue": 3.07,
     "dividend_yield_pct": 4.47,
     "payout_ratio_pct": 45.57,
     "trailing_eps": 142.66,
-    "forward_eps": 160.43,
+    "forward_eps": 159.79,
     "book_value_per_share": 328.86,
-    "analyst_target_mean": 2434.9,
+    "analyst_target_mean": 2455.76,
     "analyst_target_high": 3266.0,
     "analyst_target_low": 1920.0,
     "analyst_recommendation": "buy",
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 15.0,
         "operating_margin_pct": 24.59,
         "profit_margin_pct": 18.22,
-        "dividend_yield_pct": 4.47,
+        "dividend_yield_pct": 1.92,
         "payout_ratio_pct": 45.57,
         "is_financial": false,
         "positive_fcf": true,
@@ -178,18 +177,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 3.2,
-      "denominator": 782.86,
+      "denominator": 782.87,
       "zone": "Cheap",
       "q10": 3.08,
       "q30": 4.04,
       "q50": 4.29,
       "q70": 4.61,
       "q90": 5.27,
-      "price_at_q10": 2411.22,
-      "price_at_q30": 3162.77,
-      "price_at_q50": 3358.49,
-      "price_at_q70": 3609.0,
-      "price_at_q90": 4125.69
+      "price_at_q10": 2411.24,
+      "price_at_q30": 3162.79,
+      "price_at_q50": 3358.51,
+      "price_at_q70": 3609.03,
+      "price_at_q90": 4125.72
     },
     "series": [
       {
@@ -784,13 +783,13 @@
     {
       "name": "Mr. K.  Krithivasan B.E, M.Tech.",
       "title": "MD, CEO & Non-Independent Executive Director",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": 28.11
     },
     {
       "name": "Ms. Aarthi  Subramanian",
       "title": "President, COO & Non-Independent Executive Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 18.48
     },
     {
@@ -985,7 +984,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 33.37
+        "diluted_eps": 33.37,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -994,7 +1001,15 @@
         "operating_income": 16926.0,
         "ebitda": 19160.0,
         "net_income": 10657.0,
-        "diluted_eps": 29.45
+        "diluted_eps": 29.45,
+        "interest_expense": 538.0,
+        "tax_provision": 3358.0,
+        "depreciation": 1380.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -63.0
       },
       {
         "period": "2026-03-31",
@@ -1003,7 +1018,15 @@
         "operating_income": 17870.0,
         "ebitda": 20033.0,
         "net_income": 13718.0,
-        "diluted_eps": 37.94
+        "diluted_eps": 37.94,
+        "interest_expense": 265.0,
+        "tax_provision": 4578.0,
+        "depreciation": 1406.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -66.0
       },
       {
         "period": "2026-06-30",
@@ -1012,7 +1035,15 @@
         "operating_income": 17401.0,
         "ebitda": 20032.0,
         "net_income": 13349.0,
-        "diluted_eps": 36.9
+        "diluted_eps": 36.9,
+        "interest_expense": 273.0,
+        "tax_provision": 4524.0,
+        "depreciation": 1239.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -71.0
       },
       {
         "period": "2026-09-30",
@@ -1021,7 +1052,15 @@
         "operating_income": 17553.0,
         "ebitda": 20152.0,
         "net_income": 13884.0,
-        "diluted_eps": 38.37
+        "diluted_eps": 38.37,
+        "interest_expense": 252.0,
+        "tax_provision": 4704.0,
+        "depreciation": 1262.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -50.0
       }
     ]
   },
@@ -2838,7 +2877,7 @@
       "high": 2519.9,
       "low": 2432.4,
       "close": 2506.0,
-      "volume": 8936354,
+      "volume": 8936475,
       "ma30w": 2329.29,
       "ma50d": 2515.71,
       "ma200d": 2348.13,
@@ -2855,53 +2894,5 @@
     "govt_pct": 0.0,
     "public_pct": 5.66,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2518.9,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 41.03
-      },
-      {
-        "year": 2019,
-        "pct": 21.4
-      },
-      {
-        "year": 2020,
-        "pct": 35.61
-      },
-      {
-        "year": 2021,
-        "pct": 29.06
-      },
-      {
-        "year": 2022,
-        "pct": -11.68
-      },
-      {
-        "year": 2023,
-        "pct": 20.64
-      },
-      {
-        "year": 2024,
-        "pct": 10.15
-      },
-      {
-        "year": 2025,
-        "pct": -17.95
-      },
-      {
-        "year": 2026,
-        "pct": -19.17
-      },
-      {
-        "year": 2027,
-        "pct": -0.51,
-        "ytd": true
-      }
-    ]
   }
 }

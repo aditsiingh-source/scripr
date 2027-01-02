@@ -14,16 +14,17 @@
     "website": "https://www.hdfcfund.com",
     "employees": 1713,
     "business_summary": "HDFC Asset Management Company Limited is a publicly owned investment manager. The firm launches and manages equity, fixed income, and balanced mutual funds for its clients. It manages equity, fixed income, balanced, and real estate portfolios. The firm invests in public equity and fixed income markets. The firm employs fundamental analysis to make its investments. HDFC Asset Management Company Limited was founded on December 10,1999 and is based in Mumbai, Maharashtra. HDFC Asset Management Company Limited operates as a subsidiary of HDFC Bank Limited.",
-    "fetched_at": "2027-01-01T18:27:23.281539+00:00",
+    "fetched_at": "2027-01-02T11:43:47.596041+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2677.0,
     "previous_close": 2686.3,
-    "market_cap_cr": 114923.61,
-    "enterprise_value_cr": 112307.31,
+    "market_cap_cr": 114925.88,
+    "enterprise_value_cr": 114751.62,
     "shares_outstanding_cr": 42.93,
     "fifty_two_week_high": 2901.5,
     "fifty_two_week_low": 2205.6,
@@ -33,10 +34,10 @@
     "trailing_pe": 38.66,
     "forward_pe": 31.04,
     "price_to_book": 13.32,
-    "price_to_sales": 23.45,
-    "ev_to_ebitda": 28.41,
-    "ev_to_revenue": 22.91,
-    "dividend_yield_pct": 2.01,
+    "price_to_sales": 26.14,
+    "ev_to_ebitda": 29.03,
+    "ev_to_revenue": 23.41,
+    "dividend_yield_pct": 2.02,
     "payout_ratio_pct": 77.99,
     "trailing_eps": 69.24,
     "forward_eps": 86.25,
@@ -48,7 +49,7 @@
     "analyst_count": 25
   },
   "health": {
-    "revenue_ttm_cr": 4901.11,
+    "revenue_ttm_cr": 4396.55,
     "revenue_growth_yoy_pct": 17.8,
     "earnings_growth_yoy_pct": 16.2,
     "gross_margin_pct": null,
@@ -58,7 +59,7 @@
     "roe_pct": 36.41,
     "roa_pct": 27.53,
     "total_cash_cr": 45.07,
-    "total_debt_cr": 0.0,
+    "total_debt_cr": null,
     "debt_to_equity": null,
     "current_ratio": null,
     "quick_ratio": null,
@@ -80,7 +81,7 @@
         "earnings_growth_yoy_pct": 4.2,
         "operating_margin_pct": 80.14,
         "profit_margin_pct": 60.76,
-        "dividend_yield_pct": 2.01,
+        "dividend_yield_pct": 2.02,
         "payout_ratio_pct": 77.99,
         "is_financial": true,
         "positive_fcf": null,
@@ -131,7 +132,7 @@
       "Healthy top-line momentum (+17.8% YoY total income growth).",
       "Strong earnings growth (+16.2% YoY).",
       "High net profitability (60.8% TTM net margin).",
-      "Meaningful dividend yield (2.01%)."
+      "Meaningful dividend yield (2.02%)."
     ],
     "cons": [
       "Elevated bank/financial valuation (13.32x P/B).",
@@ -174,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 23.45,
-      "denominator": 114.17,
+      "current": 23.4,
+      "denominator": 114.39,
       "zone": "Rich",
-      "q10": 8.31,
-      "q30": 10.54,
-      "q50": 16.95,
-      "q70": 20.83,
-      "q90": 23.76,
-      "price_at_q10": 948.71,
-      "price_at_q30": 1203.3,
-      "price_at_q50": 1935.1,
-      "price_at_q70": 2378.06,
-      "price_at_q90": 2712.56
+      "q10": 8.29,
+      "q30": 10.52,
+      "q50": 16.92,
+      "q70": 20.79,
+      "q90": 23.71,
+      "price_at_q10": 948.29,
+      "price_at_q30": 1203.38,
+      "price_at_q50": 1935.48,
+      "price_at_q70": 2378.17,
+      "price_at_q90": 2712.19
     },
     "series": [
       {
@@ -717,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 2.01,
+    "current_yield_pct": 2.02,
     "payout_ratio_pct": 77.99,
     "streak_years": 8,
     "cagr_3y_pct": 31.0,
@@ -771,13 +772,13 @@
     {
       "name": "Mr. Navneet  Munot CFA",
       "title": "MD, CEO & Director",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": 11.06
     },
     {
       "name": "Mr. Naozad  Sirwalla",
       "title": "Chief Financial Officer",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": null
     },
     {
@@ -980,7 +981,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 33.42
+        "diluted_eps": 33.42,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -989,7 +998,15 @@
         "operating_income": 858.0,
         "ebitda": 1035.69,
         "net_income": 769.42,
-        "diluted_eps": 17.89
+        "diluted_eps": 17.89,
+        "interest_expense": 3.36,
+        "tax_provision": 244.51,
+        "depreciation": 18.4,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -998,7 +1015,15 @@
         "operating_income": 904.01,
         "ebitda": 856.7,
         "net_income": 622.66,
-        "diluted_eps": 14.48
+        "diluted_eps": 14.48,
+        "interest_expense": 3.7,
+        "tax_provision": 210.92,
+        "depreciation": 19.42,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -1007,7 +1032,15 @@
         "operating_income": 829.9,
         "ebitda": 1113.26,
         "net_income": 837.13,
-        "diluted_eps": 19.46
+        "diluted_eps": 19.46,
+        "interest_expense": 3.72,
+        "tax_provision": 251.89,
+        "depreciation": 20.52,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -1016,7 +1049,15 @@
         "operating_income": 909.12,
         "ebitda": 1001.11,
         "net_income": 748.73,
-        "diluted_eps": 17.4
+        "diluted_eps": 17.4,
+        "interest_expense": 3.72,
+        "tax_provision": 227.93,
+        "depreciation": 20.73,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2833,7 +2874,7 @@
       "high": 2713.8,
       "low": 2600.5,
       "close": 2677.0,
-      "volume": 2343333,
+      "volume": 2343339,
       "ma30w": 2552.3,
       "ma50d": 2594.24,
       "ma200d": 2563.36,
@@ -2850,53 +2891,5 @@
     "govt_pct": 0.0,
     "public_pct": 9.07,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2686.3,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -12.9
-      },
-      {
-        "year": 2019,
-        "pct": 112.41
-      },
-      {
-        "year": 2020,
-        "pct": -4.99
-      },
-      {
-        "year": 2021,
-        "pct": -17.47
-      },
-      {
-        "year": 2022,
-        "pct": -8.8
-      },
-      {
-        "year": 2023,
-        "pct": 50.54
-      },
-      {
-        "year": 2024,
-        "pct": 34.15
-      },
-      {
-        "year": 2025,
-        "pct": 28.16
-      },
-      {
-        "year": 2026,
-        "pct": 3.31
-      },
-      {
-        "year": 2027,
-        "pct": -0.35,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,16 +14,17 @@
     "website": "https://www.bhil.in",
     "employees": 14,
     "business_summary": "Bajaj Holdings & Investment Limited, an investment holding company, operates as a non-banking financial-investment and credit company in India. It invests in listed and unlisted securities of companies. Bajaj Holdings & Investment Limited was incorporated in 1945 and is headquartered in Pune, India.",
-    "fetched_at": "2027-01-01T18:27:22.813647+00:00",
+    "fetched_at": "2027-01-02T11:43:27.428442+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 11738.0,
     "previous_close": 11823.0,
-    "market_cap_cr": 130643.94,
-    "enterprise_value_cr": 136946.29,
+    "market_cap_cr": 130636.33,
+    "enterprise_value_cr": 140975.11,
     "shares_outstanding_cr": 11.13,
     "fifty_two_week_high": 12899.0,
     "fifty_two_week_low": 8588.0,
@@ -33,10 +34,10 @@
     "trailing_pe": 14.06,
     "forward_pe": null,
     "price_to_book": 1.77,
-    "price_to_sales": 133.39,
-    "ev_to_ebitda": 174.74,
-    "ev_to_revenue": 139.82,
-    "dividend_yield_pct": 1.65,
+    "price_to_sales": 139.03,
+    "ev_to_ebitda": 179.88,
+    "ev_to_revenue": 143.93,
+    "dividend_yield_pct": 1.66,
     "payout_ratio_pct": 17.37,
     "trailing_eps": 834.89,
     "forward_eps": null,
@@ -48,7 +49,7 @@
     "analyst_count": null
   },
   "health": {
-    "revenue_ttm_cr": 979.44,
+    "revenue_ttm_cr": 939.62,
     "revenue_growth_yoy_pct": 56.3,
     "earnings_growth_yoy_pct": 47.8,
     "gross_margin_pct": null,
@@ -58,7 +59,7 @@
     "roe_pct": 11.58,
     "roa_pct": 0.57,
     "total_cash_cr": 211.91,
-    "total_debt_cr": 0.0,
+    "total_debt_cr": null,
     "debt_to_equity": null,
     "current_ratio": null,
     "quick_ratio": null,
@@ -80,7 +81,7 @@
         "earnings_growth_yoy_pct": 27.8,
         "operating_margin_pct": 80.07,
         "profit_margin_pct": 948.61,
-        "dividend_yield_pct": 1.65,
+        "dividend_yield_pct": 1.11,
         "payout_ratio_pct": 17.37,
         "is_financial": true,
         "positive_fcf": null,
@@ -714,7 +715,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.65,
+    "current_yield_pct": 1.66,
     "payout_ratio_pct": 17.37,
     "streak_years": 10,
     "cagr_3y_pct": 16.6,
@@ -778,13 +779,13 @@
     {
       "name": "Mr. Sanjivnayan Rahulkumar Bajaj",
       "title": "MD, CEO & Executive Director",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 22.2
     },
     {
       "name": "Mr. Anant Gopal Marathe",
       "title": "Chief Financial Officer",
-      "age": 48,
+      "age": 49,
       "total_pay_cr": 1.09
     },
     {
@@ -796,25 +797,25 @@
     {
       "name": "Mr. Anish Praful Amin",
       "title": "President of Group Assurance, Risk & HR, BFS",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Sreenivasan  Sivasubramoniam C.F.A.",
       "title": "President of Insurance & Special Projects",
-      "age": 64,
+      "age": 65,
       "total_pay_cr": null
     },
     {
       "name": "Mr. V.  Rajagopalan",
       "title": "President of Legal & Taxation of Bajaj Finserv Limited",
-      "age": 69,
+      "age": 70,
       "total_pay_cr": null
     },
     {
       "name": "S. R. Rege",
       "title": "General Manager of Maharashtra Scooters Ltd",
-      "age": 86,
+      "age": 87,
       "total_pay_cr": 0.16
     },
     {
@@ -971,7 +972,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 1559.02,
-        "diluted_eps": 140.08
+        "diluted_eps": 140.08,
+        "interest_expense": 0.19,
+        "tax_provision": 285.78,
+        "depreciation": 7.96,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -130.86
       },
       {
         "period": "2025-12-31",
@@ -980,7 +989,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 2016.22,
-        "diluted_eps": 181.2
+        "diluted_eps": 181.2,
+        "interest_expense": 0.2,
+        "tax_provision": 65.82,
+        "depreciation": 7.98,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -2.02
       },
       {
         "period": "2026-03-31",
@@ -989,7 +1006,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 2575.0,
-        "diluted_eps": 231.4
+        "diluted_eps": 231.4,
+        "interest_expense": 0.13,
+        "tax_provision": -283.81,
+        "depreciation": 7.99,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.96
       },
       {
         "period": "2026-06-30",
@@ -998,7 +1023,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 2706.45,
-        "diluted_eps": 243.18
+        "diluted_eps": 243.18,
+        "interest_expense": 0.0,
+        "tax_provision": 6.38,
+        "depreciation": 10.59,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.63
       },
       {
         "period": "2026-09-30",
@@ -1007,7 +1040,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 1993.37,
-        "diluted_eps": 179.11
+        "diluted_eps": 179.11,
+        "interest_expense": 0.0,
+        "tax_provision": 274.47,
+        "depreciation": 0.97,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -143.7
       }
     ]
   },
@@ -2824,7 +2865,7 @@
       "high": 11948.0,
       "low": 11291.0,
       "close": 11738.0,
-      "volume": 115064,
+      "volume": 115088,
       "ma30w": 11141.2,
       "ma50d": 11428.96,
       "ma200d": 10793.32,
@@ -2841,53 +2882,5 @@
     "govt_pct": 0.0,
     "public_pct": 30.53,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 11823.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 4.35
-      },
-      {
-        "year": 2019,
-        "pct": 18.55
-      },
-      {
-        "year": 2020,
-        "pct": -8.97
-      },
-      {
-        "year": 2021,
-        "pct": 79.24
-      },
-      {
-        "year": 2022,
-        "pct": 8.0
-      },
-      {
-        "year": 2023,
-        "pct": 35.96
-      },
-      {
-        "year": 2024,
-        "pct": 52.54
-      },
-      {
-        "year": 2025,
-        "pct": -3.01
-      },
-      {
-        "year": 2026,
-        "pct": 7.68
-      },
-      {
-        "year": 2027,
-        "pct": -0.72,
-        "ytd": true
-      }
-    ]
   }
 }

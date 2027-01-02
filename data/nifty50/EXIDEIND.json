@@ -14,39 +14,38 @@
     "website": "https://www.exideindustries.com",
     "employees": 5143,
     "business_summary": "Exide Industries Limited designs, manufactures, markets, and sells lead acid batteries and accumulators in India and internationally. It offers automotive, infrastructural, genset, solar, inverter, institutional uninterrupted power supply (UPS), and submarine batteries, as well as home UPS systems, integrated power back-up systems, and e-rickshaw vehicles. The company also manufactures and supplies recycled lead and lead alloys; offers lithium-ion batteries; produces and distributes industrial battery chargers and rectifiers; and provides energy storage solutions, as well as engages in the non-conventional energy business. It sells batteries under the Exide, Index, Dynex, SF Sonic, Chloride, Dagenite, Jupiter, Black panther, and CEIL brand names through a distribution network of dealers. The company was formerly known as Chloride Industries Ltd. and changed its name to Exide Industries Limited in August 1995. Exide Industries Limited was founded in 1916 and is headquartered in Kolkata, India.",
-    "fetched_at": "2027-01-01T18:27:28.437546+00:00",
+    "fetched_at": "2027-01-02T11:47:47.103799+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 407.6,
     "previous_close": 408.55,
     "market_cap_cr": 34646.0,
-    "enterprise_value_cr": 35444.46,
+    "enterprise_value_cr": 35432.77,
     "shares_outstanding_cr": 85.0,
     "fifty_two_week_high": 496.4,
     "fifty_two_week_low": 287.0,
     "pct_from_52w_high": -17.89,
     "pct_from_52w_low": 42.02,
     "beta": 0.62,
-    "trailing_pe": 33.11,
-    "forward_pe": 21.42,
+    "trailing_pe": 33.06,
+    "forward_pe": 21.39,
     "price_to_book": 2.5,
     "price_to_sales": 1.75,
     "ev_to_ebitda": 16.87,
     "ev_to_revenue": 1.79,
     "dividend_yield_pct": 0.49,
     "payout_ratio_pct": 16.25,
-    "trailing_eps": 12.31,
-    "forward_eps": 19.03,
+    "trailing_eps": 12.33,
+    "forward_eps": 19.06,
     "book_value_per_share": 163.12,
     "analyst_target_mean": 441.69,
     "analyst_target_high": 560.0,
     "analyst_target_low": 335.0,
-    "analyst_recommendation": "buy",
+    "analyst_recommendation": "none",
     "analyst_count": 16
   },
   "health": {
@@ -143,19 +142,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 33.11,
-      "denominator": 12.31,
+      "current": 33.06,
+      "denominator": 12.33,
       "zone": "Rich",
-      "q10": 12.86,
-      "q30": 20.14,
-      "q50": 27.36,
-      "q70": 31.43,
-      "q90": 37.88,
-      "price_at_q10": 158.31,
-      "price_at_q30": 247.92,
-      "price_at_q50": 336.8,
-      "price_at_q70": 386.9,
-      "price_at_q90": 466.3
+      "q10": 12.84,
+      "q30": 20.11,
+      "q50": 27.32,
+      "q70": 31.37,
+      "q90": 37.82,
+      "price_at_q10": 158.32,
+      "price_at_q30": 247.96,
+      "price_at_q50": 336.86,
+      "price_at_q70": 386.79,
+      "price_at_q90": 466.32
     },
     "pb": {
       "label": "Price / Book",
@@ -176,18 +175,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 1.75,
-      "denominator": 232.42,
+      "denominator": 232.53,
       "zone": "Rich",
       "q10": 0.68,
       "q30": 1.07,
       "q50": 1.45,
       "q70": 1.66,
       "q90": 2.01,
-      "price_at_q10": 158.05,
-      "price_at_q30": 248.69,
-      "price_at_q50": 337.01,
-      "price_at_q70": 385.82,
-      "price_at_q90": 467.17
+      "price_at_q10": 158.12,
+      "price_at_q30": 248.81,
+      "price_at_q50": 337.17,
+      "price_at_q70": 386.0,
+      "price_at_q90": 467.39
     },
     "series": [
       {
@@ -782,25 +781,25 @@
     {
       "name": "Mr. Avik Kumar Roy",
       "title": "MD, CEO & Whole Time Director",
-      "age": 59,
+      "age": 60,
       "total_pay_cr": 7.42
     },
     {
       "name": "Mr. Manoj Kumar Agarwal",
       "title": "Executive Director, Director of Finance & CFO",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 3.27
     },
     {
       "name": "Mr. Pravin Ramchandra Saraf",
       "title": "Executive Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 2.62
     },
     {
       "name": "Mr. Rajeev Ramesh Chand Khandelwal",
       "title": "Executive Director",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 3.92
     },
     {
@@ -983,7 +982,15 @@
         "operating_income": 239.32,
         "ebitda": 445.17,
         "net_income": 171.94,
-        "diluted_eps": 2.02
+        "diluted_eps": 2.02,
+        "interest_expense": 39.74,
+        "tax_provision": 79.69,
+        "depreciation": 152.1,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.7
       },
       {
         "period": "2025-12-31",
@@ -992,7 +999,15 @@
         "operating_income": 302.85,
         "ebitda": 467.9,
         "net_income": 194.01,
-        "diluted_eps": 2.29
+        "diluted_eps": 2.29,
+        "interest_expense": 25.07,
+        "tax_provision": 88.15,
+        "depreciation": 149.33,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.96
       },
       {
         "period": "2026-03-31",
@@ -1001,7 +1016,15 @@
         "operating_income": 350.12,
         "ebitda": 492.45,
         "net_income": 215.25,
-        "diluted_eps": 2.53
+        "diluted_eps": 2.53,
+        "interest_expense": 26.62,
+        "tax_provision": 110.72,
+        "depreciation": 138.38,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.48
       },
       {
         "period": "2026-06-30",
@@ -1010,7 +1033,15 @@
         "operating_income": 479.41,
         "ebitda": 648.91,
         "net_income": 350.47,
-        "diluted_eps": 4.12
+        "diluted_eps": 4.12,
+        "interest_expense": 19.81,
+        "tax_provision": 135.73,
+        "depreciation": 142.07,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.83
       },
       {
         "period": "2026-09-30",
@@ -1019,7 +1050,15 @@
         "operating_income": 412.21,
         "ebitda": 604.05,
         "net_income": 286.12,
-        "diluted_eps": 3.37
+        "diluted_eps": 3.37,
+        "interest_expense": 31.02,
+        "tax_provision": 136.59,
+        "depreciation": 149.3,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.02
       }
     ]
   },
@@ -2836,7 +2875,7 @@
       "high": 416.2,
       "low": 387.05,
       "close": 407.6,
-      "volume": 7407957,
+      "volume": 7408199,
       "ma30w": 408.72,
       "ma50d": 380.52,
       "ma200d": 388.12,
@@ -2853,53 +2892,5 @@
     "govt_pct": 0.0,
     "public_pct": 23.22,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 408.55,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 16.94
-      },
-      {
-        "year": 2019,
-        "pct": -27.93
-      },
-      {
-        "year": 2020,
-        "pct": 5.57
-      },
-      {
-        "year": 2021,
-        "pct": -11.15
-      },
-      {
-        "year": 2022,
-        "pct": 8.33
-      },
-      {
-        "year": 2023,
-        "pct": 77.76
-      },
-      {
-        "year": 2024,
-        "pct": 34.13
-      },
-      {
-        "year": 2025,
-        "pct": -12.98
-      },
-      {
-        "year": 2026,
-        "pct": 11.64
-      },
-      {
-        "year": 2027,
-        "pct": -0.23,
-        "ytd": true
-      }
-    ]
   }
 }

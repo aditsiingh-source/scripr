@@ -14,41 +14,42 @@
     "website": "https://www.hitachienergy.com/in/en",
     "employees": 2777,
     "business_summary": "Hitachi Energy India Limited offers products, projects, and services for electricity transmission and related activities in India and internationally. The company is involved in engineering, integration, installation, commissioning, and support of project and services, and design, manufacturing, configuration, and supply of system, equipment, devices, and accessories products. It also manufactures and sells electric motors, generators, transformers, and electricity distribution and control apparatus, as well as projects and services related electrical equipment. In addition, the company offers cable accessories, capacitors and filters, communication networks, cooling systems, disconnectors, energy storage, flexible AC transmission system, generator circuit breakers, high voltage switchgear and breakers, insulation and components, power conversion, semiconductors, surge arresters, and transformers. Further, it provides cybersecurity, digitalization, and power quality solutions, as well as substation automation, protection, and control services; and static frequency converters; substations and electrifications solutions. Additionally, the company offers asset and work management, energy portfolio management, and grid and generation management software. It serves utility, renewable energy, transportation, data center, and industry customers. The company was formerly known as ABB Power Products and Systems India Limited and changed its name to Hitachi Energy India Limited in November 2021. Hitachi Energy India Limited was incorporated in 2019 and is headquartered in Bengaluru, India. Hitachi Energy India Limited is a subsidiary of Hitachi Energy Ltd.",
-    "fetched_at": "2027-01-01T18:27:23.383579+00:00",
+    "fetched_at": "2027-01-02T11:43:52.578397+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 30220.0,
     "previous_close": 30400.0,
-    "market_cap_cr": 134781.2,
-    "enterprise_value_cr": 130391.76,
+    "market_cap_cr": 134697.69,
+    "enterprise_value_cr": 130298.05,
     "shares_outstanding_cr": 4.46,
     "fifty_two_week_high": 38785.0,
     "fifty_two_week_low": 16111.0,
     "pct_from_52w_high": -22.08,
     "pct_from_52w_low": 87.57,
     "beta": 0.69,
-    "trailing_pe": 111.82,
+    "trailing_pe": 111.83,
     "forward_pe": 60.16,
     "price_to_book": 23.4,
-    "price_to_sales": 13.05,
-    "ev_to_ebitda": 78.8,
-    "ev_to_revenue": 12.63,
+    "price_to_sales": 13.04,
+    "ev_to_ebitda": 78.73,
+    "ev_to_revenue": 12.62,
     "dividend_yield_pct": 0.03,
     "payout_ratio_pct": 2.96,
-    "trailing_eps": 270.25,
+    "trailing_eps": 270.23,
     "forward_eps": 502.35,
     "book_value_per_share": 1291.39,
     "analyst_target_mean": 36949.23,
     "analyst_target_high": 49936.0,
     "analyst_target_low": 30100.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 22
   },
   "health": {
-    "revenue_ttm_cr": 10326.46,
+    "revenue_ttm_cr": 10326.37,
     "revenue_growth_yoy_pct": 27.6,
     "earnings_growth_yoy_pct": 157.3,
     "gross_margin_pct": 38.16,
@@ -144,19 +145,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 111.82,
-      "denominator": 270.25,
+      "current": 111.83,
+      "denominator": 270.23,
       "zone": "Rich",
       "q10": 11.89,
       "q30": 15.16,
       "q50": 41.41,
-      "q70": 65.78,
-      "q90": 114.86,
-      "price_at_q10": 3213.27,
-      "price_at_q30": 4096.99,
-      "price_at_q50": 11191.05,
-      "price_at_q70": 17777.05,
-      "price_at_q90": 31040.92
+      "q70": 65.79,
+      "q90": 114.87,
+      "price_at_q10": 3213.03,
+      "price_at_q30": 4096.69,
+      "price_at_q50": 11190.22,
+      "price_at_q70": 17778.43,
+      "price_at_q90": 31041.32
     },
     "pb": {
       "label": "Price / Book",
@@ -176,19 +177,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 13.05,
-      "denominator": 2315.35,
+      "current": 13.04,
+      "denominator": 2316.74,
       "zone": "Rich",
       "q10": 1.39,
       "q30": 1.77,
       "q50": 4.83,
-      "q70": 7.68,
-      "q90": 13.41,
-      "price_at_q10": 3218.34,
-      "price_at_q30": 4098.17,
-      "price_at_q50": 11183.14,
-      "price_at_q70": 17781.89,
-      "price_at_q90": 31048.84
+      "q70": 7.67,
+      "q90": 13.4,
+      "price_at_q10": 3220.27,
+      "price_at_q30": 4100.63,
+      "price_at_q50": 11189.85,
+      "price_at_q70": 17769.4,
+      "price_at_q90": 31044.32
     },
     "series": [
       {
@@ -763,7 +764,7 @@
     {
       "name": "Mr. Nuguri  Venu",
       "title": "CEO, MD & Executive Director",
-      "age": 60,
+      "age": 61,
       "total_pay_cr": 8.99
     },
     {
@@ -956,7 +957,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 59.31
+        "diluted_eps": 59.31,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -965,7 +974,15 @@
         "operating_income": 318.75,
         "ebitda": 407.11,
         "net_income": 261.42,
-        "diluted_eps": 58.65
+        "diluted_eps": 58.65,
+        "interest_expense": 2.53,
+        "tax_provision": 86.36,
+        "depreciation": 26.56,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -974,7 +991,15 @@
         "operating_income": 420.93,
         "ebitda": 505.16,
         "net_income": 330.46,
-        "diluted_eps": 74.14
+        "diluted_eps": 74.14,
+        "interest_expense": 3.44,
+        "tax_provision": 112.89,
+        "depreciation": 26.86,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -983,7 +1008,15 @@
         "operating_income": 395.02,
         "ebitda": 481.22,
         "net_income": 294.15,
-        "diluted_eps": 65.99
+        "diluted_eps": 65.99,
+        "interest_expense": 3.28,
+        "tax_provision": 95.36,
+        "depreciation": 28.46,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -992,7 +1025,15 @@
         "operating_income": 432.23,
         "ebitda": 519.22,
         "net_income": 318.49,
-        "diluted_eps": 71.46
+        "diluted_eps": 71.46,
+        "interest_expense": 2.59,
+        "tax_provision": 111.91,
+        "depreciation": 30.16,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2809,7 +2850,7 @@
       "high": 31245.0,
       "low": 28910.0,
       "close": 30220.0,
-      "volume": 594649,
+      "volume": 594652,
       "ma30w": 31582.67,
       "ma50d": 30072.6,
       "ma200d": 31389.42,
@@ -2826,45 +2867,5 @@
     "govt_pct": 0.0,
     "public_pct": 10.19,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 30400.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2020,
-        "pct": 65.25
-      },
-      {
-        "year": 2021,
-        "pct": 93.77
-      },
-      {
-        "year": 2022,
-        "pct": 32.59
-      },
-      {
-        "year": 2023,
-        "pct": 57.39
-      },
-      {
-        "year": 2024,
-        "pct": 187.53
-      },
-      {
-        "year": 2025,
-        "pct": 24.3
-      },
-      {
-        "year": 2026,
-        "pct": 61.71
-      },
-      {
-        "year": 2027,
-        "pct": -0.59,
-        "ytd": true
-      }
-    ]
   }
 }

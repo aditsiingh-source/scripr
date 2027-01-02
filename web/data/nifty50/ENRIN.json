@@ -14,32 +14,33 @@
     "website": "https://www.siemens-energy-india.com",
     "employees": null,
     "business_summary": "Siemens Energy India Limited engages in energy business. The company offers air insulated and gas insulated switchgears, bushings, instrument transformers and coils, power transformers, reactors, and traction transformers; gas turbines and steam turbines; hydrogen-powered hybrid power plants; and power generators. It also provides engineering procurement and construction services for projects; operation and maintenance; modernization and upgradation; plant flexibilization; control and digitalization services; and professional consulting. Siemens Energy India Limited was founded in 1922 and is based in Mumbai, India. Siemens Energy India Limited operates as a subsidiary of Siemens Aktiengesellschaft.",
-    "fetched_at": "2027-01-01T18:27:23.810210+00:00",
+    "fetched_at": "2027-01-02T11:44:12.050560+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 3326.7,
     "previous_close": 3318.0,
-    "market_cap_cr": 118463.79,
-    "enterprise_value_cr": 114177.69,
+    "market_cap_cr": 118470.61,
+    "enterprise_value_cr": 114184.51,
     "shares_outstanding_cr": 35.61,
     "fifty_two_week_high": 3968.0,
     "fifty_two_week_low": 2115.0,
     "pct_from_52w_high": -16.16,
     "pct_from_52w_low": 57.29,
     "beta": null,
-    "trailing_pe": 66.98,
-    "forward_pe": 45.26,
+    "trailing_pe": 66.76,
+    "forward_pe": 45.23,
     "price_to_book": 19.83,
     "price_to_sales": 11.57,
     "ev_to_ebitda": 48.24,
     "ev_to_revenue": 11.15,
     "dividend_yield_pct": 0.12,
     "payout_ratio_pct": 8.0,
-    "trailing_eps": 49.67,
-    "forward_eps": 73.51,
+    "trailing_eps": 49.83,
+    "forward_eps": 73.55,
     "book_value_per_share": 167.72,
     "analyst_target_mean": 3847.53,
     "analyst_target_high": 4400.0,
@@ -133,7 +134,7 @@
       "Low leverage (Debt/Equity 4.6%)."
     ],
     "cons": [
-      "Rich trailing valuation (67.0x P/E) leaves less margin of safety.",
+      "Rich trailing valuation (66.8x P/E) leaves less margin of safety.",
       "Lagging Nifty 500 over 6M (-6.8% relative).",
       "Trading 16.2% below its 52-week high (overhead supply)."
     ]
@@ -142,19 +143,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 66.98,
-      "denominator": 49.67,
+      "current": 66.76,
+      "denominator": 49.83,
       "zone": "Rich",
-      "q10": 53.17,
-      "q30": 59.01,
-      "q50": 63.89,
-      "q70": 66.85,
-      "q90": 70.79,
-      "price_at_q10": 2640.95,
-      "price_at_q30": 2931.03,
-      "price_at_q50": 3173.42,
-      "price_at_q70": 3320.44,
-      "price_at_q90": 3516.14
+      "q10": 53.0,
+      "q30": 58.82,
+      "q50": 63.68,
+      "q70": 66.63,
+      "q90": 70.56,
+      "price_at_q10": 2640.99,
+      "price_at_q30": 2931.0,
+      "price_at_q50": 3173.17,
+      "price_at_q70": 3320.17,
+      "price_at_q90": 3516.0
     },
     "pb": {
       "label": "Price / Book",
@@ -175,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 11.57,
-      "denominator": 287.65,
+      "denominator": 287.64,
       "zone": "Rich",
       "q10": 9.18,
       "q30": 10.19,
       "q50": 11.03,
       "q70": 11.54,
       "q90": 12.22,
-      "price_at_q10": 2640.62,
-      "price_at_q30": 2931.15,
-      "price_at_q50": 3172.77,
-      "price_at_q70": 3319.48,
-      "price_at_q90": 3515.08
+      "price_at_q10": 2640.54,
+      "price_at_q30": 2931.05,
+      "price_at_q50": 3172.67,
+      "price_at_q70": 3319.37,
+      "price_at_q90": 3514.96
     },
     "series": [
       {
@@ -382,7 +383,7 @@
     {
       "name": "Mr. Harish  Shekar",
       "title": "CFO & Executive Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 2.73
     },
     {
@@ -464,7 +465,7 @@
         "gross_profit": null,
         "operating_income": null,
         "ebitda": null,
-        "net_income": 1781.0,
+        "net_income": null,
         "diluted_eps": 50.01,
         "interest_expense": null,
         "tax_provision": null,
@@ -528,7 +529,15 @@
         "operating_income": -150.0,
         "ebitda": 516.1,
         "net_income": 359.6,
-        "diluted_eps": 10.1
+        "diluted_eps": 10.1,
+        "interest_expense": 6.3,
+        "tax_provision": 118.8,
+        "depreciation": 31.4,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -537,7 +546,15 @@
         "operating_income": 559.1,
         "ebitda": 510.1,
         "net_income": 312.9,
-        "diluted_eps": 8.79
+        "diluted_eps": 8.79,
+        "interest_expense": 7.4,
+        "tax_provision": 105.6,
+        "depreciation": 32.3,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -546,7 +563,15 @@
         "operating_income": 674.3,
         "ebitda": 544.2,
         "net_income": 374.6,
-        "diluted_eps": 10.52
+        "diluted_eps": 10.52,
+        "interest_expense": 7.3,
+        "tax_provision": 127.6,
+        "depreciation": 34.7,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -555,7 +580,15 @@
         "operating_income": 801.6,
         "ebitda": 643.0,
         "net_income": 440.9,
-        "diluted_eps": 12.38
+        "diluted_eps": 12.38,
+        "interest_expense": 9.2,
+        "tax_provision": 152.5,
+        "depreciation": 40.4,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -563,8 +596,16 @@
         "gross_profit": null,
         "operating_income": null,
         "ebitda": null,
-        "net_income": 652.0,
-        "diluted_eps": 18.33
+        "net_income": null,
+        "diluted_eps": 18.33,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -1695,7 +1736,7 @@
       "high": 3368.6,
       "low": 3220.8,
       "close": 3326.7,
-      "volume": 946724,
+      "volume": 946738,
       "ma30w": 3269.97,
       "ma50d": 3131.76,
       "ma200d": 3226.87,
@@ -1712,25 +1753,5 @@
     "govt_pct": 0.0,
     "public_pct": 10.96,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 3318.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2025,
-        "pct": -3.56
-      },
-      {
-        "year": 2026,
-        "pct": 30.5
-      },
-      {
-        "year": 2027,
-        "pct": 0.26,
-        "ytd": true
-      }
-    ]
   }
 }

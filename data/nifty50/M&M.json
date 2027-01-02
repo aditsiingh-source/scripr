@@ -14,16 +14,17 @@
     "website": "https://www.mahindra.com",
     "employees": 26765,
     "business_summary": "Mahindra & Mahindra Limited provides mobility products and farm solutions in India and internationally. It operates through Automotive; Farm Equipment; Auto Investments; Farm Investments; and Investments in Industrial Businesses and Consumer Services segments. The Automotive segment provides automobiles, two wheelers, spares, construction equipment and related services. The Farm Equipment segment sells tractors, implements, spares, powerol, and related services. The Auto Investments segment invests in automotive-related subsidiaries, associates and joint ventures. The Farm Investments segment is involved in the investment of farm equipment related subsidiaries, associates, and joint ventures. The Industrial Businesses and Consumer Services' segment invests in automotive & farm related subsidiaries, associates and joint ventures. The company was incorporated in 1945 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:21.927005+00:00",
+    "fetched_at": "2027-01-02T11:42:47.820940+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 3467.3,
     "previous_close": 3480.3,
-    "market_cap_cr": 416353.38,
-    "enterprise_value_cr": 503948.11,
+    "market_cap_cr": 416340.3,
+    "enterprise_value_cr": 492866.27,
     "shares_outstanding_cr": 120.08,
     "fifty_two_week_high": 3839.9,
     "fifty_two_week_low": 2744.3,
@@ -31,15 +32,15 @@
     "pct_from_52w_low": 26.35,
     "beta": 0.25,
     "trailing_pe": 20.08,
-    "forward_pe": 22.55,
+    "forward_pe": 22.57,
     "price_to_book": 3.96,
     "price_to_sales": 1.84,
-    "ev_to_ebitda": 11.99,
-    "ev_to_revenue": 2.22,
-    "dividend_yield_pct": 0.96,
+    "ev_to_ebitda": 11.74,
+    "ev_to_revenue": 2.17,
+    "dividend_yield_pct": 0.95,
     "payout_ratio_pct": 19.11,
     "trailing_eps": 172.65,
-    "forward_eps": 153.78,
+    "forward_eps": 153.66,
     "book_value_per_share": 875.9,
     "analyst_target_mean": 3998.63,
     "analyst_target_high": 4650.0,
@@ -80,7 +81,7 @@
         "earnings_growth_yoy_pct": 25.8,
         "operating_margin_pct": 16.81,
         "profit_margin_pct": 8.55,
-        "dividend_yield_pct": 0.96,
+        "dividend_yield_pct": 0.95,
         "payout_ratio_pct": 19.11,
         "is_financial": false,
         "positive_fcf": true,
@@ -173,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.84,
-      "denominator": 1886.96,
+      "current": 1.71,
+      "denominator": 2027.63,
       "zone": "Expensive",
-      "q10": 0.6,
-      "q30": 0.78,
-      "q50": 1.41,
-      "q70": 1.61,
-      "q90": 1.83,
-      "price_at_q10": 1132.17,
-      "price_at_q30": 1471.83,
-      "price_at_q50": 2660.61,
-      "price_at_q70": 3038.0,
-      "price_at_q90": 3453.13
+      "q10": 0.56,
+      "q30": 0.72,
+      "q50": 1.31,
+      "q70": 1.5,
+      "q90": 1.7,
+      "price_at_q10": 1135.47,
+      "price_at_q30": 1459.89,
+      "price_at_q50": 2656.2,
+      "price_at_q70": 3041.45,
+      "price_at_q90": 3446.97
     },
     "series": [
       {
@@ -716,7 +717,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.96,
+    "current_yield_pct": 0.95,
     "payout_ratio_pct": 19.11,
     "streak_years": 10,
     "cagr_3y_pct": 26.6,
@@ -780,31 +781,31 @@
     {
       "name": "Mr. Anand Gopal Mahindra",
       "title": "Non-Executive Chairman & Member of Group Executive Board",
-      "age": 70,
+      "age": 71,
       "total_pay_cr": 3.15
     },
     {
       "name": "Dr. Anish  Shah Ph.D.",
       "title": "MD, Group CEO, Member of the Group Executive Board & Director",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 22.29
     },
     {
       "name": "Mr. Rajesh Ganesh Jejurikar",
       "title": "Executive Director & CEO of Automotive and Farm Sectors & Member of Group Exe Board",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": 17.99
     },
     {
       "name": "Mr. Amarjyoti  Barua",
       "title": "President & Group Chief Financial Officer & Member of Executive Board",
-      "age": 48,
+      "age": 49,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Hemant  Sikka",
       "title": "MD & CEO of Mahindra Logistics and Member of Group Exe Board",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": null
     },
     {
@@ -973,7 +974,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 32.51
+        "diluted_eps": 32.51,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -982,7 +991,15 @@
         "operating_income": 7477.69,
         "ebitda": 11429.75,
         "net_income": 4674.64,
-        "diluted_eps": 41.69
+        "diluted_eps": 41.69,
+        "interest_expense": 2405.3,
+        "tax_provision": 1547.15,
+        "depreciation": 2162.89,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -346.83
       },
       {
         "period": "2026-03-31",
@@ -991,7 +1008,15 @@
         "operating_income": 8093.59,
         "ebitda": 11264.11,
         "net_income": 4667.57,
-        "diluted_eps": 41.48
+        "diluted_eps": 41.48,
+        "interest_expense": 2407.33,
+        "tax_provision": 1654.19,
+        "depreciation": 1942.68,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -592.34
       },
       {
         "period": "2026-06-30",
@@ -1000,7 +1025,15 @@
         "operating_income": 8412.54,
         "ebitda": 11948.47,
         "net_income": 5454.54,
-        "diluted_eps": 48.59
+        "diluted_eps": 48.59,
+        "interest_expense": 2559.91,
+        "tax_provision": 1630.53,
+        "depreciation": 1760.47,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -543.02
       },
       {
         "period": "2026-09-30",
@@ -1009,7 +1042,15 @@
         "operating_income": 8406.58,
         "ebitda": 11878.51,
         "net_income": 4587.88,
-        "diluted_eps": 40.9
+        "diluted_eps": 40.9,
+        "interest_expense": 2681.93,
+        "tax_provision": 2197.93,
+        "depreciation": 1831.88,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -578.89
       }
     ]
   },
@@ -2826,7 +2867,7 @@
       "high": 3531.1,
       "low": 3350.0,
       "close": 3467.3,
-      "volume": 6916373,
+      "volume": 6916822,
       "ma30w": 3215.86,
       "ma50d": 3309.3,
       "ma200d": 3178.98,
@@ -2843,53 +2884,5 @@
     "govt_pct": 0.14,
     "public_pct": 10.5,
     "others_pct": 3.45
-  },
-  "annual_returns": {
-    "prev_year_close": 3480.3,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -2.61
-      },
-      {
-        "year": 2019,
-        "pct": -25.55
-      },
-      {
-        "year": 2020,
-        "pct": 38.07
-      },
-      {
-        "year": 2021,
-        "pct": 15.58
-      },
-      {
-        "year": 2022,
-        "pct": 50.75
-      },
-      {
-        "year": 2023,
-        "pct": 39.89
-      },
-      {
-        "year": 2024,
-        "pct": 85.84
-      },
-      {
-        "year": 2025,
-        "pct": 20.13
-      },
-      {
-        "year": 2026,
-        "pct": -7.51
-      },
-      {
-        "year": 2027,
-        "pct": -0.37,
-        "ytd": true
-      }
-    ]
   }
 }

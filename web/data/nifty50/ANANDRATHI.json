@@ -14,18 +14,17 @@
     "website": "https://www.anandrathiwealth.in",
     "employees": 1256,
     "business_summary": "Anand Rathi Wealth Limited engages in the distribution and sale of financial products in India. The company offers wealth solutions. It also operates Omni Financial Advisor, a technology platform for mutual fund distributors and independent financial advisors, which include client reporting, business dashboard, client engagement, online mutual fund transactions, and goal planning products. In addition, the company is involved in business brokerage activities. It serves high net-worth individuals and ultra-high net-worth individuals. The company was formerly known as Anand Rathi Wealth Services Limited and changed its name to Anand Rathi Wealth Limited in January 2021. Anand Rathi Wealth Limited was founded in 1994 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:25.197732+00:00",
+    "fetched_at": "2027-01-02T11:45:15.531391+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2475.0,
     "previous_close": 2490.0,
-    "market_cap_cr": 41085.0,
-    "enterprise_value_cr": 40177.08,
+    "market_cap_cr": 41095.21,
+    "enterprise_value_cr": 40094.41,
     "shares_outstanding_cr": 16.6,
     "fifty_two_week_high": 2590.0,
     "fifty_two_week_low": 1353.85,
@@ -33,11 +32,11 @@
     "pct_from_52w_low": 82.81,
     "beta": 0.32,
     "trailing_pe": 91.19,
-    "forward_pe": 74.41,
+    "forward_pe": 74.42,
     "price_to_book": 31.89,
-    "price_to_sales": 33.04,
-    "ev_to_ebitda": 63.96,
-    "ev_to_revenue": 32.31,
+    "price_to_sales": 33.05,
+    "ev_to_ebitda": 63.82,
+    "ev_to_revenue": 27.64,
     "dividend_yield_pct": 0.3,
     "payout_ratio_pct": 23.95,
     "trailing_eps": 27.14,
@@ -177,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 33.04,
-      "denominator": 74.9,
+      "current": 28.37,
+      "denominator": 87.25,
       "zone": "Expensive",
-      "q10": 2.17,
-      "q30": 3.05,
-      "q50": 12.33,
-      "q70": 14.38,
-      "q90": 27.22,
-      "price_at_q10": 162.54,
-      "price_at_q30": 228.46,
-      "price_at_q50": 923.58,
-      "price_at_q70": 1077.13,
-      "price_at_q90": 2038.91
+      "q10": 1.86,
+      "q30": 2.62,
+      "q50": 10.58,
+      "q70": 12.34,
+      "q90": 23.37,
+      "price_at_q10": 162.28,
+      "price_at_q30": 228.59,
+      "price_at_q50": 923.11,
+      "price_at_q70": 1076.66,
+      "price_at_q90": 2039.03
     },
     "series": [
       {
@@ -759,13 +758,13 @@
     {
       "name": "Mr. Anand Nanakishore Rathi",
       "title": "Founder & Non-Executive Non-Independent Chairman",
-      "age": 79,
+      "age": 80,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Rakesh  Rawal",
       "title": "CEO & Whole-Time Director",
-      "age": 69,
+      "age": 70,
       "total_pay_cr": 11.11
     },
     {
@@ -777,7 +776,7 @@
     {
       "name": "Mr. Rajesh Kumar Bhutara",
       "title": "Chief Financial Officer",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": null
     },
     {
@@ -952,7 +951,15 @@
         "operating_income": 129.18,
         "ebitda": 147.16,
         "net_income": null,
-        "diluted_eps": 6.02
+        "diluted_eps": 6.02,
+        "interest_expense": null,
+        "tax_provision": 34.22,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -961,7 +968,15 @@
         "operating_income": 122.79,
         "ebitda": 147.54,
         "net_income": 99.85,
-        "diluted_eps": 6.04
+        "diluted_eps": 6.04,
+        "interest_expense": 3.57,
+        "tax_provision": 35.22,
+        "depreciation": 8.64,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.34
       },
       {
         "period": "2026-03-31",
@@ -970,7 +985,15 @@
         "operating_income": 75.27,
         "ebitda": 153.19,
         "net_income": 103.09,
-        "diluted_eps": 6.14
+        "diluted_eps": 6.14,
+        "interest_expense": 3.4,
+        "tax_provision": 36.82,
+        "depreciation": 9.52,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.36
       },
       {
         "period": "2026-06-30",
@@ -979,7 +1002,15 @@
         "operating_income": 99.5,
         "ebitda": 218.93,
         "net_income": 162.73,
-        "diluted_eps": 9.67
+        "diluted_eps": 9.67,
+        "interest_expense": 3.58,
+        "tax_provision": 43.19,
+        "depreciation": 9.15,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.27
       },
       {
         "period": "2026-09-30",
@@ -988,7 +1019,15 @@
         "operating_income": 107.53,
         "ebitda": 129.46,
         "net_income": 88.96,
-        "diluted_eps": 5.3
+        "diluted_eps": 5.3,
+        "interest_expense": 3.2,
+        "tax_provision": 27.68,
+        "depreciation": 9.33,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.3
       }
     ]
   },
@@ -2805,7 +2844,7 @@
       "high": 2590.0,
       "low": 2446.8,
       "close": 2475.0,
-      "volume": 2602126,
+      "volume": 2602148,
       "ma30w": 2204.65,
       "ma50d": 2391.16,
       "ma200d": 2053.47,
@@ -2822,41 +2861,5 @@
     "govt_pct": 0.0,
     "public_pct": 42.16,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2490.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2021,
-        "pct": 3.47
-      },
-      {
-        "year": 2022,
-        "pct": 22.17
-      },
-      {
-        "year": 2023,
-        "pct": 273.76
-      },
-      {
-        "year": 2024,
-        "pct": 53.25
-      },
-      {
-        "year": 2025,
-        "pct": 56.5
-      },
-      {
-        "year": 2026,
-        "pct": 62.34
-      },
-      {
-        "year": 2027,
-        "pct": -0.6,
-        "ytd": true
-      }
-    ]
   }
 }

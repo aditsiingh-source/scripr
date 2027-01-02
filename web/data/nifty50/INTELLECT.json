@@ -14,18 +14,17 @@
     "website": "https://www.intellectdesign.com",
     "employees": 6876,
     "business_summary": "Intellect Design Arena Limited engages in the development, marketing, and sale of integrated banking software systems in India and internationally. It is also involved in supporting the implementation of the systems; and provides help desk support services to users of intellect software systems. In addition, the company provides software development services in the areas of wholesale banking comprising corporate core, commercial loan, payments, liquidity management, investments, virtual accounts, trade and supply chain finance, receivables and collections, treasury, corporate escrow deposits, and corporate banking exchange. Further, it offers consumer banking, including core banking, lending, cards, collection management, and digital engagement; wealth management; financial advisory, such as brokerage, custody, and transfer agency; insurance, such as magic submission, risk analyst, and underwriting; and bank treasury. The company develops IntellectAI's Purple Fabric an open business impact AI platform that delivers secure, decision-grade intelligence with measurable business impact; eMACH.ai, an composable and open finance platform which focuses on finance operations; iTurmeric, an integration and configuration platform; and Academic TeamSpace, an AI collaboration platform for the education sector. It serves retail and corporate customers, central banks, wealth managers, private bankers, card issuers, as well as capital market participants such as brokers, custodians, asset managers, insurance carriers, government enterprises, corporates and retail chains, and educational institutions. Intellect Design Arena Limited was incorporated in 2011 and is headquartered in Chennai, India.",
-    "fetched_at": "2027-01-01T18:27:30.779818+00:00",
+    "fetched_at": "2027-01-02T11:49:32.770353+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 484.6,
     "previous_close": 477.8,
-    "market_cap_cr": 6823.17,
-    "enterprise_value_cr": 6159.72,
+    "market_cap_cr": 6822.46,
+    "enterprise_value_cr": 6120.38,
     "shares_outstanding_cr": 14.08,
     "fifty_two_week_high": 1024.9,
     "fifty_two_week_low": 459.0,
@@ -34,10 +33,10 @@
     "beta": 0.71,
     "trailing_pe": 19.38,
     "forward_pe": 13.19,
-    "price_to_book": 2.02,
+    "price_to_book": 2.03,
     "price_to_sales": 2.09,
-    "ev_to_ebitda": 14.15,
-    "ev_to_revenue": 1.88,
+    "ev_to_ebitda": 14.07,
+    "ev_to_revenue": 1.87,
     "dividend_yield_pct": 1.44,
     "payout_ratio_pct": 15.99,
     "trailing_eps": 25.01,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 2.0,
         "operating_margin_pct": 11.91,
         "profit_margin_pct": 10.85,
-        "dividend_yield_pct": 1.44,
+        "dividend_yield_pct": 0.83,
         "payout_ratio_pct": 15.99,
         "is_financial": false,
         "positive_fcf": true,
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 2.09,
-      "denominator": 232.27,
+      "current": 2.06,
+      "denominator": 235.68,
       "zone": "Cheap",
-      "q10": 2.02,
-      "q30": 2.8,
-      "q50": 3.1,
-      "q70": 3.86,
-      "q90": 4.57,
-      "price_at_q10": 469.18,
-      "price_at_q30": 650.34,
-      "price_at_q50": 720.02,
-      "price_at_q70": 896.55,
-      "price_at_q90": 1061.45
+      "q10": 2.0,
+      "q30": 2.76,
+      "q50": 3.05,
+      "q70": 3.8,
+      "q90": 4.5,
+      "price_at_q10": 471.36,
+      "price_at_q30": 650.48,
+      "price_at_q50": 718.82,
+      "price_at_q70": 895.58,
+      "price_at_q90": 1060.56
     },
     "series": [
       {
@@ -758,13 +757,13 @@
     {
       "name": "Mr. Arun  Jain B.E.",
       "title": "Chairman & MD",
-      "age": 66,
+      "age": 67,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Anil Kumar Verma",
       "title": "Whole Time Director",
-      "age": 70,
+      "age": 71,
       "total_pay_cr": 1.21
     },
     {
@@ -959,7 +958,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 7.18
+        "diluted_eps": 7.18,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -968,7 +975,15 @@
         "operating_income": 47.04,
         "ebitda": 122.48,
         "net_income": 28.45,
-        "diluted_eps": 2.0
+        "diluted_eps": 2.0,
+        "interest_expense": 1.44,
+        "tax_provision": 9.55,
+        "depreciation": 53.22,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 1.03
       },
       {
         "period": "2026-03-31",
@@ -977,7 +992,15 @@
         "operating_income": 124.65,
         "ebitda": 222.95,
         "net_income": 120.23,
-        "diluted_eps": 8.49
+        "diluted_eps": 8.49,
+        "interest_expense": 2.13,
+        "tax_provision": 41.88,
+        "depreciation": 58.72,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.01
       },
       {
         "period": "2026-06-30",
@@ -986,7 +1009,15 @@
         "operating_income": 108.6,
         "ebitda": 193.99,
         "net_income": 102.07,
-        "diluted_eps": 7.19
+        "diluted_eps": 7.19,
+        "interest_expense": 1.24,
+        "tax_provision": 33.34,
+        "depreciation": 57.59,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.25
       },
       {
         "period": "2026-09-30",
@@ -995,7 +1026,15 @@
         "operating_income": 108.03,
         "ebitda": 197.46,
         "net_income": 104.12,
-        "diluted_eps": 7.32
+        "diluted_eps": 7.32,
+        "interest_expense": 1.15,
+        "tax_provision": 32.9,
+        "depreciation": 59.66,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.37
       }
     ]
   },
@@ -2812,7 +2851,7 @@
       "high": 486.4,
       "low": 459.0,
       "close": 484.6,
-      "volume": 2588229,
+      "volume": 2588386,
       "ma30w": 636.62,
       "ma50d": 540.9,
       "ma200d": 659.12,
@@ -2829,53 +2868,5 @@
     "govt_pct": 0.0,
     "public_pct": 41.51,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 477.8,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 32.26
-      },
-      {
-        "year": 2019,
-        "pct": -34.08
-      },
-      {
-        "year": 2020,
-        "pct": 115.38
-      },
-      {
-        "year": 2021,
-        "pct": 139.9
-      },
-      {
-        "year": 2022,
-        "pct": -39.67
-      },
-      {
-        "year": 2023,
-        "pct": 88.23
-      },
-      {
-        "year": 2024,
-        "pct": 16.67
-      },
-      {
-        "year": 2025,
-        "pct": -0.61
-      },
-      {
-        "year": 2026,
-        "pct": -49.82
-      },
-      {
-        "year": 2027,
-        "pct": 1.42,
-        "ytd": true
-      }
-    ]
   }
 }

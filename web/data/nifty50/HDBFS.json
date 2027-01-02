@@ -14,18 +14,17 @@
     "website": "https://www.hdbfs.com",
     "employees": 88162,
     "business_summary": "HDB Financial Services Limited operates as a non-banking financial company that provides lending and business process outsourcing services in India. The company offers personal loans, salaried personal loans, business loans, micro lending loans, auto loans, two-wheeler loans, relationship personal loan, gold loans, loans against property, enterprise business loans, consumer durable loans, commercial vehicle loans, construction equipment loans, car loans, digital and lifestyle product loans, digital lending, tractor loans, and general and life insurance products. It also provides BPO services, including collection, back office, and sales support services. The company was incorporated in 2007 and is based in Mumbai, India. HDB Financial Services Limited operates as a subsidiary of HDFC Bank Limited.",
-    "fetched_at": "2027-01-01T18:27:29.510103+00:00",
+    "fetched_at": "2027-01-02T11:48:35.016546+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 476.15,
     "previous_close": 476.15,
-    "market_cap_cr": 39468.07,
-    "enterprise_value_cr": 141745.35,
+    "market_cap_cr": 39466.76,
+    "enterprise_value_cr": 140129.44,
     "shares_outstanding_cr": 82.89,
     "fifty_two_week_high": 788.95,
     "fifty_two_week_low": 472.0,
@@ -37,16 +36,16 @@
     "price_to_book": 1.79,
     "price_to_sales": 2.04,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 7.32,
+    "ev_to_revenue": 14.56,
     "dividend_yield_pct": 0.84,
     "payout_ratio_pct": 11.24,
     "trailing_eps": 35.57,
     "forward_eps": 45.34,
     "book_value_per_share": 266.65,
-    "analyst_target_mean": 725.65,
+    "analyst_target_mean": 712.71,
     "analyst_target_high": 900.0,
-    "analyst_target_low": 610.0,
-    "analyst_recommendation": "none",
+    "analyst_target_low": 545.0,
+    "analyst_recommendation": "buy",
     "analyst_count": 17
   },
   "health": {
@@ -131,7 +130,7 @@
       "Healthy top-line momentum (+13.1% YoY total income growth).",
       "Strong earnings growth (+16.9% YoY).",
       "High net profitability (30.8% TTM net margin).",
-      "Analyst consensus mean target implies +52.4% upside."
+      "Analyst consensus mean target implies +49.7% upside."
     ],
     "cons": [
       "Weak technical structure (Stage 4: Declining; -23.2% vs. 30-wk MA).",
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 2.04,
-      "denominator": 233.59,
+      "current": 4.11,
+      "denominator": 115.93,
       "zone": "Cheap",
-      "q10": 2.27,
-      "q30": 2.83,
-      "q50": 3.0,
-      "q70": 3.19,
-      "q90": 3.3,
-      "price_at_q10": 530.24,
-      "price_at_q30": 661.05,
-      "price_at_q50": 700.76,
-      "price_at_q70": 745.15,
-      "price_at_q90": 770.84
+      "q10": 4.58,
+      "q30": 5.69,
+      "q50": 6.04,
+      "q70": 6.43,
+      "q90": 6.65,
+      "price_at_q10": 530.96,
+      "price_at_q30": 659.64,
+      "price_at_q50": 700.22,
+      "price_at_q70": 745.43,
+      "price_at_q90": 770.93
     },
     "series": [
       {
@@ -379,19 +378,19 @@
     {
       "name": "Mr. Ramesh  Ganesan M.B.A.",
       "title": "MD, CEO & Executive Director",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 6.76
     },
     {
       "name": "Mr. Jaykumar Pravinchandra Shah",
       "title": "Chief Financial Officer",
-      "age": 48,
+      "age": 49,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Ashish Vishwanath Ghatnekar M.B.A.",
       "title": "Chief of People & Operations",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": null
     },
     {
@@ -415,13 +414,13 @@
     {
       "name": "Mr. Marupudi Venkata Swamy M.B.A.",
       "title": "Chief Digital & Marketing Officer",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Rohit Sudhir Patwardhan M.B.A.",
       "title": "Chief Credit Officer",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     }
   ],
@@ -572,7 +571,15 @@
         "operating_income": 1191.9,
         "ebitda": 1979.5,
         "net_income": null,
-        "diluted_eps": 6.98
+        "diluted_eps": 6.98,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -581,7 +588,15 @@
         "operating_income": 1194.2,
         "ebitda": 1950.4,
         "net_income": 643.9,
-        "diluted_eps": 7.74
+        "diluted_eps": 7.74,
+        "interest_expense": null,
+        "tax_provision": 216.4,
+        "depreciation": 51.2,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -590,7 +605,15 @@
         "operating_income": 1325.2,
         "ebitda": 2057.3,
         "net_income": 750.6,
-        "diluted_eps": 9.02
+        "diluted_eps": 9.02,
+        "interest_expense": null,
+        "tax_provision": 260.6,
+        "depreciation": 54.3,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -599,7 +622,15 @@
         "operating_income": 1389.2,
         "ebitda": 2129.4,
         "net_income": 785.2,
-        "diluted_eps": 9.43
+        "diluted_eps": 9.43,
+        "interest_expense": null,
+        "tax_provision": 269.9,
+        "depreciation": 54.8,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -608,7 +639,15 @@
         "operating_income": 1416.3,
         "ebitda": 2191.7,
         "net_income": 780.2,
-        "diluted_eps": 9.37
+        "diluted_eps": 9.37,
+        "interest_expense": null,
+        "tax_provision": 263.5,
+        "depreciation": 57.4,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -1711,7 +1750,7 @@
       "high": 497.85,
       "low": 472.0,
       "close": 476.15,
-      "volume": 1775522,
+      "volume": 1775545,
       "ma30w": 620.03,
       "ma50d": 522.39,
       "ma200d": 631.53,
@@ -1728,25 +1767,5 @@
     "govt_pct": 0.0,
     "public_pct": 9.7,
     "others_pct": 0.23
-  },
-  "annual_returns": {
-    "prev_year_close": 476.15,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2025,
-        "pct": -8.66
-      },
-      {
-        "year": 2026,
-        "pct": -37.75
-      },
-      {
-        "year": 2027,
-        "pct": 0.0,
-        "ytd": true
-      }
-    ]
   }
 }

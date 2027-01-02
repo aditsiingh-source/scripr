@@ -14,18 +14,17 @@
     "website": "https://sagility.com",
     "employees": 51486,
     "business_summary": "Sagility Limited engages in the rendering voice and non-voice business process management and back-office transaction processing services in India, Jamaica, the Philippines, the United States, and Colombia. The company offers claims and membership managed services, such as digital mailroom, product and plan configuration, enrollment and billing, adjudication and adjustment, and appeals management solutions; engagement services; and payer clincal services. It also provides network operations suite comprising provider credentialing, provider data management, provider accuracy, and provider forward solutions; healthcare consulting services; sagility synchrony; healthcare payment integrity services; and provider services that includes patient access, clinical denials management, revenue cycle management, patient engagement, and coding solutions. In addition, the company offers member lifecycle management, provider lifecycle management, claims management, clinical utilization and care management, payment integrity, and provider revenue cycle management solutions. The company was formerly known as Sagility India Limited and changed its name to Sagility Limited in August 2025. Sagility Limited was incorporated in 2021 and is based in Bengaluru, India. The company operates as a subsidiary of Sagility B.V.",
-    "fetched_at": "2027-01-01T18:27:34.980777+00:00",
+    "fetched_at": "2027-01-02T11:52:41.588805+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 40.75,
     "previous_close": 40.45,
-    "market_cap_cr": 19076.3,
-    "enterprise_value_cr": 18971.51,
+    "market_cap_cr": 19076.41,
+    "enterprise_value_cr": 18881.51,
     "shares_outstanding_cr": 468.13,
     "fifty_two_week_high": 54.3,
     "fifty_two_week_low": 35.83,
@@ -33,20 +32,20 @@
     "pct_from_52w_low": 13.73,
     "beta": -0.1,
     "trailing_pe": 18.52,
-    "forward_pe": 13.36,
+    "forward_pe": 13.35,
     "price_to_book": 1.86,
     "price_to_sales": 2.39,
-    "ev_to_ebitda": 10.7,
-    "ev_to_revenue": 2.37,
-    "dividend_yield_pct": 0.62,
+    "ev_to_ebitda": 10.65,
+    "ev_to_revenue": 2.36,
+    "dividend_yield_pct": 0.61,
     "payout_ratio_pct": 6.82,
     "trailing_eps": 2.2,
     "forward_eps": 3.05,
     "book_value_per_share": 21.95,
-    "analyst_target_mean": 59.58,
+    "analyst_target_mean": 59.33,
     "analyst_target_high": 66.0,
-    "analyst_target_low": 55.0,
-    "analyst_recommendation": "none",
+    "analyst_target_low": 53.0,
+    "analyst_recommendation": "strong_buy",
     "analyst_count": 12
   },
   "health": {
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 15.1,
         "operating_margin_pct": 18.09,
         "profit_margin_pct": 12.85,
-        "dividend_yield_pct": 0.62,
+        "dividend_yield_pct": 0.74,
         "payout_ratio_pct": 6.82,
         "is_financial": false,
         "positive_fcf": true,
@@ -134,7 +133,7 @@
       "Strong earnings growth (+71.5% YoY).",
       "Positive trailing free cash flow (₹1,020 Cr).",
       "Low leverage (Debt/Equity 8.8%).",
-      "Analyst consensus mean target implies +46.2% upside."
+      "Analyst consensus mean target implies +45.6% upside."
     ],
     "cons": [
       "Lagging Nifty 500 over 6M (-5.3% relative).",
@@ -178,19 +177,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 2.39,
-      "denominator": 17.07,
+      "current": 2.38,
+      "denominator": 17.1,
       "zone": "Cheap",
-      "q10": 2.32,
+      "q10": 2.31,
       "q30": 2.45,
       "q50": 2.56,
-      "q70": 2.67,
-      "q90": 2.94,
-      "price_at_q10": 39.6,
-      "price_at_q30": 41.82,
-      "price_at_q50": 43.7,
-      "price_at_q70": 45.58,
-      "price_at_q90": 50.19
+      "q70": 2.66,
+      "q90": 2.93,
+      "price_at_q10": 39.5,
+      "price_at_q30": 41.9,
+      "price_at_q50": 43.78,
+      "price_at_q70": 45.49,
+      "price_at_q90": 50.1
     },
     "series": [
       {
@@ -425,7 +424,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.62,
+    "current_yield_pct": 0.61,
     "payout_ratio_pct": 6.82,
     "streak_years": 2,
     "cagr_3y_pct": null,
@@ -449,7 +448,7 @@
     {
       "name": "Mr. Ramesh  Gopalan",
       "title": "MD, Group CEO & Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 9.84
     },
     {
@@ -642,7 +641,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 0.53
+        "diluted_eps": 0.53,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -651,7 +658,15 @@
         "operating_income": 387.59,
         "ebitda": 519.52,
         "net_income": 267.66,
-        "diluted_eps": 0.57
+        "diluted_eps": 0.57,
+        "interest_expense": 24.66,
+        "tax_provision": 70.86,
+        "depreciation": 123.52,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -660,7 +675,15 @@
         "operating_income": 360.5,
         "ebitda": 509.44,
         "net_income": 257.73,
-        "diluted_eps": 0.56
+        "diluted_eps": 0.56,
+        "interest_expense": 22.1,
+        "tax_provision": 105.46,
+        "depreciation": 124.15,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -669,7 +692,15 @@
         "operating_income": 310.14,
         "ebitda": 452.49,
         "net_income": 216.81,
-        "diluted_eps": 0.46
+        "diluted_eps": 0.46,
+        "interest_expense": 21.89,
+        "tax_provision": 70.67,
+        "depreciation": 128.03,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -678,7 +709,15 @@
         "operating_income": 379.91,
         "ebitda": 525.16,
         "net_income": 284.21,
-        "diluted_eps": 0.61
+        "diluted_eps": 0.61,
+        "interest_expense": 18.54,
+        "tax_provision": 90.01,
+        "depreciation": 132.4,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2243,7 +2282,7 @@
       "high": 40.98,
       "low": 39.24,
       "close": 40.75,
-      "volume": 92472869,
+      "volume": 92476522,
       "ma30w": 43.32,
       "ma50d": 43.99,
       "ma200d": 42.72,
@@ -2260,29 +2299,5 @@
     "govt_pct": 0.0,
     "public_pct": 16.07,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 40.45,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2024,
-        "pct": 85.27
-      },
-      {
-        "year": 2025,
-        "pct": 0.38
-      },
-      {
-        "year": 2026,
-        "pct": -23.2
-      },
-      {
-        "year": 2027,
-        "pct": 0.74,
-        "ytd": true
-      }
-    ]
   }
 }

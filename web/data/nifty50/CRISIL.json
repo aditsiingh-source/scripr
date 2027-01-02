@@ -14,18 +14,17 @@
     "website": "https://www.crisil.com",
     "employees": 5081,
     "business_summary": "CRISIL Limited, an analytical company, provides ratings, research, and risk and policy consulting services in India, Europe, North America, and internationally. It operates through two segment, Rating Services; and Research, Analytics and Solutions. The company offers credit ratings for corporates, banks, and bank loans; credit analysis services; grading services; and analytical services. It also provides research and risk solutions, industry reports, customized research assignments, subscription to data services, training, and advisory services; and a range of risk management tools, analytics, and solutions for financial institutions, banks, and corporates. The company was formerly known as The Credit Rating Information Services of India Limited and changed its name to CRISIL Limited in December 2003. CRISIL Limited was incorporated in 1987 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:26.659339+00:00",
+    "fetched_at": "2027-01-02T11:46:25.753955+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 3840.1,
     "previous_close": 3926.1,
-    "market_cap_cr": 28071.13,
-    "enterprise_value_cr": 27636.39,
+    "market_cap_cr": 28082.66,
+    "enterprise_value_cr": 27500.37,
     "shares_outstanding_cr": 7.31,
     "fifty_two_week_high": 4872.7,
     "fifty_two_week_low": 3686.0,
@@ -35,9 +34,9 @@
     "trailing_pe": 31.35,
     "forward_pe": 26.14,
     "price_to_book": 8.58,
-    "price_to_sales": 6.51,
-    "ev_to_ebitda": 23.54,
-    "ev_to_revenue": 6.41,
+    "price_to_sales": 6.52,
+    "ev_to_ebitda": 23.42,
+    "ev_to_revenue": 6.38,
     "dividend_yield_pct": 1.67,
     "payout_ratio_pct": 51.43,
     "trailing_eps": 122.49,
@@ -82,14 +81,14 @@
         "earnings_growth_yoy_pct": 5.9,
         "operating_margin_pct": 25.87,
         "profit_margin_pct": 20.78,
-        "dividend_yield_pct": 1.67,
+        "dividend_yield_pct": 1.77,
         "payout_ratio_pct": 51.43,
         "is_financial": true,
         "positive_fcf": null,
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~1.76% yield) with steady growth (9.64%).",
+        "Mature dividend profile (~1.77% yield) with steady growth (9.64%).",
         "Payout ratio sits near ~51.4% of earnings."
       ]
     },
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 6.51,
-      "denominator": 589.57,
+      "current": 6.52,
+      "denominator": 589.37,
       "zone": "Fair",
       "q10": 5.17,
-      "q30": 6.47,
+      "q30": 6.48,
       "q50": 7.15,
       "q70": 7.67,
       "q90": 8.83,
-      "price_at_q10": 3048.09,
-      "price_at_q30": 3814.54,
-      "price_at_q50": 4215.45,
-      "price_at_q70": 4522.03,
-      "price_at_q90": 5205.93
+      "price_at_q10": 3047.04,
+      "price_at_q30": 3819.12,
+      "price_at_q50": 4214.0,
+      "price_at_q70": 4520.47,
+      "price_at_q90": 5204.14
     },
     "series": [
       {
@@ -783,7 +782,7 @@
     {
       "name": "Mr. Amish P. Mehta",
       "title": "MD, CEO & Director",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": 8.34
     },
     {
@@ -801,7 +800,7 @@
     {
       "name": "Mr. Duncan  McCredie",
       "title": "President & Business Head of CRISIL Coalition Greenwich",
-      "age": 45,
+      "age": 46,
       "total_pay_cr": null
     },
     {
@@ -976,7 +975,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 26.41
+        "diluted_eps": 26.41,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -985,7 +992,15 @@
         "operating_income": 304.47,
         "ebitda": 366.67,
         "net_income": 241.5,
-        "diluted_eps": 33.02
+        "diluted_eps": 33.02,
+        "interest_expense": 5.05,
+        "tax_provision": 85.02,
+        "depreciation": 35.1,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1009,15 @@
         "operating_income": 279.15,
         "ebitda": 403.08,
         "net_income": 233.26,
-        "diluted_eps": 31.9
+        "diluted_eps": 31.9,
+        "interest_expense": 6.78,
+        "tax_provision": 75.12,
+        "depreciation": 87.92,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1026,15 @@
         "operating_income": 265.4,
         "ebitda": 329.01,
         "net_income": 216.46,
-        "diluted_eps": 29.6
+        "diluted_eps": 29.6,
+        "interest_expense": 6.7,
+        "tax_provision": 63.38,
+        "depreciation": 42.47,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1043,15 @@
         "operating_income": 257.32,
         "ebitda": 327.26,
         "net_income": 204.54,
-        "diluted_eps": 27.97
+        "diluted_eps": 27.97,
+        "interest_expense": 7.02,
+        "tax_provision": 71.51,
+        "depreciation": 44.18,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2846,53 +2885,5 @@
     "govt_pct": 0.0,
     "public_pct": 13.79,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 3926.1,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -11.76
-      },
-      {
-        "year": 2019,
-        "pct": 18.81
-      },
-      {
-        "year": 2020,
-        "pct": 3.44
-      },
-      {
-        "year": 2021,
-        "pct": 53.1
-      },
-      {
-        "year": 2022,
-        "pct": 7.91
-      },
-      {
-        "year": 2023,
-        "pct": 43.33
-      },
-      {
-        "year": 2024,
-        "pct": 42.54
-      },
-      {
-        "year": 2025,
-        "pct": -26.07
-      },
-      {
-        "year": 2026,
-        "pct": -10.58
-      },
-      {
-        "year": 2027,
-        "pct": -2.19,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,16 +14,17 @@
     "website": "https://www.bel-india.in",
     "employees": 9420,
     "business_summary": "Bharat Electronics Limited designs, manufactures, and supplies electronic equipment and systems for the defense and civilian markets in India. The company's defense products include defense communication products, land-based radars, naval systems, electronic warfare systems, avionics, electro optics, tank and armored fighting vehicle electronic systems, weapon systems, C4I systems, upgrades, shelters and masts, simulators, batteries, components and devices, fuzes and unmanned systems; microwave tubes and power modules, microwave super components, digital multichannel data recorders, and hybrid micro circuits; and micro-electro mechanical systems, such as pressure transducers, and conductivity temperature and depth sensors. Its non-defense products comprise e-governance systems, homeland security products, civilian radars, and telecom and broadcast systems; integrated traffic management systems, real time train information systems, and solar power solutions; and PD and strategic products, silicon radiation detectors, passive vacuum devices, EMI filters, and multichannel voice logging recorder systems. It also provides electronic manufacturing services, including PCB assembly and testing, precision fabrication, microwave integrated circuit assemblies, super components modules, cable assemblies, and antennae manufacturing services; designs and manufactures transformers, coils, chokes, and sub-assemblies; and software services. In addition, the company offers cyber security products, such as data diodes and secure storage products; EV charging stations; and platform screen doors. Further, the company provides security architecture conceptualization and consulting, and information security audit services. It exports its products to the United States, France, Spain, the United Kingdom, Mauritius, Seychelles, Mauritius, the Republic of Armenia, Sri Lanka, Sweden, and Israel. Bharat Electronics Limited was incorporated in 1954 and is headquartered in Bengaluru, India.",
-    "fetched_at": "2027-01-01T18:27:21.215037+00:00",
+    "fetched_at": "2027-01-02T11:42:14.575369+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 404.75,
     "previous_close": 406.3,
-    "market_cap_cr": 295864.16,
-    "enterprise_value_cr": 286632.8,
+    "market_cap_cr": 295863.29,
+    "enterprise_value_cr": 286233.49,
     "shares_outstanding_cr": 730.98,
     "fifty_two_week_high": 473.45,
     "fifty_two_week_low": 354.55,
@@ -34,8 +35,8 @@
     "forward_pe": 36.43,
     "price_to_book": 11.25,
     "price_to_sales": 9.78,
-    "ev_to_ebitda": 33.6,
-    "ev_to_revenue": 9.47,
+    "ev_to_ebitda": 33.54,
+    "ev_to_revenue": 9.46,
     "dividend_yield_pct": 0.62,
     "payout_ratio_pct": 28.57,
     "trailing_eps": 8.75,
@@ -177,18 +178,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 9.78,
-      "denominator": 41.39,
+      "denominator": 41.38,
       "zone": "Rich",
       "q10": 1.99,
       "q30": 3.03,
       "q50": 6.69,
       "q70": 9.11,
       "q90": 10.06,
-      "price_at_q10": 82.36,
-      "price_at_q30": 125.4,
-      "price_at_q50": 276.88,
-      "price_at_q70": 377.03,
-      "price_at_q90": 416.35
+      "price_at_q10": 82.35,
+      "price_at_q30": 125.38,
+      "price_at_q50": 276.83,
+      "price_at_q70": 376.97,
+      "price_at_q90": 416.28
     },
     "series": [
       {
@@ -783,31 +784,31 @@
     {
       "name": "Mr. Manoj  Jain",
       "title": "MD & Chairman",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 1.04
     },
     {
       "name": "Mr. Damodar S. Bhattad",
       "title": "CFO, Director of Finance & Whole-Time Director",
-      "age": 59,
+      "age": 60,
       "total_pay_cr": 0.86
     },
     {
       "name": "Mr. Rajnish  Sharma",
       "title": "Director of Bangalore Complex & Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 0.81
     },
     {
       "name": "Mr. Hari Kumar Raghavan Nair",
       "title": "Director of R&D and Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 0.63
     },
     {
       "name": "Mr. Kamesh  Kasana",
       "title": "Director of Other Units & Whole Time Director",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": 0.58
     },
     {
@@ -984,7 +985,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 1.76
+        "diluted_eps": 1.76,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -993,7 +1002,15 @@
         "operating_income": 1991.8,
         "ebitda": 2265.78,
         "net_income": 1579.1,
-        "diluted_eps": 2.16
+        "diluted_eps": 2.16,
+        "interest_expense": 2.03,
+        "tax_provision": 558.12,
+        "depreciation": 135.44,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.6
       },
       {
         "period": "2026-03-31",
@@ -1002,7 +1019,15 @@
         "operating_income": 2808.7,
         "ebitda": 3091.9,
         "net_income": 2225.22,
-        "diluted_eps": 3.04
+        "diluted_eps": 3.04,
+        "interest_expense": 1.61,
+        "tax_provision": 703.15,
+        "depreciation": 172.95,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.13
       },
       {
         "period": "2026-06-30",
@@ -1011,7 +1036,15 @@
         "operating_income": 1227.85,
         "ebitda": 1557.96,
         "net_income": 1054.34,
-        "diluted_eps": 1.44
+        "diluted_eps": 1.44,
+        "interest_expense": 1.16,
+        "tax_provision": 352.35,
+        "depreciation": 160.55,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.19
       },
       {
         "period": "2026-09-30",
@@ -1020,7 +1053,15 @@
         "operating_income": 1869.57,
         "ebitda": 2227.99,
         "net_income": 1540.19,
-        "diluted_eps": 2.11
+        "diluted_eps": 2.11,
+        "interest_expense": 2.59,
+        "tax_provision": 522.78,
+        "depreciation": 171.29,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.18
       }
     ]
   },
@@ -2837,7 +2878,7 @@
       "high": 414.0,
       "low": 394.2,
       "close": 404.75,
-      "volume": 53624204,
+      "volume": 53624474,
       "ma30w": 401.94,
       "ma50d": 402.03,
       "ma200d": 410.08,
@@ -2854,53 +2895,5 @@
     "govt_pct": 0.0,
     "public_pct": 10.0,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 406.3,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -48.88
-      },
-      {
-        "year": 2019,
-        "pct": 13.12
-      },
-      {
-        "year": 2020,
-        "pct": 28.96
-      },
-      {
-        "year": 2021,
-        "pct": 70.67
-      },
-      {
-        "year": 2022,
-        "pct": 45.67
-      },
-      {
-        "year": 2023,
-        "pct": 87.62
-      },
-      {
-        "year": 2024,
-        "pct": 60.1
-      },
-      {
-        "year": 2025,
-        "pct": 39.18
-      },
-      {
-        "year": 2026,
-        "pct": 1.35
-      },
-      {
-        "year": 2027,
-        "pct": -0.38,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,19 +14,18 @@
     "website": "https://www.sammaancapital.com",
     "employees": 4363,
     "business_summary": "Sammaan Capital Limited, together with its subsidiaries, operates as a non-banking financial company in India. The company is involved in the business of providing finance, as well as undertakes lending and finance to persons, co-operative society, association of persons, body of individuals, companies, institutions, and firms; builders, developers, contractors, and tenants; construction, erection, building, repair, remodeling, development, improvement, purchase of houses, apartments, flats, bungalows, rooms, huts, townships, and other buildings; finance to equip amenities or conveniences, drainage facility, electric, telephonic, television, and other installations; and for purchase free hold or lease hold lands, estate or interest in property. The company was formerly known as Indiabulls Housing Finance Limited and changed its name to Sammaan Capital Limited in May 2024. Sammaan Capital Limited is headquartered in Gurugram, India.",
-    "fetched_at": "2027-01-01T18:27:35.041027+00:00",
+    "fetched_at": "2027-01-02T11:52:44.478336+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 120.86,
     "previous_close": 117.8,
-    "market_cap_cr": 14897.2,
-    "enterprise_value_cr": 56500.47,
-    "shares_outstanding_cr": 123.26,
+    "market_cap_cr": 14777.83,
+    "enterprise_value_cr": 56832.33,
+    "shares_outstanding_cr": 121.97,
     "fifty_two_week_high": 192.34,
     "fifty_two_week_low": 111.42,
     "pct_from_52w_high": -37.16,
@@ -35,9 +34,9 @@
     "trailing_pe": null,
     "forward_pe": null,
     "price_to_book": 0.71,
-    "price_to_sales": 2.12,
+    "price_to_sales": 2.11,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 8.05,
+    "ev_to_revenue": -66.41,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": -91.47,
@@ -157,22 +156,7 @@
       "price_at_q70": 159.17,
       "price_at_q90": 177.8
     },
-    "ps": {
-      "label": "Price / Sales",
-      "current": 2.12,
-      "denominator": 56.93,
-      "zone": "Cheap",
-      "q10": 1.82,
-      "q30": 2.16,
-      "q50": 2.52,
-      "q70": 2.79,
-      "q90": 3.11,
-      "price_at_q10": 103.61,
-      "price_at_q30": 122.97,
-      "price_at_q50": 143.46,
-      "price_at_q70": 158.83,
-      "price_at_q90": 177.05
-    },
+    "ps": null,
     "series": [
       {
         "date": "2022-01-07",
@@ -766,25 +750,25 @@
     {
       "name": "Mr. Gagan  Banga",
       "title": "MD, CEO & Whole Time Director",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": 12.41
     },
     {
       "name": "Mr. Mukesh Kumar Garg",
       "title": "Chief Financial Officer",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 6.32
     },
     {
       "name": "Mr. Sachin  Chaudhary",
       "title": "COO & Whole-Time Director",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": 7.73
     },
     {
       "name": "Mr. Amit Kumar Jain",
       "title": "Senior VP of Corporate Secretarial, Company Secretary & Compliance Officer",
-      "age": 46,
+      "age": 47,
       "total_pay_cr": 1.06
     },
     {
@@ -815,11 +799,28 @@
   "financials": {
     "annual_income_cr": [
       {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": 7303.79,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
+      },
+      {
         "period": "2023-03-31",
         "revenue": 8719.28,
         "gross_profit": null,
         "operating_income": null,
-        "ebitda": 6201.43,
+        "ebitda": null,
         "net_income": 1129.69,
         "diluted_eps": 22.34,
         "interest_expense": 5396.93,
@@ -834,8 +835,8 @@
       {
         "period": "2024-03-31",
         "revenue": 8474.87,
-        "gross_profit": 2661.56,
-        "operating_income": 1474.44,
+        "gross_profit": null,
+        "operating_income": null,
         "ebitda": 1563.51,
         "net_income": 1214.39,
         "diluted_eps": 23.53,
@@ -937,8 +938,8 @@
       {
         "period": "2025-03-31",
         "operating_cash_flow": 8771.63,
-        "capex": -49.41,
-        "free_cash_flow": 8722.22,
+        "capex": -55.21,
+        "free_cash_flow": 8716.42,
         "dividends_paid": -145.49,
         "stock_repurchases": null
       },
@@ -959,7 +960,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 2.05
+        "diluted_eps": 2.05,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -968,7 +977,15 @@
         "operating_income": 1253.29,
         "ebitda": 1274.74,
         "net_income": 314.08,
-        "diluted_eps": 3.84
+        "diluted_eps": 3.84,
+        "interest_expense": 1457.67,
+        "tax_provision": 104.99,
+        "depreciation": 21.12,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -977,7 +994,15 @@
         "operating_income": 813.21,
         "ebitda": 841.91,
         "net_income": -8101.41,
-        "diluted_eps": -99.1
+        "diluted_eps": -99.1,
+        "interest_expense": 1678.56,
+        "tax_provision": -1995.21,
+        "depreciation": 25.04,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -986,7 +1011,15 @@
         "operating_income": 874.93,
         "ebitda": 925.92,
         "net_income": 243.3,
-        "diluted_eps": 2.05
+        "diluted_eps": 2.05,
+        "interest_expense": 1335.26,
+        "tax_provision": 82.71,
+        "depreciation": 20.11,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -995,7 +1028,15 @@
         "operating_income": 851.05,
         "ebitda": 872.37,
         "net_income": 312.34,
-        "diluted_eps": 2.64
+        "diluted_eps": 2.64,
+        "interest_expense": 1299.32,
+        "tax_provision": 112.23,
+        "depreciation": 20.44,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2812,7 +2853,7 @@
       "high": 124.0,
       "low": 116.36,
       "close": 120.86,
-      "volume": 51957527,
+      "volume": 51959480,
       "ma30w": 143.61,
       "ma50d": 124.02,
       "ma200d": 146.43,
@@ -2829,53 +2870,5 @@
     "govt_pct": 0.05,
     "public_pct": 42.02,
     "others_pct": 1.27
-  },
-  "annual_returns": {
-    "prev_year_close": 117.8,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -27.9
-      },
-      {
-        "year": 2019,
-        "pct": -57.01
-      },
-      {
-        "year": 2020,
-        "pct": -31.51
-      },
-      {
-        "year": 2021,
-        "pct": 2.39
-      },
-      {
-        "year": 2022,
-        "pct": -29.04
-      },
-      {
-        "year": 2023,
-        "pct": 41.03
-      },
-      {
-        "year": 2024,
-        "pct": -14.43
-      },
-      {
-        "year": 2025,
-        "pct": -8.96
-      },
-      {
-        "year": 2026,
-        "pct": -20.73
-      },
-      {
-        "year": 2027,
-        "pct": 2.6,
-        "ytd": true
-      }
-    ]
   }
 }

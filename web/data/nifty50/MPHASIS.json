@@ -14,18 +14,17 @@
     "website": "https://www.mphasis.com",
     "employees": 23452,
     "business_summary": "Mphasis Limited, together with its subsidiaries, operates as an information technology solutions provider that specializes in cloud and cognitive services in the United States, India, Europe, the Middle East, Africa, and internationally. The company operates through Banking and Financial Services; Logistics and Transportation; Technology Media and Telecom; Insurance; and Others segments. The company offers application, blockchain, business process, cognitive, cyber security, DevOps, AI, digital, enterprise automation, experience design, infrastructure, modernization, data, IT operations, product engineering, salesforce consulting, and cloud; governance, risk, and compliance; GCP, AWS, Azure, and VmwareTanzu services; and platform and protocols services under the Mphasis XaaP. It serves the banking and capital markets comprising asset management, corporate and investment banking, retail banking, wealth management and brokerage, and mortgage industries; and insurance, payment, financial supply chain, hospitality, travel and transportation, healthcare, life sciences, oil and gas, public, hi-tech, communications, energy and utilities, logistics, and manufacturing sectors. Mphasis Limited was incorporated in 1992 and is based in Bengaluru, India.",
-    "fetched_at": "2027-01-01T18:27:32.807541+00:00",
+    "fetched_at": "2027-01-02T11:51:03.576116+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2276.0,
     "previous_close": 2279.5,
-    "market_cap_cr": 43471.6,
-    "enterprise_value_cr": 44458.67,
+    "market_cap_cr": 43476.95,
+    "enterprise_value_cr": 44447.29,
     "shares_outstanding_cr": 19.1,
     "fifty_two_week_high": 2975.0,
     "fifty_two_week_low": 2013.0,
@@ -33,17 +32,17 @@
     "pct_from_52w_low": 13.07,
     "beta": 0.4,
     "trailing_pe": 21.73,
-    "forward_pe": 17.72,
+    "forward_pe": 17.79,
     "price_to_book": 4.02,
     "price_to_sales": 2.53,
-    "ev_to_ebitda": 15.13,
+    "ev_to_ebitda": 15.12,
     "ev_to_revenue": 2.58,
     "dividend_yield_pct": 2.72,
     "payout_ratio_pct": 59.15,
     "trailing_eps": 104.76,
-    "forward_eps": 128.43,
+    "forward_eps": 127.9,
     "book_value_per_share": 565.48,
-    "analyst_target_mean": 2789.44,
+    "analyst_target_mean": 2765.97,
     "analyst_target_high": 3300.0,
     "analyst_target_low": 1770.0,
     "analyst_recommendation": "buy",
@@ -89,7 +88,7 @@
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~2.73% yield) with steady growth (4.79%).",
+        "Mature dividend profile (~2.72% yield) with steady growth (4.79%).",
         "Payout ratio sits near ~59.1% of earnings."
       ]
     },
@@ -132,7 +131,7 @@
       "Strong return on equity (ROE 19.6%).",
       "Low leverage (Debt/Equity 29.6%).",
       "Meaningful dividend yield (2.72%).",
-      "Analyst consensus mean target implies +22.6% upside."
+      "Analyst consensus mean target implies +21.5% upside."
     ],
     "cons": [
       "Negative trailing free cash flow (₹-561 Cr).",
@@ -177,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 2.53,
-      "denominator": 901.06,
-      "zone": "Fair",
+      "current": 2.52,
+      "denominator": 902.32,
+      "zone": "Cheap",
       "q10": 2.24,
       "q30": 2.52,
       "q50": 2.71,
-      "q70": 3.02,
-      "q90": 3.33,
-      "price_at_q10": 2018.37,
-      "price_at_q30": 2270.67,
-      "price_at_q50": 2441.87,
-      "price_at_q70": 2721.2,
-      "price_at_q90": 3000.53
+      "q70": 3.01,
+      "q90": 3.32,
+      "price_at_q10": 2021.2,
+      "price_at_q30": 2273.85,
+      "price_at_q50": 2445.29,
+      "price_at_q70": 2715.98,
+      "price_at_q90": 2995.7
     },
     "series": [
       {
@@ -784,13 +783,13 @@
     {
       "name": "Mr. Nitin Omprakash Rakesh",
       "title": "CEO, MD & Executive Director",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": 16.08
     },
     {
       "name": "Mr. Aravind  Viswanathan",
       "title": "EVP & Chief Financial Officer",
-      "age": 46,
+      "age": 47,
       "total_pay_cr": null
     },
     {
@@ -814,7 +813,7 @@
     {
       "name": "Mr. Ayaskant  Sarangi",
       "title": "EVP & Chief Human Resources Officer",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     },
     {
@@ -977,7 +976,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 24.54
+        "diluted_eps": 24.54,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -986,7 +993,15 @@
         "operating_income": 608.83,
         "ebitda": 812.55,
         "net_income": 442.19,
-        "diluted_eps": 23.13
+        "diluted_eps": 23.13,
+        "interest_expense": 41.13,
+        "tax_provision": 150.91,
+        "depreciation": 142.85,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -995,7 +1010,15 @@
         "operating_income": 652.46,
         "ebitda": 911.45,
         "net_income": 509.64,
-        "diluted_eps": 26.68
+        "diluted_eps": 26.68,
+        "interest_expense": 77.34,
+        "tax_provision": 171.68,
+        "depreciation": 152.8,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -1004,7 +1027,15 @@
         "operating_income": 648.11,
         "ebitda": 878.36,
         "net_income": 489.51,
-        "diluted_eps": 25.61
+        "diluted_eps": 25.61,
+        "interest_expense": 48.52,
+        "tax_provision": 193.28,
+        "depreciation": 147.06,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -1013,7 +1044,15 @@
         "operating_income": 677.4,
         "ebitda": 976.39,
         "net_income": 561.13,
-        "diluted_eps": 29.34
+        "diluted_eps": 29.34,
+        "interest_expense": 55.21,
+        "tax_provision": 206.44,
+        "depreciation": 153.6,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2830,7 +2869,7 @@
       "high": 2303.4,
       "low": 2226.8,
       "close": 2276.0,
-      "volume": 1823843,
+      "volume": 1823893,
       "ma30w": 2375.31,
       "ma50d": 2440.42,
       "ma200d": 2339.46,
@@ -2847,53 +2886,5 @@
     "govt_pct": 0.0,
     "public_pct": 4.22,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2279.5,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 30.44
-      },
-      {
-        "year": 2019,
-        "pct": -2.23
-      },
-      {
-        "year": 2020,
-        "pct": 80.28
-      },
-      {
-        "year": 2021,
-        "pct": 126.95
-      },
-      {
-        "year": 2022,
-        "pct": -40.7
-      },
-      {
-        "year": 2023,
-        "pct": 42.6
-      },
-      {
-        "year": 2024,
-        "pct": 6.99
-      },
-      {
-        "year": 2025,
-        "pct": -0.21
-      },
-      {
-        "year": 2026,
-        "pct": -16.62
-      },
-      {
-        "year": 2027,
-        "pct": -0.15,
-        "ytd": true
-      }
-    ]
   }
 }

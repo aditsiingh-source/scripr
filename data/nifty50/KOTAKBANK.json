@@ -14,16 +14,17 @@
     "website": "https://www.kotak.bank.in",
     "employees": 112000,
     "business_summary": "Kotak Mahindra Bank Limited provides a range of banking and financial services to corporate and individual customers in India. It operates through Corporate/Wholesale Banking; Retail Banking; Treasury, BMU and Corporate Centre; Vehicle Financing; Other Lending Activities; Broking; Advisory and Transactional Services; Asset Management; and Insurance segments. The company offers savings, current, retail institution, corporate, private banking, and salary accounts; NRE and NRO fixed deposits and foreign currency nonresident deposits; home, personal, business, payday, gold, education, two-wheeler, commercial vehicle and equipment, working capital, home improvement, car, business, and crop loans, as well as loans against securities and properties; smart EMI services; bill payment, fund transfer, FASTag, taxes, loan/utility payment, forex, and remittance; and forex, credit, and debit card services. It also provides life, health, vehicle, travel, car, and two-wheeler insurance; domestic and international trade, international export and import, bank guarantee, letter of credit, and export credit; digital banking services; and cash management, trade and supply chain finance, trade services, corporate accounts, and sector based solutions. In addition, the company offers investment products, such as demat accounts, Government schemes, mutual funds, application supported by blocked amount facility, deposits, and portfolio investment schemes; and wire transfer, click2remit, and remittance exchange house services. Kotak Mahindra Bank Limited was incorporated in 1985 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:21.858282+00:00",
+    "fetched_at": "2027-01-02T11:42:44.570852+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 519.1,
     "previous_close": 521.7,
-    "market_cap_cr": 516514.88,
-    "enterprise_value_cr": 529011.0,
+    "market_cap_cr": 516514.38,
+    "enterprise_value_cr": 538055.54,
     "shares_outstanding_cr": 995.02,
     "fifty_two_week_high": 537.05,
     "fifty_two_week_low": 345.5,
@@ -33,22 +34,22 @@
     "trailing_pe": 24.05,
     "forward_pe": 20.97,
     "price_to_book": 2.65,
-    "price_to_sales": 6.91,
+    "price_to_sales": 8.39,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 7.08,
+    "ev_to_revenue": 7.2,
     "dividend_yield_pct": 0.13,
     "payout_ratio_pct": 3.01,
     "trailing_eps": 21.58,
     "forward_eps": 24.75,
     "book_value_per_share": 196.04,
-    "analyst_target_mean": 511.5,
+    "analyst_target_mean": 515.71,
     "analyst_target_high": 640.0,
     "analyst_target_low": 410.0,
     "analyst_recommendation": "strong_buy",
     "analyst_count": 38
   },
   "health": {
-    "revenue_ttm_cr": 74707.73,
+    "revenue_ttm_cr": 61543.12,
     "revenue_growth_yoy_pct": -0.9,
     "earnings_growth_yoy_pct": -12.8,
     "gross_margin_pct": null,
@@ -172,18 +173,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 6.91,
-      "denominator": 75.08,
+      "denominator": 75.14,
       "zone": "Expensive",
       "q10": 4.64,
       "q30": 4.77,
       "q50": 4.98,
       "q70": 5.2,
       "q90": 5.73,
-      "price_at_q10": 348.38,
-      "price_at_q30": 358.14,
-      "price_at_q50": 373.91,
-      "price_at_q70": 390.42,
-      "price_at_q90": 430.22
+      "price_at_q10": 348.65,
+      "price_at_q30": 358.42,
+      "price_at_q50": 374.2,
+      "price_at_q70": 390.73,
+      "price_at_q90": 430.55
     },
     "series": [
       {
@@ -776,33 +777,27 @@
   },
   "officers": [
     {
-      "name": "Mr. Ashok Valiram Vaswani",
-      "title": "MD, CEO & Director",
-      "age": 65,
-      "total_pay_cr": 17.23
+      "name": "Mr. Anup Kumar Saha",
+      "title": "MD, CEO & Whole-Time Director",
+      "age": 55,
+      "total_pay_cr": 2.41
     },
     {
       "name": "Mr. Jaideep  Hansraj",
       "title": "Whole-Time Director",
-      "age": 60,
+      "age": 61,
       "total_pay_cr": 7.55
     },
     {
       "name": "Mr. Paritosh  Kashyap",
       "title": "Executive Whole-Time Director",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 5.13
-    },
-    {
-      "name": "Mr. Anup Kumar Saha",
-      "title": "Whole-Time Director",
-      "age": 55,
-      "total_pay_cr": 2.41
     },
     {
       "name": "Mr. Devang C. Gheewalla",
       "title": "Group President & Group CFO",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": null
     },
     {
@@ -820,6 +815,12 @@
     {
       "name": "Mr. Somanahalli  Honnesh",
       "title": "President & Group General Counsel",
+      "age": null,
+      "total_pay_cr": null
+    },
+    {
+      "name": "Mr. Prasanna  Kotian",
+      "title": "Head of Group Corporate Communication",
       "age": null,
       "total_pay_cr": null
     }
@@ -971,7 +972,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 4.49
+        "diluted_eps": 4.49,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -980,7 +989,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 4924.29,
-        "diluted_eps": 4.95
+        "diluted_eps": 4.95,
+        "interest_expense": 7384.43,
+        "tax_provision": 1629.34,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": 5727.36,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -989,7 +1006,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 5423.15,
-        "diluted_eps": 5.45
+        "diluted_eps": 5.45,
+        "interest_expense": 7375.9,
+        "tax_provision": 2041.66,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": 5369.32,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -998,7 +1023,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 5480.46,
-        "diluted_eps": 5.51
+        "diluted_eps": 5.51,
+        "interest_expense": 7702.54,
+        "tax_provision": 2021.8,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": 6863.08,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -1007,7 +1040,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 5645.38,
-        "diluted_eps": 5.67
+        "diluted_eps": 5.67,
+        "interest_expense": 8680.6,
+        "tax_provision": 1896.23,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2824,7 +2865,7 @@
       "high": 525.2,
       "low": 506.3,
       "close": 519.1,
-      "volume": 61825238,
+      "volume": 61827753,
       "ma30w": 440.1,
       "ma50d": 495.44,
       "ma200d": 418.88,
@@ -2841,53 +2882,5 @@
     "govt_pct": 0.0,
     "public_pct": 10.95,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 521.7,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 23.6
-      },
-      {
-        "year": 2019,
-        "pct": 32.86
-      },
-      {
-        "year": 2020,
-        "pct": 20.33
-      },
-      {
-        "year": 2021,
-        "pct": -9.88
-      },
-      {
-        "year": 2022,
-        "pct": 1.8
-      },
-      {
-        "year": 2023,
-        "pct": 4.51
-      },
-      {
-        "year": 2024,
-        "pct": -3.53
-      },
-      {
-        "year": 2025,
-        "pct": 19.52
-      },
-      {
-        "year": 2026,
-        "pct": 19.04
-      },
-      {
-        "year": 2027,
-        "pct": -0.5,
-        "ytd": true
-      }
-    ]
   }
 }

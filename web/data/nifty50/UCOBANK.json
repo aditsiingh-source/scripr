@@ -14,18 +14,17 @@
     "website": "https://www.uco.bank.in",
     "employees": 20984,
     "business_summary": "UCO Bank provides various banking and financial services in India and internationally. The company's deposit products include current accounts, saving accounts, fixed deposits, recurring deposits, accounts in foreign currency, and fee collection accounts. It also offers agri, home, education, gold, personal, vehicle, and mortgage loans; finance to micro and small enterprises; working capital financing; term loans; infrastructure finance; and agriculture credit. In addition, the company provides life, health, and general insurance products; credit and debit cards; internet banking services; and international banking services, such as NRI banking, foreign currency loans, finance to exporters and importers, remittances, forex and treasury services, resident foreign currency deposits, and correspondent banking services to Indian customers, corporates, NRIs, overseas corporate bodies, foreign companies/individuals, and foreign banks. Further, it provides government deposit schemes/bonds, pension payments/schemes, and tax collection services; merchant banking services; sovereign gold bonds; and mutual funds. The company was formerly known as The United Commercial Bank Ltd. and changed its name to UCO Bank in 1985. UCO Bank was incorporated in 1943 and is headquartered in Kolkata, India.",
-    "fetched_at": "2027-01-01T18:27:36.587649+00:00",
+    "fetched_at": "2027-01-02T11:53:55.501642+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 22.05,
     "previous_close": 21.76,
-    "market_cap_cr": 27649.82,
-    "enterprise_value_cr": 30236.87,
+    "market_cap_cr": 27649.73,
+    "enterprise_value_cr": 29550.99,
     "shares_outstanding_cr": 1253.96,
     "fifty_two_week_high": 31.25,
     "fifty_two_week_low": 21.34,
@@ -37,8 +36,8 @@
     "price_to_book": 0.8,
     "price_to_sales": 2.09,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 2.28,
-    "dividend_yield_pct": 1.99,
+    "ev_to_revenue": 2.24,
+    "dividend_yield_pct": 2.0,
     "payout_ratio_pct": 18.49,
     "trailing_eps": 2.38,
     "forward_eps": 1.4,
@@ -51,7 +50,7 @@
   },
   "health": {
     "revenue_ttm_cr": 13252.86,
-    "revenue_growth_yoy_pct": 8.0,
+    "revenue_growth_yoy_pct": 4.9,
     "earnings_growth_yoy_pct": 13.2,
     "gross_margin_pct": null,
     "ebitda_margin_pct": null,
@@ -77,19 +76,19 @@
         "P/E or P/B vs. ROE"
       ],
       "metrics_used": {
-        "revenue_cagr_pct": 7.76,
+        "revenue_cagr_pct": 5.59,
         "revenue_growth_yoy_pct": 4.9,
         "earnings_growth_yoy_pct": 28.6,
         "operating_margin_pct": 45.72,
         "profit_margin_pct": 22.57,
-        "dividend_yield_pct": 1.99,
+        "dividend_yield_pct": 2.0,
         "payout_ratio_pct": 18.49,
         "is_financial": true,
         "positive_fcf": null,
-        "margin_expanding": true
+        "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~1.95% yield) with steady growth (7.76%).",
+        "Mature dividend profile (~2.00% yield) with steady growth (5.59%).",
         "Payout ratio sits near ~18.5% of earnings."
       ]
     },
@@ -129,14 +128,15 @@
   },
   "pros_and_cons": {
     "pros": [
-      "High net profitability (22.6% TTM net margin)."
+      "High net profitability (22.6% TTM net margin).",
+      "Meaningful dividend yield (2.00%)."
     ],
     "cons": [
       "Muted capital efficiency (ROE 8.9%).",
+      "Sluggish revenue growth (+4.9% YoY).",
       "Weak technical structure (Stage 4: Declining; -10.7% vs. 30-wk MA).",
       "Lagging Nifty 500 over 6M (-18.6% relative).",
-      "Trailed Nifty 500 over 12M (-24.0% relative).",
-      "Trading 29.4% below its 52-week high (overhead supply)."
+      "Trailed Nifty 500 over 12M (-24.0% relative)."
     ]
   },
   "valuation_bands": {
@@ -176,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 2.09,
-      "denominator": 10.57,
+      "denominator": 10.53,
       "zone": "Cheap",
       "q10": 1.14,
       "q30": 2.41,
-      "q50": 2.74,
-      "q70": 3.44,
-      "q90": 4.88,
-      "price_at_q10": 12.05,
-      "price_at_q30": 25.47,
+      "q50": 2.75,
+      "q70": 3.46,
+      "q90": 4.9,
+      "price_at_q10": 12.0,
+      "price_at_q30": 25.38,
       "price_at_q50": 28.96,
-      "price_at_q70": 36.36,
-      "price_at_q90": 51.58
+      "price_at_q70": 36.43,
+      "price_at_q90": 51.6
     },
     "series": [
       {
@@ -718,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.99,
+    "current_yield_pct": 2.0,
     "payout_ratio_pct": 18.49,
     "streak_years": 3,
     "cagr_3y_pct": -39.6,
@@ -782,13 +782,13 @@
     {
       "name": "Mr. Rajendra Kumar Saboo",
       "title": "MD, CEO (Additional Charge) & Executive Director",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": 0.78
     },
     {
       "name": "Mr. Vijaykumar Nivrutti Kamble",
       "title": "Executive Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 0.57
     },
     {
@@ -832,7 +832,7 @@
     "annual_income_cr": [
       {
         "period": "2023-03-31",
-        "revenue": 9851.42,
+        "revenue": null,
         "gross_profit": null,
         "operating_income": null,
         "ebitda": null,
@@ -883,7 +883,7 @@
       },
       {
         "period": "2026-03-31",
-        "revenue": 12328.87,
+        "revenue": null,
         "gross_profit": null,
         "operating_income": null,
         "ebitda": null,
@@ -975,7 +975,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 619.76,
-        "diluted_eps": 0.49
+        "diluted_eps": 0.49,
+        "interest_expense": 4004.45,
+        "tax_provision": 405.3,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -984,7 +992,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 739.51,
-        "diluted_eps": 0.59
+        "diluted_eps": 0.59,
+        "interest_expense": 4005.72,
+        "tax_provision": 415.61,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -993,7 +1009,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 801.15,
-        "diluted_eps": 0.64
+        "diluted_eps": 0.64,
+        "interest_expense": 4042.03,
+        "tax_provision": 445.96,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1002,7 +1026,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 656.32,
-        "diluted_eps": 0.52
+        "diluted_eps": 0.52,
+        "interest_expense": 4187.64,
+        "tax_provision": 1918.6,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1011,7 +1043,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 785.64,
-        "diluted_eps": 0.63
+        "diluted_eps": 0.63,
+        "interest_expense": 4399.92,
+        "tax_provision": 279.05,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2828,7 +2868,7 @@
       "high": 22.62,
       "low": 21.44,
       "close": 22.05,
-      "volume": 16295874,
+      "volume": 16297597,
       "ma30w": 24.7,
       "ma50d": 23.53,
       "ma200d": 24.97,
@@ -2845,53 +2885,5 @@
     "govt_pct": 0.01,
     "public_pct": 4.84,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 21.76,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -25.77
-      },
-      {
-        "year": 2019,
-        "pct": -23.68
-      },
-      {
-        "year": 2020,
-        "pct": -20.48
-      },
-      {
-        "year": 2021,
-        "pct": -1.52
-      },
-      {
-        "year": 2022,
-        "pct": 142.31
-      },
-      {
-        "year": 2023,
-        "pct": 26.19
-      },
-      {
-        "year": 2024,
-        "pct": 13.72
-      },
-      {
-        "year": 2025,
-        "pct": -31.26
-      },
-      {
-        "year": 2026,
-        "pct": -27.49
-      },
-      {
-        "year": 2027,
-        "pct": 1.33,
-        "ytd": true
-      }
-    ]
   }
 }

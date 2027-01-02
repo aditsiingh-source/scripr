@@ -14,18 +14,17 @@
     "website": "https://www.ngel.in",
     "employees": 261,
     "business_summary": "NTPC Green Energy Limited engages in the renewable energy generation business in India. The company has a portfolio of 26,544 MWs solar and wind power projects. It also offers consultancy services, project management, and supervision services. The company was incorporated in 2022 and is based in New Delhi, India. NTPC Green Energy Limited is a subsidiary of NTPC Limited.",
-    "fetched_at": "2027-01-01T18:27:33.114474+00:00",
+    "fetched_at": "2027-01-02T11:51:17.646805+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 78.02,
     "previous_close": 77.46,
-    "market_cap_cr": 65741.99,
-    "enterprise_value_cr": 102230.07,
+    "market_cap_cr": 65742.22,
+    "enterprise_value_cr": 103810.68,
     "shares_outstanding_cr": 842.63,
     "fifty_two_week_high": 119.95,
     "fifty_two_week_low": 75.8,
@@ -33,11 +32,11 @@
     "pct_from_52w_low": 2.93,
     "beta": 0.4,
     "trailing_pe": 101.32,
-    "forward_pe": 34.37,
+    "forward_pe": 34.33,
     "price_to_book": 3.45,
     "price_to_sales": 18.21,
-    "ev_to_ebitda": 33.96,
-    "ev_to_revenue": 28.31,
+    "ev_to_ebitda": 34.49,
+    "ev_to_revenue": 28.75,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 0.77,
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 18.21,
-      "denominator": 4.29,
+      "current": 18.4,
+      "denominator": 4.24,
       "zone": "Cheap",
-      "q10": 20.04,
-      "q30": 21.46,
-      "q50": 22.84,
-      "q70": 24.28,
-      "q90": 26.16,
-      "price_at_q10": 85.88,
-      "price_at_q30": 91.96,
-      "price_at_q50": 97.88,
+      "q10": 20.25,
+      "q30": 21.69,
+      "q50": 23.08,
+      "q70": 24.54,
+      "q90": 26.44,
+      "price_at_q10": 85.86,
+      "price_at_q30": 91.97,
+      "price_at_q50": 97.86,
       "price_at_q70": 104.05,
-      "price_at_q90": 112.1
+      "price_at_q90": 112.11
     },
     "series": [
       {
@@ -450,19 +449,19 @@
     {
       "name": "Mr. Gurdeep  Singh",
       "title": "MD & Chairman",
-      "age": 60,
+      "age": 61,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Jaikumar  Srinivasan",
       "title": "Director of Finance & Executive Director",
-      "age": 59,
+      "age": 60,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Kothandpani Shanmugha Sundaram",
       "title": "Director of Projects & Executive Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": null
     },
     {
@@ -625,7 +624,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 0.1
+        "diluted_eps": 0.1,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -634,7 +641,15 @@
         "operating_income": 267.75,
         "ebitda": 566.39,
         "net_income": 17.48,
-        "diluted_eps": 0.02
+        "diluted_eps": 0.02,
+        "interest_expense": 230.06,
+        "tax_provision": 19.35,
+        "depreciation": 299.66,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.16
       },
       {
         "period": "2026-03-31",
@@ -643,7 +658,15 @@
         "operating_income": 456.89,
         "ebitda": 822.32,
         "net_income": 197.05,
-        "diluted_eps": 0.23
+        "diluted_eps": 0.23,
+        "interest_expense": 257.45,
+        "tax_provision": 50.09,
+        "depreciation": 317.61,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.12
       },
       {
         "period": "2026-06-30",
@@ -652,7 +675,15 @@
         "operating_income": 646.0,
         "ebitda": 1032.54,
         "net_income": 304.84,
-        "diluted_eps": 0.36
+        "diluted_eps": 0.36,
+        "interest_expense": 321.51,
+        "tax_provision": 63.48,
+        "depreciation": 342.71,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -661,7 +692,15 @@
         "operating_income": 440.02,
         "ebitda": 933.26,
         "net_income": 137.48,
-        "diluted_eps": 0.16
+        "diluted_eps": 0.16,
+        "interest_expense": 377.99,
+        "tax_provision": 28.1,
+        "depreciation": 389.67,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.02
       }
     ]
   },
@@ -2198,7 +2237,7 @@
       "high": 79.33,
       "low": 75.8,
       "close": 78.02,
-      "volume": 5065163,
+      "volume": 5065763,
       "ma30w": 88.29,
       "ma50d": 81.54,
       "ma200d": 92.99,
@@ -2215,29 +2254,5 @@
     "govt_pct": 0.0,
     "public_pct": 4.12,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 77.46,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2024,
-        "pct": 2.67
-      },
-      {
-        "year": 2025,
-        "pct": -24.23
-      },
-      {
-        "year": 2026,
-        "pct": -20.23
-      },
-      {
-        "year": 2027,
-        "pct": 0.72,
-        "ytd": true
-      }
-    ]
   }
 }

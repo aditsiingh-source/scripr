@@ -14,18 +14,17 @@
     "website": "https://www.piramalpharma.com",
     "employees": 7120,
     "business_summary": "Piramal Pharma Limited operates as a pharmaceutical company in the United States, Europe, Japan, India, and internationally. The company offers a portfolio of pharmaceutical products and services through global development and manufacturing facilities. It also operates contract development and manufacturing organization that provides services across the drug life cycle, including discovery, development, and commercial manufacturing; offers inhalation anesthetics, intrathecal therapy for spasticity management, injectable pain management drugs, and other generic and speciality products; and analgesics, skin care, vitamin and mineral supplement, kids' wellness, digestives, and women's health, as well as geriatric care. In addition, the company operates as a contract development and manufacturing organization, providing process development, scale-up, and GMP manufacturing services for vaccines and biologics. The company was incorporated in 2020 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:34.177007+00:00",
+    "fetched_at": "2027-01-02T11:52:06.241271+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 277.05,
     "previous_close": 270.42,
-    "market_cap_cr": 36739.6,
-    "enterprise_value_cr": 41782.43,
+    "market_cap_cr": 36739.17,
+    "enterprise_value_cr": 43713.77,
     "shares_outstanding_cr": 132.61,
     "fifty_two_week_high": 278.65,
     "fifty_two_week_low": 132.3,
@@ -33,20 +32,20 @@
     "pct_from_52w_low": 109.41,
     "beta": 0.22,
     "trailing_pe": null,
-    "forward_pe": 67.57,
+    "forward_pe": 67.42,
     "price_to_book": 4.75,
     "price_to_sales": 3.76,
-    "ev_to_ebitda": 37.81,
-    "ev_to_revenue": 4.27,
-    "dividend_yield_pct": 0.05,
+    "ev_to_ebitda": 39.56,
+    "ev_to_revenue": 4.47,
+    "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 14.86,
     "trailing_eps": -1.58,
-    "forward_eps": 4.1,
+    "forward_eps": 4.11,
     "book_value_per_share": 58.37,
     "analyst_target_mean": 275.18,
     "analyst_target_high": 330.0,
     "analyst_target_low": 245.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 11
   },
   "health": {
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": null,
         "operating_margin_pct": 3.25,
         "profit_margin_pct": -2.14,
-        "dividend_yield_pct": 0.05,
+        "dividend_yield_pct": 0.0,
         "payout_ratio_pct": 14.86,
         "is_financial": false,
         "positive_fcf": true,
@@ -159,19 +158,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.76,
-      "denominator": 73.74,
+      "current": 3.77,
+      "denominator": 73.54,
       "zone": "Expensive",
       "q10": 1.25,
       "q30": 1.87,
-      "q50": 2.26,
+      "q50": 2.27,
       "q70": 2.72,
       "q90": 3.14,
-      "price_at_q10": 92.17,
-      "price_at_q30": 137.89,
-      "price_at_q50": 166.65,
-      "price_at_q70": 200.57,
-      "price_at_q90": 231.54
+      "price_at_q10": 91.93,
+      "price_at_q30": 137.52,
+      "price_at_q50": 166.94,
+      "price_at_q70": 200.03,
+      "price_at_q90": 230.92
     },
     "series": [
       {
@@ -621,14 +620,14 @@
     ]
   },
   "dividends": {
-    "has_dividends": true,
-    "current_yield_pct": 0.05,
+    "has_dividends": false,
+    "current_yield_pct": 0.0,
     "payout_ratio_pct": 14.86,
-    "streak_years": 2,
+    "streak_years": 0,
     "cagr_3y_pct": null,
     "cagr_5y_pct": null,
     "latest_hike_pct": 27.3,
-    "status_label": "Consistent Payer",
+    "status_label": "No Recent Dividend",
     "annual_dps": [
       {
         "year": 2024,
@@ -646,31 +645,31 @@
     {
       "name": "Ms. Nandini Ajay Piramal",
       "title": "Executive Chairperson",
-      "age": 45,
+      "age": 46,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Vivek  Valsaraj",
       "title": "CFO & Executive Director",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Peter Daniel DeYoung",
       "title": "CEO of Piramal Global Pharma & Director",
-      "age": 47,
+      "age": 48,
       "total_pay_cr": null
     },
     {
       "name": "Vinay  Agarwal",
       "title": "Senior Vice President of Operations",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Viral  Gandhi",
       "title": "Chief Technology Officer",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     },
     {
@@ -839,7 +838,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": -0.75
+        "diluted_eps": -0.75,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -848,7 +855,15 @@
         "operating_income": -17.01,
         "ebitda": 250.09,
         "net_income": -136.19,
-        "diluted_eps": -1.03
+        "diluted_eps": -1.03,
+        "interest_expense": 89.24,
+        "tax_provision": 42.33,
+        "depreciation": 212.74,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -857,7 +872,15 @@
         "operating_income": 242.13,
         "ebitda": 520.14,
         "net_income": -8.82,
-        "diluted_eps": -0.07
+        "diluted_eps": -0.07,
+        "interest_expense": 82.99,
+        "tax_provision": 51.83,
+        "depreciation": 218.38,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -866,7 +889,15 @@
         "operating_income": -28.35,
         "ebitda": 304.17,
         "net_income": -69.39,
-        "diluted_eps": -0.52
+        "diluted_eps": -0.52,
+        "interest_expense": 88.08,
+        "tax_provision": 61.93,
+        "depreciation": 223.55,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -875,7 +906,15 @@
         "operating_income": 115.59,
         "ebitda": 402.41,
         "net_income": 5.58,
-        "diluted_eps": 0.04
+        "diluted_eps": 0.04,
+        "interest_expense": 87.63,
+        "tax_provision": 76.6,
+        "depreciation": 233.15,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.55
       }
     ]
   },
@@ -2692,7 +2731,7 @@
       "high": 278.65,
       "low": 257.01,
       "close": 277.05,
-      "volume": 14802022,
+      "volume": 14803502,
       "ma30w": 213.33,
       "ma50d": 245.71,
       "ma200d": 196.45,
@@ -2709,37 +2748,5 @@
     "govt_pct": 0.0,
     "public_pct": 36.72,
     "others_pct": 0.4
-  },
-  "annual_returns": {
-    "prev_year_close": 270.42,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2022,
-        "pct": -33.15
-      },
-      {
-        "year": 2023,
-        "pct": 24.01
-      },
-      {
-        "year": 2024,
-        "pct": 83.68
-      },
-      {
-        "year": 2025,
-        "pct": -29.92
-      },
-      {
-        "year": 2026,
-        "pct": 51.51
-      },
-      {
-        "year": 2027,
-        "pct": 2.45,
-        "ytd": true
-      }
-    ]
   }
 }

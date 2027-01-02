@@ -14,16 +14,17 @@
     "website": "https://www.gailonline.com",
     "employees": 5356,
     "business_summary": "GAIL (India) Limited operates as a natural gas processing and distribution company in India and internationally. It operates through Transmission Services, Natural Gas Marketing, Petrochemicals, LPG and Other Liquid Hydrocarbons, and Other segments. The company is involved in the transmission and marketing of natural gas through pipelines to the power, fertilizer, industrial, automotive, petrochemical, domestic, and commercial sectors; exploration and production activities; and marketing of compressed biogas, city gas, and biofuels. It also produces and markets liquefied petroleum gas (LPG), propane, pentane, naphtha, mixed fuel oil, ethylene, propylene, and polypropylene; and manufactures petrochemicals, such as high-density and linear low-density polyethylene. In addition, the company generates wind and solar power. GAIL (India) Limited was incorporated in 1984 and is based in New Delhi, India.",
-    "fetched_at": "2027-01-01T18:27:23.214119+00:00",
+    "fetched_at": "2027-01-02T11:43:44.531754+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 179.0,
     "previous_close": 182.26,
-    "market_cap_cr": 117694.29,
-    "enterprise_value_cr": 139195.54,
+    "market_cap_cr": 117693.93,
+    "enterprise_value_cr": 139434.71,
     "shares_outstanding_cr": 657.51,
     "fifty_two_week_high": 203.0,
     "fifty_two_week_low": 134.36,
@@ -34,9 +35,9 @@
     "forward_pe": 10.0,
     "price_to_book": 1.22,
     "price_to_sales": 0.74,
-    "ev_to_ebitda": 7.69,
-    "ev_to_revenue": 0.87,
-    "dividend_yield_pct": 5.85,
+    "ev_to_ebitda": 7.7,
+    "ev_to_revenue": 0.88,
+    "dividend_yield_pct": 5.87,
     "payout_ratio_pct": 28.65,
     "trailing_eps": 19.2,
     "forward_eps": 17.9,
@@ -48,7 +49,7 @@
     "analyst_count": 29
   },
   "health": {
-    "revenue_ttm_cr": 159086.63,
+    "revenue_ttm_cr": 159659.46,
     "revenue_growth_yoy_pct": -0.1,
     "earnings_growth_yoy_pct": -39.1,
     "gross_margin_pct": 18.95,
@@ -80,14 +81,14 @@
         "earnings_growth_yoy_pct": 139.3,
         "operating_margin_pct": 9.9,
         "profit_margin_pct": 7.94,
-        "dividend_yield_pct": 5.85,
+        "dividend_yield_pct": 3.07,
         "payout_ratio_pct": 28.65,
         "is_financial": false,
         "positive_fcf": true,
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~3.01% yield) with steady growth (-0.87%).",
+        "Mature dividend profile (~3.07% yield) with steady growth (-0.87%).",
         "Payout ratio sits near ~28.6% of earnings."
       ]
     },
@@ -129,7 +130,7 @@
     "pros": [
       "Positive trailing free cash flow (₹5,364 Cr).",
       "Low leverage (Debt/Equity 24.9%).",
-      "Meaningful dividend yield (5.85%).",
+      "Meaningful dividend yield (5.87%).",
       "Analyst consensus mean target implies +13.8% upside."
     ],
     "cons": [
@@ -175,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 0.74,
-      "denominator": 241.95,
+      "denominator": 241.98,
       "zone": "Fair",
       "q10": 0.39,
       "q30": 0.46,
       "q50": 0.69,
       "q70": 0.74,
       "q90": 0.84,
-      "price_at_q10": 94.36,
-      "price_at_q30": 111.3,
-      "price_at_q50": 166.95,
-      "price_at_q70": 179.05,
-      "price_at_q90": 203.24
+      "price_at_q10": 94.37,
+      "price_at_q30": 111.31,
+      "price_at_q50": 166.97,
+      "price_at_q70": 179.07,
+      "price_at_q90": 203.26
     },
     "series": [
       {
@@ -717,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 5.85,
+    "current_yield_pct": 5.87,
     "payout_ratio_pct": 28.65,
     "streak_years": 10,
     "cagr_3y_pct": 37.9,
@@ -781,25 +782,25 @@
     {
       "name": "Mr. Deepak  Gupta",
       "title": "Chairman, MD & Director of Projects",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 1.15
     },
     {
       "name": "Mr. Sanjay  Kumar",
       "title": "Director of Marketing & Executive Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 1.18
     },
     {
       "name": "Mr. Ayush  Gupta",
       "title": "Director of Human Resources & Additional Director",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": 1.18
     },
     {
       "name": "Mr. Rajeev Kumar Singhal",
       "title": "Director of Business Development & Executive Director",
-      "age": 62,
+      "age": 63,
       "total_pay_cr": 1.12
     },
     {
@@ -974,7 +975,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 3.0
+        "diluted_eps": 3.0,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -983,7 +992,15 @@
         "operating_income": 1735.08,
         "ebitda": 3610.36,
         "net_income": 1756.17,
-        "diluted_eps": 2.67
+        "diluted_eps": 2.67,
+        "interest_expense": 253.78,
+        "tax_provision": 435.51,
+        "depreciation": 1191.94,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 27.04
       },
       {
         "period": "2026-03-31",
@@ -992,7 +1009,15 @@
         "operating_income": 979.83,
         "ebitda": 2703.0,
         "net_income": 1484.72,
-        "diluted_eps": 2.26
+        "diluted_eps": 2.26,
+        "interest_expense": 263.07,
+        "tax_provision": 484.91,
+        "depreciation": 473.56,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 3.26
       },
       {
         "period": "2026-06-30",
@@ -1001,7 +1026,15 @@
         "operating_income": 6111.33,
         "ebitda": 7573.05,
         "net_income": 4665.36,
-        "diluted_eps": 7.1
+        "diluted_eps": 7.1,
+        "interest_expense": 318.96,
+        "tax_provision": 1596.57,
+        "depreciation": 986.53,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -5.63
       },
       {
         "period": "2026-09-30",
@@ -1010,7 +1043,15 @@
         "operating_income": 5978.85,
         "ebitda": 7436.09,
         "net_income": 4719.66,
-        "diluted_eps": 7.18
+        "diluted_eps": 7.18,
+        "interest_expense": 323.11,
+        "tax_provision": 1376.53,
+        "depreciation": 1012.7,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -4.09
       }
     ]
   },
@@ -2827,7 +2868,7 @@
       "high": 183.75,
       "low": 177.05,
       "close": 179.0,
-      "volume": 23126545,
+      "volume": 23133687,
       "ma30w": 176.81,
       "ma50d": 184.64,
       "ma200d": 171.11,
@@ -2844,53 +2885,5 @@
     "govt_pct": 7.6,
     "public_pct": 6.07,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 182.26,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -3.86
-      },
-      {
-        "year": 2019,
-        "pct": -26.93
-      },
-      {
-        "year": 2020,
-        "pct": 3.83
-      },
-      {
-        "year": 2021,
-        "pct": 11.83
-      },
-      {
-        "year": 2022,
-        "pct": 16.12
-      },
-      {
-        "year": 2023,
-        "pct": 75.15
-      },
-      {
-        "year": 2024,
-        "pct": 21.57
-      },
-      {
-        "year": 2025,
-        "pct": -4.2
-      },
-      {
-        "year": 2026,
-        "pct": 10.43
-      },
-      {
-        "year": 2027,
-        "pct": -1.79,
-        "ytd": true
-      }
-    ]
   }
 }

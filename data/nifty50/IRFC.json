@@ -14,18 +14,17 @@
     "website": "https://irfc.co.in",
     "employees": 59,
     "business_summary": "Indian Railway Finance Corporation Limited engages in leasing of rolling stock and railway infrastructure assets in India. The company also engages in lending business to other entities under the Ministry of Railways; and borrowing funds from commercial markets, financial markets to finance the acquisition/creation of assets that are leased out to the Indian Railways. Indian Railway Finance Corporation Limited was incorporated in 1986 and is based in New Delhi, India.",
-    "fetched_at": "2027-01-01T18:27:23.479361+00:00",
+    "fetched_at": "2027-01-02T11:43:57.240161+00:00",
     "universe": "NIFTYNEXT50",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 75.0,
     "previous_close": 74.7,
-    "market_cap_cr": 98013.75,
-    "enterprise_value_cr": 499023.09,
+    "market_cap_cr": 98013.79,
+    "enterprise_value_cr": 496359.55,
     "shares_outstanding_cr": 1306.85,
     "fifty_two_week_high": 137.17,
     "fifty_two_week_low": 73.05,
@@ -37,8 +36,8 @@
     "price_to_book": 1.62,
     "price_to_sales": 3.25,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 16.57,
-    "dividend_yield_pct": 2.94,
+    "ev_to_revenue": 65.35,
+    "dividend_yield_pct": 2.93,
     "payout_ratio_pct": 37.23,
     "trailing_eps": 5.64,
     "forward_eps": 7.3,
@@ -82,14 +81,14 @@
         "earnings_growth_yoy_pct": 10.3,
         "operating_margin_pct": 97.06,
         "profit_margin_pct": 97.06,
-        "dividend_yield_pct": 2.94,
+        "dividend_yield_pct": 2.93,
         "payout_ratio_pct": 37.23,
         "is_financial": true,
         "positive_fcf": null,
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~2.87% yield) with steady growth (4.77%).",
+        "Mature dividend profile (~2.93% yield) with steady growth (4.77%).",
         "Payout ratio sits near ~37.2% of earnings."
       ]
     },
@@ -130,7 +129,7 @@
   "pros_and_cons": {
     "pros": [
       "High net profitability (97.1% TTM net margin).",
-      "Meaningful dividend yield (2.94%)."
+      "Meaningful dividend yield (2.93%)."
     ],
     "cons": [
       "Sluggish revenue growth (+0.5% YoY).",
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.25,
-      "denominator": 23.05,
+      "current": 12.93,
+      "denominator": 5.8,
       "zone": "Fair",
-      "q10": 0.95,
-      "q30": 1.5,
-      "q50": 4.01,
-      "q70": 5.43,
-      "q90": 6.81,
-      "price_at_q10": 21.9,
-      "price_at_q30": 34.58,
-      "price_at_q50": 92.44,
-      "price_at_q70": 125.17,
-      "price_at_q90": 156.98
+      "q10": 3.78,
+      "q30": 5.95,
+      "q50": 15.94,
+      "q70": 21.57,
+      "q90": 27.07,
+      "price_at_q10": 21.92,
+      "price_at_q30": 34.51,
+      "price_at_q50": 92.45,
+      "price_at_q70": 125.11,
+      "price_at_q90": 157.01
     },
     "series": [
       {
@@ -719,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 2.94,
+    "current_yield_pct": 2.93,
     "payout_ratio_pct": 37.23,
     "streak_years": 6,
     "cagr_3y_pct": 13.6,
@@ -763,13 +762,13 @@
     {
       "name": "Mr. Manoj Kumar Dubey",
       "title": "MD, CEO & Chairman",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 1.27
     },
     {
       "name": "Mr. Vijay Babulal Shirode",
       "title": "Joint GM of Law, Compliance Officer & Company Secretary",
-      "age": 45,
+      "age": 46,
       "total_pay_cr": 0.39
     },
     {
@@ -964,7 +963,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 1.36
+        "diluted_eps": 1.36,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -973,7 +980,15 @@
         "operating_income": 1803.23,
         "ebitda": 1864.2,
         "net_income": 1802.19,
-        "diluted_eps": 1.38
+        "diluted_eps": 1.38,
+        "interest_expense": null,
+        "tax_provision": 0.0,
+        "depreciation": 1.83,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -982,7 +997,15 @@
         "operating_income": 1746.15,
         "ebitda": 1802.86,
         "net_income": 1684.31,
-        "diluted_eps": 1.29
+        "diluted_eps": 1.29,
+        "interest_expense": null,
+        "tax_provision": 0.0,
+        "depreciation": 1.94,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -991,7 +1014,15 @@
         "operating_income": 1795.89,
         "ebitda": 1795.95,
         "net_income": 1927.21,
-        "diluted_eps": 1.47
+        "diluted_eps": 1.47,
+        "interest_expense": null,
+        "tax_provision": 0.0,
+        "depreciation": 1.15,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1000,7 +1031,15 @@
         "operating_income": 1899.99,
         "ebitda": 1901.62,
         "net_income": 1958.48,
-        "diluted_eps": 1.5
+        "diluted_eps": 1.5,
+        "interest_expense": null,
+        "tax_provision": 0.0,
+        "depreciation": 2.07,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2817,7 +2856,7 @@
       "high": 77.8,
       "low": 73.83,
       "close": 75.0,
-      "volume": 58582954,
+      "volume": 58584297,
       "ma30w": 83.44,
       "ma50d": 78.88,
       "ma200d": 88.14,
@@ -2834,41 +2873,5 @@
     "govt_pct": 0.0,
     "public_pct": 11.99,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 74.7,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2021,
-        "pct": -1.02
-      },
-      {
-        "year": 2022,
-        "pct": 50.97
-      },
-      {
-        "year": 2023,
-        "pct": 211.21
-      },
-      {
-        "year": 2024,
-        "pct": 56.16
-      },
-      {
-        "year": 2025,
-        "pct": -15.17
-      },
-      {
-        "year": 2026,
-        "pct": -40.35
-      },
-      {
-        "year": 2027,
-        "pct": 0.4,
-        "ytd": true
-      }
-    ]
   }
 }

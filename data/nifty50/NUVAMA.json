@@ -14,18 +14,17 @@
     "website": "https://www.nuvama.com",
     "employees": 3435,
     "business_summary": "Nuvama Wealth Management Limited engages in wealth management, asset management and services, and capital markets businesses in India and internationally. It operates through wealth management, asset management, and capital markets segments. The company offers financial products, investment advisory, lending against securities and securities broking services; investment management services for alternative investment funds; and portfolio management services. It is also involved in the institutional broking and merchant banking businesses, as well as provision of advisory and clearing services. The company was formerly known as Edelweiss Securities Limited and changed its name to Nuvama Wealth Management Limited in August 2022. Nuvama Wealth Management Limited was incorporated in 1993 and is based in Mumbai, India. Nuvama Wealth Management Limited operates as a subsidiary of PAGAC Ecstasy Pte. Ltd.",
-    "fetched_at": "2027-01-01T18:27:33.380976+00:00",
+    "fetched_at": "2027-01-02T11:51:29.897262+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1794.8,
     "previous_close": 1787.3,
-    "market_cap_cr": 33132.01,
-    "enterprise_value_cr": 20960.19,
+    "market_cap_cr": 33125.83,
+    "enterprise_value_cr": 21807.99,
     "shares_outstanding_cr": 18.46,
     "fifty_two_week_high": 2066.0,
     "fifty_two_week_low": 1096.9,
@@ -33,21 +32,21 @@
     "pct_from_52w_low": 63.62,
     "beta": 0.35,
     "trailing_pe": 29.54,
-    "forward_pe": 21.37,
+    "forward_pe": 21.5,
     "price_to_book": 7.23,
     "price_to_sales": 6.48,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 4.1,
+    "ev_to_revenue": 5.34,
     "dividend_yield_pct": 0.78,
     "payout_ratio_pct": 46.01,
     "trailing_eps": 60.76,
-    "forward_eps": 84.0,
+    "forward_eps": 83.5,
     "book_value_per_share": 248.09,
-    "analyst_target_mean": 2068.33,
+    "analyst_target_mean": 2085.5,
     "analyst_target_high": 2250.0,
     "analyst_target_low": 1800.0,
     "analyst_recommendation": "buy",
-    "analyst_count": 9
+    "analyst_count": 10
   },
   "health": {
     "revenue_ttm_cr": 5115.61,
@@ -132,7 +131,7 @@
       "Strong return on equity (ROE 27.1%).",
       "Healthy top-line momentum (+11.4% YoY total income growth).",
       "High net profitability (27.7% TTM net margin).",
-      "Analyst consensus mean target implies +15.2% upside."
+      "Analyst consensus mean target implies +16.2% upside."
     ],
     "cons": [
       "Elevated bank/financial valuation (7.23x P/B).",
@@ -177,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 6.48,
-      "denominator": 277.12,
+      "current": 8.0,
+      "denominator": 224.25,
       "zone": "Expensive",
-      "q10": 2.62,
-      "q30": 4.08,
-      "q50": 4.8,
-      "q70": 5.18,
-      "q90": 6.31,
-      "price_at_q10": 726.05,
-      "price_at_q30": 1130.64,
-      "price_at_q50": 1330.17,
-      "price_at_q70": 1435.47,
-      "price_at_q90": 1748.62
+      "q10": 3.24,
+      "q30": 5.04,
+      "q50": 5.94,
+      "q70": 6.4,
+      "q90": 7.8,
+      "price_at_q10": 726.57,
+      "price_at_q30": 1130.22,
+      "price_at_q50": 1332.05,
+      "price_at_q70": 1435.2,
+      "price_at_q90": 1749.15
     },
     "series": [
       {
@@ -569,13 +568,13 @@
     {
       "name": "Mr. Ashish  Kehair",
       "title": "MD, CEO & Director",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": 11.22
     },
     {
       "name": "Mr. Shiv  Sehgal",
       "title": "Executive Director",
-      "age": 46,
+      "age": 47,
       "total_pay_cr": 9.32
     },
     {
@@ -762,7 +761,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 13.63
+        "diluted_eps": 13.63,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -771,7 +778,15 @@
         "operating_income": 25.14,
         "ebitda": 526.7,
         "net_income": 253.8,
-        "diluted_eps": 13.62
+        "diluted_eps": 13.62,
+        "interest_expense": 242.4,
+        "tax_provision": 86.36,
+        "depreciation": 26.64,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.18
       },
       {
         "period": "2026-03-31",
@@ -780,7 +795,15 @@
         "operating_income": -20.06,
         "ebitda": 592.86,
         "net_income": 269.15,
-        "diluted_eps": 14.4
+        "diluted_eps": 14.4,
+        "interest_expense": 257.62,
+        "tax_provision": 86.25,
+        "depreciation": 36.21,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.36
       },
       {
         "period": "2026-06-30",
@@ -789,7 +812,15 @@
         "operating_income": -102.44,
         "ebitda": 558.84,
         "net_income": 305.79,
-        "diluted_eps": 16.34
+        "diluted_eps": 16.34,
+        "interest_expense": 294.97,
+        "tax_provision": 104.88,
+        "depreciation": 26.92,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.15
       },
       {
         "period": "2026-09-30",
@@ -798,7 +829,15 @@
         "operating_income": -45.15,
         "ebitda": 639.2,
         "net_income": 303.52,
-        "diluted_eps": 16.25
+        "diluted_eps": 16.25,
+        "interest_expense": 294.79,
+        "tax_provision": 106.83,
+        "depreciation": 27.76,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.04
       }
     ]
   },
@@ -2632,33 +2671,5 @@
     "govt_pct": 0.0,
     "public_pct": 18.26,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1787.3,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2023,
-        "pct": 48.95
-      },
-      {
-        "year": 2024,
-        "pct": 99.81
-      },
-      {
-        "year": 2025,
-        "pct": 6.69
-      },
-      {
-        "year": 2026,
-        "pct": 22.9
-      },
-      {
-        "year": 2027,
-        "pct": 0.42,
-        "ytd": true
-      }
-    ]
   }
 }

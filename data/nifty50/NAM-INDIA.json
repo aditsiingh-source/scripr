@@ -14,19 +14,18 @@
     "website": null,
     "employees": 1142,
     "business_summary": "Nippon Life Asset Management Limited is a publicly owned investment manager. The firm launches and manages equity and fixed income mutual funds for its clients. It also manages exchange traded funds for its clients. The firm invests in the public equity, fixed income and commodity markets. Nippon Life Asset Management Limited was previously known as Reliance Nippon Life Asset Management Limited. Nippon Life Asset Management Limited was founded on February 24, 1995 and is based in Mumbai, India. Nippon Life India Asset Management Limited operates as a subsidiary of Nippon Life Insurance Company.",
-    "fetched_at": "2027-01-01T18:27:33.349714+00:00",
+    "fetched_at": "2027-01-02T11:51:28.463919+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 983.0,
     "previous_close": 981.2,
-    "market_cap_cr": 62941.49,
-    "enterprise_value_cr": 61953.25,
-    "shares_outstanding_cr": 64.03,
+    "market_cap_cr": 62985.97,
+    "enterprise_value_cr": 62657.01,
+    "shares_outstanding_cr": 64.08,
     "fifty_two_week_high": 1269.5,
     "fifty_two_week_low": 795.8,
     "pct_from_52w_high": -22.57,
@@ -35,10 +34,10 @@
     "trailing_pe": 39.54,
     "forward_pe": 30.32,
     "price_to_book": 13.18,
-    "price_to_sales": 20.93,
-    "ev_to_ebitda": 27.74,
-    "ev_to_revenue": 20.61,
-    "dividend_yield_pct": 2.23,
+    "price_to_sales": 20.95,
+    "ev_to_ebitda": 28.06,
+    "ev_to_revenue": 19.33,
+    "dividend_yield_pct": 2.24,
     "payout_ratio_pct": 86.38,
     "trailing_eps": 24.86,
     "forward_eps": 32.42,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": -6.4,
         "operating_margin_pct": 68.13,
         "profit_margin_pct": 49.87,
-        "dividend_yield_pct": 2.23,
+        "dividend_yield_pct": 2.24,
         "payout_ratio_pct": 86.38,
         "is_financial": true,
         "positive_fcf": null,
@@ -133,7 +132,7 @@
       "Healthy top-line momentum (+21.4% YoY total income growth).",
       "Strong earnings growth (+18.9% YoY).",
       "High net profitability (49.9% TTM net margin).",
-      "Meaningful dividend yield (2.23%)."
+      "Meaningful dividend yield (2.24%)."
     ],
     "cons": [
       "Elevated bank/financial valuation (13.18x P/B).",
@@ -178,19 +177,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 20.93,
-      "denominator": 46.96,
+      "current": 19.37,
+      "denominator": 50.75,
       "zone": "Rich",
-      "q10": 5.39,
-      "q30": 7.05,
-      "q50": 12.35,
-      "q70": 16.82,
-      "q90": 22.28,
-      "price_at_q10": 253.1,
-      "price_at_q30": 331.04,
-      "price_at_q50": 579.91,
-      "price_at_q70": 789.81,
-      "price_at_q90": 1046.19
+      "q10": 4.99,
+      "q30": 6.52,
+      "q50": 11.43,
+      "q70": 15.56,
+      "q90": 20.61,
+      "price_at_q10": 253.24,
+      "price_at_q30": 330.89,
+      "price_at_q50": 580.07,
+      "price_at_q70": 789.67,
+      "price_at_q90": 1045.96
     },
     "series": [
       {
@@ -721,7 +720,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 2.23,
+    "current_yield_pct": 2.24,
     "payout_ratio_pct": 86.38,
     "streak_years": 9,
     "cagr_3y_pct": 19.2,
@@ -780,13 +779,13 @@
     {
       "name": "Mr. Sundeep  Sikka M.B.A.",
       "title": "MD, CEO & Executive Nominee Director",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": 63.44
     },
     {
       "name": "Mr. Sailesh Raj Bhan CFA",
       "title": "President & Chief Investment Officer of Equity Investments",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     },
     {
@@ -804,7 +803,7 @@
     {
       "name": "Mr. Milind S. Nesarikar",
       "title": "Chief Officer of Operations & Customer Service",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": null
     },
     {
@@ -822,7 +821,7 @@
     {
       "name": "Mr. Muneesh  Sud",
       "title": "General Counsel & Chief of Compliance",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": null
     }
   ],
@@ -973,7 +972,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 5.32
+        "diluted_eps": 5.32,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -982,7 +989,15 @@
         "operating_income": 459.27,
         "ebitda": 545.39,
         "net_income": 403.9,
-        "diluted_eps": 6.22
+        "diluted_eps": 6.22,
+        "interest_expense": 1.77,
+        "tax_provision": 129.05,
+        "depreciation": 10.85,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -991,7 +1006,15 @@
         "operating_income": 494.95,
         "ebitda": 473.59,
         "net_income": 384.72,
-        "diluted_eps": 5.93
+        "diluted_eps": 5.93,
+        "interest_expense": 1.63,
+        "tax_provision": 75.31,
+        "depreciation": 12.17,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -1000,7 +1023,15 @@
         "operating_income": 495.85,
         "ebitda": 678.02,
         "net_income": 503.7,
-        "diluted_eps": 7.75
+        "diluted_eps": 7.75,
+        "interest_expense": 1.57,
+        "tax_provision": 161.4,
+        "depreciation": 11.96,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -1009,7 +1040,15 @@
         "operating_income": 525.06,
         "ebitda": 560.61,
         "net_income": 324.37,
-        "diluted_eps": 4.98
+        "diluted_eps": 4.98,
+        "interest_expense": 1.64,
+        "tax_provision": 125.64,
+        "depreciation": 12.41,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2826,7 +2865,7 @@
       "high": 999.0,
       "low": 955.0,
       "close": 983.0,
-      "volume": 4830549,
+      "volume": 4830550,
       "ma30w": 1097.91,
       "ma50d": 1004.62,
       "ma200d": 1067.88,
@@ -2843,53 +2882,5 @@
     "govt_pct": 0.0,
     "public_pct": 5.68,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 981.2,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -47.32
-      },
-      {
-        "year": 2019,
-        "pct": 137.77
-      },
-      {
-        "year": 2020,
-        "pct": -13.27
-      },
-      {
-        "year": 2021,
-        "pct": 19.82
-      },
-      {
-        "year": 2022,
-        "pct": -26.11
-      },
-      {
-        "year": 2023,
-        "pct": 87.68
-      },
-      {
-        "year": 2024,
-        "pct": 74.11
-      },
-      {
-        "year": 2025,
-        "pct": 20.39
-      },
-      {
-        "year": 2026,
-        "pct": 12.29
-      },
-      {
-        "year": 2027,
-        "pct": 0.18,
-        "ytd": true
-      }
-    ]
   }
 }

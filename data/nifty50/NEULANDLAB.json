@@ -14,18 +14,17 @@
     "website": "https://www.neulandlabs.com",
     "employees": 2183,
     "business_summary": "Neuland Laboratories Limited engages in the manufacture and sale of active pharmaceutical ingredients (APIs) in India, Europe, the United States, and internationally. It also provides custom manufacturing solutions, generic drug substances, as well as peptide APIs and synthesis services. The company serves generic companies, regional and domestic pharmaceutical manufacturers, distributors, and other pharmaceutical and biotechnology companies. Neuland Laboratories Limited was incorporated in 1984 and is headquartered in Hyderabad, India.",
-    "fetched_at": "2027-01-01T18:27:33.316412+00:00",
+    "fetched_at": "2027-01-02T11:51:26.938479+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 23305.0,
     "previous_close": 23050.0,
-    "market_cap_cr": 29830.4,
-    "enterprise_value_cr": 29722.27,
+    "market_cap_cr": 29900.06,
+    "enterprise_value_cr": 29790.49,
     "shares_outstanding_cr": 1.28,
     "fifty_two_week_high": 24225.0,
     "fifty_two_week_low": 11500.0,
@@ -35,12 +34,12 @@
     "trailing_pe": 66.07,
     "forward_pe": 49.31,
     "price_to_book": 14.73,
-    "price_to_sales": 12.93,
-    "ev_to_ebitda": 42.59,
-    "ev_to_revenue": 12.88,
-    "dividend_yield_pct": 0.14,
+    "price_to_sales": 12.96,
+    "ev_to_ebitda": 42.69,
+    "ev_to_revenue": 12.91,
+    "dividend_yield_pct": 0.15,
     "payout_ratio_pct": 9.64,
-    "trailing_eps": 352.71,
+    "trailing_eps": 352.72,
     "forward_eps": 472.65,
     "book_value_per_share": 1582.09,
     "analyst_target_mean": 25106.25,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": -46.7,
         "operating_margin_pct": 26.26,
         "profit_margin_pct": 19.61,
-        "dividend_yield_pct": 0.14,
+        "dividend_yield_pct": 0.15,
         "payout_ratio_pct": 9.64,
         "is_financial": false,
         "positive_fcf": true,
@@ -145,18 +144,18 @@
     "pe": {
       "label": "Trailing P/E",
       "current": 66.07,
-      "denominator": 352.71,
+      "denominator": 352.72,
       "zone": "Expensive",
       "q10": 3.7,
       "q30": 8.41,
       "q50": 22.05,
       "q70": 38.85,
       "q90": 52.26,
-      "price_at_q10": 1305.03,
-      "price_at_q30": 2966.29,
-      "price_at_q50": 7777.26,
-      "price_at_q70": 13702.78,
-      "price_at_q90": 18432.62
+      "price_at_q10": 1305.06,
+      "price_at_q30": 2966.38,
+      "price_at_q50": 7777.48,
+      "price_at_q70": 13703.17,
+      "price_at_q90": 18433.15
     },
     "pb": {
       "label": "Price / Book",
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 12.93,
-      "denominator": 1802.5,
+      "current": 12.96,
+      "denominator": 1798.35,
       "zone": "Expensive",
-      "q10": 0.72,
+      "q10": 0.73,
       "q30": 1.65,
-      "q50": 4.31,
-      "q70": 7.6,
-      "q90": 10.23,
-      "price_at_q10": 1297.8,
-      "price_at_q30": 2974.12,
-      "price_at_q50": 7768.77,
-      "price_at_q70": 13699.0,
-      "price_at_q90": 18439.57
+      "q50": 4.32,
+      "q70": 7.62,
+      "q90": 10.25,
+      "price_at_q10": 1312.8,
+      "price_at_q30": 2967.28,
+      "price_at_q50": 7768.87,
+      "price_at_q70": 13703.43,
+      "price_at_q90": 18433.09
     },
     "series": [
       {
@@ -719,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.14,
+    "current_yield_pct": 0.15,
     "payout_ratio_pct": 9.64,
     "streak_years": 8,
     "cagr_3y_pct": 50.4,
@@ -783,19 +782,19 @@
     {
       "name": "Dr. Davuluri Rama Mohan Rao",
       "title": "Executive Chairman & Chief Promoter and Member of Scientific Advisory Board",
-      "age": 81,
+      "age": 82,
       "total_pay_cr": 14.67
     },
     {
       "name": "Mr. Davuluri Saharsh Rao",
       "title": "CEO & MD",
-      "age": 46,
+      "age": 47,
       "total_pay_cr": 13.8
     },
     {
       "name": "Mr. Davuluri Sucheth Rao",
       "title": "Executive Vice Chairman",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": 13.8
     },
     {
@@ -976,7 +975,15 @@
         "operating_income": 133.0,
         "ebitda": 157.35,
         "net_income": 96.85,
-        "diluted_eps": 75.49
+        "diluted_eps": 75.49,
+        "interest_expense": 5.37,
+        "tax_provision": 32.58,
+        "depreciation": 22.54,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -985,7 +992,15 @@
         "operating_income": 53.21,
         "ebitda": 85.19,
         "net_income": 40.57,
-        "diluted_eps": 31.62
+        "diluted_eps": 31.62,
+        "interest_expense": 6.79,
+        "tax_provision": 13.9,
+        "depreciation": 23.92,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1009,15 @@
         "operating_income": 282.24,
         "ebitda": 319.79,
         "net_income": 212.67,
-        "diluted_eps": 165.76
+        "diluted_eps": 165.76,
+        "interest_expense": 7.21,
+        "tax_provision": 74.82,
+        "depreciation": 25.09,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1026,15 @@
         "operating_income": 196.33,
         "ebitda": 231.38,
         "net_income": 147.67,
-        "diluted_eps": 115.1
+        "diluted_eps": 115.1,
+        "interest_expense": 6.97,
+        "tax_provision": 50.17,
+        "depreciation": 26.56,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1043,15 @@
         "operating_income": 68.79,
         "ebitda": 105.06,
         "net_income": 51.62,
-        "diluted_eps": 40.24
+        "diluted_eps": 40.24,
+        "interest_expense": 7.31,
+        "tax_provision": 17.35,
+        "depreciation": 28.77,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2829,7 +2868,7 @@
       "high": 23760.0,
       "low": 22775.0,
       "close": 23305.0,
-      "volume": 140668,
+      "volume": 140673,
       "ma30w": 20931.1,
       "ma50d": 21329.84,
       "ma200d": 19149.54,
@@ -2846,53 +2885,5 @@
     "govt_pct": 0.0,
     "public_pct": 29.55,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 23050.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -45.73
-      },
-      {
-        "year": 2019,
-        "pct": -10.97
-      },
-      {
-        "year": 2020,
-        "pct": 154.82
-      },
-      {
-        "year": 2021,
-        "pct": 41.92
-      },
-      {
-        "year": 2022,
-        "pct": 8.35
-      },
-      {
-        "year": 2023,
-        "pct": 218.53
-      },
-      {
-        "year": 2024,
-        "pct": 160.76
-      },
-      {
-        "year": 2025,
-        "pct": 10.99
-      },
-      {
-        "year": 2026,
-        "pct": 51.17
-      },
-      {
-        "year": 2027,
-        "pct": 1.11,
-        "ytd": true
-      }
-    ]
   }
 }

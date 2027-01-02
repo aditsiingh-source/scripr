@@ -14,18 +14,17 @@
     "website": "https://www.newindia.co.in",
     "employees": 10403,
     "business_summary": "The New India Assurance Company Limited, together with its subsidiaries, engages in the general insurance industry in India and internationally. The company offers motor, health, travel, rural, credit, engineering, aviation, personal accident, liability, marine hull, fire, marine cargo, and miscellaneous insurances, as well as rural micro products, such as cattle, sheep, goat, pig, and agriculture pumpset Sukshma Bima policies. It also provides reinsurance, bancassurance, state insurance plan, and parametric insurances. The New India Assurance Company Limited was incorporated in 1919 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:36.242813+00:00",
+    "fetched_at": "2027-01-02T11:53:39.678171+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 134.88,
     "previous_close": 132.19,
-    "market_cap_cr": 22228.22,
-    "enterprise_value_cr": 6022.86,
+    "market_cap_cr": 22228.23,
+    "enterprise_value_cr": 5762.47,
     "shares_outstanding_cr": 164.8,
     "fifty_two_week_high": 242.6,
     "fifty_two_week_low": 116.97,
@@ -36,11 +35,11 @@
     "forward_pe": 6.97,
     "price_to_book": 0.53,
     "price_to_sales": 0.44,
-    "ev_to_ebitda": -5.71,
-    "ev_to_revenue": 0.12,
-    "dividend_yield_pct": 1.12,
+    "ev_to_ebitda": -5.47,
+    "ev_to_revenue": 0.11,
+    "dividend_yield_pct": 1.11,
     "payout_ratio_pct": 38.46,
-    "trailing_eps": -3.24,
+    "trailing_eps": -3.34,
     "forward_eps": 19.34,
     "book_value_per_share": 253.78,
     "analyst_target_mean": 166.0,
@@ -82,14 +81,14 @@
         "earnings_growth_yoy_pct": null,
         "operating_margin_pct": -2.17,
         "profit_margin_pct": -1.03,
-        "dividend_yield_pct": 1.12,
+        "dividend_yield_pct": 1.11,
         "payout_ratio_pct": 38.46,
         "is_financial": true,
         "positive_fcf": null,
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~1.10% yield) with steady growth (6.88%).",
+        "Mature dividend profile (~1.11% yield) with steady growth (6.88%).",
         "Payout ratio sits near ~38.5% of earnings."
       ]
     },
@@ -162,19 +161,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 0.44,
-      "denominator": 304.21,
+      "current": 0.43,
+      "denominator": 315.62,
       "zone": "Fair",
-      "q10": 0.33,
-      "q30": 0.42,
-      "q50": 0.52,
-      "q70": 0.61,
-      "q90": 0.77,
-      "price_at_q10": 100.39,
-      "price_at_q30": 127.77,
-      "price_at_q50": 158.19,
-      "price_at_q70": 185.57,
-      "price_at_q90": 234.24
+      "q10": 0.32,
+      "q30": 0.41,
+      "q50": 0.5,
+      "q70": 0.59,
+      "q90": 0.74,
+      "price_at_q10": 101.0,
+      "price_at_q30": 129.4,
+      "price_at_q50": 157.81,
+      "price_at_q70": 186.22,
+      "price_at_q90": 233.56
     },
     "series": [
       {
@@ -705,7 +704,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.12,
+    "current_yield_pct": 1.11,
     "payout_ratio_pct": 38.46,
     "streak_years": 5,
     "cagr_3y_pct": -8.1,
@@ -754,25 +753,25 @@
     {
       "name": "Mr. James  Day",
       "title": "Chief Underwriter - Treaty",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": null
     },
     {
       "name": "Mr. David  Griffiths",
       "title": "CEO of London",
-      "age": 36,
+      "age": 37,
       "total_pay_cr": null
     },
     {
       "name": "Mr. James  Baker",
       "title": "Chief Underwriter of Facultative",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Sugumar  Appusamy",
       "title": "Chief Executive Officer - London",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": null
     },
     {
@@ -796,7 +795,7 @@
     {
       "name": "Mr. Elankumaran  Ramasamy",
       "title": "Chief Operating Officer",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": null
     }
   ],
@@ -947,7 +946,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 54.06,
-        "diluted_eps": 0.33
+        "diluted_eps": 0.33,
+        "interest_expense": null,
+        "tax_provision": 3.25,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.24
       },
       {
         "period": "2025-12-31",
@@ -956,7 +963,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 379.95,
-        "diluted_eps": 2.31
+        "diluted_eps": 2.31,
+        "interest_expense": null,
+        "tax_provision": -4.69,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.05
       },
       {
         "period": "2026-03-31",
@@ -965,7 +980,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 577.92,
-        "diluted_eps": 3.51
+        "diluted_eps": 3.51,
+        "interest_expense": null,
+        "tax_provision": -118.03,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.92
       },
       {
         "period": "2026-06-30",
@@ -974,7 +997,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": -242.65,
-        "diluted_eps": -1.47
+        "diluted_eps": -1.47,
+        "interest_expense": null,
+        "tax_provision": 65.25,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -3.5
       },
       {
         "period": "2026-09-30",
@@ -983,7 +1014,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": -1250.75,
-        "diluted_eps": -7.59
+        "diluted_eps": -7.59,
+        "interest_expense": null,
+        "tax_provision": 54.08,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.7
       }
     ]
   },
@@ -2800,7 +2839,7 @@
       "high": 137.0,
       "low": 129.0,
       "close": 134.88,
-      "volume": 1471683,
+      "volume": 1471797,
       "ma30w": 169.83,
       "ma50d": 149.69,
       "ma200d": 164.25,
@@ -2817,53 +2856,5 @@
     "govt_pct": 0.0,
     "public_pct": 2.44,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 132.19,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -39.23
-      },
-      {
-        "year": 2019,
-        "pct": -18.16
-      },
-      {
-        "year": 2020,
-        "pct": -11.2
-      },
-      {
-        "year": 2021,
-        "pct": 8.51
-      },
-      {
-        "year": 2022,
-        "pct": -10.03
-      },
-      {
-        "year": 2023,
-        "pct": 69.71
-      },
-      {
-        "year": 2024,
-        "pct": -1.94
-      },
-      {
-        "year": 2025,
-        "pct": -22.57
-      },
-      {
-        "year": 2026,
-        "pct": -15.13
-      },
-      {
-        "year": 2027,
-        "pct": 2.03,
-        "ytd": true
-      }
-    ]
   }
 }

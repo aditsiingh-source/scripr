@@ -14,31 +14,30 @@
     "website": null,
     "employees": null,
     "business_summary": null,
-    "fetched_at": "2027-01-01T18:27:26.525082+00:00",
+    "fetched_at": "2027-01-02T11:46:19.815844+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2026-12-31"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
-    "current_price": 320.93,
-    "previous_close": 318.3,
-    "market_cap_cr": 26633.98,
+    "current_price": 263.49,
+    "previous_close": null,
+    "market_cap_cr": 21866.53,
     "enterprise_value_cr": null,
     "shares_outstanding_cr": 82.99,
     "fifty_two_week_high": 375.69,
     "fifty_two_week_low": 300.0,
-    "pct_from_52w_high": -14.58,
-    "pct_from_52w_low": 6.98,
+    "pct_from_52w_high": -14.84,
+    "pct_from_52w_low": 6.64,
     "beta": null,
     "trailing_pe": 32.65,
-    "forward_pe": 22.77,
-    "price_to_book": 1.36,
-    "price_to_sales": 7.34,
+    "forward_pe": 22.76,
+    "price_to_book": 1.12,
+    "price_to_sales": 6.03,
     "ev_to_ebitda": null,
     "ev_to_revenue": null,
-    "dividend_yield_pct": 6.91,
+    "dividend_yield_pct": 8.43,
     "payout_ratio_pct": null,
     "trailing_eps": null,
     "forward_eps": null,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": null,
         "operating_margin_pct": null,
         "profit_margin_pct": null,
-        "dividend_yield_pct": 6.91,
+        "dividend_yield_pct": null,
         "payout_ratio_pct": null,
         "is_financial": false,
         "positive_fcf": true,
@@ -97,31 +96,31 @@
       "stage_number": 1,
       "sub_stage": "Accumulation Range",
       "ma_period_primary": "30-week",
-      "price": 320.93,
-      "ma30w": 328.2,
-      "ma30w_pct_diff": -2.22,
-      "ma30w_slope_4w_pct": -0.09,
-      "ma50d": 316.54,
-      "ma50d_pct_diff": 1.39,
-      "ma200d": 328.06,
-      "ma200d_pct_diff": -2.17,
-      "rsi14": 58.0,
+      "price": 319.92,
+      "ma30w": 328.16,
+      "ma30w_pct_diff": -2.51,
+      "ma30w_slope_4w_pct": -0.11,
+      "ma50d": 316.58,
+      "ma50d_pct_diff": 1.06,
+      "ma200d": 327.96,
+      "ma200d_pct_diff": -2.45,
+      "rsi14": 55.0,
       "cross_status": "Death Cross",
       "cross_since": "2026-10-23",
       "fifty_two_week_high": 375.69,
       "fifty_two_week_low": 300.0,
-      "pct_from_52w_high": -14.58,
-      "pct_from_52w_low": 6.98,
-      "rs_3m_vs_nifty_pct": -9.34,
-      "rs_6m_vs_nifty_pct": -6.09,
-      "rs_12m_vs_nifty_pct": -5.95,
-      "volume_ratio_20w": 0.87,
+      "pct_from_52w_high": -14.84,
+      "pct_from_52w_low": 6.64,
+      "rs_3m_vs_nifty_pct": -9.65,
+      "rs_6m_vs_nifty_pct": -6.39,
+      "rs_12m_vs_nifty_pct": -6.25,
+      "volume_ratio_20w": 1.25,
       "breakout_level": 375.69,
-      "support_level": 328.06,
+      "support_level": 327.96,
       "reasoning": [
-        "30-week MA is flat (-0.09% 4-wk slope) with price chopping -2.2% vs. MA.",
-        "6M relative return is -6.1% vs. Nifty 500 (underperforming).",
-        "14-day RSI sits at 58.0 (neutral).",
+        "30-week MA is flat (-0.11% 4-wk slope) with price chopping -2.5% vs. MA.",
+        "6M relative return is -6.4% vs. Nifty 500 (underperforming).",
+        "14-day RSI sits at 55.0 (neutral).",
         "Death Cross active since 2026-10-23."
       ]
     }
@@ -130,11 +129,11 @@
     "pros": [
       "Healthy top-line momentum (+24.3% YoY revenue growth).",
       "Strong earnings growth (+160.5% YoY).",
-      "Meaningful dividend yield (6.91%)."
+      "Meaningful dividend yield (8.43%)."
     ],
     "cons": [
-      "Lagging Nifty 500 over 6M (-6.1% relative).",
-      "Trading 14.6% below its 52-week high (overhead supply)."
+      "Lagging Nifty 500 over 6M (-6.4% relative).",
+      "Trading 14.8% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
@@ -142,7 +141,7 @@
     "pe": null,
     "pb": {
       "label": "Price / Book",
-      "current": 1.36,
+      "current": 1.35,
       "denominator": 236.25,
       "zone": "Fair",
       "q10": 1.07,
@@ -156,22 +155,7 @@
       "price_at_q70": 321.3,
       "price_at_q90": 337.84
     },
-    "ps": {
-      "label": "Price / Sales",
-      "current": 7.34,
-      "denominator": 43.73,
-      "zone": "Fair",
-      "q10": 5.76,
-      "q30": 6.29,
-      "q50": 6.82,
-      "q70": 7.34,
-      "q90": 7.74,
-      "price_at_q10": 251.88,
-      "price_at_q30": 275.06,
-      "price_at_q50": 298.23,
-      "price_at_q70": 320.97,
-      "price_at_q90": 338.47
-    },
+    "ps": null,
     "series": [
       {
         "date": "2022-01-07",
@@ -695,13 +679,13 @@
       },
       {
         "date": "2027-01-01",
-        "close": 320.93
+        "close": 319.92
       }
     ]
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 6.91,
+    "current_yield_pct": 8.43,
     "payout_ratio_pct": null,
     "streak_years": 6,
     "cagr_3y_pct": 6.7,
@@ -889,7 +873,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 2.26
+        "diluted_eps": 2.26,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -898,7 +890,15 @@
         "operating_income": 391.66,
         "ebitda": 527.71,
         "net_income": 180.32,
-        "diluted_eps": 2.71
+        "diluted_eps": 2.71,
+        "interest_expense": 212.37,
+        "tax_provision": 2.0,
+        "depreciation": 112.77,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -20.9
       },
       {
         "period": "2026-03-31",
@@ -907,7 +907,15 @@
         "operating_income": 566.3,
         "ebitda": 727.14,
         "net_income": 36.89,
-        "diluted_eps": 0.24
+        "diluted_eps": 0.24,
+        "interest_expense": 355.44,
+        "tax_provision": 169.53,
+        "depreciation": 144.95,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -16.96
       },
       {
         "period": "2026-06-30",
@@ -916,7 +924,15 @@
         "operating_income": 570.6,
         "ebitda": 724.41,
         "net_income": 179.81,
-        "diluted_eps": 2.22
+        "diluted_eps": 2.22,
+        "interest_expense": 337.81,
+        "tax_provision": 57.01,
+        "depreciation": 141.98,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -41.53
       },
       {
         "period": "2026-09-30",
@@ -925,7 +941,15 @@
         "operating_income": 593.96,
         "ebitda": 760.68,
         "net_income": 240.08,
-        "diluted_eps": 2.89
+        "diluted_eps": 2.89,
+        "interest_expense": 316.72,
+        "tax_provision": -38.63,
+        "depreciation": 144.88,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -36.68
       }
     ]
   },
@@ -2741,13 +2765,13 @@
       "open": 317.5,
       "high": 325.5,
       "low": 315.91,
-      "close": 320.93,
-      "volume": 2608267,
-      "ma30w": 328.2,
-      "ma50d": 316.54,
-      "ma200d": 328.06,
+      "close": 319.92,
+      "volume": 2671688,
+      "ma30w": 328.16,
+      "ma50d": 316.58,
+      "ma200d": 327.96,
       "nifty_close": 25275.5,
-      "rs_norm": 102.97,
+      "rs_norm": 102.64,
       "nifty500_close": 23613.1
     }
   ],
@@ -2759,37 +2783,5 @@
     "govt_pct": 0.0,
     "public_pct": 7.9,
     "others_pct": 23.11
-  },
-  "annual_returns": {
-    "prev_year_close": 313.057,
-    "cur_year": 2026,
-    "as_of": "2026-12-31",
-    "years": [
-      {
-        "year": 2021,
-        "pct": 19.62
-      },
-      {
-        "year": 2022,
-        "pct": 3.48
-      },
-      {
-        "year": 2023,
-        "pct": -12.36
-      },
-      {
-        "year": 2024,
-        "pct": 28.13
-      },
-      {
-        "year": 2025,
-        "pct": 27.03
-      },
-      {
-        "year": 2026,
-        "pct": 2.51,
-        "ytd": true
-      }
-    ]
   }
 }

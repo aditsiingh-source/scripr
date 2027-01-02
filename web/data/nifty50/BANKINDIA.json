@@ -14,18 +14,17 @@
     "website": "https://bankofindia.bank.in",
     "employees": 51010,
     "business_summary": "Bank of India provides various banking products and services in India and internationally. It operates through Treasury; Wholesale Banking; and Retail Banking segments. The company accepts various deposit products, such as savings, salary, current, term, and rera account deposits. It also provides debit, credit, and prepaid cards; personal, home, vehicle, education, star reverse mortgage, and home loans, as well as loans against property; and finance to new and existing business, healthcare schemes, government sponsored schemes, and commercial vehicle finance services. In addition, the company offers credit, cash management, and trade finance services; government deposit schemes, including public provident fund, senior citizens savings, Sukanya Samridhi, national pension system, departmentalized ministries, sovereign and RBI bond, mahila samman savings certificate, and other schemes; mutual funds; and life, health, and general insurance products. Further, it provides NRI services, such as accounts, loans, and money remittance and ancillary services; kisan credit card; gold loans; self-help group; Atmanirbhar schemes; tractor/farm mechanization; food and agro loans; agri allied activities; kisan ghar and agri mortgage loan; agri clinic/agri business centers; and other loans services. Additionally, it offers internet banking, mobile banking, and payment services. The company was incorporated in 1906 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:25.983248+00:00",
+    "fetched_at": "2027-01-02T11:45:52.851351+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 160.55,
     "previous_close": 160.2,
-    "market_cap_cr": 73093.6,
-    "enterprise_value_cr": 83980.01,
+    "market_cap_cr": 73093.08,
+    "enterprise_value_cr": 83229.04,
     "shares_outstanding_cr": 455.27,
     "fifty_two_week_high": 184.0,
     "fifty_two_week_low": 123.64,
@@ -37,16 +36,16 @@
     "price_to_book": 0.78,
     "price_to_sales": 1.9,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 2.19,
+    "ev_to_revenue": 2.38,
     "dividend_yield_pct": 2.9,
     "payout_ratio_pct": 16.92,
     "trailing_eps": 27.48,
     "forward_eps": 26.12,
     "book_value_per_share": 206.62,
-    "analyst_target_mean": 151.0,
-    "analyst_target_high": 170.0,
+    "analyst_target_mean": 158.5,
+    "analyst_target_high": 180.0,
     "analyst_target_low": 119.0,
-    "analyst_recommendation": "none",
+    "analyst_recommendation": "hold",
     "analyst_count": 4
   },
   "health": {
@@ -89,7 +88,7 @@
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~2.87% yield) with steady growth (7.34%).",
+        "Mature dividend profile (~2.90% yield) with steady growth (7.34%).",
         "Payout ratio sits near ~16.9% of earnings."
       ]
     },
@@ -136,8 +135,7 @@
     ],
     "cons": [
       "Sluggish revenue growth (+3.4% YoY).",
-      "Trading 12.7% below its 52-week high (overhead supply).",
-      "Trading above analyst consensus mean target (-6.0%)."
+      "Trading 12.7% below its 52-week high (overhead supply)."
     ]
   },
   "valuation_bands": {
@@ -176,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.9,
-      "denominator": 84.29,
+      "current": 2.09,
+      "denominator": 76.88,
       "zone": "Expensive",
-      "q10": 0.59,
-      "q30": 1.04,
-      "q50": 1.32,
-      "q70": 1.55,
-      "q90": 1.75,
-      "price_at_q10": 49.73,
-      "price_at_q30": 87.66,
-      "price_at_q50": 111.26,
-      "price_at_q70": 130.65,
-      "price_at_q90": 147.51
+      "q10": 0.65,
+      "q30": 1.13,
+      "q50": 1.45,
+      "q70": 1.7,
+      "q90": 1.91,
+      "price_at_q10": 49.97,
+      "price_at_q30": 86.87,
+      "price_at_q50": 111.48,
+      "price_at_q70": 130.7,
+      "price_at_q90": 146.84
     },
     "series": [
       {
@@ -783,37 +781,37 @@
     {
       "name": "Mr. Rajneesh  Karnatak",
       "title": "MD, CEO & Director",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": null
     },
     {
       "name": "Mr. P. R. Rajagopal",
       "title": "Executive Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Subrat  Kumar",
       "title": "Executive Director",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Rajiv  Mishra",
       "title": "Executive Director",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Pramod Kumar Dwibedi",
       "title": "Executive Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Vineet  Srivastava",
       "title": "CFO & GM",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": null
     },
     {
@@ -976,7 +974,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 5.66
+        "diluted_eps": 5.66,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -985,7 +991,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 2812.29,
-        "diluted_eps": 6.18
+        "diluted_eps": 6.18,
+        "interest_expense": 12504.24,
+        "tax_provision": 923.51,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.98
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1008,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 3087.76,
-        "diluted_eps": 6.78
+        "diluted_eps": 6.78,
+        "interest_expense": 12784.57,
+        "tax_provision": 1029.7,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.14
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1025,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 3302.58,
-        "diluted_eps": 7.25
+        "diluted_eps": 7.25,
+        "interest_expense": 13155.84,
+        "tax_provision": 1028.41,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.4
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1042,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 3308.82,
-        "diluted_eps": 7.27
+        "diluted_eps": 7.27,
+        "interest_expense": 14262.7,
+        "tax_provision": 1098.79,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.88
       }
     ]
   },
@@ -2829,7 +2867,7 @@
       "high": 161.71,
       "low": 154.68,
       "close": 160.55,
-      "volume": 39017886,
+      "volume": 39017941,
       "ma30w": 147.03,
       "ma50d": 155.86,
       "ma200d": 145.55,
@@ -2846,53 +2884,5 @@
     "govt_pct": 0.0,
     "public_pct": 5.66,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 160.2,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -35.96
-      },
-      {
-        "year": 2019,
-        "pct": -34.96
-      },
-      {
-        "year": 2020,
-        "pct": -29.07
-      },
-      {
-        "year": 2021,
-        "pct": 2.49
-      },
-      {
-        "year": 2022,
-        "pct": 79.38
-      },
-      {
-        "year": 2023,
-        "pct": 31.08
-      },
-      {
-        "year": 2024,
-        "pct": -4.88
-      },
-      {
-        "year": 2025,
-        "pct": 47.66
-      },
-      {
-        "year": 2026,
-        "pct": 10.87
-      },
-      {
-        "year": 2027,
-        "pct": 0.22,
-        "ytd": true
-      }
-    ]
   }
 }

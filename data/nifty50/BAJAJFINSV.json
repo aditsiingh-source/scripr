@@ -14,32 +14,33 @@
     "website": "https://www.bajajfinserv.in",
     "employees": 113732,
     "business_summary": "Bajaj Finserv Ltd., through its subsidiaries, provides financial services in India. The company operates through Life Insurance, General Insurance, Windmill, Retail Financing, and Investments and Others segments. It offers personal, home, business, gold, loan for doctors and lawyers; loan against properties, securities, car, fixed deposit, insurance policy, mutual funds, and shares; unsecured and secured loans to small and medium-sized enterprises; two- and three-wheeler loans; used car and tractor loan; financing for products, such as consumer electronics, digital, furniture, e-commerce purchases and retail spends; developer financing; and lease rental discounting products. The company also provides investment products, including fixed deposits, stock trading, and mutual funds; savings products; life, health, motor, fire, engineering, liabilities, marine, crop, car, two-wheeler, pet, home, travel, and personal accident insurance products; wealth management and retirement planning services; healthcare services comprising wellness, outpatient, and inpatient services; and credit cards. In addition, it owns and operates 138 windmills with total installed capacity of 65.2 megawatts. Bajaj Finserv Ltd. was incorporated in 2007 and is based in Pune, India.",
-    "fetched_at": "2027-01-01T18:27:21.181060+00:00",
+    "fetched_at": "2027-01-02T11:42:13.045754+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1804.9,
     "previous_close": 1822.7,
-    "market_cap_cr": 288820.1,
-    "enterprise_value_cr": 769255.38,
+    "market_cap_cr": 288828.19,
+    "enterprise_value_cr": 766244.66,
     "shares_outstanding_cr": 160.02,
     "fifty_two_week_high": 2118.5,
     "fifty_two_week_low": 1597.0,
     "pct_from_52w_high": -14.8,
     "pct_from_52w_low": 13.02,
     "beta": 0.37,
-    "trailing_pe": 27.28,
-    "forward_pe": 19.22,
+    "trailing_pe": 28.35,
+    "forward_pe": 19.17,
     "price_to_book": 3.44,
-    "price_to_sales": 1.77,
-    "ev_to_ebitda": 12.36,
-    "ev_to_revenue": 4.72,
+    "price_to_sales": 1.76,
+    "ev_to_ebitda": 12.31,
+    "ev_to_revenue": 4.7,
     "dividend_yield_pct": 0.08,
     "payout_ratio_pct": 1.96,
-    "trailing_eps": 66.17,
-    "forward_eps": 93.9,
+    "trailing_eps": 63.67,
+    "forward_eps": 94.15,
     "book_value_per_share": 524.37,
     "analyst_target_mean": 2217.0,
     "analyst_target_high": 2610.0,
@@ -48,7 +49,7 @@
     "analyst_count": 14
   },
   "health": {
-    "revenue_ttm_cr": 163062.73,
+    "revenue_ttm_cr": 163654.4,
     "revenue_growth_yoy_pct": 13.2,
     "earnings_growth_yoy_pct": 10.5,
     "gross_margin_pct": null,
@@ -80,7 +81,7 @@
         "earnings_growth_yoy_pct": 23.2,
         "operating_margin_pct": 37.77,
         "profit_margin_pct": 6.54,
-        "dividend_yield_pct": 0.08,
+        "dividend_yield_pct": 0.07,
         "payout_ratio_pct": 1.96,
         "is_financial": true,
         "positive_fcf": null,
@@ -142,19 +143,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 27.28,
-      "denominator": 66.17,
+      "current": 28.35,
+      "denominator": 63.67,
       "zone": "Fair",
-      "q10": 21.02,
-      "q30": 23.99,
-      "q50": 25.4,
-      "q70": 27.83,
-      "q90": 30.49,
-      "price_at_q10": 1390.89,
-      "price_at_q30": 1587.42,
-      "price_at_q50": 1680.72,
-      "price_at_q70": 1841.51,
-      "price_at_q90": 2017.52
+      "q10": 21.85,
+      "q30": 24.93,
+      "q50": 26.4,
+      "q70": 28.92,
+      "q90": 31.68,
+      "price_at_q10": 1391.19,
+      "price_at_q30": 1587.29,
+      "price_at_q50": 1680.89,
+      "price_at_q70": 1841.34,
+      "price_at_q90": 2017.07
     },
     "pb": {
       "label": "Price / Book",
@@ -175,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 1.77,
-      "denominator": 1019.01,
+      "denominator": 1019.25,
       "zone": "Fair",
-      "q10": 1.37,
+      "q10": 1.36,
       "q30": 1.56,
       "q50": 1.65,
       "q70": 1.81,
       "q90": 1.98,
-      "price_at_q10": 1396.05,
-      "price_at_q30": 1589.66,
-      "price_at_q50": 1681.37,
-      "price_at_q70": 1844.42,
-      "price_at_q90": 2017.65
+      "price_at_q10": 1386.18,
+      "price_at_q30": 1590.03,
+      "price_at_q50": 1681.76,
+      "price_at_q70": 1844.84,
+      "price_at_q90": 2018.12
     },
     "series": [
       {
@@ -781,13 +782,13 @@
     {
       "name": "Mr. Sanjivnayan Rahulkumar Bajaj",
       "title": "Executive Chairman & MD",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 48.59
     },
     {
       "name": "Mr. Rajeev A. Jain",
       "title": "MD of Bajaj Finance Ltd & Director",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 0.2
     },
     {
@@ -805,7 +806,7 @@
     {
       "name": "Mr. V.  Rajagopalan",
       "title": "President of Legal & Taxation",
-      "age": 69,
+      "age": 70,
       "total_pay_cr": null
     },
     {
@@ -974,7 +975,15 @@
         "operating_income": 13726.46,
         "ebitda": null,
         "net_income": 2244.1,
-        "diluted_eps": 13.92
+        "diluted_eps": 13.92,
+        "interest_expense": 6901.33,
+        "tax_provision": 2078.66,
+        "depreciation": 327.19,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -2502.37
       },
       {
         "period": "2025-12-31",
@@ -983,7 +992,15 @@
         "operating_income": 13158.73,
         "ebitda": null,
         "net_income": 2229.15,
-        "diluted_eps": 13.8
+        "diluted_eps": 13.8,
+        "interest_expense": 7232.45,
+        "tax_provision": 1558.71,
+        "depreciation": 329.83,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -2138.42
       },
       {
         "period": "2026-03-31",
@@ -992,7 +1009,15 @@
         "operating_income": 14219.0,
         "ebitda": null,
         "net_income": 2538.67,
-        "diluted_eps": 15.8
+        "diluted_eps": 15.8,
+        "interest_expense": 7290.9,
+        "tax_provision": 1701.84,
+        "depreciation": 317.01,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -2687.59
       },
       {
         "period": "2026-06-30",
@@ -1001,7 +1026,15 @@
         "operating_income": 16766.04,
         "ebitda": null,
         "net_income": 3132.35,
-        "diluted_eps": 19.49
+        "diluted_eps": 19.49,
+        "interest_expense": 7833.85,
+        "tax_provision": 2635.52,
+        "depreciation": 379.68,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -3164.32
       },
       {
         "period": "2026-09-30",
@@ -1010,7 +1043,15 @@
         "operating_income": 17090.49,
         "ebitda": null,
         "net_income": 2757.66,
-        "diluted_eps": 17.12
+        "diluted_eps": 17.12,
+        "interest_expense": 8482.91,
+        "tax_provision": 2655.57,
+        "depreciation": 422.71,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -3194.35
       }
     ]
   },
@@ -2827,7 +2868,7 @@
       "high": 1871.2,
       "low": 1744.3,
       "close": 1804.9,
-      "volume": 4188986,
+      "volume": 4189013,
       "ma30w": 1849.1,
       "ma50d": 1812.25,
       "ma200d": 1824.48,
@@ -2844,53 +2885,5 @@
     "govt_pct": 0.0,
     "public_pct": 21.98,
     "others_pct": 0.11
-  },
-  "annual_returns": {
-    "prev_year_close": 1822.7,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 22.6
-      },
-      {
-        "year": 2019,
-        "pct": 45.84
-      },
-      {
-        "year": 2020,
-        "pct": -5.03
-      },
-      {
-        "year": 2021,
-        "pct": 85.0
-      },
-      {
-        "year": 2022,
-        "pct": -5.62
-      },
-      {
-        "year": 2023,
-        "pct": 8.97
-      },
-      {
-        "year": 2024,
-        "pct": 0.97
-      },
-      {
-        "year": 2025,
-        "pct": 19.89
-      },
-      {
-        "year": 2026,
-        "pct": -10.51
-      },
-      {
-        "year": 2027,
-        "pct": -0.98,
-        "ytd": true
-      }
-    ]
   }
 }

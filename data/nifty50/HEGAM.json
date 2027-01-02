@@ -14,18 +14,17 @@
     "website": "https://www.hegadvancedmaterials.com",
     "employees": 1175,
     "business_summary": "HEG Advanced Materials Limited engages in the research and development of pure-play graphite electrode. It manufactures custom machined components. The company was formerly known as HEG Limited and change its name to HEG Advanced Materials Limited in September 2026. HEG Advanced Materials Limited was incorporated in 1972 and is headquartered in Noida, India.",
-    "fetched_at": "2027-01-01T18:27:29.542764+00:00",
+    "fetched_at": "2027-01-02T11:48:36.505899+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 309.9,
     "previous_close": 331.45,
-    "market_cap_cr": 10220.5,
-    "enterprise_value_cr": 9965.63,
+    "market_cap_cr": 10220.47,
+    "enterprise_value_cr": 9516.62,
     "shares_outstanding_cr": 32.98,
     "fifty_two_week_high": 753.9,
     "fifty_two_week_low": 191.71,
@@ -36,9 +35,9 @@
     "forward_pe": 9.21,
     "price_to_book": 3.9,
     "price_to_sales": 4.31,
-    "ev_to_ebitda": 16.13,
-    "ev_to_revenue": 4.2,
-    "dividend_yield_pct": 1.09,
+    "ev_to_ebitda": 15.4,
+    "ev_to_revenue": 3.21,
+    "dividend_yield_pct": 1.1,
     "payout_ratio_pct": 25.68,
     "trailing_eps": 13.24,
     "forward_eps": 33.63,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 751.67,
     "analyst_target_high": 875.0,
     "analyst_target_low": 630.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 3
   },
   "health": {
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 31.0,
         "operating_margin_pct": 14.39,
         "profit_margin_pct": 17.99,
-        "dividend_yield_pct": 1.09,
+        "dividend_yield_pct": 1.1,
         "payout_ratio_pct": 25.68,
         "is_financial": false,
         "positive_fcf": true,
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 4.31,
-      "denominator": 71.87,
+      "current": 2.47,
+      "denominator": 125.4,
       "zone": "Fair",
-      "q10": 2.93,
-      "q30": 3.87,
-      "q50": 5.13,
-      "q70": 6.72,
-      "q90": 7.65,
-      "price_at_q10": 210.58,
-      "price_at_q30": 278.14,
-      "price_at_q50": 368.69,
-      "price_at_q70": 482.97,
-      "price_at_q90": 549.8
+      "q10": 1.68,
+      "q30": 2.22,
+      "q50": 2.94,
+      "q70": 3.85,
+      "q90": 4.39,
+      "price_at_q10": 210.67,
+      "price_at_q30": 278.39,
+      "price_at_q50": 368.68,
+      "price_at_q70": 482.79,
+      "price_at_q90": 550.51
     },
     "series": [
       {
@@ -719,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.09,
+    "current_yield_pct": 1.1,
     "payout_ratio_pct": 25.68,
     "streak_years": 9,
     "cagr_3y_pct": -26.3,
@@ -789,7 +788,7 @@
     {
       "name": "Mr. Axay  Saxena",
       "title": "General Manager of HR & IR",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": null
     },
     {
@@ -819,13 +818,13 @@
     {
       "name": "Mr. Ranjan  Sarkar",
       "title": "President of Group CHRO",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Om Prakash Ajmera",
       "title": "Group CFO & Director",
-      "age": 64,
+      "age": 65,
       "total_pay_cr": null
     }
   ],
@@ -976,7 +975,15 @@
         "operating_income": 65.41,
         "ebitda": 128.84,
         "net_income": 193.3,
-        "diluted_eps": 6.62
+        "diluted_eps": 6.62,
+        "interest_expense": 1.21,
+        "tax_provision": 45.35,
+        "depreciation": 13.1,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -985,7 +992,15 @@
         "operating_income": 223.08,
         "ebitda": 257.48,
         "net_income": 206.97,
-        "diluted_eps": 10.72
+        "diluted_eps": 10.72,
+        "interest_expense": 9.39,
+        "tax_provision": 39.12,
+        "depreciation": 53.9,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1009,15 @@
         "operating_income": 166.35,
         "ebitda": 112.46,
         "net_income": -113.77,
-        "diluted_eps": -5.9
+        "diluted_eps": -5.9,
+        "interest_expense": 10.72,
+        "tax_provision": -26.14,
+        "depreciation": 52.59,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1026,15 @@
         "operating_income": 247.43,
         "ebitda": 234.31,
         "net_income": 122.34,
-        "diluted_eps": 6.34
+        "diluted_eps": 6.34,
+        "interest_expense": 9.97,
+        "tax_provision": 42.74,
+        "depreciation": 49.59,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1043,15 @@
         "operating_income": 181.59,
         "ebitda": 312.78,
         "net_income": 306.07,
-        "diluted_eps": 9.73
+        "diluted_eps": 9.73,
+        "interest_expense": 19.71,
+        "tax_provision": 69.64,
+        "depreciation": 14.54,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2829,7 +2868,7 @@
       "high": 354.0,
       "low": 307.15,
       "close": 309.9,
-      "volume": 14939938,
+      "volume": 14943053,
       "ma30w": 425.6,
       "ma50d": 298.46,
       "ma200d": 471.19,
@@ -2846,53 +2885,5 @@
     "govt_pct": 0.0,
     "public_pct": 22.69,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 331.45,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 61.24
-      },
-      {
-        "year": 2019,
-        "pct": -68.9
-      },
-      {
-        "year": 2020,
-        "pct": -10.48
-      },
-      {
-        "year": 2021,
-        "pct": 89.58
-      },
-      {
-        "year": 2022,
-        "pct": -40.61
-      },
-      {
-        "year": 2023,
-        "pct": 89.74
-      },
-      {
-        "year": 2024,
-        "pct": 39.84
-      },
-      {
-        "year": 2025,
-        "pct": 17.73
-      },
-      {
-        "year": 2026,
-        "pct": -46.21
-      },
-      {
-        "year": 2027,
-        "pct": -6.5,
-        "ytd": true
-      }
-    ]
   }
 }

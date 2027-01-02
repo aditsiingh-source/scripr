@@ -14,18 +14,17 @@
     "website": "https://www.aurobindo.com",
     "employees": 29209,
     "business_summary": "Aurobindo Pharma Limited, a pharmaceutical company, develops, manufactures, and commercializes generic pharmaceuticals in India, the United States, Europe, and internationally. The company manufactures a range of finished formulation products in various forms, such as oral solids, liquids, injectables for generic pharmaceuticals, branded specialty pharmaceuticals, and active pharmaceutical ingredients for CNS, anti-retroviral, cardiovascular, antibiotics, gastroenterology, anti-diabetics, and anti-allergic therapeutic areas. It also provides ointments, creams, gels, powders, transdermal, and lotions; antiretroviral drugs for PLHIV & CLHIV; and injectable products, including Penems, Penicillin, Cephalosporin, ophthalmic, inhalation, oncology, and hormone products. The company was incorporated in 1986 and is headquartered in Hyderabad, India.",
-    "fetched_at": "2027-01-01T18:27:25.653836+00:00",
+    "fetched_at": "2027-01-02T11:45:36.130351+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1913.2,
     "previous_close": 1922.6,
-    "market_cap_cr": 110085.53,
-    "enterprise_value_cr": 108737.38,
+    "market_cap_cr": 110081.3,
+    "enterprise_value_cr": 108737.65,
     "shares_outstanding_cr": 57.54,
     "fifty_two_week_high": 1978.0,
     "fifty_two_week_low": 1106.0,
@@ -38,7 +37,7 @@
     "price_to_sales": 2.98,
     "ev_to_ebitda": 14.43,
     "ev_to_revenue": 2.95,
-    "dividend_yield_pct": 0.36,
+    "dividend_yield_pct": 0.37,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 69.05,
     "forward_eps": 96.33,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 33.9,
         "operating_margin_pct": 15.51,
         "profit_margin_pct": 10.81,
-        "dividend_yield_pct": 0.36,
+        "dividend_yield_pct": 0.73,
         "payout_ratio_pct": 0.0,
         "is_financial": false,
         "positive_fcf": true,
@@ -175,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 2.98,
-      "denominator": 641.52,
+      "current": 3.0,
+      "denominator": 638.54,
       "zone": "Expensive",
-      "q10": 0.81,
-      "q30": 1.15,
-      "q50": 1.71,
-      "q70": 1.9,
-      "q90": 2.44,
-      "price_at_q10": 519.63,
-      "price_at_q30": 737.74,
-      "price_at_q50": 1096.99,
-      "price_at_q70": 1218.88,
-      "price_at_q90": 1565.3
+      "q10": 0.82,
+      "q30": 1.16,
+      "q50": 1.72,
+      "q70": 1.91,
+      "q90": 2.45,
+      "price_at_q10": 523.6,
+      "price_at_q30": 740.71,
+      "price_at_q50": 1098.29,
+      "price_at_q70": 1219.61,
+      "price_at_q90": 1564.42
     },
     "series": [
       {
@@ -718,7 +717,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.36,
+    "current_yield_pct": 0.37,
     "payout_ratio_pct": 0.0,
     "streak_years": 10,
     "cagr_3y_pct": 5.3,
@@ -782,25 +781,25 @@
     {
       "name": "Mr. Kambam Nithyananda Reddy",
       "title": "Vice Chairman & MD",
-      "age": 67,
+      "age": 68,
       "total_pay_cr": 5.47
     },
     {
       "name": "Dr. Mettu Madan Mohan Reddy",
       "title": "Whole-Time Director",
-      "age": 65,
+      "age": 66,
       "total_pay_cr": 6.98
     },
     {
       "name": "Dr. Makkapati  Satakarni B.E., M.B.A., Ph.D.",
       "title": "President of Biologics, CEO of Biologics, Vaccines and Peptid & Director",
-      "age": 44,
+      "age": 45,
       "total_pay_cr": 0.09
     },
     {
       "name": "Mr. Santhanam  Subramanian",
       "title": "Chief Financial Officer",
-      "age": 64,
+      "age": 65,
       "total_pay_cr": 2.11
     },
     {
@@ -812,13 +811,13 @@
     {
       "name": "Dr. S. Vijaya Kumar",
       "title": "President of Technical",
-      "age": 59,
+      "age": 60,
       "total_pay_cr": null
     },
     {
       "name": "Dr. Parveen Kumar Luthra",
       "title": "Chief Scientific Officer",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": null
     },
     {
@@ -857,7 +856,7 @@
         "diluted_eps": 54.16,
         "interest_expense": 268.09,
         "tax_provision": 1211.02,
-        "depreciation": 1491.91,
+        "depreciation": 1521.66,
         "salaries_wages": null,
         "insurance_claims": null,
         "other_ga": null,
@@ -983,7 +982,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 14.61
+        "diluted_eps": 14.61,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -992,7 +999,15 @@
         "operating_income": 1308.61,
         "ebitda": 1961.35,
         "net_income": 910.29,
-        "diluted_eps": 15.67
+        "diluted_eps": 15.67,
+        "interest_expense": 92.77,
+        "tax_provision": 428.72,
+        "depreciation": 464.73,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.49
       },
       {
         "period": "2026-03-31",
@@ -1001,7 +1016,15 @@
         "operating_income": 1322.37,
         "ebitda": 1867.39,
         "net_income": 921.26,
-        "diluted_eps": 15.86
+        "diluted_eps": 15.86,
+        "interest_expense": 98.21,
+        "tax_provision": 369.77,
+        "depreciation": 478.57,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.42
       },
       {
         "period": "2026-06-30",
@@ -1010,7 +1033,15 @@
         "operating_income": 1394.24,
         "ebitda": 2143.75,
         "net_income": 1032.56,
-        "diluted_eps": 17.86
+        "diluted_eps": 17.86,
+        "interest_expense": 101.66,
+        "tax_provision": 483.06,
+        "depreciation": 486.82,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.53
       },
       {
         "period": "2026-09-30",
@@ -1019,7 +1050,15 @@
         "operating_income": 1624.6,
         "ebitda": 2321.03,
         "net_income": 1126.08,
-        "diluted_eps": 19.57
+        "diluted_eps": 19.57,
+        "interest_expense": 102.21,
+        "tax_provision": 563.83,
+        "depreciation": 531.15,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 2.24
       }
     ]
   },
@@ -2836,7 +2875,7 @@
       "high": 1955.3,
       "low": 1894.2,
       "close": 1913.2,
-      "volume": 7415506,
+      "volume": 7415548,
       "ma30w": 1692.0,
       "ma50d": 1818.95,
       "ma200d": 1599.28,
@@ -2853,53 +2892,5 @@
     "govt_pct": 0.05,
     "public_pct": 6.29,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1922.6,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 5.86
-      },
-      {
-        "year": 2019,
-        "pct": -36.3
-      },
-      {
-        "year": 2020,
-        "pct": 102.84
-      },
-      {
-        "year": 2021,
-        "pct": -20.37
-      },
-      {
-        "year": 2022,
-        "pct": -39.67
-      },
-      {
-        "year": 2023,
-        "pct": 149.62
-      },
-      {
-        "year": 2024,
-        "pct": 21.9
-      },
-      {
-        "year": 2025,
-        "pct": -7.54
-      },
-      {
-        "year": 2026,
-        "pct": 58.79
-      },
-      {
-        "year": 2027,
-        "pct": -0.49,
-        "ytd": true
-      }
-    ]
   }
 }

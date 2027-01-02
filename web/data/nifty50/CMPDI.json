@@ -14,18 +14,17 @@
     "website": "https://www.cmpdi.co.in",
     "employees": 2634,
     "business_summary": "Central Mine Planning & Design Institute Limited provides consultancy and support services in India and internationally. The company offers geological exploration and drilling, project planning and design, engineering, research and development, laboratory, environmental, information technology, human resource development, and specialised services, including geomatics including remote Sensing, ventilation and gas survey in mines, controlled blasting, performance evaluation of new explosives, mining electronics, mine capacity assessment, mine support design, rock mass rating non-destructive testing, management system consultancy, and measurement of coal and OBR. It also provides coal preparation, management, infrastructure civil engineering, and contract management cell services. Central Mine Planning and Design Institute Limited was incorporated in 1975 and is headquartered in Ranchi, India. Central Mine Planning and Design Institute Limited operates as a subsidiary of Coal India Limited.",
-    "fetched_at": "2027-01-01T18:27:27.042962+00:00",
+    "fetched_at": "2027-01-02T11:46:43.946614+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 206.66,
     "previous_close": 204.72,
     "market_cap_cr": null,
-    "enterprise_value_cr": 13889.13,
+    "enterprise_value_cr": 13159.02,
     "shares_outstanding_cr": null,
     "fifty_two_week_high": 283.69,
     "fifty_two_week_low": 150.16,
@@ -36,9 +35,9 @@
     "forward_pe": 19.87,
     "price_to_book": 6.04,
     "price_to_sales": null,
-    "ev_to_ebitda": 16.45,
-    "ev_to_revenue": 5.72,
-    "dividend_yield_pct": 1.54,
+    "ev_to_ebitda": 15.59,
+    "ev_to_revenue": 5.42,
+    "dividend_yield_pct": 1.53,
     "payout_ratio_pct": 22.43,
     "trailing_eps": 9.41,
     "forward_eps": 10.4,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 10.1,
         "operating_margin_pct": 33.47,
         "profit_margin_pct": 27.64,
-        "dividend_yield_pct": 1.54,
+        "dividend_yield_pct": 1.02,
         "payout_ratio_pct": 22.43,
         "is_financial": false,
         "positive_fcf": true,
@@ -174,7 +173,22 @@
       "price_at_q70": 237.28,
       "price_at_q90": 250.29
     },
-    "ps": null,
+    "ps": {
+      "label": "Price / Sales",
+      "current": 6.07,
+      "denominator": 34.04,
+      "zone": "Fair",
+      "q10": 5.29,
+      "q30": 5.92,
+      "q50": 6.35,
+      "q70": 6.97,
+      "q90": 7.35,
+      "price_at_q10": 180.07,
+      "price_at_q30": 201.52,
+      "price_at_q50": 216.15,
+      "price_at_q70": 237.26,
+      "price_at_q90": 250.19
+    },
     "series": [
       {
         "date": "2026-04-03",
@@ -264,7 +278,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.54,
+    "current_yield_pct": 1.53,
     "payout_ratio_pct": 22.43,
     "streak_years": 1,
     "cagr_3y_pct": null,
@@ -283,25 +297,25 @@
     {
       "name": "Mr. Chaudhari Shivraj Singh",
       "title": "MD & Executive Chairman of Board",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 0.24
     },
     {
       "name": "Mr. Ajay  Kumar",
       "title": "Director of Technical, Planning, Design, Research Development & Technology and Executive Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 1.0
     },
     {
       "name": "Mr. Rajeev Kumar Sinha",
       "title": "Director of Technical /ES & Executive Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 0.34
     },
     {
       "name": "Mr. Nripendra  Nath",
       "title": "Director of Technical/CRD, RD&T and Executive Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 0.28
     },
     {
@@ -476,7 +490,15 @@
         "operating_income": 221.58,
         "ebitda": 243.19,
         "net_income": 177.13,
-        "diluted_eps": 2.48
+        "diluted_eps": 2.48,
+        "interest_expense": 0.02,
+        "tax_provision": 66.04,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -485,7 +507,15 @@
         "operating_income": 212.11,
         "ebitda": 238.49,
         "net_income": 172.67,
-        "diluted_eps": 2.42
+        "diluted_eps": 2.42,
+        "interest_expense": 0.02,
+        "tax_provision": 57.29,
+        "depreciation": 8.51,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -494,7 +524,15 @@
         "operating_income": 228.5,
         "ebitda": 264.63,
         "net_income": 187.82,
-        "diluted_eps": 2.63
+        "diluted_eps": 2.63,
+        "interest_expense": 0.02,
+        "tax_provision": 67.3,
+        "depreciation": 9.49,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -503,7 +541,15 @@
         "operating_income": 137.51,
         "ebitda": 160.16,
         "net_income": 116.27,
-        "diluted_eps": 1.63
+        "diluted_eps": 1.63,
+        "interest_expense": 0.02,
+        "tax_provision": 43.87,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -512,7 +558,15 @@
         "operating_income": 235.86,
         "ebitda": 259.53,
         "net_income": 194.84,
-        "diluted_eps": 2.73
+        "diluted_eps": 2.73,
+        "interest_expense": 0.02,
+        "tax_provision": 64.67,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -1069,7 +1123,7 @@
       "high": 221.15,
       "low": 199.94,
       "close": 206.66,
-      "volume": 5730940,
+      "volume": 5730941,
       "ma30w": 220.59,
       "ma50d": 195.03,
       "ma200d": null,
@@ -1086,31 +1140,5 @@
     "govt_pct": 0.0,
     "public_pct": 5.9,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 217.01,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2026,
-        "pct": 41.09
-      },
-      {
-        "year": 2027,
-        "pct": -1.12,
-        "ytd": true
-      },
-      {
-        "year": 2026,
-        "pct": -5.66,
-        "ytd": true
-      },
-      {
-        "year": 2027,
-        "pct": -4.77,
-        "ytd": true
-      }
-    ]
   }
 }

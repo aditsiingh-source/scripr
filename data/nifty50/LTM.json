@@ -14,16 +14,17 @@
     "website": "https://www.ltm.com",
     "employees": 88835,
     "business_summary": "LTM Limited engages in technology consulting and digital solutions company, provides information technology services and solutions in India, North America, Europe, and internationally. It operates through Banking, Financial Services & Insurance; Technology, Media & Communications; Manufacturing & Resources; Consumer Business; and Health, Life Sciences & Public Services. The company offers BlueVerse; Voicing.AI; application management services; cognitive infrastructure services (cis); cybersecurity; data and analytics; interactive, such as craftstudio, marketing, commerce, service, consulting, x-nnovation, and app world; ai-led engineering; industry. NXT; and enterprise application services, such as sap, and oracle. It also offers enterprise cloud applications, such as ServiceNow, and Microsoft business applications; enterprise integration & business process orchestration, including enterprise application integration, business process management, API management, enterprise content management (ECM), cloud and hybrid integration, and event streaming; integration services, and orchestration services; disruptive SaaS (DsaaS); and gcc-as-a-service. It serves travel, transport, hospitality, logistics & real estate, public services, manufacturing, healthcare, life sciences, energy, utilities, retail and consumer packaged goods, insurance, banking & financial services, communications, media, and entertainment, hi-tech & services. The company has a strategic collaboration with the Indian Institute of Creative Technologies for the development of industry-aligned skilling and workforce readiness in creative technologies across advertising, films, immersive media, and digital storytelling. The company was formerly known as LTIMindtree Limited and changed its name to LTM Limited in March 2026. The company was incorporated in 1996 and is based in Mumbai, India. LTM Limited is a subsidiary of Larsen & Toubro Limited.",
-    "fetched_at": "2027-01-01T18:27:23.546578+00:00",
+    "fetched_at": "2027-01-02T11:44:00.196106+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 4078.1,
     "previous_close": 4104.0,
-    "market_cap_cr": 120915.66,
-    "enterprise_value_cr": 108110.16,
+    "market_cap_cr": 120914.43,
+    "enterprise_value_cr": 108170.24,
     "shares_outstanding_cr": 29.65,
     "fifty_two_week_high": 6429.5,
     "fifty_two_week_low": 3528.0,
@@ -31,17 +32,17 @@
     "pct_from_52w_low": 15.59,
     "beta": 0.26,
     "trailing_pe": 23.15,
-    "forward_pe": 17.8,
+    "forward_pe": 17.78,
     "price_to_book": 4.67,
     "price_to_sales": 2.66,
-    "ev_to_ebitda": 14.21,
+    "ev_to_ebitda": 14.22,
     "ev_to_revenue": 2.38,
     "dividend_yield_pct": 1.91,
     "payout_ratio_pct": 42.57,
     "trailing_eps": 176.17,
-    "forward_eps": 229.1,
+    "forward_eps": 229.33,
     "book_value_per_share": 872.71,
-    "analyst_target_mean": 4547.21,
+    "analyst_target_mean": 4533.66,
     "analyst_target_high": 6108.0,
     "analyst_target_low": 3480.0,
     "analyst_recommendation": "hold",
@@ -87,7 +88,7 @@
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~1.87% yield) with steady growth (8.43%).",
+        "Mature dividend profile (~1.91% yield) with steady growth (8.43%).",
         "Payout ratio sits near ~42.6% of earnings."
       ]
     },
@@ -173,18 +174,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 2.66,
-      "denominator": 1534.18,
+      "denominator": 1534.42,
       "zone": "Cheap",
       "q10": 2.71,
       "q30": 3.0,
       "q50": 3.26,
       "q70": 3.57,
       "q90": 3.99,
-      "price_at_q10": 4157.62,
-      "price_at_q30": 4602.53,
-      "price_at_q50": 5001.41,
-      "price_at_q70": 5477.01,
-      "price_at_q90": 6121.36
+      "price_at_q10": 4158.28,
+      "price_at_q30": 4603.26,
+      "price_at_q50": 5002.21,
+      "price_at_q70": 5477.88,
+      "price_at_q90": 6122.34
     },
     "series": [
       {
@@ -779,13 +780,13 @@
     {
       "name": "Mr. Venugopal  Lambu",
       "title": "CEO, MD & Director",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": 27.26
     },
     {
       "name": "Mr. Vipul  Chandra",
       "title": "CFO & Whole-time Director",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": null
     },
     {
@@ -972,7 +973,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 47.23
+        "diluted_eps": 47.23,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -981,7 +990,15 @@
         "operating_income": 1737.1,
         "ebitda": 2229.9,
         "net_income": 970.6,
-        "diluted_eps": 32.71
+        "diluted_eps": 32.71,
+        "interest_expense": 69.3,
+        "tax_provision": 345.1,
+        "depreciation": -242.9,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 11.0
       },
       {
         "period": "2026-03-31",
@@ -990,7 +1007,15 @@
         "operating_income": 1709.4,
         "ebitda": 2656.2,
         "net_income": 1392.3,
-        "diluted_eps": 46.93
+        "diluted_eps": 46.93,
+        "interest_expense": 65.3,
+        "tax_provision": 493.7,
+        "depreciation": 772.1,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 5.0
       },
       {
         "period": "2026-06-30",
@@ -999,7 +1024,15 @@
         "operating_income": 1799.3,
         "ebitda": 2118.2,
         "net_income": 1466.3,
-        "diluted_eps": 49.42
+        "diluted_eps": 49.42,
+        "interest_expense": 76.3,
+        "tax_provision": 509.8,
+        "depreciation": 242.9,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -2.3
       },
       {
         "period": "2026-09-30",
@@ -1008,7 +1041,15 @@
         "operating_income": 1838.1,
         "ebitda": 2005.4,
         "net_income": 1397.9,
-        "diluted_eps": 47.11
+        "diluted_eps": 47.11,
+        "interest_expense": 69.9,
+        "tax_provision": 479.8,
+        "depreciation": 273.6,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 18.0
       }
     ]
   },
@@ -2825,7 +2866,7 @@
       "high": 4148.0,
       "low": 4031.3,
       "close": 4078.1,
-      "volume": 631327,
+      "volume": 631353,
       "ma30w": 4214.86,
       "ma50d": 4245.2,
       "ma200d": 4231.49,
@@ -2842,53 +2883,5 @@
     "govt_pct": 0.0,
     "public_pct": 7.94,
     "others_pct": 0.04
-  },
-  "annual_returns": {
-    "prev_year_close": 4104.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 53.66
-      },
-      {
-        "year": 2019,
-        "pct": 8.93
-      },
-      {
-        "year": 2020,
-        "pct": 106.68
-      },
-      {
-        "year": 2021,
-        "pct": 100.31
-      },
-      {
-        "year": 2022,
-        "pct": -40.02
-      },
-      {
-        "year": 2023,
-        "pct": 46.56
-      },
-      {
-        "year": 2024,
-        "pct": -7.8
-      },
-      {
-        "year": 2025,
-        "pct": 7.19
-      },
-      {
-        "year": 2026,
-        "pct": -31.05
-      },
-      {
-        "year": 2027,
-        "pct": -0.63,
-        "ytd": true
-      }
-    ]
   }
 }

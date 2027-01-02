@@ -14,18 +14,17 @@
     "website": "https://www.asterqualitycare.com",
     "employees": 15773,
     "business_summary": "Aster DM Quality Care Limited operates as an integrated healthcare provider in India. The company operates through Hospitals & Clinics, Labs, Wholesale Pharmacies, and Others segments. It offers comprehensive healthcare services including primary, secondary, tertiary and quaternary care in various specialty areas, including multi-specialty, cardiac sciences, OP pharmacy, anaesthesiology and others, neuro sciences, oncology, gastroenterology and integrated liver care, nephrology and urology, orthopaedics, women's health, and child adolescent health areas. The company also operates hospitals and clinics; wholesale pharmacies and optical outlets; and diagnostic labs. In addition, it provides healthcare consultancy and others services; and digital health platforms. The company offers its services and products under Aster DM, CARE Hospitals, Evercare, and KIMSHEALTH brands. Aster DM Quality Care Limited was formerly known as Aster DM Healthcare Limited and changed its name to Aster DM Quality Care Limited in July 2026. The company was founded in 1987 and is based in Bengaluru, India.",
-    "fetched_at": "2027-01-01T18:27:25.526431+00:00",
+    "fetched_at": "2027-01-02T11:45:30.490826+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 843.35,
     "previous_close": 857.7,
-    "market_cap_cr": 73430.48,
-    "enterprise_value_cr": 77130.92,
+    "market_cap_cr": 73428.25,
+    "enterprise_value_cr": 74410.54,
     "shares_outstanding_cr": 87.07,
     "fifty_two_week_high": 901.3,
     "fifty_two_week_low": 519.1,
@@ -36,9 +35,9 @@
     "forward_pe": 49.15,
     "price_to_book": 8.89,
     "price_to_sales": 11.28,
-    "ev_to_ebitda": 58.65,
-    "ev_to_revenue": 11.85,
-    "dividend_yield_pct": 0.35,
+    "ev_to_ebitda": 56.59,
+    "ev_to_revenue": 11.43,
+    "dividend_yield_pct": 0.36,
     "payout_ratio_pct": 38.17,
     "trailing_eps": 7.86,
     "forward_eps": 17.16,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 49.8,
         "operating_margin_pct": 15.72,
         "profit_margin_pct": 7.23,
-        "dividend_yield_pct": 0.35,
+        "dividend_yield_pct": 0.36,
         "payout_ratio_pct": 38.17,
         "is_financial": false,
         "positive_fcf": true,
@@ -104,7 +103,7 @@
       "ma30w_slope_4w_pct": 1.75,
       "ma50d": 765.89,
       "ma50d_pct_diff": 10.11,
-      "ma200d": 752.28,
+      "ma200d": 752.27,
       "ma200d_pct_diff": 12.11,
       "rsi14": 55.7,
       "cross_status": "Golden Cross",
@@ -175,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 11.28,
-      "denominator": 74.74,
+      "current": 7.7,
+      "denominator": 109.57,
       "zone": "Expensive",
-      "q10": 2.65,
-      "q30": 4.0,
-      "q50": 5.56,
-      "q70": 7.74,
-      "q90": 9.93,
-      "price_at_q10": 198.07,
-      "price_at_q30": 298.98,
-      "price_at_q50": 415.58,
-      "price_at_q70": 578.52,
-      "price_at_q90": 742.21
+      "q10": 1.81,
+      "q30": 2.73,
+      "q50": 3.79,
+      "q70": 5.28,
+      "q90": 6.78,
+      "price_at_q10": 198.32,
+      "price_at_q30": 299.13,
+      "price_at_q50": 415.27,
+      "price_at_q70": 578.53,
+      "price_at_q90": 742.88
     },
     "series": [
       {
@@ -718,7 +717,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.35,
+    "current_yield_pct": 0.36,
     "payout_ratio_pct": 38.17,
     "streak_years": 3,
     "cagr_3y_pct": null,
@@ -747,7 +746,7 @@
     {
       "name": "Dr. Mandayapurath Azad Moopen DTCD, M.D., MBBS",
       "title": "Founder & Executive Chairman",
-      "age": 72,
+      "age": 73,
       "total_pay_cr": 9.83
     },
     {
@@ -759,13 +758,13 @@
     {
       "name": "Mr. Thadathil Joseph Wilson ACA",
       "title": "Head of Integration, ESG & CSR and Director",
-      "age": 64,
+      "age": 65,
       "total_pay_cr": null
     },
     {
       "name": "Ms. Alisha  Moopen",
       "title": "Deputy MD & Executive Director",
-      "age": 44,
+      "age": 45,
       "total_pay_cr": 1.3
     },
     {
@@ -783,7 +782,7 @@
     {
       "name": "Mr. Sudeep  Dey",
       "title": "Chief Information Officer",
-      "age": 46,
+      "age": 47,
       "total_pay_cr": null
     },
     {
@@ -940,7 +939,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 2.13
+        "diluted_eps": 2.13,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -949,7 +956,15 @@
         "operating_income": 143.58,
         "ebitda": 230.47,
         "net_income": 52.45,
-        "diluted_eps": 1.02
+        "diluted_eps": 1.02,
+        "interest_expense": 31.46,
+        "tax_provision": 44.4,
+        "depreciation": 67.67,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -6.2
       },
       {
         "period": "2026-03-31",
@@ -958,7 +973,15 @@
         "operating_income": 165.34,
         "ebitda": 260.25,
         "net_income": 140.17,
-        "diluted_eps": 2.71
+        "diluted_eps": 2.71,
+        "interest_expense": 29.99,
+        "tax_provision": 9.77,
+        "depreciation": 67.24,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -13.41
       },
       {
         "period": "2026-06-30",
@@ -967,7 +990,15 @@
         "operating_income": 195.03,
         "ebitda": 292.96,
         "net_income": 16.06,
-        "diluted_eps": 0.31
+        "diluted_eps": 0.31,
+        "interest_expense": 31.21,
+        "tax_provision": 48.8,
+        "depreciation": 69.29,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -13.22
       },
       {
         "period": "2026-09-30",
@@ -976,7 +1007,15 @@
         "operating_income": 513.75,
         "ebitda": 706.94,
         "net_income": 262.02,
-        "diluted_eps": 3.19
+        "diluted_eps": 3.19,
+        "interest_expense": 118.98,
+        "tax_provision": 96.97,
+        "depreciation": 149.66,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -60.36
       }
     ]
   },
@@ -2793,10 +2832,10 @@
       "high": 893.9,
       "low": 836.75,
       "close": 843.35,
-      "volume": 4712807,
+      "volume": 4712896,
       "ma30w": 774.44,
       "ma50d": 765.89,
-      "ma200d": 752.28,
+      "ma200d": 752.27,
       "nifty_close": 25275.5,
       "rs_norm": 154.97,
       "nifty500_close": 23613.1
@@ -2810,53 +2849,5 @@
     "govt_pct": 0.0,
     "public_pct": 12.17,
     "others_pct": 0.11
-  },
-  "annual_returns": {
-    "prev_year_close": 857.7,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -6.92
-      },
-      {
-        "year": 2019,
-        "pct": 2.15
-      },
-      {
-        "year": 2020,
-        "pct": 1.95
-      },
-      {
-        "year": 2021,
-        "pct": 3.89
-      },
-      {
-        "year": 2022,
-        "pct": 32.97
-      },
-      {
-        "year": 2023,
-        "pct": 77.33
-      },
-      {
-        "year": 2024,
-        "pct": 66.02
-      },
-      {
-        "year": 2025,
-        "pct": 18.95
-      },
-      {
-        "year": 2026,
-        "pct": 40.33
-      },
-      {
-        "year": 2027,
-        "pct": -1.67,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,18 +14,17 @@
     "website": "https://www.rbl.bank.in",
     "employees": 22857,
     "business_summary": "RBL Bank Limited operates as a scheduled commercial bank in India. It operates through Corporate/Wholesale Banking; Retail Banking; Treasury; and Other Banking Operations segments. The company offers savings, salary, current, special institutions, and seafarer accounts; safe deposit lockers; fixed, recurring, and smart deposits; and portfolio investment schemes. It also provides housing, personal, business, pre-owned car, two-wheeler, education, business, crop, agri investment and allied, and micro-enterprise loans, as well as overdrafts, rural vehicle finance, loans against gold ornaments, loans against property, working capital finance, and unsecured and secured small business loans; life, general, and health insurance products; investments services, such as e-ASBA and national pension system; and Demat accounts. In addition, the company offers online tax and bill payment, missed call recharge and facility, payment gateway, and merchant acquiring services; online, mobile, and digital banking; debit, credit, commercial, and prepaid cards; outward remittances; wire transfer and foreign currency cheques; and developmental banking and financial inclusion services, including loan syndications. Additionally, the company offers agribusiness, NRI, and preferred banking services. It operates a network of bank branches, business correspondent branches, and ATMs. The company was formerly known as The Ratnakar Bank Limited and changed its name to RBL Bank Limited in August 2014. RBL Bank Limited was incorporated in 1943 and is based in Mumbai, India. As of June 18, 2026, RBL Bank Limited operates as a subsidiary of Emirates NBD Bank PJSC.",
-    "fetched_at": "2027-01-01T18:27:34.443725+00:00",
+    "fetched_at": "2027-01-02T11:52:17.969881+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 410.4,
     "previous_close": 408.4,
-    "market_cap_cr": 63755.64,
-    "enterprise_value_cr": 67431.97,
+    "market_cap_cr": 63757.08,
+    "enterprise_value_cr": 66642.65,
     "shares_outstanding_cr": 155.35,
     "fifty_two_week_high": 429.6,
     "fifty_two_week_low": 287.2,
@@ -33,20 +32,20 @@
     "pct_from_52w_low": 42.9,
     "beta": 0.73,
     "trailing_pe": 29.63,
-    "forward_pe": 20.3,
+    "forward_pe": 20.29,
     "price_to_book": 1.46,
     "price_to_sales": 5.67,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 6.0,
+    "ev_to_revenue": 7.79,
     "dividend_yield_pct": 0.24,
     "payout_ratio_pct": 7.32,
     "trailing_eps": 13.85,
     "forward_eps": 20.22,
     "book_value_per_share": 280.76,
-    "analyst_target_mean": 416.25,
+    "analyst_target_mean": 416.5,
     "analyst_target_high": 505.0,
     "analyst_target_low": 300.0,
-    "analyst_recommendation": "none",
+    "analyst_recommendation": "hold",
     "analyst_count": 20
   },
   "health": {
@@ -173,19 +172,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 5.67,
-      "denominator": 72.35,
+      "current": 4.24,
+      "denominator": 96.68,
       "zone": "Expensive",
-      "q10": 1.77,
-      "q30": 2.25,
-      "q50": 3.14,
-      "q70": 3.67,
-      "q90": 4.99,
-      "price_at_q10": 128.07,
-      "price_at_q30": 162.8,
-      "price_at_q50": 227.19,
-      "price_at_q70": 265.54,
-      "price_at_q90": 361.04
+      "q10": 1.32,
+      "q30": 1.68,
+      "q50": 2.35,
+      "q70": 2.75,
+      "q90": 3.74,
+      "price_at_q10": 127.62,
+      "price_at_q30": 162.42,
+      "price_at_q50": 227.2,
+      "price_at_q70": 265.87,
+      "price_at_q90": 361.58
     },
     "series": [
       {
@@ -812,12 +811,29 @@
     {
       "name": "Mr. Satish  Dhawan",
       "title": "Chief Infrastructure & Administration Officer",
-      "age": 65,
+      "age": 66,
       "total_pay_cr": null
     }
   ],
   "financials": {
     "annual_income_cr": [
+      {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": 116.08,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
+      },
       {
         "period": "2023-03-31",
         "revenue": 7437.79,
@@ -845,7 +861,7 @@
         "diluted_eps": 20.54,
         "interest_expense": 6350.05,
         "tax_provision": 88.82,
-        "depreciation": 234.52,
+        "depreciation": 234.53,
         "salaries_wages": null,
         "insurance_claims": 138.87,
         "other_ga": null,
@@ -864,7 +880,7 @@
         "tax_provision": -21.27,
         "depreciation": 235.84,
         "salaries_wages": null,
-        "insurance_claims": 180.49,
+        "insurance_claims": null,
         "other_ga": null,
         "occupancy_equip": null,
         "minority_interests": 0.0
@@ -963,7 +979,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 3.11
+        "diluted_eps": 3.11,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -972,7 +996,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 227.95,
-        "diluted_eps": 3.65
+        "diluted_eps": 3.65,
+        "interest_expense": 2009.07,
+        "tax_provision": 61.28,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -981,7 +1013,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 244.42,
-        "diluted_eps": 3.9
+        "diluted_eps": 3.9,
+        "interest_expense": 2048.8,
+        "tax_provision": 49.71,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -990,7 +1030,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 234.23,
-        "diluted_eps": 3.08
+        "diluted_eps": 3.08,
+        "interest_expense": 2184.99,
+        "tax_provision": 75.48,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -999,7 +1047,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 498.36,
-        "diluted_eps": 3.19
+        "diluted_eps": 3.19,
+        "interest_expense": 2190.72,
+        "tax_provision": 151.72,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2816,7 +2872,7 @@
       "high": 417.25,
       "low": 402.6,
       "close": 410.4,
-      "volume": 15068655,
+      "volume": 15068851,
       "ma30w": 389.58,
       "ma50d": 390.17,
       "ma200d": 368.19,
@@ -2833,53 +2889,5 @@
     "govt_pct": 0.01,
     "public_pct": 12.89,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 408.4,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 12.48
-      },
-      {
-        "year": 2019,
-        "pct": -37.18
-      },
-      {
-        "year": 2020,
-        "pct": -34.82
-      },
-      {
-        "year": 2021,
-        "pct": -44.97
-      },
-      {
-        "year": 2022,
-        "pct": 41.09
-      },
-      {
-        "year": 2023,
-        "pct": 56.76
-      },
-      {
-        "year": 2024,
-        "pct": -41.33
-      },
-      {
-        "year": 2025,
-        "pct": 97.75
-      },
-      {
-        "year": 2026,
-        "pct": 27.66
-      },
-      {
-        "year": 2027,
-        "pct": 0.49,
-        "ytd": true
-      }
-    ]
   }
 }

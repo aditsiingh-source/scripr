@@ -14,18 +14,17 @@
     "website": "https://www.forcemotors.com",
     "employees": 4832,
     "business_summary": "Force Motors Limited, an integrated automobile company, designs, develops, manufactures, and sells a range of automotive components, aggregates, and vehicles in India. The company provides passenger vehicles, ambulances, school buses, and delivery van; small commercial, light commercial, multi utility vehicles, special vehicles, and spare parts; special utility vehicles, such as mobile medical units, police vans, prison vans, troop carriers, and safari vehicles; and agricultural tractors. Its product portfolio consists of urbania, a ground-up modular monocoque van platform for shared urban mobility; traveller, a platform that caters to passenger transport, cargo delivery, ambulances, and school buses; monobus; trax, a rugged utility vehicle platform for rural and last mile transport; special application vehicles; gurkha off-road vehicle; and electric vehicles. In addition, the company offers shared mobility solutions, commercial fleets, specialized transport, and defense solutions. It exports its products to various countries in the Middle East, Asia, Latin America, and Africa. The company was incorporated in 1958 and is based in Pune, India. Force Motors Limited operates as a subsidiary of Jaya Hind Industries Pvt. Ltd.",
-    "fetched_at": "2027-01-01T18:27:28.675860+00:00",
+    "fetched_at": "2027-01-02T11:47:57.763465+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 28100.0,
     "previous_close": 27200.0,
-    "market_cap_cr": 37092.0,
-    "enterprise_value_cr": 33968.45,
+    "market_cap_cr": 37025.3,
+    "enterprise_value_cr": 36043.78,
     "shares_outstanding_cr": 1.32,
     "fifty_two_week_high": 28355.0,
     "fifty_two_week_low": 16184.0,
@@ -36,17 +35,17 @@
     "forward_pe": 24.04,
     "price_to_book": 7.98,
     "price_to_sales": 3.69,
-    "ev_to_ebitda": 21.77,
-    "ev_to_revenue": 3.38,
+    "ev_to_ebitda": 23.1,
+    "ev_to_revenue": 3.59,
     "dividend_yield_pct": 0.18,
     "payout_ratio_pct": 5.51,
-    "trailing_eps": 906.97,
+    "trailing_eps": 906.98,
     "forward_eps": 1168.8,
     "book_value_per_share": 3519.72,
     "analyst_target_mean": 29368.5,
     "analyst_target_high": 33000.0,
     "analyst_target_low": 25737.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 2
   },
   "health": {
@@ -145,18 +144,18 @@
     "pe": {
       "label": "Trailing P/E",
       "current": 30.98,
-      "denominator": 906.97,
+      "denominator": 906.98,
       "zone": "Expensive",
       "q10": 1.28,
       "q30": 2.51,
       "q50": 7.93,
       "q70": 18.04,
       "q90": 21.87,
-      "price_at_q10": 1160.92,
-      "price_at_q30": 2276.49,
-      "price_at_q50": 7192.27,
-      "price_at_q70": 16361.74,
-      "price_at_q90": 19835.43
+      "price_at_q10": 1160.93,
+      "price_at_q30": 2276.52,
+      "price_at_q50": 7192.35,
+      "price_at_q70": 16361.92,
+      "price_at_q90": 19835.65
     },
     "pb": {
       "label": "Price / Book",
@@ -177,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 3.69,
-      "denominator": 7608.39,
+      "denominator": 7622.07,
       "zone": "Expensive",
       "q10": 0.15,
       "q30": 0.3,
-      "q50": 0.95,
+      "q50": 0.94,
       "q70": 2.15,
-      "q90": 2.61,
-      "price_at_q10": 1141.26,
-      "price_at_q30": 2282.52,
-      "price_at_q50": 7227.97,
-      "price_at_q70": 16358.03,
-      "price_at_q90": 19857.89
+      "q90": 2.6,
+      "price_at_q10": 1143.31,
+      "price_at_q30": 2286.62,
+      "price_at_q50": 7164.75,
+      "price_at_q70": 16387.45,
+      "price_at_q90": 19817.38
     },
     "series": [
       {
@@ -757,25 +756,25 @@
     {
       "name": "Dr. Abhaykumar Navalmal Firodia",
       "title": "Chairman",
-      "age": 80,
+      "age": 81,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Prasan Singh Abhaykumar Firodia",
       "title": "MD & Director",
-      "age": 46,
+      "age": 47,
       "total_pay_cr": 43.17
     },
     {
       "name": "Mr. Prashant Vijay Inamdar",
       "title": "Executive Director of Operations & Executive Director",
-      "age": 60,
+      "age": 61,
       "total_pay_cr": 5.15
     },
     {
       "name": "Mr. Rishi  Luharuka",
       "title": "President & Group CFO",
-      "age": 45,
+      "age": 46,
       "total_pay_cr": null
     },
     {
@@ -950,7 +949,15 @@
         "operating_income": 291.82,
         "ebitda": 388.36,
         "net_income": 350.67,
-        "diluted_eps": 266.14
+        "diluted_eps": 266.14,
+        "interest_expense": 0.23,
+        "tax_provision": -33.52,
+        "depreciation": 70.95,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.03
       },
       {
         "period": "2025-12-31",
@@ -959,7 +966,15 @@
         "operating_income": 301.29,
         "ebitda": 404.26,
         "net_income": 406.11,
-        "diluted_eps": 308.22
+        "diluted_eps": 308.22,
+        "interest_expense": 0.16,
+        "tax_provision": 136.47,
+        "depreciation": 72.72,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.04
       },
       {
         "period": "2026-03-31",
@@ -968,7 +983,15 @@
         "operating_income": 342.31,
         "ebitda": 452.97,
         "net_income": 278.52,
-        "diluted_eps": 211.37
+        "diluted_eps": 211.37,
+        "interest_expense": 2.74,
+        "tax_provision": 99.66,
+        "depreciation": 72.03,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.02
       },
       {
         "period": "2026-06-30",
@@ -977,7 +1000,15 @@
         "operating_income": 250.39,
         "ebitda": 370.73,
         "net_income": 216.56,
-        "diluted_eps": 164.36
+        "diluted_eps": 164.36,
+        "interest_expense": 0.04,
+        "tax_provision": 76.7,
+        "depreciation": 77.4,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.03
       },
       {
         "period": "2026-09-30",
@@ -986,7 +1017,15 @@
         "operating_income": 351.89,
         "ebitda": 479.39,
         "net_income": 293.88,
-        "diluted_eps": 223.03
+        "diluted_eps": 223.03,
+        "interest_expense": 2.12,
+        "tax_provision": 101.63,
+        "depreciation": 81.73,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.03
       }
     ]
   },
@@ -2803,7 +2842,7 @@
       "high": 28355.0,
       "low": 26145.0,
       "close": 28100.0,
-      "volume": 508565,
+      "volume": 508599,
       "ma30w": 19314.13,
       "ma50d": 21704.46,
       "ma200d": 19548.31,
@@ -2820,49 +2859,5 @@
     "govt_pct": 0.0,
     "public_pct": 28.78,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 27200.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2019,
-        "pct": -7.46
-      },
-      {
-        "year": 2020,
-        "pct": 26.15
-      },
-      {
-        "year": 2021,
-        "pct": -8.38
-      },
-      {
-        "year": 2022,
-        "pct": 11.6
-      },
-      {
-        "year": 2023,
-        "pct": 142.53
-      },
-      {
-        "year": 2024,
-        "pct": 119.22
-      },
-      {
-        "year": 2025,
-        "pct": 190.21
-      },
-      {
-        "year": 2026,
-        "pct": 28.49
-      },
-      {
-        "year": 2027,
-        "pct": 3.31,
-        "ytd": true
-      }
-    ]
   }
 }

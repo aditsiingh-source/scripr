@@ -14,18 +14,17 @@
     "website": "https://www.idbi.bank.in",
     "employees": 19108,
     "business_summary": "IDBI Bank Limited provides banking and financial solutions to retail and corporate customers in India. It operates through four segments: Corporate/Wholesale Banking, Retail Banking, Treasury Operations, and Other banking operations. The company offers savings, current, and salary accounts, as well as fixed deposits; home, auto, education, mortgage, and personal loans, as well as loans against properties and securities; debit, credit, and prepaid cards; mobile and internet banking; and investment advisory and capital market services. It also provides fund and non-fund-based assistance; packing credit to exporters; receivable buyout with recourse; channel financing for dealers of corporates; scheme for financing automated teller machines/cash dispense vendors; technology upgrading fund scheme for textile and jute industries; and lending to non-banking finance companies/housing finance companies and commercial real estate sector. In addition, the company offers bank guarantees, letters of credit, documentary collection, and bill discounting services; cash management, trade finance, and remittance services; and tax payment, debt syndication and advisory services. Further, it provides finance to micro, small, and medium enterprises; agriculture finance; products and services for non-resident Indians; treasury services, such as call money/ notice money / term money, commercial papers, certificate of deposit, government securities, treasury bills, corporate bonds, and equities; and foreign currency services comprising remittances, currency forward contracts, LTFX, FX-retail, currency options, swaps, FRA, currency exchange, and exchange traded derivative contracts. The company was formerly known as IDBI Ltd. and changed its name to IDBI Bank Limited in May 2008. IDBI Bank Limited was founded in 1964 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:30.031267+00:00",
+    "fetched_at": "2027-01-02T11:48:58.876000+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 71.58,
     "previous_close": 70.91,
-    "market_cap_cr": 76965.68,
-    "enterprise_value_cr": 67513.11,
+    "market_cap_cr": 76965.7,
+    "enterprise_value_cr": 48049.36,
     "shares_outstanding_cr": 1075.24,
     "fifty_two_week_high": 118.38,
     "fifty_two_week_low": 61.01,
@@ -37,8 +36,8 @@
     "price_to_book": 1.06,
     "price_to_sales": 3.79,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 3.33,
-    "dividend_yield_pct": 2.93,
+    "ev_to_revenue": 2.57,
+    "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 7.73,
     "forward_eps": 4.9,
@@ -59,7 +58,7 @@
     "profit_margin_pct": 44.34,
     "roe_pct": 11.82,
     "roa_pct": 1.85,
-    "total_cash_cr": 43344.0,
+    "total_cash_cr": 61732.51,
     "total_debt_cr": 32639.54,
     "debt_to_equity": null,
     "current_ratio": null,
@@ -69,12 +68,12 @@
   },
   "stage_analysis": {
     "lifecycle": {
-      "stage": "Operating Leverage",
-      "phase_number": 3,
+      "stage": "Capital Return",
+      "phase_number": 4,
       "recommended_focus": [
-        "Operating/net margin expansion",
-        "FCF conversion",
-        "ROIC / ROE"
+        "FCF yield",
+        "Dividend & buyback durability",
+        "P/E or P/B vs. ROE"
       ],
       "metrics_used": {
         "revenue_cagr_pct": 7.91,
@@ -82,15 +81,14 @@
         "earnings_growth_yoy_pct": -31.3,
         "operating_margin_pct": 45.94,
         "profit_margin_pct": 44.34,
-        "dividend_yield_pct": 2.93,
+        "dividend_yield_pct": 0.0,
         "payout_ratio_pct": 0.0,
         "is_financial": true,
         "positive_fcf": null,
-        "margin_expanding": true
+        "margin_expanding": false
       },
       "reasoning": [
-        "Healthy compounding growth (+7.9%) with positive profitability.",
-        "Net margins expanded across the multi-year filing window."
+        "Mature, profitable franchise (growth 7.91%, net margin 44.34%)."
       ]
     },
     "weinstein": {
@@ -130,8 +128,7 @@
   "pros_and_cons": {
     "pros": [
       "Strong earnings growth (+20.7% YoY).",
-      "High net profitability (44.3% TTM net margin).",
-      "Meaningful dividend yield (2.93%)."
+      "High net profitability (44.3% TTM net margin)."
     ],
     "cons": [
       "Sluggish revenue growth (+4.7% YoY).",
@@ -176,19 +173,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.79,
-      "denominator": 18.88,
+      "current": 4.11,
+      "denominator": 17.42,
       "zone": "Fair",
-      "q10": 2.34,
-      "q30": 3.04,
-      "q50": 4.03,
-      "q70": 4.49,
-      "q90": 5.16,
-      "price_at_q10": 44.17,
-      "price_at_q30": 57.39,
-      "price_at_q50": 76.08,
-      "price_at_q70": 84.76,
-      "price_at_q90": 97.41
+      "q10": 2.53,
+      "q30": 3.3,
+      "q50": 4.37,
+      "q70": 4.87,
+      "q90": 5.59,
+      "price_at_q10": 44.07,
+      "price_at_q30": 57.49,
+      "price_at_q50": 76.13,
+      "price_at_q70": 84.84,
+      "price_at_q90": 97.38
     },
     "series": [
       {
@@ -718,14 +715,14 @@
     ]
   },
   "dividends": {
-    "has_dividends": true,
-    "current_yield_pct": 2.93,
+    "has_dividends": false,
+    "current_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
-    "streak_years": 3,
+    "streak_years": 0,
     "cagr_3y_pct": 40.9,
     "cagr_5y_pct": -9.7,
     "latest_hike_pct": 40.0,
-    "status_label": "Consistent Payer",
+    "status_label": "No Recent Dividend",
     "annual_dps": [
       {
         "year": 2009,
@@ -783,7 +780,7 @@
     {
       "name": "Mr. Rakesh Kumar Sharma",
       "title": "MD, CEO & Executive Director",
-      "age": 67,
+      "age": 68,
       "total_pay_cr": 2.51
     },
     {
@@ -795,7 +792,7 @@
     {
       "name": "Mr. Jayakumar Subramonia Pillai",
       "title": "Deputy MD & Director",
-      "age": 60,
+      "age": 61,
       "total_pay_cr": 1.38
     },
     {
@@ -819,7 +816,7 @@
     {
       "name": "Ms. Padma Vinod Betai",
       "title": "Chief General Manager",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": 0.23
     },
     {
@@ -831,6 +828,23 @@
   ],
   "financials": {
     "annual_income_cr": [
+      {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": 1202.73,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
+      },
       {
         "period": "2023-03-31",
         "revenue": 14998.11,
@@ -976,7 +990,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 3.0
+        "diluted_eps": 3.0,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -985,7 +1007,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 1954.09,
-        "diluted_eps": 1.82
+        "diluted_eps": 1.82,
+        "interest_expense": 3862.49,
+        "tax_provision": 529.65,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -5.32
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1024,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 2007.12,
-        "diluted_eps": 1.87
+        "diluted_eps": 1.87,
+        "interest_expense": 3944.34,
+        "tax_provision": 828.35,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -5.44
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1041,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 2127.14,
-        "diluted_eps": 1.98
+        "diluted_eps": 1.98,
+        "interest_expense": 4052.7,
+        "tax_provision": 698.74,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -3.43
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1058,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 2214.45,
-        "diluted_eps": 2.06
+        "diluted_eps": 2.06,
+        "interest_expense": 4281.56,
+        "tax_provision": 688.21,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -11.79
       }
     ]
   },
@@ -2829,7 +2883,7 @@
       "high": 72.82,
       "low": 70.38,
       "close": 71.58,
-      "volume": 9219124,
+      "volume": 9219469,
       "ma30w": 81.62,
       "ma50d": 76.72,
       "ma200d": 79.4,
@@ -2846,53 +2900,5 @@
     "govt_pct": 0.01,
     "public_pct": 4.62,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 70.91,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 2.67
-      },
-      {
-        "year": 2019,
-        "pct": -39.46
-      },
-      {
-        "year": 2020,
-        "pct": -13.17
-      },
-      {
-        "year": 2021,
-        "pct": 43.65
-      },
-      {
-        "year": 2022,
-        "pct": 17.13
-      },
-      {
-        "year": 2023,
-        "pct": 26.19
-      },
-      {
-        "year": 2024,
-        "pct": 16.93
-      },
-      {
-        "year": 2025,
-        "pct": 51.17
-      },
-      {
-        "year": 2026,
-        "pct": -38.19
-      },
-      {
-        "year": 2027,
-        "pct": 0.94,
-        "ytd": true
-      }
-    ]
   }
 }

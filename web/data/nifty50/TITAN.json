@@ -14,16 +14,17 @@
     "website": "https://www.titancompany.in",
     "employees": 9352,
     "business_summary": "Titan Company Limited, together with its subsidiaries, manufactures and sells watches, jewelry, eyewear, fragrances, women's bags, and other accessories and products in India and internationally. The company operates through four segments: Watches and Wearables, Jewellery, Eyecare, and Others. The company designs, manufactures, and retails watches and wearables under the Nebula, Titan, Titan Clock, Zoop, Titan Octane, Titan Raga, Xylys, Edge, Fastrack, Sonata, Titan Smart, Fastrack smart, SF, Titan World, and Helios brands; jewellery products under the Mia, CaratLane, Tanishq, and Zoya brands; and eyecare products under the Titan Glares, Titan Eye+ and Fastrack Eyecare brands. It also offers sarees, dress materials, and ready-to-wear kurtas under the Taneira brand; perfumes under the SKINN brand; belts and wallets under the TITAN brand; and bags under the Fastrack and IRTH brands. In addition, the company provides manufacturing services and automation solutions for the aerospace, defense, transportation, electrical and electronics, and medical sectors. Further, it provides automation and precision engineering solutions. It offers its products through owned and franchised retail stores, as well as online. The company was formerly known as Titan Industries Limited and changed its name to Titan Company Limited in August 2013. Titan Company Limited was incorporated in 1984 and is based in Bengaluru, India.",
-    "fetched_at": "2027-01-01T18:27:22.508701+00:00",
+    "fetched_at": "2027-01-02T11:43:13.691781+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 4750.0,
     "previous_close": 4721.0,
-    "market_cap_cr": 421467.5,
-    "enterprise_value_cr": 458740.5,
+    "market_cap_cr": 421473.34,
+    "enterprise_value_cr": 458888.37,
     "shares_outstanding_cr": 88.73,
     "fifty_two_week_high": 5186.7,
     "fifty_two_week_low": 3825.0,
@@ -33,10 +34,10 @@
     "trailing_pe": 59.95,
     "forward_pe": 53.82,
     "price_to_book": 23.09,
-    "price_to_sales": 4.47,
-    "ev_to_ebitda": 45.63,
-    "ev_to_revenue": 4.86,
-    "dividend_yield_pct": 0.31,
+    "price_to_sales": 4.86,
+    "ev_to_ebitda": 45.64,
+    "ev_to_revenue": 4.87,
+    "dividend_yield_pct": 0.32,
     "payout_ratio_pct": 18.93,
     "trailing_eps": 79.23,
     "forward_eps": 88.26,
@@ -48,7 +49,7 @@
     "analyst_count": 34
   },
   "health": {
-    "revenue_ttm_cr": 94306.0,
+    "revenue_ttm_cr": 86646.0,
     "revenue_growth_yoy_pct": 44.9,
     "earnings_growth_yoy_pct": 52.0,
     "gross_margin_pct": 21.74,
@@ -80,7 +81,7 @@
         "earnings_growth_yoy_pct": 113.6,
         "operating_margin_pct": 10.15,
         "profit_margin_pct": 7.46,
-        "dividend_yield_pct": 0.31,
+        "dividend_yield_pct": 0.32,
         "payout_ratio_pct": 18.93,
         "is_financial": false,
         "positive_fcf": true,
@@ -175,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 4.47,
-      "denominator": 1062.84,
+      "denominator": 1062.82,
       "zone": "Expensive",
       "q10": 2.32,
       "q30": 2.8,
       "q50": 3.2,
       "q70": 3.46,
       "q90": 4.18,
-      "price_at_q10": 2465.79,
-      "price_at_q30": 2975.96,
-      "price_at_q50": 3401.1,
-      "price_at_q70": 3677.43,
-      "price_at_q90": 4442.68
+      "price_at_q10": 2465.74,
+      "price_at_q30": 2975.9,
+      "price_at_q50": 3401.02,
+      "price_at_q70": 3677.36,
+      "price_at_q90": 4442.59
     },
     "series": [
       {
@@ -717,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.31,
+    "current_yield_pct": 0.32,
     "payout_ratio_pct": 18.93,
     "streak_years": 10,
     "cagr_3y_pct": 14.5,
@@ -781,13 +782,13 @@
     {
       "name": "Mr. Ajoy  Chawla B.E., PGDM",
       "title": "MD & Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 4.04
     },
     {
       "name": "Mr. Ashok Kumar Sonthalia A.C.A., B.Sc.",
       "title": "Chief Financial Officer",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": null
     },
     {
@@ -811,13 +812,13 @@
     {
       "name": "Mr. Arun  Narayan",
       "title": "CEO of Jewellery Division",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": null
     },
     {
       "name": "Ms. Revathi  Kant",
       "title": "Chief Design Officer",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": null
     },
     {
@@ -974,7 +975,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 12.62
+        "diluted_eps": 12.62,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -983,7 +992,15 @@
         "operating_income": 2506.0,
         "ebitda": 2864.0,
         "net_income": 1684.0,
-        "diluted_eps": 18.97
+        "diluted_eps": 18.97,
+        "interest_expense": 282.0,
+        "tax_provision": 539.0,
+        "depreciation": 207.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -992,7 +1009,15 @@
         "operating_income": 1691.0,
         "ebitda": 2122.0,
         "net_income": 1179.0,
-        "diluted_eps": 13.27
+        "diluted_eps": 13.27,
+        "interest_expense": 350.0,
+        "tax_provision": 398.0,
+        "depreciation": 246.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -1001,7 +1026,15 @@
         "operating_income": 2634.0,
         "ebitda": 3038.0,
         "net_income": 1777.0,
-        "diluted_eps": 20.02
+        "diluted_eps": 20.02,
+        "interest_expense": 353.0,
+        "tax_provision": 652.0,
+        "depreciation": 256.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -1010,7 +1043,15 @@
         "operating_income": 2721.0,
         "ebitda": 3128.0,
         "net_income": 2393.0,
-        "diluted_eps": 26.96
+        "diluted_eps": 26.96,
+        "interest_expense": 536.0,
+        "tax_provision": 607.0,
+        "depreciation": 263.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2827,7 +2868,7 @@
       "high": 4819.0,
       "low": 4641.2,
       "close": 4750.0,
-      "volume": 2399319,
+      "volume": 2399667,
       "ma30w": 4697.26,
       "ma50d": 4689.91,
       "ma200d": 4566.09,
@@ -2844,53 +2885,5 @@
     "govt_pct": 0.0,
     "public_pct": 16.2,
     "others_pct": 0.1
-  },
-  "annual_returns": {
-    "prev_year_close": 4721.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 8.67
-      },
-      {
-        "year": 2019,
-        "pct": 23.31
-      },
-      {
-        "year": 2020,
-        "pct": 37.28
-      },
-      {
-        "year": 2021,
-        "pct": 62.23
-      },
-      {
-        "year": 2022,
-        "pct": 3.34
-      },
-      {
-        "year": 2023,
-        "pct": 41.96
-      },
-      {
-        "year": 2024,
-        "pct": -5.78
-      },
-      {
-        "year": 2025,
-        "pct": 17.74
-      },
-      {
-        "year": 2026,
-        "pct": 16.9
-      },
-      {
-        "year": 2027,
-        "pct": 0.61,
-        "ytd": true
-      }
-    ]
   }
 }

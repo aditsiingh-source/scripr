@@ -14,18 +14,17 @@
     "website": "https://www.camsonline.com",
     "employees": 8410,
     "business_summary": "Computer Age Management Services Limited provides registrar and transfer agency services, including data processing to financial institutions in India. It provides MFCentral, a platform for mutual fund investors to digitally view their portfolios as well as manage and transact across their investments; myCAMS, a mobile app and portal for retail investors to manage and transact across multiple mutual funds; and digiLoan, which enables customers to avail digital borrowing against their mutual fund portfolios. The company offers edge360, a mobile app and portal for distributors and advisors, providing a platform for daily operations; GoCorp, a platform for corporate investors to transact across CAMS-managed mutual funds; CAMServ, a self-service chatbot to support investors with various financial and non-financial transactions; and eKYC, an OTP-based Aadhaar authentication solution that enables digital KYC. In addition, it provides CAMS WealthServ, a digital onboarding platform that offers paperless processing for alternate investment funds and portfolio management services investors; Think360.ai, which empowers BFSI enterprises with full-stack data science and AI solutions; and Bima Central, an insurance platform providing policyholder services, renewal reminders, cover dashboard, downloads, and highlights. Further, it offers CAMSfinserv, an account aggregator platform; CAMS eNPS, a platform offering an enhanced subscriber experience with pension services for account opening, record-keeping, and maintenance; CAMSPay, a platform for BFSI payments offering same-day NAV processing and quick customer onboarding; Recon Dynamix, a cloud-based premier fintech reconciliation automation platform; and Fintuple, a digital transformation platform. Furthermore, it provides CAMS Lens, an AI-powered regulatory intelligence and compliance execution platform to support practical learning and research. The company was incorporated in 1988 and is based in Chennai, India.",
-    "fetched_at": "2027-01-01T18:27:27.440237+00:00",
+    "fetched_at": "2027-01-02T11:47:01.832647+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 701.45,
     "previous_close": 699.1,
-    "market_cap_cr": 17445.06,
-    "enterprise_value_cr": 17059.73,
+    "market_cap_cr": 17441.71,
+    "enterprise_value_cr": 16587.1,
     "shares_outstanding_cr": 24.87,
     "fifty_two_week_high": 844.9,
     "fifty_two_week_low": 611.4,
@@ -35,9 +34,9 @@
     "trailing_pe": 34.17,
     "forward_pe": 27.68,
     "price_to_book": 12.07,
-    "price_to_sales": 10.57,
-    "ev_to_ebitda": 24.94,
-    "ev_to_revenue": 10.33,
+    "price_to_sales": 10.56,
+    "ev_to_ebitda": 24.25,
+    "ev_to_revenue": 10.4,
     "dividend_yield_pct": 1.89,
     "payout_ratio_pct": 62.35,
     "trailing_eps": 20.53,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 878.5,
     "analyst_target_high": 1013.0,
     "analyst_target_low": 730.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 18
   },
   "health": {
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 10.57,
-      "denominator": 66.38,
+      "current": 10.91,
+      "denominator": 64.32,
       "zone": "Fair",
-      "q10": 6.8,
-      "q30": 7.58,
-      "q50": 9.96,
-      "q70": 11.38,
-      "q90": 12.84,
-      "price_at_q10": 451.41,
-      "price_at_q30": 503.18,
-      "price_at_q50": 661.18,
-      "price_at_q70": 755.44,
-      "price_at_q90": 852.36
+      "q10": 7.01,
+      "q30": 7.83,
+      "q50": 10.28,
+      "q70": 11.74,
+      "q90": 13.25,
+      "price_at_q10": 450.88,
+      "price_at_q30": 503.63,
+      "price_at_q50": 661.21,
+      "price_at_q70": 755.12,
+      "price_at_q90": 852.24
     },
     "series": [
       {
@@ -768,7 +767,7 @@
     {
       "name": "Mr. Anuj  Kumar",
       "title": "President, CEO, MD & Whole Time Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 7.26
     },
     {
@@ -961,7 +960,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 4.62
+        "diluted_eps": 4.62,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -970,7 +977,15 @@
         "operating_income": 153.57,
         "ebitda": 191.73,
         "net_income": 125.54,
-        "diluted_eps": 5.04
+        "diluted_eps": 5.04,
+        "interest_expense": 1.68,
+        "tax_provision": 40.12,
+        "depreciation": 25.33,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.94
       },
       {
         "period": "2026-03-31",
@@ -979,7 +994,15 @@
         "operating_income": 155.08,
         "ebitda": 195.65,
         "net_income": 126.43,
-        "diluted_eps": 5.08
+        "diluted_eps": 5.08,
+        "interest_expense": 1.53,
+        "tax_provision": 40.63,
+        "depreciation": 28.04,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.99
       },
       {
         "period": "2026-06-30",
@@ -988,7 +1011,15 @@
         "operating_income": 158.19,
         "ebitda": 199.08,
         "net_income": 128.02,
-        "diluted_eps": 5.14
+        "diluted_eps": 5.14,
+        "interest_expense": 1.48,
+        "tax_provision": 45.95,
+        "depreciation": 24.55,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.92
       },
       {
         "period": "2026-09-30",
@@ -997,7 +1028,15 @@
         "operating_income": 162.22,
         "ebitda": 203.79,
         "net_income": 131.49,
-        "diluted_eps": 5.27
+        "diluted_eps": 5.27,
+        "interest_expense": 1.39,
+        "tax_provision": 43.6,
+        "depreciation": 28.14,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.83
       }
     ]
   },
@@ -2814,7 +2853,7 @@
       "high": 722.0,
       "low": 683.5,
       "close": 701.45,
-      "volume": 6438412,
+      "volume": 6438736,
       "ma30w": 736.77,
       "ma50d": 715.07,
       "ma200d": 736.58,
@@ -2831,45 +2870,5 @@
     "govt_pct": 0.0,
     "public_pct": 32.64,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 699.1,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2020,
-        "pct": 34.51
-      },
-      {
-        "year": 2021,
-        "pct": 50.94
-      },
-      {
-        "year": 2022,
-        "pct": -15.33
-      },
-      {
-        "year": 2023,
-        "pct": 21.32
-      },
-      {
-        "year": 2024,
-        "pct": 95.38
-      },
-      {
-        "year": 2025,
-        "pct": -24.57
-      },
-      {
-        "year": 2026,
-        "pct": -5.94
-      },
-      {
-        "year": 2027,
-        "pct": 0.34,
-        "ytd": true
-      }
-    ]
   }
 }

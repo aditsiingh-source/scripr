@@ -14,18 +14,17 @@
     "website": "https://www.adanigas.com",
     "employees": 528,
     "business_summary": "Adani Total Gas Limited engages in the city gas distribution (CGD) business in India. It supplies piped natural gas and compressed natural gas to the domestic, commercial, industrial, and transportation sectors. The company also provides biogas, biofuel, biomass, LCNG, HCNG, EV, and hydrogen. In addition, it manufactures various equipment; and offers value-added services related to the CGD business. The company was formerly known as Adani Gas Limited and changed its name to Adani Total Gas Limited in January 2021. Adani Total Gas Limited was founded in 2004 and is headquartered in Ahmedabad, India.",
-    "fetched_at": "2027-01-01T18:27:24.714748+00:00",
+    "fetched_at": "2027-01-02T11:44:53.862826+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 452.15,
     "previous_close": 454.2,
-    "market_cap_cr": 49727.46,
-    "enterprise_value_cr": 51841.96,
+    "market_cap_cr": 49727.91,
+    "enterprise_value_cr": 51699.33,
     "shares_outstanding_cr": 109.98,
     "fifty_two_week_high": 859.85,
     "fifty_two_week_low": 436.25,
@@ -36,9 +35,9 @@
     "forward_pe": null,
     "price_to_book": 9.58,
     "price_to_sales": 6.77,
-    "ev_to_ebitda": 43.77,
-    "ev_to_revenue": 7.05,
-    "dividend_yield_pct": 0.05,
+    "ev_to_ebitda": 43.65,
+    "ev_to_revenue": 7.65,
+    "dividend_yield_pct": 0.06,
     "payout_ratio_pct": 4.29,
     "trailing_eps": 5.83,
     "forward_eps": null,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 6.0,
         "operating_margin_pct": 13.93,
         "profit_margin_pct": 9.49,
-        "dividend_yield_pct": 0.05,
+        "dividend_yield_pct": 0.06,
         "payout_ratio_pct": 4.29,
         "is_financial": false,
         "positive_fcf": true,
@@ -174,19 +173,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 6.77,
-      "denominator": 66.83,
+      "current": 7.36,
+      "denominator": 61.43,
       "zone": "Cheap",
-      "q10": 8.43,
-      "q30": 9.45,
-      "q50": 10.74,
-      "q70": 14.54,
-      "q90": 43.81,
-      "price_at_q10": 563.4,
-      "price_at_q30": 631.57,
-      "price_at_q50": 717.78,
-      "price_at_q70": 971.75,
-      "price_at_q90": 2927.94
+      "q10": 9.17,
+      "q30": 10.28,
+      "q50": 11.69,
+      "q70": 15.81,
+      "q90": 47.66,
+      "price_at_q10": 563.31,
+      "price_at_q30": 631.5,
+      "price_at_q50": 718.12,
+      "price_at_q70": 971.21,
+      "price_at_q90": 2927.75
     },
     "series": [
       {
@@ -717,7 +716,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.05,
+    "current_yield_pct": 0.06,
     "payout_ratio_pct": 4.29,
     "streak_years": 8,
     "cagr_3y_pct": 0.0,
@@ -795,13 +794,13 @@
     {
       "name": "Mr. Anirban  Kapat",
       "title": "Associate GM & Head of HR",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Peeyush  Tripathi",
       "title": "Joint President & National CGD Head",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": null
     },
     {
@@ -964,7 +963,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 1.49
+        "diluted_eps": 1.49,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -973,7 +980,15 @@
         "operating_income": 242.67,
         "ebitda": 316.82,
         "net_income": 158.65,
-        "diluted_eps": 1.44
+        "diluted_eps": 1.44,
+        "interest_expense": 40.63,
+        "tax_provision": 55.1,
+        "depreciation": 62.44,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -982,7 +997,15 @@
         "operating_income": 237.55,
         "ebitda": 325.21,
         "net_income": 168.34,
-        "diluted_eps": 1.53
+        "diluted_eps": 1.53,
+        "interest_expense": 34.91,
+        "tax_provision": 58.58,
+        "depreciation": 63.38,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -991,7 +1014,15 @@
         "operating_income": 203.45,
         "ebitda": 292.66,
         "net_income": 141.72,
-        "diluted_eps": 1.29
+        "diluted_eps": 1.29,
+        "interest_expense": 39.1,
+        "tax_provision": 45.18,
+        "depreciation": 66.66,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1000,7 +1031,15 @@
         "operating_income": 255.79,
         "ebitda": 349.96,
         "net_income": 173.27,
-        "diluted_eps": 1.58
+        "diluted_eps": 1.58,
+        "interest_expense": 36.46,
+        "tax_provision": 68.49,
+        "depreciation": 71.74,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2817,7 +2856,7 @@
       "high": 493.5,
       "low": 436.25,
       "close": 452.15,
-      "volume": 6114706,
+      "volume": 6114993,
       "ma30w": 610.04,
       "ma50d": 537.45,
       "ma200d": 613.8,
@@ -2834,53 +2873,5 @@
     "govt_pct": 0.0,
     "public_pct": 5.97,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 454.2,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 26.14
-      },
-      {
-        "year": 2019,
-        "pct": 73.3
-      },
-      {
-        "year": 2020,
-        "pct": 116.57
-      },
-      {
-        "year": 2021,
-        "pct": 357.04
-      },
-      {
-        "year": 2022,
-        "pct": 114.5
-      },
-      {
-        "year": 2023,
-        "pct": -73.24
-      },
-      {
-        "year": 2024,
-        "pct": -26.33
-      },
-      {
-        "year": 2025,
-        "pct": -19.22
-      },
-      {
-        "year": 2026,
-        "pct": -22.68
-      },
-      {
-        "year": 2027,
-        "pct": -0.45,
-        "ytd": true
-      }
-    ]
   }
 }

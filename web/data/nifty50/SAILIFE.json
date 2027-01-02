@@ -14,18 +14,17 @@
     "website": "https://www.sailife.com",
     "employees": 5224,
     "business_summary": "Sai Life Sciences Limited operates as a contract research, development, and manufacturing organization (CRDMO) in India and internationally. It offers medicinal chemistry, pharmacokinetics, clinical and commercial manufacturing, and process development services. The company was formerly known as SAI Advantium Pharma Limited and changed its name to Sai Life Sciences Limited in July 2006. Sai Life Sciences Limited was incorporated in 1999 and is headquartered in Hyderabad, India.",
-    "fetched_at": "2027-01-01T18:27:35.008486+00:00",
+    "fetched_at": "2027-01-02T11:52:43.012709+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2116.8,
     "previous_close": 2186.3,
-    "market_cap_cr": 45003.17,
-    "enterprise_value_cr": 45514.78,
+    "market_cap_cr": 44999.72,
+    "enterprise_value_cr": 45461.38,
     "shares_outstanding_cr": 21.26,
     "fifty_two_week_high": 2317.7,
     "fifty_two_week_low": 783.85,
@@ -33,11 +32,11 @@
     "pct_from_52w_low": 170.05,
     "beta": 0.23,
     "trailing_pe": 120.41,
-    "forward_pe": 80.46,
+    "forward_pe": 80.47,
     "price_to_book": 16.72,
     "price_to_sales": 18.98,
-    "ev_to_ebitda": 70.66,
-    "ev_to_revenue": 19.19,
+    "ev_to_ebitda": 70.57,
+    "ev_to_revenue": 19.17,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 17.58,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 1964.71,
     "analyst_target_high": 2186.0,
     "analyst_target_low": 1620.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 7
   },
   "health": {
@@ -177,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 18.98,
-      "denominator": 111.55,
+      "current": 18.88,
+      "denominator": 112.14,
       "zone": "Expensive",
-      "q10": 6.38,
-      "q30": 7.27,
-      "q50": 8.06,
-      "q70": 10.08,
-      "q90": 14.24,
-      "price_at_q10": 711.66,
-      "price_at_q30": 810.94,
-      "price_at_q50": 899.06,
-      "price_at_q70": 1124.38,
-      "price_at_q90": 1588.42
+      "q10": 6.35,
+      "q30": 7.23,
+      "q50": 8.02,
+      "q70": 10.03,
+      "q90": 14.16,
+      "price_at_q10": 712.09,
+      "price_at_q30": 810.77,
+      "price_at_q50": 899.36,
+      "price_at_q70": 1124.76,
+      "price_at_q90": 1587.9
     },
     "series": [
       {
@@ -425,13 +424,13 @@
     {
       "name": "Dr. Ranga Raju Kanumuri",
       "title": "Executive Chairman",
-      "age": 74,
+      "age": 75,
       "total_pay_cr": 3.16
     },
     {
       "name": "Mr. Krishnam Raju Kanumuri",
       "title": "CEO, MD & Executive Director",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": 13.08
     },
     {
@@ -618,7 +617,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 3.93
+        "diluted_eps": 3.93,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -627,7 +634,15 @@
         "operating_income": 143.78,
         "ebitda": 196.23,
         "net_income": 100.38,
-        "diluted_eps": 4.71
+        "diluted_eps": 4.71,
+        "interest_expense": 9.7,
+        "tax_provision": 33.79,
+        "depreciation": 44.08,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -636,7 +651,15 @@
         "operating_income": 131.24,
         "ebitda": 192.07,
         "net_income": 104.24,
-        "diluted_eps": 4.87
+        "diluted_eps": 4.87,
+        "interest_expense": 7.83,
+        "tax_provision": 34.99,
+        "depreciation": 45.31,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -645,7 +668,15 @@
         "operating_income": 102.07,
         "ebitda": 151.55,
         "net_income": 73.28,
-        "diluted_eps": 3.42
+        "diluted_eps": 3.42,
+        "interest_expense": 7.64,
+        "tax_provision": 24.69,
+        "depreciation": 45.94,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -654,7 +685,15 @@
         "operating_income": 138.25,
         "ebitda": 190.35,
         "net_income": 98.32,
-        "diluted_eps": 4.58
+        "diluted_eps": 4.58,
+        "interest_expense": 10.94,
+        "tax_provision": 32.96,
+        "depreciation": 48.13,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2149,7 +2188,7 @@
       "high": 2317.7,
       "low": 2110.0,
       "close": 2116.8,
-      "volume": 4268195,
+      "volume": 4269073,
       "ma30w": 1572.28,
       "ma50d": 1858.37,
       "ma200d": 1411.25,
@@ -2166,29 +2205,5 @@
     "govt_pct": 0.0,
     "public_pct": 13.25,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2186.3,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2024,
-        "pct": 10.84
-      },
-      {
-        "year": 2025,
-        "pct": 18.18
-      },
-      {
-        "year": 2026,
-        "pct": 137.2
-      },
-      {
-        "year": 2027,
-        "pct": -3.18,
-        "ytd": true
-      }
-    ]
   }
 }

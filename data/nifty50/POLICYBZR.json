@@ -14,18 +14,17 @@
     "website": "https://www.pbfintech.in",
     "employees": 28014,
     "business_summary": "PB Fintech Limited operates an online marketplace for insurance and lending products in India and the United Arab Emirates. It operates through two segments, Insurance Broker Services and Other Services. The company provides Policybazaar that enables consumers to compare, evaluate, and apply for insurance products, such as term, life, health, car, 2 wheeler, family health, travel, and home insurance products, as well as investment, guaranteed return, child savings, and retirement plans. It also offers Paisabazaar, which facilitates access to lending and personal credit products. In addition, the company provides online healthcare related services; insurance broking services; support services for motor vehicle claims and related assistance; account aggregation services; online marketing and sales consulting services; and information technology and related services. Further, the company engages in the operation of call center; online comparison, sale, and online, offline, and direct marketing of financial products; and payment aggregator, payment gateway services, payment facilitation activities by offline and a digital payment acceptance. PB Fintech Limited was incorporated in 2008 and is based in Gurugram, India.",
-    "fetched_at": "2027-01-01T18:27:33.671911+00:00",
+    "fetched_at": "2027-01-02T11:51:42.839777+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1276.0,
     "previous_close": 1266.5,
-    "market_cap_cr": 59346.76,
-    "enterprise_value_cr": 54352.89,
+    "market_cap_cr": 59351.64,
+    "enterprise_value_cr": 56638.24,
     "shares_outstanding_cr": 46.51,
     "fifty_two_week_high": 1939.0,
     "fifty_two_week_low": 916.0,
@@ -33,15 +32,15 @@
     "pct_from_52w_low": 39.3,
     "beta": 0.42,
     "trailing_pe": 73.67,
-    "forward_pe": 45.14,
+    "forward_pe": 44.91,
     "price_to_book": 7.59,
     "price_to_sales": 7.51,
-    "ev_to_ebitda": 88.2,
-    "ev_to_revenue": 6.88,
+    "ev_to_ebitda": 91.91,
+    "ev_to_revenue": 7.17,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 17.32,
-    "forward_eps": 28.27,
+    "forward_eps": 28.41,
     "book_value_per_share": 168.06,
     "analyst_target_mean": 1431.35,
     "analyst_target_high": 2275.0,
@@ -177,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 7.51,
-      "denominator": 169.82,
+      "current": 7.46,
+      "denominator": 171.11,
       "zone": "Fair",
-      "q10": 3.06,
-      "q30": 4.42,
-      "q50": 7.22,
-      "q70": 9.54,
-      "q90": 10.58,
-      "price_at_q10": 519.66,
-      "price_at_q30": 750.62,
-      "price_at_q50": 1226.12,
-      "price_at_q70": 1620.11,
-      "price_at_q90": 1796.73
+      "q10": 3.04,
+      "q30": 4.38,
+      "q50": 7.17,
+      "q70": 9.47,
+      "q90": 10.5,
+      "price_at_q10": 520.17,
+      "price_at_q30": 749.46,
+      "price_at_q50": 1226.86,
+      "price_at_q70": 1620.41,
+      "price_at_q90": 1796.66
     },
     "series": [
       {
@@ -733,19 +732,19 @@
     {
       "name": "Mr. Yashish  Dahiya",
       "title": "Executive Chairman & CEO",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": 235.9
     },
     {
       "name": "Mr. Sarbvir  Singh",
       "title": "Joint Group CEO & Executive Director",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": 106.51
     },
     {
       "name": "Mr. Alok  Bansal",
       "title": "Co-Founder & Executive Vice Chairman",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": 105.51
     },
     {
@@ -757,25 +756,25 @@
     {
       "name": "Rajiv Kumar Gupta",
       "title": "President of Group Strategic Initiative & Public Policy and Chief Risk Officer",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": null
     },
     {
       "name": "Urmesh  Chandra",
       "title": "Senior Vice President of Marketing",
-      "age": 43,
+      "age": 44,
       "total_pay_cr": null
     },
     {
       "name": "Chandra Mohan Bhandari",
       "title": "Senior Vice President of Technology",
-      "age": 47,
+      "age": 48,
       "total_pay_cr": null
     },
     {
       "name": "Divya  Agarwal",
       "title": "Senior Vice President of Consumer Insights",
-      "age": 41,
+      "age": 42,
       "total_pay_cr": null
     }
   ],
@@ -926,7 +925,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 2.89
+        "diluted_eps": 2.89,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -935,7 +942,15 @@
         "operating_income": 125.02,
         "ebitda": 244.14,
         "net_income": 189.38,
-        "diluted_eps": 4.08
+        "diluted_eps": 4.08,
+        "interest_expense": 9.31,
+        "tax_provision": 11.64,
+        "depreciation": 33.76,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.05
       },
       {
         "period": "2026-03-31",
@@ -944,7 +959,15 @@
         "operating_income": 183.39,
         "ebitda": 316.55,
         "net_income": 261.11,
-        "diluted_eps": 5.61
+        "diluted_eps": 5.61,
+        "interest_expense": 9.78,
+        "tax_provision": 10.74,
+        "depreciation": 34.87,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.05
       },
       {
         "period": "2026-06-30",
@@ -953,7 +976,15 @@
         "operating_income": 99.15,
         "ebitda": 229.83,
         "net_income": 162.89,
-        "diluted_eps": 3.5
+        "diluted_eps": 3.5,
+        "interest_expense": 11.13,
+        "tax_provision": 15.67,
+        "depreciation": 40.12,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.02
       },
       {
         "period": "2026-09-30",
@@ -962,7 +993,15 @@
         "operating_income": 121.72,
         "ebitda": 260.86,
         "net_income": 192.45,
-        "diluted_eps": 4.13
+        "diluted_eps": 4.13,
+        "interest_expense": 11.67,
+        "tax_provision": 13.02,
+        "depreciation": 43.78,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.06
       }
     ]
   },
@@ -2779,7 +2818,7 @@
       "high": 1281.6,
       "low": 1217.8,
       "close": 1276.0,
-      "volume": 9633445,
+      "volume": 9633687,
       "ma30w": 1390.47,
       "ma50d": 1122.14,
       "ma200d": 1462.67,
@@ -2796,41 +2835,5 @@
     "govt_pct": 0.0,
     "public_pct": 27.89,
     "others_pct": 0.14
-  },
-  "annual_returns": {
-    "prev_year_close": 1266.5,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2021,
-        "pct": -28.67
-      },
-      {
-        "year": 2022,
-        "pct": -52.83
-      },
-      {
-        "year": 2023,
-        "pct": 77.26
-      },
-      {
-        "year": 2024,
-        "pct": 178.85
-      },
-      {
-        "year": 2025,
-        "pct": -19.59
-      },
-      {
-        "year": 2026,
-        "pct": -28.92
-      },
-      {
-        "year": 2027,
-        "pct": 0.75,
-        "ytd": true
-      }
-    ]
   }
 }

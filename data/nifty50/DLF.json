@@ -14,16 +14,17 @@
     "website": "https://www.dlf.in",
     "employees": 4310,
     "business_summary": "DLF Limited, together with its subsidiaries, engages in the business of colonization and real estate development in India. The company is involved in the real estate development activities, including identification and acquisition of land, planning, execution, construction, and marketing of projects. The company also develops and sells residential housing projects, including under-construction projects. In addition, it operates and maintains commercial office spaces, as well as retail properties, such as malls, shopping complexes, recreational spaces, and hotels and clubs. In addition, the company engages in leasing, power generation, provision of maintenance services, and hospitality and recreational activities. Further, it owns and operates hotels under the The Lodhi and Hilton Garden Inn. The company was founded in 1946 and is based in Gurugram, India. DLF Limited operates as a subsidiary of Rajdhani Investments and Agencies Private Limited.",
-    "fetched_at": "2027-01-01T18:27:23.145602+00:00",
+    "fetched_at": "2027-01-02T11:43:41.493508+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 780.0,
     "previous_close": 788.15,
-    "market_cap_cr": 193073.4,
-    "enterprise_value_cr": 178965.26,
+    "market_cap_cr": 193074.31,
+    "enterprise_value_cr": 179235.28,
     "shares_outstanding_cr": 247.53,
     "fifty_two_week_high": 816.0,
     "fifty_two_week_low": 489.4,
@@ -31,17 +32,17 @@
     "pct_from_52w_low": 59.38,
     "beta": 0.41,
     "trailing_pe": 42.3,
-    "forward_pe": 30.94,
+    "forward_pe": 30.95,
     "price_to_book": 4.24,
     "price_to_sales": 30.29,
-    "ev_to_ebitda": 185.56,
-    "ev_to_revenue": 28.07,
+    "ev_to_ebitda": 185.84,
+    "ev_to_revenue": 28.11,
     "dividend_yield_pct": 1.03,
     "payout_ratio_pct": 43.38,
     "trailing_eps": 18.44,
-    "forward_eps": 25.21,
+    "forward_eps": 25.2,
     "book_value_per_share": 183.91,
-    "analyst_target_mean": 819.48,
+    "analyst_target_mean": 824.48,
     "analyst_target_high": 1000.0,
     "analyst_target_low": 676.0,
     "analyst_recommendation": "strong_buy",
@@ -87,7 +88,7 @@
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~1.01% yield) with steady growth (12.89%).",
+        "Mature dividend profile (~1.03% yield) with steady growth (12.89%).",
         "Payout ratio sits near ~43.4% of earnings."
       ]
     },
@@ -174,18 +175,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 30.29,
-      "denominator": 25.76,
+      "denominator": 25.75,
       "zone": "Rich",
       "q10": 14.04,
       "q30": 19.0,
-      "q50": 25.23,
-      "q70": 29.41,
-      "q90": 32.84,
-      "price_at_q10": 361.6,
-      "price_at_q30": 489.35,
-      "price_at_q50": 649.81,
-      "price_at_q70": 757.46,
-      "price_at_q90": 845.8
+      "q50": 25.24,
+      "q70": 29.42,
+      "q90": 32.85,
+      "price_at_q10": 361.53,
+      "price_at_q30": 489.25,
+      "price_at_q50": 649.93,
+      "price_at_q70": 757.57,
+      "price_at_q90": 845.89
     },
     "series": [
       {
@@ -780,49 +781,49 @@
     {
       "name": "Mr. Rajiv  Singh",
       "title": "Executive Chairman of the Board",
-      "age": 66,
+      "age": 67,
       "total_pay_cr": 44.06
     },
     {
       "name": "Mr. Devinder  Singh",
       "title": "MD, CEO & Whole Time Director",
-      "age": 62,
+      "age": 63,
       "total_pay_cr": 17.52
     },
     {
       "name": "Mr. Ashok Kumar Tyagi",
       "title": "MD, CEO & Whole-Time Director",
-      "age": 63,
+      "age": 64,
       "total_pay_cr": 15.3
     },
     {
       "name": "Mr. Badal  Bagri",
       "title": "Group Chief Financial Officer",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Ram Prakash Punjani",
       "title": "Company Secretary & Compliance Officer",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": null
     },
     {
       "name": "Ms. Savitri  Devi Singh",
       "title": "Non-Executive & Non-Independent Director",
-      "age": 40,
+      "age": 41,
       "total_pay_cr": 0.53
     },
     {
       "name": "Mr. Prabhakaran  Ramakrishnan BE, MBA",
       "title": "Group Executive Director & Chief Technical Officer",
-      "age": 62,
+      "age": 63,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Rajiv  Goel",
       "title": "Senior Vice President of Investor Relations",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": null
     }
   ],
@@ -973,7 +974,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 4.77
+        "diluted_eps": 4.77,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -982,7 +991,15 @@
         "operating_income": 359.72,
         "ebitda": 849.19,
         "net_income": 1203.36,
-        "diluted_eps": 4.86
+        "diluted_eps": 4.86,
+        "interest_expense": 36.29,
+        "tax_provision": -7.42,
+        "depreciation": 30.15,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -991,7 +1008,15 @@
         "operating_income": 362.52,
         "ebitda": 690.53,
         "net_income": 1268.56,
-        "diluted_eps": 5.12
+        "diluted_eps": 5.12,
+        "interest_expense": 21.09,
+        "tax_provision": -92.11,
+        "depreciation": 48.25,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -1000,7 +1025,15 @@
         "operating_income": 115.16,
         "ebitda": 475.52,
         "net_income": 793.9,
-        "diluted_eps": 3.21
+        "diluted_eps": 3.21,
+        "interest_expense": 17.62,
+        "tax_provision": 114.69,
+        "depreciation": 35.14,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -1009,7 +1042,15 @@
         "operating_income": -15.18,
         "ebitda": 321.03,
         "net_income": 1301.35,
-        "diluted_eps": 5.25
+        "diluted_eps": 5.25,
+        "interest_expense": 18.22,
+        "tax_provision": 201.25,
+        "depreciation": 38.2,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2826,7 +2867,7 @@
       "high": 791.75,
       "low": 768.05,
       "close": 780.0,
-      "volume": 8182391,
+      "volume": 8182417,
       "ma30w": 695.6,
       "ma50d": 761.88,
       "ma200d": 657.11,
@@ -2843,53 +2884,5 @@
     "govt_pct": 0.01,
     "public_pct": 5.41,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 788.15,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -31.8
-      },
-      {
-        "year": 2019,
-        "pct": 31.98
-      },
-      {
-        "year": 2020,
-        "pct": 5.34
-      },
-      {
-        "year": 2021,
-        "pct": 64.88
-      },
-      {
-        "year": 2022,
-        "pct": -3.2
-      },
-      {
-        "year": 2023,
-        "pct": 95.24
-      },
-      {
-        "year": 2024,
-        "pct": 14.65
-      },
-      {
-        "year": 2025,
-        "pct": -15.06
-      },
-      {
-        "year": 2026,
-        "pct": 14.3
-      },
-      {
-        "year": 2027,
-        "pct": -1.03,
-        "ytd": true
-      }
-    ]
   }
 }

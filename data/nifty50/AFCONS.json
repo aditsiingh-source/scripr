@@ -14,18 +14,17 @@
     "website": "https://www.afcons.com",
     "employees": 3626,
     "business_summary": "Afcons Infrastructure Limited, together with its subsidiaries, engages in infrastructure, engineering, and construction businesses in India and internationally. The company undertakes marine works, highways, bridges, metro works, power houses, tunnels, oil and gas, liquified natural gas tanks, and other general civil engineering projects. It also constructs ports and harbour jetties, dry docks, wet basins, breakwaters, outfall and intake structures, and material handling systems; roads, interchanges, mining-related infrastructure railways; and dams and barrages, and water and irrigation projects, as well as tunnels, such as road tunnels and underground works. The company also undertakes elevated and underground metro, flyovers, and elevated corridor works; and onshore and offshore oil and gas projects. Afcons Infrastructure Limited was formerly known as Asia Foundations and Constructions Limited and changed its name to Afcons Infrastructure Limited in August 1996. The company was founded in 1959 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:24.963291+00:00",
+    "fetched_at": "2027-01-02T11:45:05.506198+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 171.07,
     "previous_close": 170.89,
-    "market_cap_cr": 6291.95,
-    "enterprise_value_cr": 10421.77,
+    "market_cap_cr": 6291.69,
+    "enterprise_value_cr": 10430.71,
     "shares_outstanding_cr": 36.78,
     "fifty_two_week_high": 396.5,
     "fifty_two_week_low": 168.61,
@@ -36,7 +35,7 @@
     "forward_pe": 13.29,
     "price_to_book": 1.15,
     "price_to_sales": 0.58,
-    "ev_to_ebitda": 13.78,
+    "ev_to_ebitda": 13.79,
     "ev_to_revenue": 0.96,
     "dividend_yield_pct": 1.17,
     "payout_ratio_pct": 92.59,
@@ -176,18 +175,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 0.58,
-      "denominator": 296.24,
+      "denominator": 295.49,
       "zone": "Cheap",
       "q10": 0.82,
       "q30": 1.06,
       "q50": 1.35,
-      "q70": 1.48,
-      "q90": 1.64,
-      "price_at_q10": 242.92,
-      "price_at_q30": 314.02,
-      "price_at_q50": 399.93,
-      "price_at_q70": 438.44,
-      "price_at_q90": 485.84
+      "q70": 1.49,
+      "q90": 1.65,
+      "price_at_q10": 242.3,
+      "price_at_q30": 313.22,
+      "price_at_q50": 398.91,
+      "price_at_q70": 440.28,
+      "price_at_q90": 487.56
     },
     "series": [
       {
@@ -446,19 +445,19 @@
     {
       "name": "Mr. Subramanian  Krishnamurthy",
       "title": "Executive Chairman",
-      "age": 67,
+      "age": 68,
       "total_pay_cr": 10.45
     },
     {
       "name": "Mr. Paramasivan  Srinivasan",
       "title": "MD & Director",
-      "age": 68,
+      "age": 69,
       "total_pay_cr": 9.13
     },
     {
       "name": "Mr. Giridhar  Rajagopalan",
       "title": "Deputy MD, Executive Director of Technical & Executive Director",
-      "age": 68,
+      "age": 69,
       "total_pay_cr": 5.58
     },
     {
@@ -639,7 +638,15 @@
         "operating_income": 206.48,
         "ebitda": 441.16,
         "net_income": 105.41,
-        "diluted_eps": 2.85
+        "diluted_eps": 2.85,
+        "interest_expense": 169.78,
+        "tax_provision": 44.16,
+        "depreciation": 122.14,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.33
       },
       {
         "period": "2025-12-31",
@@ -648,7 +655,15 @@
         "operating_income": 316.88,
         "ebitda": 459.97,
         "net_income": 97.09,
-        "diluted_eps": 2.62
+        "diluted_eps": 2.62,
+        "interest_expense": 167.02,
+        "tax_provision": 26.23,
+        "depreciation": 93.4,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.28
       },
       {
         "period": "2026-03-31",
@@ -657,7 +672,15 @@
         "operating_income": -56.65,
         "ebitda": 205.74,
         "net_income": -88.4,
-        "diluted_eps": -2.41
+        "diluted_eps": -2.41,
+        "interest_expense": 175.04,
+        "tax_provision": 19.68,
+        "depreciation": 99.57,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.15
       },
       {
         "period": "2026-06-30",
@@ -666,7 +689,15 @@
         "operating_income": 167.96,
         "ebitda": 307.16,
         "net_income": 30.6,
-        "diluted_eps": 0.82
+        "diluted_eps": 0.82,
+        "interest_expense": 173.05,
+        "tax_provision": 20.29,
+        "depreciation": 83.52,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.3
       },
       {
         "period": "2026-09-30",
@@ -675,7 +706,15 @@
         "operating_income": -6.31,
         "ebitda": 362.71,
         "net_income": 41.25,
-        "diluted_eps": 1.12
+        "diluted_eps": 1.12,
+        "interest_expense": 182.34,
+        "tax_provision": 41.29,
+        "depreciation": 97.99,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.16
       }
     ]
   },
@@ -2254,7 +2293,7 @@
       "high": 188.43,
       "low": 168.61,
       "close": 171.07,
-      "volume": 5135253,
+      "volume": 5135603,
       "ma30w": 253.98,
       "ma50d": 210.64,
       "ma200d": 272.68,
@@ -2271,29 +2310,5 @@
     "govt_pct": 0.0,
     "public_pct": 20.91,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 170.89,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2024,
-        "pct": 10.68
-      },
-      {
-        "year": 2025,
-        "pct": -27.62
-      },
-      {
-        "year": 2026,
-        "pct": -55.97
-      },
-      {
-        "year": 2027,
-        "pct": 0.11,
-        "ytd": true
-      }
-    ]
   }
 }

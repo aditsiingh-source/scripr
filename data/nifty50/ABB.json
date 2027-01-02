@@ -14,16 +14,17 @@
     "website": "https://new.abb.com/indian-subcontinent",
     "employees": 3859,
     "business_summary": "ABB India Limited develops and sells products and system solutions to utilities, industries, channel partners, and original equipment manufacturers in India and internationally. It operates through Motion, Robotics and Discrete Automation, Electrification, and Process Automation segments. The Motion segment offers motors, generators, and drives that provide power, motion, and control for a range of automation applications, as well as solutions and related services. The Robotics and Discrete Automation segment provides value-added solutions in robotics, machine, and factory automation. The Electrification segment offers a range of digital and connected solutions for low- and medium-voltage applications, including EV infrastructure, solar inverters, modular substations, distribution automation, power protection, wiring accessories, switchgear, enclosures, cabling, sensing, and control. The Process Automation segment provides products, systems, and services, such as turnkey engineering, control systems, measurement products, life cycle services, outsourced maintenance, and industry specific products for the optimization of the productivity of industrial processes in oil and gas, power, chemicals and pharmaceuticals, pulp and paper, metals and minerals, marine, and turbocharging industries. The company was formerly known as ABB Limited and changed its name to ABB India Limited in June 2013. The company was incorporated in 1949 and is headquartered in Bengaluru, India. ABB India Limited operates as a subsidiary of ABB Asea Brown Boveri Ltd.",
-    "fetched_at": "2027-01-01T18:27:22.609502+00:00",
+    "fetched_at": "2027-01-02T11:43:18.379108+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 7505.0,
     "previous_close": 7599.0,
-    "market_cap_cr": 159030.95,
-    "enterprise_value_cr": 151839.95,
+    "market_cap_cr": 159037.23,
+    "enterprise_value_cr": 151789.97,
     "shares_outstanding_cr": 21.19,
     "fifty_two_week_high": 7924.5,
     "fifty_two_week_low": 4637.5,
@@ -33,9 +34,9 @@
     "trailing_pe": 100.25,
     "forward_pe": 60.7,
     "price_to_book": 17.04,
-    "price_to_sales": 10.89,
-    "ev_to_ebitda": 76.55,
-    "ev_to_revenue": 10.4,
+    "price_to_sales": 11.33,
+    "ev_to_ebitda": 76.52,
+    "ev_to_revenue": 10.39,
     "dividend_yield_pct": 1.59,
     "payout_ratio_pct": 39.53,
     "trailing_eps": 74.86,
@@ -44,11 +45,11 @@
     "analyst_target_mean": 7314.39,
     "analyst_target_high": 9900.0,
     "analyst_target_low": 5400.0,
-    "analyst_recommendation": "hold",
+    "analyst_recommendation": "none",
     "analyst_count": 28
   },
   "health": {
-    "revenue_ttm_cr": 14603.14,
+    "revenue_ttm_cr": 14038.07,
     "revenue_growth_yoy_pct": 8.3,
     "earnings_growth_yoy_pct": -10.9,
     "gross_margin_pct": 36.97,
@@ -80,7 +81,7 @@
         "earnings_growth_yoy_pct": 8.2,
         "operating_margin_pct": 12.76,
         "profit_margin_pct": 20.69,
-        "dividend_yield_pct": 1.59,
+        "dividend_yield_pct": 0.39,
         "payout_ratio_pct": 39.53,
         "is_financial": false,
         "positive_fcf": true,
@@ -174,18 +175,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 10.89,
-      "denominator": 689.15,
+      "denominator": 689.07,
       "zone": "Rich",
       "q10": 3.71,
       "q30": 6.02,
       "q50": 7.52,
       "q70": 9.28,
       "q90": 10.96,
-      "price_at_q10": 2556.76,
-      "price_at_q30": 4148.7,
-      "price_at_q50": 5182.43,
-      "price_at_q70": 6395.33,
-      "price_at_q90": 7553.11
+      "price_at_q10": 2556.45,
+      "price_at_q30": 4148.2,
+      "price_at_q50": 5181.81,
+      "price_at_q70": 6394.57,
+      "price_at_q90": 7552.21
     },
     "series": [
       {
@@ -780,12 +781,18 @@
     {
       "name": "Mr. Sanjeev  Sharma",
       "title": "MD & Director",
-      "age": 60,
+      "age": 61,
       "total_pay_cr": 5.94
     },
     {
+      "name": "Mr. Suneel Kumar Munaga",
+      "title": "Chief Financial Officer",
+      "age": null,
+      "total_pay_cr": null
+    },
+    {
       "name": "Mr. T. K. Sridhar",
-      "title": "CFO & Chief Investor Relations Officer",
+      "title": "Country Managing Director",
       "age": null,
       "total_pay_cr": 1.72
     },
@@ -816,12 +823,6 @@
     {
       "name": "Mr. Sanjeev  Arora",
       "title": "President of Motion Markets",
-      "age": null,
-      "total_pay_cr": null
-    },
-    {
-      "name": "Mr. Subrata  Karmakar",
-      "title": "President of Robotics & Discrete Automation",
       "age": null,
       "total_pay_cr": null
     }
@@ -981,7 +982,15 @@
         "operating_income": 449.26,
         "ebitda": 569.61,
         "net_income": null,
-        "diluted_eps": 19.31
+        "diluted_eps": 19.31,
+        "interest_expense": 5.57,
+        "tax_provision": 129.59,
+        "depreciation": 36.4,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -990,7 +999,15 @@
         "operating_income": 506.61,
         "ebitda": 622.58,
         "net_income": 432.85,
-        "diluted_eps": 20.43
+        "diluted_eps": 20.43,
+        "interest_expense": 5.35,
+        "tax_provision": 143.27,
+        "depreciation": 39.64,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -999,7 +1016,15 @@
         "operating_income": 366.04,
         "ebitda": 508.04,
         "net_income": 1783.65,
-        "diluted_eps": 84.18
+        "diluted_eps": 84.18,
+        "interest_expense": 3.81,
+        "tax_provision": 119.96,
+        "depreciation": 42.36,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -1008,7 +1033,15 @@
         "operating_income": 407.81,
         "ebitda": 539.71,
         "net_income": 362.3,
-        "diluted_eps": 17.09
+        "diluted_eps": 17.09,
+        "interest_expense": 1.71,
+        "tax_provision": 128.7,
+        "depreciation": 39.23,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -1017,7 +1050,15 @@
         "operating_income": 507.71,
         "ebitda": 630.33,
         "net_income": 442.52,
-        "diluted_eps": 20.89
+        "diluted_eps": 20.89,
+        "interest_expense": 5.42,
+        "tax_provision": 140.82,
+        "depreciation": 44.27,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2834,7 +2875,7 @@
       "high": 7665.0,
       "low": 7394.0,
       "close": 7505.0,
-      "volume": 763623,
+      "volume": 763629,
       "ma30w": 7145.95,
       "ma50d": 7088.34,
       "ma200d": 7044.5,
@@ -2851,53 +2892,5 @@
     "govt_pct": 0.0,
     "public_pct": 7.63,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 7599.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -6.74
-      },
-      {
-        "year": 2019,
-        "pct": 12.12
-      },
-      {
-        "year": 2020,
-        "pct": -6.28
-      },
-      {
-        "year": 2021,
-        "pct": 81.86
-      },
-      {
-        "year": 2022,
-        "pct": 20.42
-      },
-      {
-        "year": 2023,
-        "pct": 74.74
-      },
-      {
-        "year": 2024,
-        "pct": 46.18
-      },
-      {
-        "year": 2025,
-        "pct": -22.84
-      },
-      {
-        "year": 2026,
-        "pct": 48.3
-      },
-      {
-        "year": 2027,
-        "pct": -1.24,
-        "ytd": true
-      }
-    ]
   }
 }

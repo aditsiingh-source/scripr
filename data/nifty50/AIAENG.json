@@ -14,39 +14,38 @@
     "website": "https://aiaengineering.com",
     "employees": 1272,
     "business_summary": "AIA Engineering Limited designs, develops, produces, installs, and services high chromium parts in India, the United Arab Emirates, and internationally. The company offers lining systems, DE assemblies, fasteners, and ceramic composite alloys; diaphragms, shell liners, grinding media, mill liners, FLS, pfeiffer, polysius, and loesche; blow bars, hammers, impellers, anvils, feed disks, and frame liners; and wear-resistant components, tube mill lining and air flow regulation systems, and mill parts. It also provides services, such as design and holistic process modelling; installation supervision; wear monitoring, including scanning; circuit diagnostics, air flow regulation system, and ball charge optimization; ball sorting; mill operation, audit, analysis, and tuning; and condition monitoring. In addition, it serves mining, cement, quarry, and thermal power generation industries. AIA Engineering Limited was founded in 1978 and is based in Ahmedabad, India.",
-    "fetched_at": "2027-01-01T18:27:24.378490+00:00",
+    "fetched_at": "2027-01-02T11:44:39.432140+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 3089.2,
     "previous_close": 3111.2,
-    "market_cap_cr": 28822.24,
-    "enterprise_value_cr": 23872.83,
-    "shares_outstanding_cr": 9.33,
+    "market_cap_cr": null,
+    "enterprise_value_cr": 23888.14,
+    "shares_outstanding_cr": null,
     "fifty_two_week_high": 5180.0,
     "fifty_two_week_low": 3011.2,
     "pct_from_52w_high": -40.36,
     "pct_from_52w_low": 2.59,
     "beta": 0.29,
     "trailing_pe": 23.28,
-    "forward_pe": 21.42,
+    "forward_pe": 21.43,
     "price_to_book": 3.42,
-    "price_to_sales": 6.25,
-    "ev_to_ebitda": 19.27,
-    "ev_to_revenue": 5.17,
-    "dividend_yield_pct": 0.51,
+    "price_to_sales": null,
+    "ev_to_ebitda": 19.28,
+    "ev_to_revenue": 5.18,
+    "dividend_yield_pct": 0.52,
     "payout_ratio_pct": 12.06,
     "trailing_eps": 132.72,
-    "forward_eps": 144.23,
+    "forward_eps": 144.12,
     "book_value_per_share": 903.63,
     "analyst_target_mean": 4203.77,
     "analyst_target_high": 6000.0,
     "analyst_target_low": 3567.0,
-    "analyst_recommendation": "buy",
+    "analyst_recommendation": "none",
     "analyst_count": 13
   },
   "health": {
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": -10.0,
         "operating_margin_pct": 24.43,
         "profit_margin_pct": 26.84,
-        "dividend_yield_pct": 0.51,
+        "dividend_yield_pct": 0.52,
         "payout_ratio_pct": 12.06,
         "is_financial": false,
         "positive_fcf": true,
@@ -179,18 +178,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 6.25,
-      "denominator": 494.53,
-      "zone": "Fair",
+      "denominator": 494.42,
+      "zone": "Cheap",
       "q10": 4.64,
-      "q30": 6.24,
+      "q30": 6.25,
       "q50": 6.93,
       "q70": 7.54,
       "q90": 8.61,
-      "price_at_q10": 2294.61,
-      "price_at_q30": 3085.85,
-      "price_at_q50": 3427.07,
-      "price_at_q70": 3728.74,
-      "price_at_q90": 4257.88
+      "price_at_q10": 2294.11,
+      "price_at_q30": 3090.12,
+      "price_at_q50": 3426.33,
+      "price_at_q70": 3727.93,
+      "price_at_q90": 4256.96
     },
     "series": [
       {
@@ -721,7 +720,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.51,
+    "current_yield_pct": 0.52,
     "payout_ratio_pct": 12.06,
     "streak_years": 10,
     "cagr_3y_pct": 0.0,
@@ -785,13 +784,13 @@
     {
       "name": "Mr. Bhadresh Kantilal Shah",
       "title": "MD & Chairman",
-      "age": 74,
+      "age": 75,
       "total_pay_cr": 1.1
     },
     {
       "name": "Mr. Yashwant Manubhai Patel",
       "title": "Whole-Time Director",
-      "age": 82,
+      "age": 83,
       "total_pay_cr": 0.3
     },
     {
@@ -821,7 +820,7 @@
     {
       "name": "Mr. Chetan Vimal Kumar Shah",
       "title": "Business Head",
-      "age": 64,
+      "age": 65,
       "total_pay_cr": null
     },
     {
@@ -978,7 +977,15 @@
         "operating_income": 268.93,
         "ebitda": 395.62,
         "net_income": 277.44,
-        "diluted_eps": 29.73
+        "diluted_eps": 29.73,
+        "interest_expense": 7.7,
+        "tax_provision": 82.49,
+        "depreciation": 27.95,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.04
       },
       {
         "period": "2025-12-31",
@@ -987,7 +994,15 @@
         "operating_income": 262.23,
         "ebitda": 425.58,
         "net_income": 294.42,
-        "diluted_eps": 31.54
+        "diluted_eps": 31.54,
+        "interest_expense": 16.23,
+        "tax_provision": 84.91,
+        "depreciation": 28.21,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 1.47
       },
       {
         "period": "2026-03-31",
@@ -996,7 +1011,15 @@
         "operating_income": 333.75,
         "ebitda": 502.67,
         "net_income": 393.27,
-        "diluted_eps": 42.15
+        "diluted_eps": 42.15,
+        "interest_expense": 5.38,
+        "tax_provision": 75.11,
+        "depreciation": 28.84,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.06
       },
       {
         "period": "2026-06-30",
@@ -1005,7 +1028,15 @@
         "operating_income": 278.88,
         "ebitda": 424.56,
         "net_income": 301.11,
-        "diluted_eps": 32.27
+        "diluted_eps": 32.27,
+        "interest_expense": 0.45,
+        "tax_provision": 94.05,
+        "depreciation": 29.06,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.12
       },
       {
         "period": "2026-09-30",
@@ -1014,7 +1045,15 @@
         "operating_income": 252.51,
         "ebitda": 361.65,
         "net_income": 249.73,
-        "diluted_eps": 26.76
+        "diluted_eps": 26.76,
+        "interest_expense": 1.61,
+        "tax_provision": 80.07,
+        "depreciation": 30.54,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.3
       }
     ]
   },
@@ -2848,53 +2887,5 @@
     "govt_pct": 0.0,
     "public_pct": 2.54,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 3111.2,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 6.93
-      },
-      {
-        "year": 2019,
-        "pct": 0.53
-      },
-      {
-        "year": 2020,
-        "pct": 21.34
-      },
-      {
-        "year": 2021,
-        "pct": -4.42
-      },
-      {
-        "year": 2022,
-        "pct": 37.45
-      },
-      {
-        "year": 2023,
-        "pct": 44.45
-      },
-      {
-        "year": 2024,
-        "pct": -8.02
-      },
-      {
-        "year": 2025,
-        "pct": 21.57
-      },
-      {
-        "year": 2026,
-        "pct": -23.64
-      },
-      {
-        "year": 2027,
-        "pct": -0.71,
-        "ytd": true
-      }
-    ]
   }
 }

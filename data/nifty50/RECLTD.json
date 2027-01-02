@@ -14,19 +14,18 @@
     "website": "https://recindia.com",
     "employees": 590,
     "business_summary": "REC Limited, together with its subsidiaries, engages in the provision of financing services for power generation, transmission, distribution, infrastructure, and logistics projects in India. The company primarily offers long, medium, and short-terms loans; debt refinancing, equity financing, financing of equipment manufacturing for power sector and coal mines; policy for funding against regulatory assets, and revolving bill payment facility services; and letter of undertaking in lieu of bank guarantee, etc. It is also involved in the implementation of distribution system strengthening works, implementation of grid/off-grid solar (PV) projects, and installation of smart meters. In addition, the company acts as the bid process coordinator for selection of transmission service provider through tariff based competitive bidding process for independent inter-state and intra-state transmission projects. It serves government entities, independent power producers, and private sector borrowers. The company was formerly known as Rural Electrification Corporation Limited and changed its name to REC Limited in October 2018. The company was incorporated in 1969 and is based in Gurugram, India. REC Limited is a subsidiary of Power Finance Corporation Limited.",
-    "fetched_at": "2027-01-01T18:27:34.477602+00:00",
+    "fetched_at": "2027-01-02T11:52:19.368074+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 279.3,
     "previous_close": 277.5,
-    "market_cap_cr": 73545.28,
-    "enterprise_value_cr": 587602.64,
-    "shares_outstanding_cr": 263.32,
+    "market_cap_cr": null,
+    "enterprise_value_cr": 587457.84,
+    "shares_outstanding_cr": null,
     "fifty_two_week_high": 387.8,
     "fifty_two_week_low": 271.35,
     "pct_from_52w_high": -27.98,
@@ -35,15 +34,15 @@
     "trailing_pe": 4.88,
     "forward_pe": 4.37,
     "price_to_book": 0.77,
-    "price_to_sales": 1.25,
+    "price_to_sales": null,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 9.96,
+    "ev_to_revenue": 26.03,
     "dividend_yield_pct": 6.12,
     "payout_ratio_pct": 31.81,
     "trailing_eps": 57.21,
     "forward_eps": 63.89,
     "book_value_per_share": 361.61,
-    "analyst_target_mean": 387.77,
+    "analyst_target_mean": 387.38,
     "analyst_target_high": 500.0,
     "analyst_target_low": 295.0,
     "analyst_recommendation": "buy",
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": -21.2,
         "operating_margin_pct": 93.64,
         "profit_margin_pct": 66.91,
-        "dividend_yield_pct": 6.12,
+        "dividend_yield_pct": 5.01,
         "payout_ratio_pct": 31.81,
         "is_financial": true,
         "positive_fcf": null,
@@ -131,7 +130,7 @@
       "Strong return on equity (ROE 16.9%).",
       "High net profitability (66.9% TTM net margin).",
       "Meaningful dividend yield (6.12%).",
-      "Analyst consensus mean target implies +38.8% upside."
+      "Analyst consensus mean target implies +38.7% upside."
     ],
     "cons": [
       "Weak technical structure (Stage 4: Declining; -12.5% vs. 30-wk MA).",
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.25,
-      "denominator": 224.13,
+      "current": 3.26,
+      "denominator": 85.69,
       "zone": "Fair",
-      "q10": 0.44,
-      "q30": 0.72,
-      "q50": 1.54,
-      "q70": 1.79,
-      "q90": 2.34,
-      "price_at_q10": 98.62,
-      "price_at_q30": 161.37,
-      "price_at_q50": 345.15,
-      "price_at_q70": 401.19,
-      "price_at_q90": 524.45
+      "q10": 1.15,
+      "q30": 1.89,
+      "q50": 4.04,
+      "q70": 4.68,
+      "q90": 6.12,
+      "price_at_q10": 98.54,
+      "price_at_q30": 161.95,
+      "price_at_q50": 346.19,
+      "price_at_q70": 401.03,
+      "price_at_q90": 524.42
     },
     "series": [
       {
@@ -813,7 +812,7 @@
     {
       "name": "Mr. Prabhat Kumar Singh",
       "title": "Executive Director of Technical",
-      "age": 68,
+      "age": 69,
       "total_pay_cr": null
     },
     {
@@ -976,7 +975,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 16.77
+        "diluted_eps": 16.77,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -985,7 +992,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 4052.44,
-        "diluted_eps": 15.39
+        "diluted_eps": 15.39,
+        "interest_expense": 9242.53,
+        "tax_provision": 1083.99,
+        "depreciation": 6.8,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1009,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 3375.08,
-        "diluted_eps": 12.69
+        "diluted_eps": 12.69,
+        "interest_expense": 8930.74,
+        "tax_provision": 1039.46,
+        "depreciation": 6.89,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1026,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 4192.76,
-        "diluted_eps": 15.92
+        "diluted_eps": 15.92,
+        "interest_expense": 8747.5,
+        "tax_provision": 1075.54,
+        "depreciation": 6.79,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1043,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 3477.73,
-        "diluted_eps": 13.21
+        "diluted_eps": 13.21,
+        "interest_expense": 9522.05,
+        "tax_provision": 913.41,
+        "depreciation": 6.74,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2829,7 +2868,7 @@
       "high": 284.3,
       "low": 271.35,
       "close": 279.3,
-      "volume": 9899359,
+      "volume": 9899599,
       "ma30w": 319.09,
       "ma50d": 291.58,
       "ma200d": 327.62,
@@ -2846,53 +2885,5 @@
     "govt_pct": 0.05,
     "public_pct": 13.97,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 277.5,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -16.74
-      },
-      {
-        "year": 2019,
-        "pct": 27.46
-      },
-      {
-        "year": 2020,
-        "pct": 6.86
-      },
-      {
-        "year": 2021,
-        "pct": 6.96
-      },
-      {
-        "year": 2022,
-        "pct": 32.56
-      },
-      {
-        "year": 2023,
-        "pct": 283.2
-      },
-      {
-        "year": 2024,
-        "pct": 34.74
-      },
-      {
-        "year": 2025,
-        "pct": -25.66
-      },
-      {
-        "year": 2026,
-        "pct": -23.4
-      },
-      {
-        "year": 2027,
-        "pct": 0.65,
-        "ytd": true
-      }
-    ]
   }
 }

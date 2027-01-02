@@ -14,18 +14,17 @@
     "website": "https://www.oberoirealty.com",
     "employees": 1536,
     "business_summary": "Oberoi Realty Limited, together with its subsidiaries, engages in real estate development business in India. The company operates through the Real Estate and the Hospitality segment. It develops and sells residential, commercial, retail, hospitality, and social infrastructure projects. The company also leases commercial properties; and owns and operates a hotel. In addition, it engages in the sale of rooms, food and beverages, and allied services related to hotel operations, as well as in the provision of property management services. Oberoi Realty Limited was incorporated in 1998 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:33.448997+00:00",
+    "fetched_at": "2027-01-02T11:51:32.537776+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1702.0,
     "previous_close": 1727.8,
-    "market_cap_cr": 61884.72,
-    "enterprise_value_cr": 61651.83,
+    "market_cap_cr": 61885.1,
+    "enterprise_value_cr": 61644.35,
     "shares_outstanding_cr": 36.36,
     "fifty_two_week_high": 2002.3,
     "fifty_two_week_low": 1391.2,
@@ -36,9 +35,9 @@
     "forward_pe": 15.95,
     "price_to_book": 3.24,
     "price_to_sales": 9.96,
-    "ev_to_ebitda": 17.28,
+    "ev_to_ebitda": 17.27,
     "ev_to_revenue": 9.92,
-    "dividend_yield_pct": 0.46,
+    "dividend_yield_pct": 0.47,
     "payout_ratio_pct": 11.06,
     "trailing_eps": 72.34,
     "forward_eps": 106.69,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 2063.15,
     "analyst_target_high": 2490.0,
     "analyst_target_low": 1240.0,
-    "analyst_recommendation": "buy",
+    "analyst_recommendation": "none",
     "analyst_count": 26
   },
   "health": {
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 0.2,
         "operating_margin_pct": 55.3,
         "profit_margin_pct": 42.34,
-        "dividend_yield_pct": 0.46,
+        "dividend_yield_pct": 0.47,
         "payout_ratio_pct": 11.06,
         "is_financial": false,
         "positive_fcf": true,
@@ -177,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 9.96,
-      "denominator": 170.91,
+      "denominator": 170.93,
       "zone": "Rich",
       "q10": 5.12,
       "q30": 5.99,
       "q50": 8.91,
       "q70": 9.95,
       "q90": 11.05,
-      "price_at_q10": 875.06,
-      "price_at_q30": 1023.75,
-      "price_at_q50": 1522.81,
-      "price_at_q70": 1700.56,
-      "price_at_q90": 1888.56
+      "price_at_q10": 875.16,
+      "price_at_q30": 1023.87,
+      "price_at_q50": 1522.99,
+      "price_at_q70": 1700.75,
+      "price_at_q90": 1888.78
     },
     "series": [
       {
@@ -719,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.46,
+    "current_yield_pct": 0.47,
     "payout_ratio_pct": 11.06,
     "streak_years": 5,
     "cagr_3y_pct": 10.1,
@@ -783,13 +782,13 @@
     {
       "name": "Mr. Vikas Ranvir Oberoi",
       "title": "Chairman & MD",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Saumil Ashwin Daru",
       "title": "Director of Finance, CFO & Non-Independent Executive Director",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 5.5
     },
     {
@@ -807,25 +806,25 @@
     {
       "name": "Mr. Rajendra M. Chandorkar",
       "title": "Executive Vice President of Architecture",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Joseph J. Kilar",
       "title": "Head of Group Construction & Execution Strategy",
-      "age": 69,
+      "age": 70,
       "total_pay_cr": null
     },
     {
       "name": "Ms. Aditi  Mittal",
       "title": "Executive Vice President - Business Head (North Zone)",
-      "age": 38,
+      "age": 39,
       "total_pay_cr": null
     },
     {
       "name": "C. Durai Murugan",
       "title": "Executive Vice President - EPC",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": null
     }
   ],
@@ -976,7 +975,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 20.91
+        "diluted_eps": 20.91,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -985,7 +992,15 @@
         "operating_income": 824.57,
         "ebitda": 935.73,
         "net_income": 622.64,
-        "diluted_eps": 17.12
+        "diluted_eps": 17.12,
+        "interest_expense": 67.41,
+        "tax_provision": 189.93,
+        "depreciation": 32.69,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1009,15 @@
         "operating_income": 927.17,
         "ebitda": 1023.13,
         "net_income": 703.28,
-        "diluted_eps": 19.34
+        "diluted_eps": 19.34,
+        "interest_expense": 27.1,
+        "tax_provision": 259.66,
+        "depreciation": 33.09,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1026,15 @@
         "operating_income": 699.15,
         "ebitda": 799.06,
         "net_income": 543.51,
-        "diluted_eps": 14.94
+        "diluted_eps": 14.94,
+        "interest_expense": 52.43,
+        "tax_provision": 168.13,
+        "depreciation": 34.99,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1043,15 @@
         "operating_income": 984.15,
         "ebitda": 1088.83,
         "net_income": 761.65,
-        "diluted_eps": 20.94
+        "diluted_eps": 20.94,
+        "interest_expense": 58.14,
+        "tax_provision": 234.02,
+        "depreciation": 35.02,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2846,53 +2885,5 @@
     "govt_pct": 0.0,
     "public_pct": 2.22,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1727.8,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -3.33
-      },
-      {
-        "year": 2019,
-        "pct": 13.91
-      },
-      {
-        "year": 2020,
-        "pct": 12.22
-      },
-      {
-        "year": 2021,
-        "pct": 46.04
-      },
-      {
-        "year": 2022,
-        "pct": 1.1
-      },
-      {
-        "year": 2023,
-        "pct": 67.22
-      },
-      {
-        "year": 2024,
-        "pct": 57.16
-      },
-      {
-        "year": 2025,
-        "pct": -22.93
-      },
-      {
-        "year": 2026,
-        "pct": 0.36
-      },
-      {
-        "year": 2027,
-        "pct": -1.49,
-        "ytd": true
-      }
-    ]
   }
 }

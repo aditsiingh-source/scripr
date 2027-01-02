@@ -14,16 +14,17 @@
     "website": "https://sunpharma.com",
     "employees": 47000,
     "business_summary": "Sun Pharmaceutical Industries Limited, a generic pharmaceutical company, develops, manufactures, and markets branded and generic formulations, and active pharmaceutical ingredients (APIs) in India, the United States, and internationally. The company offers formulations in various therapeutic areas, including neuropsychiatry, cardiology, diabetes, gastroenterology, pain/analgesics, gynecology, ophthalmology, urology, dermatology, respiratory, anti-infectives, oncology, psychiatry, neurology, orthopaedic, nephrology, dental, and nutritionals. It also provides generic medications, such as tablets, capsules, injectables, inhalers, ointments, creams, and liquids; specialty medications; antiretrovirals medications; and over-the-counter products, such as vitamins, analgesics, digestives, and lifestyle. In addition, the company offers generics and APIs for anti-cancers, peptides, steroids, sex hormones, immunosuppressant drugs, and controlled substances. Sun Pharmaceutical Industries Limited was founded in 1983 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:22.300734+00:00",
+    "fetched_at": "2027-01-02T11:43:04.156122+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2139.0,
     "previous_close": 2136.0,
-    "market_cap_cr": 513210.27,
-    "enterprise_value_cr": 482881.44,
+    "market_cap_cr": 513217.76,
+    "enterprise_value_cr": 482420.77,
     "shares_outstanding_cr": 239.93,
     "fifty_two_week_high": 2206.2,
     "fifty_two_week_low": 1583.7,
@@ -34,8 +35,8 @@
     "forward_pe": 25.21,
     "price_to_book": 5.74,
     "price_to_sales": 8.33,
-    "ev_to_ebitda": 28.23,
-    "ev_to_revenue": 7.84,
+    "ev_to_ebitda": 28.2,
+    "ev_to_revenue": 7.83,
     "dividend_yield_pct": 0.75,
     "payout_ratio_pct": 35.01,
     "trailing_eps": 45.7,
@@ -87,7 +88,7 @@
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~0.74% yield) with steady growth (10.03%).",
+        "Mature dividend profile (~0.75% yield) with steady growth (10.03%).",
         "Payout ratio sits near ~35.0% of earnings."
       ]
     },
@@ -172,19 +173,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 8.33,
-      "denominator": 256.87,
+      "current": 8.32,
+      "denominator": 257.12,
       "zone": "Expensive",
       "q10": 3.52,
       "q30": 4.09,
-      "q50": 6.18,
-      "q70": 6.76,
+      "q50": 6.17,
+      "q70": 6.75,
       "q90": 7.24,
-      "price_at_q10": 904.18,
-      "price_at_q30": 1050.6,
-      "price_at_q50": 1587.46,
-      "price_at_q70": 1736.44,
-      "price_at_q90": 1859.74
+      "price_at_q10": 905.06,
+      "price_at_q30": 1051.62,
+      "price_at_q50": 1586.43,
+      "price_at_q70": 1735.56,
+      "price_at_q90": 1861.55
     },
     "series": [
       {
@@ -779,37 +780,37 @@
     {
       "name": "Mr. Dilip Shantilal Shanghvi",
       "title": "Executive Chairman of the Board",
-      "age": 70,
+      "age": 71,
       "total_pay_cr": 7.06
     },
     {
       "name": "Mr. Kirti Wardhaman Ganorkar",
       "title": "Managing Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 5.87
     },
     {
       "name": "Mr. Aalok Dilip Shanghvi",
       "title": "COO, Head of Global Generics R&D, Business Devp., and Whole Time Director",
-      "age": 41,
+      "age": 42,
       "total_pay_cr": 9.32
     },
     {
       "name": "Ms. Vidhi Dilip Shanghvi",
       "title": "Whole-time Director",
-      "age": 38,
+      "age": 39,
       "total_pay_cr": 2.27
     },
     {
       "name": "Ms. Jayashree  Satagopan",
       "title": "Executive VP & CFO",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Dheeraj Prasad Sinha BE",
       "title": "EVP & Chief Information Officer",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": null
     },
     {
@@ -972,7 +973,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 13.0
+        "diluted_eps": 13.0,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -981,7 +990,15 @@
         "operating_income": 4062.24,
         "ebitda": 5527.33,
         "net_income": 3368.81,
-        "diluted_eps": 14.0
+        "diluted_eps": 14.0,
+        "interest_expense": 78.36,
+        "tax_provision": 826.07,
+        "depreciation": 732.33,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -12.36
       },
       {
         "period": "2026-03-31",
@@ -990,7 +1007,15 @@
         "operating_income": 2751.98,
         "ebitda": 4412.7,
         "net_income": 2714.03,
-        "diluted_eps": 11.3
+        "diluted_eps": 11.3,
+        "interest_expense": 85.89,
+        "tax_provision": 827.67,
+        "depreciation": 775.47,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 4.37
       },
       {
         "period": "2026-06-30",
@@ -999,7 +1024,15 @@
         "operating_income": 3556.96,
         "ebitda": 5141.29,
         "net_income": 2894.79,
-        "diluted_eps": 12.1
+        "diluted_eps": 12.1,
+        "interest_expense": 99.67,
+        "tax_provision": 1188.01,
+        "depreciation": 738.72,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -6.44
       },
       {
         "period": "2026-09-30",
@@ -1008,7 +1041,15 @@
         "operating_income": 3907.09,
         "ebitda": 5261.21,
         "net_income": 1988.53,
-        "diluted_eps": 8.3
+        "diluted_eps": 8.3,
+        "interest_expense": 74.67,
+        "tax_provision": 1157.79,
+        "depreciation": 758.34,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -6.54
       }
     ]
   },
@@ -2842,53 +2883,5 @@
     "govt_pct": 0.0,
     "public_pct": 10.7,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2136.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -23.82
-      },
-      {
-        "year": 2019,
-        "pct": 3.16
-      },
-      {
-        "year": 2020,
-        "pct": 35.33
-      },
-      {
-        "year": 2021,
-        "pct": 43.45
-      },
-      {
-        "year": 2022,
-        "pct": 19.74
-      },
-      {
-        "year": 2023,
-        "pct": 27.16
-      },
-      {
-        "year": 2024,
-        "pct": 48.17
-      },
-      {
-        "year": 2025,
-        "pct": -5.7
-      },
-      {
-        "year": 2026,
-        "pct": 24.74
-      },
-      {
-        "year": 2027,
-        "pct": 0.14,
-        "ytd": true
-      }
-    ]
   }
 }

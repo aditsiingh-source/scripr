@@ -14,16 +14,17 @@
     "website": "https://www.bseindia.com",
     "employees": 850,
     "business_summary": "BSE Limited, together with its subsidiaries, provides a platform for the listing and trading of equity, debt instruments, currencies, commodities, derivatives, mutual funds, and small and medium enterprise securities in India and internationally. The company provides clearing and settlement, IT support, training, and stock exchange and index services, as well as engages in the corporate social responsibility activities. It also offers market data, risk management, data feeds, and investor education services, as well as operates as an intermediary for trading in overseas exchanges. The company was formerly known as Bombay Stock Exchange Limited and changed its name to BSE Limited in July 2011. BSE Limited was founded in 1875 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:21.079382+00:00",
+    "fetched_at": "2027-01-02T11:42:08.065511+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 4170.0,
     "previous_close": 4149.9,
-    "market_cap_cr": 169343.7,
-    "enterprise_value_cr": 166876.14,
+    "market_cap_cr": 169355.82,
+    "enterprise_value_cr": 163539.02,
     "shares_outstanding_cr": 40.61,
     "fifty_two_week_high": 4446.8,
     "fifty_two_week_low": 2530.0,
@@ -33,10 +34,10 @@
     "trailing_pe": 55.73,
     "forward_pe": 40.49,
     "price_to_book": 18.6,
-    "price_to_sales": 27.34,
-    "ev_to_ebitda": 33.17,
-    "ev_to_revenue": 26.94,
-    "dividend_yield_pct": 0.25,
+    "price_to_sales": 29.17,
+    "ev_to_ebitda": 32.51,
+    "ev_to_revenue": 26.4,
+    "dividend_yield_pct": 0.24,
     "payout_ratio_pct": 13.37,
     "trailing_eps": 74.82,
     "forward_eps": 103.0,
@@ -48,7 +49,7 @@
     "analyst_count": 21
   },
   "health": {
-    "revenue_ttm_cr": 6195.09,
+    "revenue_ttm_cr": 5806.29,
     "revenue_growth_yoy_pct": 63.5,
     "earnings_growth_yoy_pct": 88.3,
     "gross_margin_pct": null,
@@ -80,7 +81,7 @@
         "earnings_growth_yoy_pct": 44.8,
         "operating_margin_pct": 78.53,
         "profit_margin_pct": 49.75,
-        "dividend_yield_pct": 0.25,
+        "dividend_yield_pct": 0.24,
         "payout_ratio_pct": 13.37,
         "is_financial": true,
         "positive_fcf": null,
@@ -174,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 27.34,
-      "denominator": 152.55,
+      "current": 27.73,
+      "denominator": 150.38,
       "zone": "Expensive",
-      "q10": 1.25,
-      "q30": 1.96,
-      "q50": 5.99,
-      "q70": 15.54,
-      "q90": 22.6,
-      "price_at_q10": 190.69,
-      "price_at_q30": 299.0,
-      "price_at_q50": 913.78,
-      "price_at_q70": 2370.64,
-      "price_at_q90": 3447.65
+      "q10": 1.27,
+      "q30": 1.99,
+      "q50": 6.08,
+      "q70": 15.77,
+      "q90": 22.92,
+      "price_at_q10": 190.98,
+      "price_at_q30": 299.26,
+      "price_at_q50": 914.31,
+      "price_at_q70": 2371.49,
+      "price_at_q90": 3446.71
     },
     "series": [
       {
@@ -717,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.25,
+    "current_yield_pct": 0.24,
     "payout_ratio_pct": 13.37,
     "streak_years": 10,
     "cagr_3y_pct": 35.7,
@@ -781,49 +782,49 @@
     {
       "name": "Mr. Sundararaman  Ramamurthy",
       "title": "MD, CEO & Director",
-      "age": 62,
+      "age": 63,
       "total_pay_cr": 8.35
     },
     {
       "name": "Mr. Deepak  Goel",
       "title": "Chief Financial Officer",
-      "age": 43,
+      "age": 44,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Viral  Davda",
       "title": "Chief Technology Officer",
-      "age": 45,
+      "age": 46,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Ramesh  Gurram CISA, CISM, CISSP",
       "title": "Chief Information Security Officer",
-      "age": 46,
+      "age": 47,
       "total_pay_cr": null
     },
     {
       "name": "Ms. Sushri Kamala Kantharaj",
       "title": "Chief Regulatory Officer",
-      "age": 59,
+      "age": 60,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Sunil  Ramrakhiani",
       "title": "Chief Business Officer",
-      "age": 48,
+      "age": 49,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Sameer  Narkar",
       "title": "Chief General Manager of Information Technology",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Vivek  Jain",
       "title": "Chief of Staff & HR Strategy",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     }
   ],
@@ -982,7 +983,15 @@
         "operating_income": 647.8,
         "ebitda": 680.26,
         "net_income": 558.43,
-        "diluted_eps": 13.56
+        "diluted_eps": 13.56,
+        "interest_expense": null,
+        "tax_provision": 181.94,
+        "depreciation": 32.46,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 1.41
       },
       {
         "period": "2025-12-31",
@@ -991,7 +1000,15 @@
         "operating_income": 687.31,
         "ebitda": 732.14,
         "net_income": 601.81,
-        "diluted_eps": 14.61
+        "diluted_eps": 14.61,
+        "interest_expense": null,
+        "tax_provision": 198.74,
+        "depreciation": 44.83,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 5.22
       },
       {
         "period": "2026-03-31",
@@ -1000,7 +1017,15 @@
         "operating_income": 1006.57,
         "ebitda": 1061.36,
         "net_income": 797.33,
-        "diluted_eps": 19.35
+        "diluted_eps": 19.35,
+        "interest_expense": null,
+        "tax_provision": 267.98,
+        "depreciation": 54.79,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 1.86
       },
       {
         "period": "2026-06-30",
@@ -1009,7 +1034,15 @@
         "operating_income": 1003.42,
         "ebitda": 1046.02,
         "net_income": 874.02,
-        "diluted_eps": 21.22
+        "diluted_eps": 21.22,
+        "interest_expense": null,
+        "tax_provision": 291.0,
+        "depreciation": 42.6,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 1.36
       },
       {
         "period": "2026-09-30",
@@ -1018,7 +1051,15 @@
         "operating_income": 926.99,
         "ebitda": 973.06,
         "net_income": 809.15,
-        "diluted_eps": 19.64
+        "diluted_eps": 19.64,
+        "interest_expense": null,
+        "tax_provision": 264.87,
+        "depreciation": 46.07,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 1.63
       }
     ]
   },
@@ -2835,7 +2876,7 @@
       "high": 4262.7,
       "low": 3966.0,
       "close": 4170.0,
-      "volume": 15118846,
+      "volume": 15119186,
       "ma30w": 3666.22,
       "ma50d": 3890.26,
       "ma200d": 3616.51,
@@ -2852,53 +2893,5 @@
     "govt_pct": 0.32,
     "public_pct": 56.7,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 4149.9,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -30.67
-      },
-      {
-        "year": 2019,
-        "pct": -10.5
-      },
-      {
-        "year": 2020,
-        "pct": 27.49
-      },
-      {
-        "year": 2021,
-        "pct": 207.92
-      },
-      {
-        "year": 2022,
-        "pct": -12.82
-      },
-      {
-        "year": 2023,
-        "pct": 313.56
-      },
-      {
-        "year": 2024,
-        "pct": 141.72
-      },
-      {
-        "year": 2025,
-        "pct": 50.28
-      },
-      {
-        "year": 2026,
-        "pct": 56.04
-      },
-      {
-        "year": 2027,
-        "pct": 0.48,
-        "ytd": true
-      }
-    ]
   }
 }

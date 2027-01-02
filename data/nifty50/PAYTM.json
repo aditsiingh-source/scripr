@@ -14,18 +14,17 @@
     "website": "https://paytm.com",
     "employees": 47826,
     "business_summary": "One97 Communications Limited engages in the provision of payment, commerce and cloud, and financial services to consumers and merchants in India, the United Arab Emirates, Saudi Arabia, and Singapore. The company offers payment and financial services, including payment facilitator services, facilitation of consumer and merchant lending to consumers and merchants, wealth management, etc. It also provides marketing services consist of aggregators for digital products, the ticketing business, the provision of voice and messaging platforms to telecom operators, enterprise customers and other businesses, etc. In addition, the company offers mobile recharge; bill payments, such as utility bills, education and money transfers on the app, online payment gateways, as well as offline payment solutions to merchants through QR codes, soundbox, and card machines. Further, it provides digital distribution of credit, insurance, mutual funds and equity broking services; other services, including ticketing, deals and gift vouchers and advertising services for merchants; and distributes credit cards. One97 Communications Limited was incorporated in 2000 and is headquartered in Noida, India.",
-    "fetched_at": "2027-01-01T18:27:33.578752+00:00",
+    "fetched_at": "2027-01-02T11:51:38.596340+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1708.0,
     "previous_close": 1695.8,
-    "market_cap_cr": 109756.08,
-    "enterprise_value_cr": 87504.53,
+    "market_cap_cr": 109750.75,
+    "enterprise_value_cr": 93732.37,
     "shares_outstanding_cr": 64.26,
     "fifty_two_week_high": 1960.0,
     "fifty_two_week_low": 930.6,
@@ -33,17 +32,17 @@
     "pct_from_52w_low": 83.54,
     "beta": -0.25,
     "trailing_pe": 129.59,
-    "forward_pe": 41.46,
+    "forward_pe": 42.04,
     "price_to_book": 6.6,
     "price_to_sales": 11.49,
-    "ev_to_ebitda": 109.66,
-    "ev_to_revenue": 9.16,
+    "ev_to_ebitda": 117.46,
+    "ev_to_revenue": 9.81,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 13.18,
-    "forward_eps": 41.2,
+    "forward_eps": 40.63,
     "book_value_per_share": 258.61,
-    "analyst_target_mean": 2020.48,
+    "analyst_target_mean": 2012.62,
     "analyst_target_high": 2300.0,
     "analyst_target_low": 1340.0,
     "analyst_recommendation": "buy",
@@ -133,7 +132,7 @@
       "Strong earnings growth (+984.4% YoY).",
       "Constructive technical trend (Stage 2: Advancing; +8.9% vs. 30-wk MA).",
       "Outperforming Nifty 500 over 6M (+26.2% relative).",
-      "Analyst consensus mean target implies +18.3% upside."
+      "Analyst consensus mean target implies +17.8% upside."
     ],
     "cons": [
       "Muted capital efficiency (ROE 5.3%).",
@@ -178,19 +177,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 11.49,
-      "denominator": 148.68,
+      "current": 11.45,
+      "denominator": 149.22,
       "zone": "Expensive",
-      "q10": 3.28,
-      "q30": 4.41,
-      "q50": 5.59,
-      "q70": 6.74,
-      "q90": 9.03,
-      "price_at_q10": 487.66,
-      "price_at_q30": 655.67,
-      "price_at_q50": 831.11,
-      "price_at_q70": 1002.08,
-      "price_at_q90": 1342.56
+      "q10": 3.26,
+      "q30": 4.39,
+      "q50": 5.57,
+      "q70": 6.71,
+      "q90": 9.0,
+      "price_at_q10": 486.46,
+      "price_at_q30": 655.08,
+      "price_at_q50": 831.16,
+      "price_at_q70": 1001.27,
+      "price_at_q90": 1342.98
     },
     "series": [
       {
@@ -734,13 +733,13 @@
     {
       "name": "Mr. Vijay Shekhar Sharma",
       "title": "Founder, CEO, MD & Chairman",
-      "age": 47,
+      "age": 48,
       "total_pay_cr": 4.33
     },
     {
       "name": "Mr. Madhur  Deora",
       "title": "President & Group CFO",
-      "age": 47,
+      "age": 48,
       "total_pay_cr": 2.26
     },
     {
@@ -758,7 +757,7 @@
     {
       "name": "Mr. Jessjeet  Bhandari",
       "title": "Vice President of Sales",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": null
     },
     {
@@ -770,7 +769,7 @@
     {
       "name": "Mr. Naresh  Yadav",
       "title": "Vice President of Human Resources",
-      "age": 65,
+      "age": 66,
       "total_pay_cr": null
     },
     {
@@ -935,7 +934,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 0.32
+        "diluted_eps": 0.32,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -944,7 +951,15 @@
         "operating_income": 23.0,
         "ebitda": 367.0,
         "net_income": 225.0,
-        "diluted_eps": 3.46
+        "diluted_eps": 3.46,
+        "interest_expense": 4.0,
+        "tax_provision": 5.0,
+        "depreciation": 133.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -953,7 +968,15 @@
         "operating_income": 0.0,
         "ebitda": 310.0,
         "net_income": 184.0,
-        "diluted_eps": 2.83
+        "diluted_eps": 2.83,
+        "interest_expense": 5.0,
+        "tax_provision": 11.0,
+        "depreciation": 132.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 1.0
       },
       {
         "period": "2026-06-30",
@@ -962,7 +985,15 @@
         "operating_income": 72.0,
         "ebitda": 385.0,
         "net_income": 220.0,
-        "diluted_eps": 3.4
+        "diluted_eps": 3.4,
+        "interest_expense": 7.0,
+        "tax_provision": 27.0,
+        "depreciation": 131.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -971,7 +1002,15 @@
         "operating_income": 124.0,
         "ebitda": 449.0,
         "net_income": 226.0,
-        "diluted_eps": 3.47
+        "diluted_eps": 3.47,
+        "interest_expense": 7.0,
+        "tax_provision": 67.0,
+        "depreciation": 146.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 1.0
       }
     ]
   },
@@ -2788,7 +2827,7 @@
       "high": 1716.7,
       "low": 1599.1,
       "close": 1708.0,
-      "volume": 16629964,
+      "volume": 16630143,
       "ma30w": 1568.19,
       "ma50d": 1722.4,
       "ma200d": 1427.1,
@@ -2805,41 +2844,5 @@
     "govt_pct": 0.01,
     "public_pct": 26.96,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1695.8,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2021,
-        "pct": -14.5
-      },
-      {
-        "year": 2022,
-        "pct": -60.21
-      },
-      {
-        "year": 2023,
-        "pct": 19.67
-      },
-      {
-        "year": 2024,
-        "pct": 54.66
-      },
-      {
-        "year": 2025,
-        "pct": 36.41
-      },
-      {
-        "year": 2026,
-        "pct": 26.5
-      },
-      {
-        "year": 2027,
-        "pct": 0.72,
-        "ytd": true
-      }
-    ]
   }
 }

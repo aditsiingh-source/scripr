@@ -14,18 +14,17 @@
     "website": "https://www.vedantapower.com",
     "employees": null,
     "business_summary": "Vedanta Power Limited builds, owns, and operates a coal based thermal power plant in Punjab. Vedanta Power Limited was formerly known as Talwandi Sabo Power Limited and changed its name to Vedanta Power Limited in June 2026. The company was incorporated in 2007 and is based in Mumbai, India. Vedanta Power Limited operates independently of Vedanta Limited as of May 1, 2026. As of November 25, 2026, Vedanta Power Limited operates as a subsidiary of Power Finance Corporation Limited.",
-    "fetched_at": "2027-01-01T18:27:36.900092+00:00",
+    "fetched_at": "2027-01-02T11:54:10.958262+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 34.83,
     "previous_close": 33.39,
-    "market_cap_cr": 13598.33,
-    "enterprise_value_cr": 21134.33,
+    "market_cap_cr": 13598.18,
+    "enterprise_value_cr": 21302.14,
     "shares_outstanding_cr": 390.42,
     "fifty_two_week_high": 49.88,
     "fifty_two_week_low": 27.5,
@@ -36,8 +35,8 @@
     "forward_pe": null,
     "price_to_book": 1.04,
     "price_to_sales": 1.43,
-    "ev_to_ebitda": 19.8,
-    "ev_to_revenue": 2.22,
+    "ev_to_ebitda": 19.95,
+    "ev_to_revenue": 4.08,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": null,
     "trailing_eps": -1.09,
@@ -219,7 +218,7 @@
     {
       "name": "Mr. Rajinder Singh Ahuja",
       "title": "CEO & Whole Time Director",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     },
     {
@@ -249,7 +248,7 @@
     {
       "name": "Ms. Sandhya  Malik M.A.",
       "title": "Chief Communications Officer",
-      "age": 66,
+      "age": 67,
       "total_pay_cr": null
     },
     {
@@ -406,7 +405,15 @@
         "operating_income": 248.0,
         "ebitda": 422.0,
         "net_income": 88.0,
-        "diluted_eps": 0.23
+        "diluted_eps": 0.23,
+        "interest_expense": 151.0,
+        "tax_provision": 14.0,
+        "depreciation": 169.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2025-09-30",
@@ -415,7 +422,15 @@
         "operating_income": -20.0,
         "ebitda": 192.0,
         "net_income": -1688.0,
-        "diluted_eps": -4.32
+        "diluted_eps": -4.32,
+        "interest_expense": 172.0,
+        "tax_provision": -568.0,
+        "depreciation": 210.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -424,7 +439,15 @@
         "operating_income": 66.0,
         "ebitda": 300.0,
         "net_income": -423.0,
-        "diluted_eps": -1.08
+        "diluted_eps": -1.08,
+        "interest_expense": 196.0,
+        "tax_provision": -185.0,
+        "depreciation": 225.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -433,7 +456,15 @@
         "operating_income": 291.0,
         "ebitda": 432.0,
         "net_income": 83.0,
-        "diluted_eps": 0.21
+        "diluted_eps": 0.21,
+        "interest_expense": 200.0,
+        "tax_provision": -4.0,
+        "depreciation": 130.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -836,7 +867,7 @@
       "high": 35.14,
       "low": 30.53,
       "close": 34.83,
-      "volume": 88451076,
+      "volume": 88471321,
       "ma30w": null,
       "ma50d": 33.43,
       "ma200d": null,
@@ -853,31 +884,5 @@
     "govt_pct": 0.06,
     "public_pct": 25.88,
     "others_pct": 0.16
-  },
-  "annual_returns": {
-    "prev_year_close": 32.87,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2026,
-        "pct": -19.89
-      },
-      {
-        "year": 2027,
-        "pct": -0.85,
-        "ytd": true
-      },
-      {
-        "year": 2026,
-        "pct": 1.58,
-        "ytd": true
-      },
-      {
-        "year": 2027,
-        "pct": 5.96,
-        "ytd": true
-      }
-    ]
   }
 }

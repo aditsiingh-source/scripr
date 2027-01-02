@@ -14,18 +14,17 @@
     "website": "https://aegisindia.com",
     "employees": 1143,
     "business_summary": "Aegis Logistics Limited, together with its subsidiaries, operates as an oil, gas, and chemical logistics company primarily in India. It operates in Liquid Terminal Division and Gas Terminal Division segments. The company owns and operates a network of shore based tank farm installations for the handling of bulk liquids, including hazardous chemicals, petroleum products, and petrochemicals for petroleum, oil, petrochemical, chemical, and vegetable oil industries. It also offers supply chain management services, including product planning, sourcing, shipping, receipt, storage, and dispatch; product handling services; storage services for other related gases, such as Butene-1, Butadiene, Propylene, VCM, etc.; and energy solution to industries for their various applications, as well as supplies LPG, propane, and butane. In addition, the company provides fuel transportation services; and LPG installation and interfuel conversion services for home, hotels, and industries, as well as offers LPG appliances, such as cooktops, pressure cookers, cookware, LPG iron, and LPG accessories. Aegis Logistics Limited was incorporated in 1956 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:24.876219+00:00",
+    "fetched_at": "2027-01-02T11:45:01.105303+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1670.3,
     "previous_close": 1660.6,
-    "market_cap_cr": 63454.7,
-    "enterprise_value_cr": 62485.22,
+    "market_cap_cr": 63458.98,
+    "enterprise_value_cr": 60437.82,
     "shares_outstanding_cr": 37.99,
     "fifty_two_week_high": 1684.7,
     "fifty_two_week_low": 576.1,
@@ -36,9 +35,9 @@
     "forward_pe": 39.71,
     "price_to_book": 8.81,
     "price_to_sales": 7.14,
-    "ev_to_ebitda": 30.51,
-    "ev_to_revenue": 7.03,
-    "dividend_yield_pct": 0.39,
+    "ev_to_ebitda": 29.51,
+    "ev_to_revenue": 6.8,
+    "dividend_yield_pct": 0.4,
     "payout_ratio_pct": 17.65,
     "trailing_eps": 37.96,
     "forward_eps": 42.06,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 44.9,
         "operating_margin_pct": 21.25,
         "profit_margin_pct": 14.99,
-        "dividend_yield_pct": 0.39,
+        "dividend_yield_pct": 0.8,
         "payout_ratio_pct": 17.65,
         "is_financial": false,
         "positive_fcf": true,
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 7.14,
-      "denominator": 234.0,
+      "current": 6.59,
+      "denominator": 253.29,
       "zone": "Expensive",
-      "q10": 0.98,
-      "q30": 1.52,
-      "q50": 2.84,
-      "q70": 3.25,
-      "q90": 4.87,
-      "price_at_q10": 229.32,
-      "price_at_q30": 355.69,
-      "price_at_q50": 664.57,
-      "price_at_q70": 760.51,
-      "price_at_q90": 1139.6
+      "q10": 0.9,
+      "q30": 1.4,
+      "q50": 2.62,
+      "q70": 3.0,
+      "q90": 4.5,
+      "price_at_q10": 227.96,
+      "price_at_q30": 354.61,
+      "price_at_q50": 663.62,
+      "price_at_q70": 759.87,
+      "price_at_q90": 1139.81
     },
     "series": [
       {
@@ -719,7 +718,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.39,
+    "current_yield_pct": 0.4,
     "payout_ratio_pct": 17.65,
     "streak_years": 10,
     "cagr_3y_pct": 21.3,
@@ -783,7 +782,7 @@
     {
       "name": "Mr. Raj Kapurchand Chandaria",
       "title": "Executive Chairman & MD",
-      "age": 66,
+      "age": 67,
       "total_pay_cr": null
     },
     {
@@ -795,7 +794,7 @@
     {
       "name": "Mr. Murad Mohammed Husein Moledina",
       "title": "Chief Financial Officer",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": null
     },
     {
@@ -964,7 +963,15 @@
         "operating_income": 238.5,
         "ebitda": 334.51,
         "net_income": 179.63,
-        "diluted_eps": 5.12
+        "diluted_eps": 5.12,
+        "interest_expense": 24.31,
+        "tax_provision": 66.18,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -64.39
       },
       {
         "period": "2025-12-31",
@@ -973,7 +980,15 @@
         "operating_income": 244.35,
         "ebitda": 325.05,
         "net_income": 176.83,
-        "diluted_eps": 5.04
+        "diluted_eps": 5.04,
+        "interest_expense": 25.67,
+        "tax_provision": 66.75,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -55.8
       },
       {
         "period": "2026-03-31",
@@ -982,7 +997,15 @@
         "operating_income": 571.48,
         "ebitda": 658.82,
         "net_income": 410.37,
-        "diluted_eps": 11.69
+        "diluted_eps": 11.69,
+        "interest_expense": 63.06,
+        "tax_provision": 141.14,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -44.25
       },
       {
         "period": "2026-06-30",
@@ -991,7 +1014,15 @@
         "operating_income": 660.67,
         "ebitda": 766.98,
         "net_income": 484.44,
-        "diluted_eps": 13.8
+        "diluted_eps": 13.8,
+        "interest_expense": 47.7,
+        "tax_provision": 174.44,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -60.4
       },
       {
         "period": "2026-09-30",
@@ -1000,7 +1031,15 @@
         "operating_income": 379.03,
         "ebitda": 477.46,
         "net_income": 260.59,
-        "diluted_eps": 7.42
+        "diluted_eps": 7.42,
+        "interest_expense": 57.19,
+        "tax_provision": 99.77,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -59.91
       }
     ]
   },
@@ -2817,7 +2856,7 @@
       "high": 1684.7,
       "low": 1505.0,
       "close": 1670.3,
-      "volume": 4863945,
+      "volume": 4863980,
       "ma30w": 1308.47,
       "ma50d": 1323.7,
       "ma200d": 1117.17,
@@ -2834,53 +2873,5 @@
     "govt_pct": 0.0,
     "public_pct": 17.64,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1660.6,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -26.97
-      },
-      {
-        "year": 2019,
-        "pct": -6.87
-      },
-      {
-        "year": 2020,
-        "pct": 33.48
-      },
-      {
-        "year": 2021,
-        "pct": -12.58
-      },
-      {
-        "year": 2022,
-        "pct": 61.5
-      },
-      {
-        "year": 2023,
-        "pct": 2.29
-      },
-      {
-        "year": 2024,
-        "pct": 132.78
-      },
-      {
-        "year": 2025,
-        "pct": -9.56
-      },
-      {
-        "year": 2026,
-        "pct": 129.9
-      },
-      {
-        "year": 2027,
-        "pct": 0.58,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,18 +14,17 @@
     "website": "https://bcclweb.in",
     "employees": 30361,
     "business_summary": "Bharat Coking Coal Limited produces and sells coal in India. The company offers coking coal, non-coking coal, and washed coking and power coal products, as well as rejects and slurries. Its products are used in power, steel, cement, fertilizer, and glass manufacturing applications. The company serves the power and non-power sectors. The company was incorporated in 1972 and is based in Dhanbad, India. Bharat Coking Coal Limited operates as a subsidiary of Coal India Limited.",
-    "fetched_at": "2027-01-01T18:27:26.135581+00:00",
+    "fetched_at": "2027-01-02T11:46:00.585673+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 29.33,
     "previous_close": 27.19,
     "market_cap_cr": null,
-    "enterprise_value_cr": 14208.04,
+    "enterprise_value_cr": 14588.43,
     "shares_outstanding_cr": null,
     "fifty_two_week_high": 45.09,
     "fifty_two_week_low": 26.42,
@@ -36,8 +35,8 @@
     "forward_pe": null,
     "price_to_book": 2.31,
     "price_to_sales": null,
-    "ev_to_ebitda": -12.04,
-    "ev_to_revenue": 0.98,
+    "ev_to_ebitda": -12.36,
+    "ev_to_revenue": 0.99,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 0.13,
@@ -115,7 +114,7 @@
       "rs_3m_vs_nifty_pct": -13.74,
       "rs_6m_vs_nifty_pct": -23.05,
       "rs_12m_vs_nifty_pct": null,
-      "volume_ratio_20w": 2.48,
+      "volume_ratio_20w": 2.49,
       "breakout_level": 45.09,
       "support_level": 33.77,
       "reasoning": [
@@ -172,7 +171,22 @@
       "price_at_q70": 35.46,
       "price_at_q90": 39.27
     },
-    "ps": null,
+    "ps": {
+      "label": "Price / Sales",
+      "current": 0.93,
+      "denominator": 31.51,
+      "zone": "Cheap",
+      "q10": 0.95,
+      "q30": 1.01,
+      "q50": 1.07,
+      "q70": 1.12,
+      "q90": 1.25,
+      "price_at_q10": 29.93,
+      "price_at_q30": 31.83,
+      "price_at_q50": 33.72,
+      "price_at_q70": 35.29,
+      "price_at_q90": 39.39
+    },
     "series": [
       {
         "date": "2026-01-23",
@@ -295,19 +309,19 @@
     {
       "name": "Mr. Manoj Kumar Agarwal",
       "title": "Chairman, MD & CEO",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 0.83
     },
     {
       "name": "Mr. Rajesh  Kumar",
       "title": "CFO, Director of HR, Director, Chief Manager of Coal Processing & Head of Washery Construction Dept",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 0.19
     },
     {
       "name": "Mr. Sanjay Kumar Singh",
       "title": "Technical Director of OP & Executive Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 0.48
     },
     {
@@ -488,7 +502,15 @@
         "operating_income": 91.41,
         "ebitda": 273.61,
         "net_income": 176.87,
-        "diluted_eps": 0.38
+        "diluted_eps": 0.38,
+        "interest_expense": 26.21,
+        "tax_provision": 70.53,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2025-09-30",
@@ -497,7 +519,15 @@
         "operating_income": -484.51,
         "ebitda": -14.22,
         "net_income": -52.99,
-        "diluted_eps": -0.11
+        "diluted_eps": -0.11,
+        "interest_expense": 33.84,
+        "tax_provision": 4.93,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -506,7 +536,15 @@
         "operating_income": -485.38,
         "ebitda": 71.17,
         "net_income": 27.28,
-        "diluted_eps": 0.06
+        "diluted_eps": 0.06,
+        "interest_expense": 52.23,
+        "tax_provision": -8.34,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -515,7 +553,15 @@
         "operating_income": -190.71,
         "ebitda": -54.74,
         "net_income": -68.09,
-        "diluted_eps": -0.15
+        "diluted_eps": -0.15,
+        "interest_expense": 48.33,
+        "tax_provision": -34.98,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -524,7 +570,15 @@
         "operating_income": 75.95,
         "ebitda": 234.52,
         "net_income": 123.74,
-        "diluted_eps": 0.27
+        "diluted_eps": 0.27,
+        "interest_expense": 48.74,
+        "tax_provision": 62.04,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -1221,7 +1275,7 @@
       "high": 30.15,
       "low": 26.42,
       "close": 29.33,
-      "volume": 80628567,
+      "volume": 80693145,
       "ma30w": 33.21,
       "ma50d": 30.13,
       "ma200d": 33.77,
@@ -1238,31 +1292,5 @@
     "govt_pct": 0.0,
     "public_pct": 8.94,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 28.24,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2026,
-        "pct": -22.74
-      },
-      {
-        "year": 2027,
-        "pct": -0.57,
-        "ytd": true
-      },
-      {
-        "year": 2026,
-        "pct": -3.72,
-        "ytd": true
-      },
-      {
-        "year": 2027,
-        "pct": 3.86,
-        "ytd": true
-      }
-    ]
   }
 }

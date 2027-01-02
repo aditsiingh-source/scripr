@@ -14,34 +14,33 @@
     "website": "https://www.zensar.com",
     "employees": 10066,
     "business_summary": "Zensar Technologies Limited, a digital solutions and technology services company, provides technology consulting and system integration services in India, the Americas, Europe, Africa, and internationally. It operates through Digital and Application Services, and Cloud Infrastructure Services segments. The company offers- AI/ML, data annotation, data engineering, visualization and analytics, Al foundry intelligence, physical Al foundry, accelerated generative Al, automation, responsible Al for Gen Al, data Al and offering, and Google GenAl products, as well as engineering and platforms, digital experience platforms, and cloud transformation and operations. It also provides data engineering and analytics services comprising accelerated gen AI, Google gen AI, data engineering, AI and machine learning, automation, and visualization and analytics; and application management, quality engineering, enterprise change management, Oracle, salesforce, SAP, and veeva services. In addition, the company offers cloud infrastructure and security solutions, such as cloud, hybrid infrastructure, digital workplace, enterprise system management, and security; AI solutions; and brand strategy and design, consulting, and marketing and insights solutions. It serves manufacturing, retail, media, technology and telecom, consumer service, banking and financial service, insurance, healthcare and life sciences, public sector, and utilities industries. Zensar Technologies Limited was formerly known as Fujitsu ICIM Limited and changed its name to Zensar Technologies Limited in August 2001. Zensar Technologies Limited was incorporated in 1963 and is headquartered in Pune, India.",
-    "fetched_at": "2027-01-01T18:27:37.330839+00:00",
+    "fetched_at": "2027-01-02T11:54:31.004815+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 562.55,
     "previous_close": 557.45,
-    "market_cap_cr": 12775.51,
-    "enterprise_value_cr": 10175.21,
-    "shares_outstanding_cr": 22.71,
+    "market_cap_cr": 12778.56,
+    "enterprise_value_cr": 10244.48,
+    "shares_outstanding_cr": 22.72,
     "fifty_two_week_high": 742.85,
     "fifty_two_week_low": 416.15,
     "pct_from_52w_high": -24.27,
     "pct_from_52w_low": 35.18,
     "beta": 0.09,
     "trailing_pe": 16.47,
-    "forward_pe": 14.71,
+    "forward_pe": 14.73,
     "price_to_book": 2.64,
     "price_to_sales": 2.14,
-    "ev_to_ebitda": 11.15,
-    "ev_to_revenue": 1.7,
+    "ev_to_ebitda": 11.22,
+    "ev_to_revenue": 1.72,
     "dividend_yield_pct": 2.67,
     "payout_ratio_pct": 43.91,
     "trailing_eps": 34.15,
-    "forward_eps": 38.25,
+    "forward_eps": 38.18,
     "book_value_per_share": 213.27,
     "analyst_target_mean": 604.67,
     "analyst_target_high": 714.0,
@@ -86,10 +85,10 @@
         "payout_ratio_pct": 43.91,
         "is_financial": false,
         "positive_fcf": true,
-        "margin_expanding": true
+        "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~2.73% yield) with steady growth (5.47%).",
+        "Mature dividend profile (~2.67% yield) with steady growth (5.47%).",
         "Payout ratio sits near ~43.9% of earnings."
       ]
     },
@@ -177,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 2.14,
-      "denominator": 263.08,
+      "denominator": 262.77,
       "zone": "Fair",
       "q10": 0.94,
       "q30": 1.65,
-      "q50": 2.04,
-      "q70": 2.57,
+      "q50": 2.05,
+      "q70": 2.58,
       "q90": 3.01,
-      "price_at_q10": 247.3,
-      "price_at_q30": 434.09,
-      "price_at_q50": 536.69,
-      "price_at_q70": 676.12,
-      "price_at_q90": 791.88
+      "price_at_q10": 247.0,
+      "price_at_q30": 433.57,
+      "price_at_q50": 538.68,
+      "price_at_q70": 677.95,
+      "price_at_q90": 790.94
     },
     "series": [
       {
@@ -783,7 +782,7 @@
     {
       "name": "Mr. Manish  Tandon",
       "title": "CEO, MD & Executive Director",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 24.2
     },
     {
@@ -795,13 +794,13 @@
     {
       "name": "Mr. Vijayasimha  Alilughatta",
       "title": "Chief Operating Officer",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Harish  Lala",
       "title": "Executive VP and Head of Telecom & Public Services",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     },
     {
@@ -813,7 +812,7 @@
     {
       "name": "Mr. Vivek  Ranjan",
       "title": "Executive Vice President & CHRO",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": null
     },
     {
@@ -831,6 +830,23 @@
   ],
   "financials": {
     "annual_income_cr": [
+      {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -5.4
+      },
       {
         "period": "2023-03-31",
         "revenue": 4848.2,
@@ -976,7 +992,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 7.93
+        "diluted_eps": 7.93,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -985,7 +1009,15 @@
         "operating_income": 229.6,
         "ebitda": 313.0,
         "net_income": 199.8,
-        "diluted_eps": 8.67
+        "diluted_eps": 8.67,
+        "interest_expense": 2.3,
+        "tax_provision": 65.2,
+        "depreciation": 20.3,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1026,15 @@
         "operating_income": 212.9,
         "ebitda": 300.6,
         "net_income": 210.6,
-        "diluted_eps": 9.15
+        "diluted_eps": 9.15,
+        "interest_expense": 2.5,
+        "tax_provision": 65.3,
+        "depreciation": 22.7,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1043,15 @@
         "operating_income": 192.4,
         "ebitda": 278.2,
         "net_income": 183.8,
-        "diluted_eps": 7.99
+        "diluted_eps": 7.99,
+        "interest_expense": 3.5,
+        "tax_provision": 62.4,
+        "depreciation": 28.5,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1060,15 @@
         "operating_income": 212.9,
         "ebitda": 292.0,
         "net_income": 190.2,
-        "diluted_eps": 8.28
+        "diluted_eps": 8.28,
+        "interest_expense": 3.3,
+        "tax_provision": 61.7,
+        "depreciation": 36.8,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2829,7 +2885,7 @@
       "high": 566.65,
       "low": 536.5,
       "close": 562.55,
-      "volume": 1901685,
+      "volume": 1901879,
       "ma30w": 500.97,
       "ma50d": 546.48,
       "ma200d": 507.59,
@@ -2846,53 +2902,5 @@
     "govt_pct": 0.0,
     "public_pct": 18.81,
     "others_pct": 0.28
-  },
-  "annual_returns": {
-    "prev_year_close": 557.45,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 30.14
-      },
-      {
-        "year": 2019,
-        "pct": -15.63
-      },
-      {
-        "year": 2020,
-        "pct": 30.34
-      },
-      {
-        "year": 2021,
-        "pct": 116.83
-      },
-      {
-        "year": 2022,
-        "pct": -58.45
-      },
-      {
-        "year": 2023,
-        "pct": 190.73
-      },
-      {
-        "year": 2024,
-        "pct": 31.67
-      },
-      {
-        "year": 2025,
-        "pct": -10.55
-      },
-      {
-        "year": 2026,
-        "pct": -18.07
-      },
-      {
-        "year": 2027,
-        "pct": 0.91,
-        "ytd": true
-      }
-    ]
   }
 }

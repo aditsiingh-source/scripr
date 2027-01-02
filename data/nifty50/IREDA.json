@@ -14,18 +14,17 @@
     "website": "https://www.ireda.in",
     "employees": null,
     "business_summary": "Indian Renewable Energy Development Agency Limited, a non-banking financial company, provides financial products and services in the renewable energy and energy efficiency sectors in India. The company promotes, develops, and extends financial assistance for setting up projects relating to new and renewable sources of energy and energy efficiency/conservation; and environmental technologies for sustainable development. It also generates solar, wind, hydro, biomass, biofuels, and waste to energy power. The company was incorporated in 1987 and is based in New Delhi, India.",
-    "fetched_at": "2027-01-01T18:27:30.572537+00:00",
+    "fetched_at": "2027-01-02T11:49:23.763338+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 113.87,
     "previous_close": 114.16,
-    "market_cap_cr": 31988.36,
-    "enterprise_value_cr": 111986.83,
+    "market_cap_cr": 31988.72,
+    "enterprise_value_cr": 111655.33,
     "shares_outstanding_cr": 280.92,
     "fifty_two_week_high": 149.48,
     "fifty_two_week_low": 98.78,
@@ -37,8 +36,8 @@
     "price_to_book": 2.23,
     "price_to_sales": 3.59,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 12.58,
-    "dividend_yield_pct": 1.18,
+    "ev_to_revenue": 39.42,
+    "dividend_yield_pct": 1.19,
     "payout_ratio_pct": 19.23,
     "trailing_eps": 7.02,
     "forward_eps": 9.5,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": -0.8,
         "operating_margin_pct": 87.14,
         "profit_margin_pct": 69.49,
-        "dividend_yield_pct": 1.18,
+        "dividend_yield_pct": 1.32,
         "payout_ratio_pct": 19.23,
         "is_financial": true,
         "positive_fcf": null,
@@ -175,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.59,
-      "denominator": 31.68,
+      "current": 11.3,
+      "denominator": 10.08,
       "zone": "Cheap",
-      "q10": 3.59,
-      "q30": 4.06,
-      "q50": 4.72,
-      "q70": 5.46,
-      "q90": 6.97,
-      "price_at_q10": 113.75,
-      "price_at_q30": 128.64,
-      "price_at_q50": 149.55,
-      "price_at_q70": 173.0,
-      "price_at_q90": 220.84
+      "q10": 11.28,
+      "q30": 12.75,
+      "q50": 14.83,
+      "q70": 17.15,
+      "q90": 21.91,
+      "price_at_q10": 113.7,
+      "price_at_q30": 128.52,
+      "price_at_q50": 149.49,
+      "price_at_q70": 172.87,
+      "price_at_q90": 220.85
     },
     "series": [
       {
@@ -522,7 +521,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.18,
+    "current_yield_pct": 1.19,
     "payout_ratio_pct": 19.23,
     "streak_years": 1,
     "cagr_3y_pct": null,
@@ -541,7 +540,7 @@
     {
       "name": "Dr. Bijay Kumar Mohanty",
       "title": "CFO, Director of Finance & Director",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 0.82
     },
     {
@@ -571,7 +570,7 @@
     {
       "name": "Mr. Pallav  Kapoor",
       "title": "Chief Risk Officer & Deputy GM of Risk Management",
-      "age": 42,
+      "age": 43,
       "total_pay_cr": null
     },
     {
@@ -742,7 +741,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 1.97
+        "diluted_eps": 1.97,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -751,7 +758,15 @@
         "operating_income": 816.45,
         "ebitda": 956.42,
         "net_income": 585.16,
-        "diluted_eps": 2.09
+        "diluted_eps": 2.09,
+        "interest_expense": null,
+        "tax_provision": 132.03,
+        "depreciation": 10.95,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -760,7 +775,15 @@
         "operating_income": 848.06,
         "ebitda": 1061.52,
         "net_income": 492.63,
-        "diluted_eps": 1.76
+        "diluted_eps": 1.76,
+        "interest_expense": null,
+        "tax_provision": 126.51,
+        "depreciation": 12.54,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -769,7 +792,15 @@
         "operating_income": 835.1,
         "ebitda": 1262.19,
         "net_income": 338.53,
-        "diluted_eps": 1.21
+        "diluted_eps": 1.21,
+        "interest_expense": null,
+        "tax_provision": 75.22,
+        "depreciation": 9.94,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -778,7 +809,15 @@
         "operating_income": 891.74,
         "ebitda": 1082.97,
         "net_income": 552.14,
-        "diluted_eps": 1.97
+        "diluted_eps": 1.97,
+        "interest_expense": null,
+        "tax_provision": 152.31,
+        "depreciation": 10.29,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2595,7 +2634,7 @@
       "high": 119.9,
       "low": 112.54,
       "close": 113.87,
-      "volume": 30618273,
+      "volume": 30619343,
       "ma30w": 117.01,
       "ma50d": 115.74,
       "ma200d": 119.43,
@@ -2612,33 +2651,5 @@
     "govt_pct": 0.0,
     "public_pct": 23.14,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 114.16,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2023,
-        "pct": 63.82
-      },
-      {
-        "year": 2024,
-        "pct": 124.27
-      },
-      {
-        "year": 2025,
-        "pct": -36.4
-      },
-      {
-        "year": 2026,
-        "pct": -21.22
-      },
-      {
-        "year": 2027,
-        "pct": -0.25,
-        "ytd": true
-      }
-    ]
   }
 }

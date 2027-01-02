@@ -14,16 +14,17 @@
     "website": "https://www.grasim.com",
     "employees": 28259,
     "business_summary": "Grasim Industries Limited, together with its subsidiaries, primarily produces cellulosic fibres, diversified chemicals, fashion yarns, and fabrics in india and internationally. The company operates through Cellulosic Fibres, Chemicals, Building Materials, Financial Services, and Others segments. It offers cellulosic staple fibre; and cellulosic fashion yarn; chlor-alkali comprising caustic soda; chlorine derivatives; and specialty chemicals, such as epoxy polymers and curing agents. The company also provides grey cement, white cement-based putty, and ready-mix concrete; and decorative paints, including exterior and interior emulsions, waterproofing, textures and designer finishes, enamels, colorants, wallpapers, stainers and non-mechanized tools, and wood finishes under the Birla opus brand name. In addition, it operates Birla Pivot, a business-to-business e-commerce platform for building and construction materials; and offers non-banking financial services, housing finance, equity broking, wealth management, asset management and reconstruction, and health and life insurance services. Further, the company provides textile products, such as linen fabrics, wool tops and worsted yarn, and cotton fabrics under Linen Club, Cavallo, Soktas, and Giza House brands; and manufactures and sells ceramic and composite insulators for transmission and distribution lines, sub-stations, equipment, and railway industries, as well as engages in generating clean energy using solar, wind, hybrid, floating solar systems, and battery storage solutions. The company was incorporated in 1947 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:21.452417+00:00",
+    "fetched_at": "2027-01-02T11:42:24.991206+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 3132.0,
     "previous_close": 3120.2,
-    "market_cap_cr": 212412.24,
-    "enterprise_value_cr": 441466.12,
+    "market_cap_cr": 212440.23,
+    "enterprise_value_cr": 511914.23,
     "shares_outstanding_cr": 67.82,
     "fifty_two_week_high": 3411.1,
     "fifty_two_week_low": 2502.5,
@@ -34,8 +35,8 @@
     "forward_pe": 30.32,
     "price_to_book": 1.99,
     "price_to_sales": 1.09,
-    "ev_to_ebitda": 11.08,
-    "ev_to_revenue": 2.27,
+    "ev_to_ebitda": 12.85,
+    "ev_to_revenue": 2.64,
     "dividend_yield_pct": 0.32,
     "payout_ratio_pct": 13.84,
     "trailing_eps": 72.25,
@@ -175,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 1.09,
-      "denominator": 2863.97,
+      "denominator": 2863.67,
       "zone": "Expensive",
       "q10": 0.56,
       "q30": 0.63,
       "q50": 0.85,
       "q70": 0.96,
       "q90": 1.06,
-      "price_at_q10": 1603.82,
-      "price_at_q30": 1804.3,
-      "price_at_q50": 2434.37,
-      "price_at_q70": 2749.41,
-      "price_at_q90": 3035.81
+      "price_at_q10": 1603.66,
+      "price_at_q30": 1804.11,
+      "price_at_q50": 2434.12,
+      "price_at_q70": 2749.12,
+      "price_at_q90": 3035.49
     },
     "series": [
       {
@@ -781,13 +782,13 @@
     {
       "name": "Mr. Himanshu  Kapania",
       "title": "MD, Business Head of Decorative Paint Business & Executive Director",
-      "age": 64,
+      "age": 65,
       "total_pay_cr": 21.62
     },
     {
       "name": "Mr. Hemant Kumar Kadel B.Com., FCA",
       "title": "Chief Financial Officer",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": null
     },
     {
@@ -805,19 +806,19 @@
     {
       "name": "Mr. Neelabja  Chakrabarty B.Com., C.S., C.W.A",
       "title": "Company Secretary & Compliance Officer",
-      "age": 48,
+      "age": 49,
       "total_pay_cr": null
     },
     {
       "name": "Mr. S. Vadiraj Kulkarni B.E. (Text.)",
       "title": "Business Head of Cellulosic Fibres",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Krishna Kishore Maheshwari F.C.A., M.Com.",
       "title": "Business Head of Cement",
-      "age": 70,
+      "age": 71,
       "total_pay_cr": 4.3
     },
     {
@@ -982,7 +983,15 @@
         "operating_income": null,
         "ebitda": 5356.18,
         "net_income": 594.52,
-        "diluted_eps": 8.75
+        "diluted_eps": 8.75,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -981.8
       },
       {
         "period": "2025-12-31",
@@ -991,7 +1000,15 @@
         "operating_income": 3974.32,
         "ebitda": 6158.2,
         "net_income": 1036.59,
-        "diluted_eps": 15.26
+        "diluted_eps": 15.26,
+        "interest_expense": 932.56,
+        "tax_provision": 817.72,
+        "depreciation": 1975.04,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1196.36
       },
       {
         "period": "2026-03-31",
@@ -1000,7 +1017,15 @@
         "operating_income": 5741.44,
         "ebitda": 8126.88,
         "net_income": 1957.74,
-        "diluted_eps": 28.84
+        "diluted_eps": 28.84,
+        "interest_expense": 922.11,
+        "tax_provision": 1276.22,
+        "depreciation": 2041.71,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1844.49
       },
       {
         "period": "2026-06-30",
@@ -1009,7 +1034,15 @@
         "operating_income": 5783.98,
         "ebitda": 8103.62,
         "net_income": 2145.91,
-        "diluted_eps": 31.6
+        "diluted_eps": 31.6,
+        "interest_expense": 918.9,
+        "tax_provision": 1336.84,
+        "depreciation": 1988.35,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1700.37
       },
       {
         "period": "2026-09-30",
@@ -1018,7 +1051,15 @@
         "operating_income": 4136.81,
         "ebitda": 6580.97,
         "net_income": -234.08,
-        "diluted_eps": -3.45
+        "diluted_eps": -3.45,
+        "interest_expense": 1069.35,
+        "tax_provision": 1666.5,
+        "depreciation": 2042.68,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1263.5
       }
     ]
   },
@@ -2835,7 +2876,7 @@
       "high": 3176.0,
       "low": 3074.4,
       "close": 3132.0,
-      "volume": 3410634,
+      "volume": 3410637,
       "ma30w": 3132.02,
       "ma50d": 3089.09,
       "ma200d": 3045.98,
@@ -2852,53 +2893,5 @@
     "govt_pct": 0.0,
     "public_pct": 24.7,
     "others_pct": 0.33
-  },
-  "annual_returns": {
-    "prev_year_close": 3120.2,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -30.45
-      },
-      {
-        "year": 2019,
-        "pct": -5.24
-      },
-      {
-        "year": 2020,
-        "pct": 24.1
-      },
-      {
-        "year": 2021,
-        "pct": 74.85
-      },
-      {
-        "year": 2022,
-        "pct": 6.9
-      },
-      {
-        "year": 2023,
-        "pct": 24.54
-      },
-      {
-        "year": 2024,
-        "pct": 18.5
-      },
-      {
-        "year": 2025,
-        "pct": 14.21
-      },
-      {
-        "year": 2026,
-        "pct": 9.58
-      },
-      {
-        "year": 2027,
-        "pct": 0.38,
-        "ytd": true
-      }
-    ]
   }
 }

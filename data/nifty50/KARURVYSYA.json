@@ -14,37 +14,36 @@
     "website": "https://www.kvb.bank.in",
     "employees": 9845,
     "business_summary": "The Karur Vysya Bank Limited provides various banking and financial services for personal and corporate customers in India. The company operates through Treasury, Corporate and Wholesale Banking, Retail Banking, and Other Banking Operations segments. The Treasury segment offers investments in Central and State Government securities, debt instruments of banks, FIs, insurance companies, PSUs and corporates, certificates of deposits, equity shares, mutual funds, and security receipts, as well as forward contracts, derivatives and foreign exchange operations on proprietary accounts and for customers, including trading in these instruments, as well as borrowing and lending operations. The Corporate/Wholesale Banking segment includes all advances to trusts, partnership firms, companies, and statutory bodies. The Retail Banking segment comprises the lending of funds and other banking services to any legal person, including small business customers. The Other Banking Operations include bancassurance, third-party product distribution, demat services and other banking transactions, as well as deposits in RIDF and MSME funds. It also provides prepaid instruments, including gift, forex, travel, and re-loadable cards; life, non-life, and health insurance products; savings and current accounts; recurring and tax-saving deposits; personal, home, vehicle, and educational loans, as well as business loans; digital products; locker facilities; social security schemes; and government sponsored schemes. In addition, the company offers investment and payment collection and transaction banking services; FCNR, NRE, and NRO deposits; mortgage and jewel loans and loans against deposits; remittance services; and Internet and mobile banking services, as well as a range of products for the agricultural sector. The Karur Vysya Bank Limited was incorporated in 1916 and is headquartered in Karur, India.",
-    "fetched_at": "2027-01-01T18:27:31.688441+00:00",
+    "fetched_at": "2027-01-02T11:50:13.070013+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 305.4,
     "previous_close": 304.0,
-    "market_cap_cr": 29523.02,
-    "enterprise_value_cr": 24467.45,
+    "market_cap_cr": 29522.02,
+    "enterprise_value_cr": 24177.5,
     "shares_outstanding_cr": 96.67,
     "fifty_two_week_high": 397.85,
     "fifty_two_week_low": 247.62,
     "pct_from_52w_high": -23.24,
     "pct_from_52w_low": 23.33,
     "beta": -0.14,
-    "trailing_pe": 9.98,
-    "forward_pe": 8.8,
+    "trailing_pe": 9.85,
+    "forward_pe": 8.77,
     "price_to_book": 1.92,
     "price_to_sales": 3.93,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 3.25,
+    "ev_to_revenue": 3.47,
     "dividend_yield_pct": 0.85,
     "payout_ratio_pct": 8.5,
-    "trailing_eps": 30.59,
-    "forward_eps": 34.72,
+    "trailing_eps": 30.99,
+    "forward_eps": 34.83,
     "book_value_per_share": 159.27,
-    "analyst_target_mean": 394.86,
-    "analyst_target_high": 450.0,
+    "analyst_target_mean": 392.48,
+    "analyst_target_high": 440.0,
     "analyst_target_low": 300.0,
     "analyst_recommendation": "strong_buy",
     "analyst_count": 21
@@ -86,11 +85,10 @@
         "payout_ratio_pct": 8.5,
         "is_financial": true,
         "positive_fcf": null,
-        "margin_expanding": true
+        "margin_expanding": false
       },
       "reasoning": [
-        "Healthy compounding growth (+18.7%) with positive profitability.",
-        "Net margins expanded across the multi-year filing window."
+        "Healthy compounding growth (+18.7%) with positive profitability."
       ]
     },
     "weinstein": {
@@ -133,7 +131,7 @@
       "Healthy top-line momentum (+15.3% YoY total income growth).",
       "Strong earnings growth (+29.3% YoY).",
       "High net profitability (42.5% TTM net margin).",
-      "Analyst consensus mean target implies +29.3% upside."
+      "Analyst consensus mean target implies +28.5% upside."
     ],
     "cons": [
       "Price action shows Stage 3 topping/consolidation around the 30-week MA.",
@@ -144,19 +142,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 9.98,
-      "denominator": 30.59,
+      "current": 9.85,
+      "denominator": 30.99,
       "zone": "Rich",
-      "q10": 1.45,
-      "q30": 3.32,
-      "q50": 5.52,
-      "q70": 6.75,
-      "q90": 10.22,
-      "price_at_q10": 44.36,
-      "price_at_q30": 101.56,
-      "price_at_q50": 168.86,
-      "price_at_q70": 206.48,
-      "price_at_q90": 312.63
+      "q10": 1.43,
+      "q30": 3.27,
+      "q50": 5.45,
+      "q70": 6.66,
+      "q90": 10.09,
+      "price_at_q10": 44.32,
+      "price_at_q30": 101.34,
+      "price_at_q50": 168.9,
+      "price_at_q70": 206.39,
+      "price_at_q90": 312.69
     },
     "pb": {
       "label": "Price / Book",
@@ -176,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 3.93,
-      "denominator": 77.79,
+      "current": 4.24,
+      "denominator": 71.99,
       "zone": "Rich",
-      "q10": 0.57,
-      "q30": 1.3,
-      "q50": 2.17,
-      "q70": 2.65,
-      "q90": 4.02,
-      "price_at_q10": 44.34,
-      "price_at_q30": 101.12,
-      "price_at_q50": 168.79,
-      "price_at_q70": 206.13,
-      "price_at_q90": 312.7
+      "q10": 0.61,
+      "q30": 1.41,
+      "q50": 2.35,
+      "q70": 2.87,
+      "q90": 4.34,
+      "price_at_q10": 43.91,
+      "price_at_q30": 101.51,
+      "price_at_q50": 169.18,
+      "price_at_q70": 206.61,
+      "price_at_q90": 312.44
     },
     "series": [
       {
@@ -783,13 +781,13 @@
     {
       "name": "Mr. Ramesh Babu Boddu",
       "title": "MD, CEO & Director",
-      "age": 64,
+      "age": 65,
       "total_pay_cr": 3.53
     },
     {
       "name": "Mr. J.  Natarajan C.A., C.A.I.I.B., L.L.B., M.A.",
       "title": "President",
-      "age": 64,
+      "age": 65,
       "total_pay_cr": 0.84
     },
     {
@@ -801,7 +799,7 @@
     {
       "name": "Mr. Sankar  Balabhadrapatruni",
       "title": "Executive Director",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": 1.1
     },
     {
@@ -819,7 +817,7 @@
     {
       "name": "Mr. S.  Sekar B.Sc (Maths), B.Sc.",
       "title": "GM & Chief Information Officer",
-      "age": 61,
+      "age": 62,
       "total_pay_cr": null
     },
     {
@@ -831,6 +829,23 @@
   ],
   "financials": {
     "annual_income_cr": [
+      {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": 89.95,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
+      },
       {
         "period": "2023-03-31",
         "revenue": 4195.93,
@@ -976,7 +991,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 5.94
+        "diluted_eps": 5.94,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -985,7 +1008,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 689.96,
-        "diluted_eps": 7.14
+        "diluted_eps": 7.14,
+        "interest_expense": 1554.93,
+        "tax_provision": 210.61,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1025,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 724.96,
-        "diluted_eps": 7.5
+        "diluted_eps": 7.5,
+        "interest_expense": 1544.88,
+        "tax_provision": 264.14,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1042,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 755.7,
-        "diluted_eps": 7.82
+        "diluted_eps": 7.82,
+        "interest_expense": 1626.67,
+        "tax_provision": 249.61,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1059,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 787.69,
-        "diluted_eps": 8.14
+        "diluted_eps": 8.14,
+        "interest_expense": 1738.03,
+        "tax_provision": 255.98,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2829,7 +2884,7 @@
       "high": 314.8,
       "low": 295.0,
       "close": 305.4,
-      "volume": 18156547,
+      "volume": 18156578,
       "ma30w": 332.09,
       "ma50d": 346.06,
       "ma200d": 319.02,
@@ -2846,53 +2901,5 @@
     "govt_pct": 0.0,
     "public_pct": 37.85,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 304.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -20.55
-      },
-      {
-        "year": 2019,
-        "pct": -32.96
-      },
-      {
-        "year": 2020,
-        "pct": -23.1
-      },
-      {
-        "year": 2021,
-        "pct": 0.13
-      },
-      {
-        "year": 2022,
-        "pct": 157.33
-      },
-      {
-        "year": 2023,
-        "pct": 51.57
-      },
-      {
-        "year": 2024,
-        "pct": 33.18
-      },
-      {
-        "year": 2025,
-        "pct": 48.37
-      },
-      {
-        "year": 2026,
-        "pct": 12.43
-      },
-      {
-        "year": 2027,
-        "pct": 0.46,
-        "ytd": true
-      }
-    ]
   }
 }

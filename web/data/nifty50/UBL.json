@@ -14,18 +14,17 @@
     "website": "https://www.unitedbreweries.com",
     "employees": 2964,
     "business_summary": "United Breweries Limited engages in manufacture, purchase, and sale of beer and non-alcoholic beverages in India and internationally. The company provides beer products under the Heineken Original, Heineken Silver, Kingfisher Premium, Kingfisher Strong, Kingfisher Ultra, Kingfisher Ultra Max, Kingfisher Ultra Witbier, Amstel, Amstel Grande, Bullet, Bullet Super Strong, Cannon 10000, Zingaro, Kingfisher Strong, Kingfisher Flavour Mango and lemon, Kalyani Black Label, UB Export Lager, UB Export Strong, London Pilsner Premium, London Pilsner Strong, and Queenfisher brands; and non-alcoholic products under the Kingfisher Premium Packaged Drinking Water, Kingfisher Strong Power Soda, Kingfisher Ultra-Premium Soda, and Heineken 0.0. It also licenses its brands; and offers contract manufacturing services. In addition, the company is involved in scrap sales. The company was founded in 1915 and is headquartered in Bengaluru, India.",
-    "fetched_at": "2027-01-01T18:27:36.727364+00:00",
+    "fetched_at": "2027-01-02T11:54:01.188357+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1239.2,
     "previous_close": 1234.6,
-    "market_cap_cr": 32764.45,
-    "enterprise_value_cr": 33264.64,
+    "market_cap_cr": 32765.08,
+    "enterprise_value_cr": 33254.52,
     "shares_outstanding_cr": 26.44,
     "fifty_two_week_high": 1779.1,
     "fifty_two_week_low": 1128.6,
@@ -33,12 +32,12 @@
     "pct_from_52w_low": 9.8,
     "beta": -0.07,
     "trailing_pe": 67.64,
-    "forward_pe": 45.85,
+    "forward_pe": 45.84,
     "price_to_book": 7.18,
     "price_to_sales": 1.73,
-    "ev_to_ebitda": 38.69,
-    "ev_to_revenue": 1.76,
-    "dividend_yield_pct": 0.8,
+    "ev_to_ebitda": 38.68,
+    "ev_to_revenue": 3.35,
+    "dividend_yield_pct": 0.81,
     "payout_ratio_pct": 54.59,
     "trailing_eps": 18.32,
     "forward_eps": 27.03,
@@ -82,14 +81,14 @@
         "earnings_growth_yoy_pct": 190.9,
         "operating_margin_pct": 5.79,
         "profit_margin_pct": 4.88,
-        "dividend_yield_pct": 0.8,
+        "dividend_yield_pct": 0.81,
         "payout_ratio_pct": 54.59,
         "is_financial": false,
         "positive_fcf": true,
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~0.82% yield) with steady growth (1.6%).",
+        "Mature dividend profile (~0.81% yield) with steady growth (1.6%).",
         "Payout ratio sits near ~54.6% of earnings."
       ]
     },
@@ -177,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.73,
-      "denominator": 714.37,
+      "current": 3.3,
+      "denominator": 375.55,
       "zone": "Cheap",
-      "q10": 1.88,
-      "q30": 2.12,
-      "q50": 2.3,
-      "q70": 2.55,
-      "q90": 2.85,
-      "price_at_q10": 1343.01,
-      "price_at_q30": 1514.46,
-      "price_at_q50": 1643.04,
-      "price_at_q70": 1821.63,
-      "price_at_q90": 2035.94
+      "q10": 3.57,
+      "q30": 4.03,
+      "q50": 4.38,
+      "q70": 4.86,
+      "q90": 5.42,
+      "price_at_q10": 1340.71,
+      "price_at_q30": 1513.47,
+      "price_at_q50": 1644.91,
+      "price_at_q70": 1825.17,
+      "price_at_q90": 2035.48
     },
     "series": [
       {
@@ -720,7 +719,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.8,
+    "current_yield_pct": 0.81,
     "payout_ratio_pct": 54.59,
     "streak_years": 10,
     "cagr_3y_pct": 10.1,
@@ -784,13 +783,13 @@
     {
       "name": "Mr. Vivek  Gupta",
       "title": "MD, CEO & Director",
-      "age": 49,
+      "age": 50,
       "total_pay_cr": 15.05
     },
     {
       "name": "Mr. Jorn Elimar Kersten",
       "title": "CFO & WholeTime Director",
-      "age": 46,
+      "age": 47,
       "total_pay_cr": 6.29
     },
     {
@@ -985,7 +984,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 1.76
+        "diluted_eps": 1.76,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -994,7 +1001,15 @@
         "operating_income": 156.79,
         "ebitda": 236.84,
         "net_income": 81.0,
-        "diluted_eps": 3.06
+        "diluted_eps": 3.06,
+        "interest_expense": 16.86,
+        "tax_provision": 51.14,
+        "depreciation": 68.96,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.15
       },
       {
         "period": "2026-03-31",
@@ -1003,7 +1018,15 @@
         "operating_income": 63.17,
         "ebitda": 147.33,
         "net_income": 101.78,
-        "diluted_eps": 3.85
+        "diluted_eps": 3.85,
+        "interest_expense": 29.04,
+        "tax_provision": 14.45,
+        "depreciation": 76.01,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.09
       },
       {
         "period": "2026-06-30",
@@ -1012,7 +1035,15 @@
         "operating_income": 196.82,
         "ebitda": 333.31,
         "net_income": 166.33,
-        "diluted_eps": 6.29
+        "diluted_eps": 6.29,
+        "interest_expense": 23.04,
+        "tax_provision": 58.21,
+        "depreciation": 85.78,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.05
       },
       {
         "period": "2026-09-30",
@@ -1021,7 +1052,15 @@
         "operating_income": 169.66,
         "ebitda": 300.23,
         "net_income": 135.31,
-        "diluted_eps": 5.12
+        "diluted_eps": 5.12,
+        "interest_expense": 28.31,
+        "tax_provision": 47.86,
+        "depreciation": 89.25,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.5
       }
     ]
   },
@@ -2855,53 +2894,5 @@
     "govt_pct": 1.16,
     "public_pct": 5.37,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1234.6,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 27.27
-      },
-      {
-        "year": 2019,
-        "pct": -6.42
-      },
-      {
-        "year": 2020,
-        "pct": -7.39
-      },
-      {
-        "year": 2021,
-        "pct": 34.1
-      },
-      {
-        "year": 2022,
-        "pct": 7.87
-      },
-      {
-        "year": 2023,
-        "pct": 5.53
-      },
-      {
-        "year": 2024,
-        "pct": 19.8
-      },
-      {
-        "year": 2025,
-        "pct": -24.6
-      },
-      {
-        "year": 2026,
-        "pct": -22.11
-      },
-      {
-        "year": 2027,
-        "pct": 0.37,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,18 +14,17 @@
     "website": "https://www.tatainvestment.com",
     "employees": 22,
     "business_summary": "Tata Investment Corporation Limited is a publicly owned investment firm. The firm operates as an investment company in India. Its activities primarily include investing in a diversified portfolio of quoted and unquoted securities, debt instruments, long-term investments in equity shares, equity-related securities and other securities of companies in a range of industries. The company also distributes mutual funds and other investment related securities. Tata Investment Corporation Limited was formerly known as The Investment Corporation of India Limited. Tata Investment Corporation was founded in 1937 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:35.985379+00:00",
+    "fetched_at": "2027-01-02T11:53:27.234746+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 559.15,
     "previous_close": 557.3,
-    "market_cap_cr": 28292.99,
-    "enterprise_value_cr": -5509.09,
+    "market_cap_cr": 28290.36,
+    "enterprise_value_cr": -6422.78,
     "shares_outstanding_cr": 50.6,
     "fifty_two_week_high": 762.25,
     "fifty_two_week_low": 538.85,
@@ -35,9 +34,9 @@
     "trailing_pe": 70.96,
     "forward_pe": null,
     "price_to_book": 0.91,
-    "price_to_sales": 75.86,
-    "ev_to_ebitda": -16.56,
-    "ev_to_revenue": -14.77,
+    "price_to_sales": 75.85,
+    "ev_to_ebitda": -19.31,
+    "ev_to_revenue": -16.99,
     "dividend_yield_pct": 0.61,
     "payout_ratio_pct": 43.15,
     "trailing_eps": 7.88,
@@ -89,7 +88,7 @@
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~0.59% yield) with steady growth (13.33%).",
+        "Mature dividend profile (~0.61% yield) with steady growth (13.33%).",
         "Payout ratio sits near ~43.1% of earnings."
       ]
     },
@@ -177,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 75.86,
-      "denominator": 7.37,
+      "current": 74.85,
+      "denominator": 7.47,
       "zone": "Fair",
-      "q10": 20.27,
-      "q30": 32.9,
-      "q50": 81.76,
-      "q70": 89.7,
-      "q90": 95.53,
-      "price_at_q10": 149.41,
-      "price_at_q30": 242.5,
-      "price_at_q50": 602.63,
-      "price_at_q70": 661.16,
-      "price_at_q90": 704.13
+      "q10": 20.0,
+      "q30": 32.47,
+      "q50": 80.67,
+      "q70": 88.5,
+      "q90": 94.26,
+      "price_at_q10": 149.4,
+      "price_at_q30": 242.55,
+      "price_at_q50": 602.6,
+      "price_at_q70": 661.1,
+      "price_at_q90": 704.12
     },
     "series": [
       {
@@ -784,7 +783,7 @@
     {
       "name": "Mr. Amit Nalinkant Dalal",
       "title": "MD & Director",
-      "age": 62,
+      "age": 63,
       "total_pay_cr": 7.76
     },
     {
@@ -971,7 +970,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 2.93
+        "diluted_eps": 2.93,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -980,7 +987,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 75.39,
-        "diluted_eps": 1.49
+        "diluted_eps": 1.49,
+        "interest_expense": 0.05,
+        "tax_provision": 5.41,
+        "depreciation": 0.96,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -989,7 +1004,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 63.83,
-        "diluted_eps": 1.26
+        "diluted_eps": 1.26,
+        "interest_expense": 0.34,
+        "tax_provision": -5.9,
+        "depreciation": 0.96,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -998,7 +1021,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 143.51,
-        "diluted_eps": 2.84
+        "diluted_eps": 2.84,
+        "interest_expense": 0.1,
+        "tax_provision": 37.55,
+        "depreciation": 0.96,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -1007,7 +1038,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 115.92,
-        "diluted_eps": 2.29
+        "diluted_eps": 2.29,
+        "interest_expense": 0.11,
+        "tax_provision": 20.71,
+        "depreciation": 0.98,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2824,7 +2863,7 @@
       "high": 576.9,
       "low": 550.25,
       "close": 559.15,
-      "volume": 762345,
+      "volume": 762506,
       "ma30w": 630.69,
       "ma50d": 588.05,
       "ma200d": 641.21,
@@ -2841,53 +2880,5 @@
     "govt_pct": 0.41,
     "public_pct": 22.69,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 557.3,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 3.43
-      },
-      {
-        "year": 2019,
-        "pct": -7.73
-      },
-      {
-        "year": 2020,
-        "pct": 26.79
-      },
-      {
-        "year": 2021,
-        "pct": 37.89
-      },
-      {
-        "year": 2022,
-        "pct": 61.46
-      },
-      {
-        "year": 2023,
-        "pct": 107.15
-      },
-      {
-        "year": 2024,
-        "pct": 61.58
-      },
-      {
-        "year": 2025,
-        "pct": 2.54
-      },
-      {
-        "year": 2026,
-        "pct": -20.4
-      },
-      {
-        "year": 2027,
-        "pct": 0.33,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,16 +14,17 @@
     "website": "https://www.adanipower.com",
     "employees": 3967,
     "business_summary": "Adani Power Limited engages in the generation, transmission, and sale of electricity under long term power purchase agreements (PPAs), supplemental PPAs, medium and short term PPAs, and on merchant basis in India. The company generates electricity through thermal energy sources through various power projects with a combined installed and commissioned capacity of 18,150 megawatt (MW). It also operates various coal based power plants comprising 4,620 MW at Mundra, Gujarat; 3,300 MW at Tiroda, Maharashtra; 1,320 MW at Kawai, Rajasthan; 1,200 MW at Udupi, Karnataka; 600 MW at Raigarh and Korba, Chhattisgarh; 1,370 MW at Raipur, Chhattisgarh; 1,200 MW at Mahan, Madhya Pradesh; 1,200 MW at Mutiara, Tamil Nadu; 1,600 MW at Mirzapur, Uttar Pradesh; 500 MW at Dahanu, Maharashtra; and 1600 MW at Godda, Jharkhand. The company also operates solar based power plant comprising 40 MW at Bitta, Gujarat. In addition, it engages in coal import and supply/trading business. Adani Power Limited was founded in 1988 and is headquartered in Ahmedabad, India.",
-    "fetched_at": "2027-01-01T18:27:22.709978+00:00",
+    "fetched_at": "2027-01-02T11:43:22.931332+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 187.09,
     "previous_close": 186.65,
-    "market_cap_cr": 360797.45,
-    "enterprise_value_cr": 407957.34,
+    "market_cap_cr": 360797.36,
+    "enterprise_value_cr": 409381.37,
     "shares_outstanding_cr": 1928.47,
     "fifty_two_week_high": 254.2,
     "fifty_two_week_low": 128.1,
@@ -31,11 +32,11 @@
     "pct_from_52w_low": 46.05,
     "beta": 0.47,
     "trailing_pe": 19.8,
-    "forward_pe": 23.33,
+    "forward_pe": 23.34,
     "price_to_book": 4.7,
     "price_to_sales": 5.55,
-    "ev_to_ebitda": 16.26,
-    "ev_to_revenue": 6.27,
+    "ev_to_ebitda": 16.32,
+    "ev_to_revenue": 6.3,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 9.45,
@@ -44,7 +45,7 @@
     "analyst_target_mean": 241.17,
     "analyst_target_high": 272.0,
     "analyst_target_low": 210.0,
-    "analyst_recommendation": "none",
+    "analyst_recommendation": "strong_buy",
     "analyst_count": 12
   },
   "health": {
@@ -174,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 5.55,
-      "denominator": 33.71,
+      "current": 5.53,
+      "denominator": 33.85,
       "zone": "Rich",
       "q10": 1.32,
-      "q30": 2.05,
-      "q50": 3.21,
-      "q70": 4.12,
-      "q90": 6.01,
-      "price_at_q10": 44.5,
-      "price_at_q30": 69.11,
-      "price_at_q50": 108.22,
-      "price_at_q70": 138.9,
-      "price_at_q90": 202.62
+      "q30": 2.04,
+      "q50": 3.2,
+      "q70": 4.1,
+      "q90": 5.99,
+      "price_at_q10": 44.68,
+      "price_at_q30": 69.05,
+      "price_at_q50": 108.32,
+      "price_at_q70": 138.78,
+      "price_at_q90": 202.76
     },
     "series": [
       {
@@ -730,7 +731,7 @@
     {
       "name": "Mr. Shersingh B. Khyalia",
       "title": "CEO & Whole-time Director",
-      "age": 59,
+      "age": 60,
       "total_pay_cr": 10.19
     },
     {
@@ -742,13 +743,13 @@
     {
       "name": "Mr. Gautambhai Shantilal Adani S.Y. B.Com",
       "title": "Founder & Non-Executive Non-Independent Chairman",
-      "age": 63,
+      "age": 64,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Rajiv Kumar Rustagi",
       "title": "Vice President of Finance & Accounts",
-      "age": 62,
+      "age": 63,
       "total_pay_cr": null
     },
     {
@@ -766,12 +767,29 @@
     {
       "name": "Mr. Anil Kumar Sardana AICWA, B.E., PGDBM",
       "title": "MD & Executive Director",
-      "age": 66,
+      "age": 67,
       "total_pay_cr": null
     }
   ],
   "financials": {
     "annual_income_cr": [
+      {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
+      },
       {
         "period": "2023-03-31",
         "revenue": 38773.3,
@@ -917,7 +935,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 1.53
+        "diluted_eps": 1.53,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -926,7 +952,15 @@
         "operating_income": 3102.77,
         "ebitda": 4542.79,
         "net_income": 2479.58,
-        "diluted_eps": 1.29
+        "diluted_eps": 1.29,
+        "interest_expense": 701.01,
+        "tax_provision": 456.93,
+        "depreciation": 1135.3,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -8.51
       },
       {
         "period": "2026-03-31",
@@ -935,7 +969,15 @@
         "operating_income": 3585.24,
         "ebitda": 6498.47,
         "net_income": 4017.08,
-        "diluted_eps": 2.08
+        "diluted_eps": 2.08,
+        "interest_expense": 967.26,
+        "tax_provision": 112.58,
+        "depreciation": 1147.23,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -254.32
       },
       {
         "period": "2026-06-30",
@@ -944,7 +986,15 @@
         "operating_income": 6781.45,
         "ebitda": 8486.78,
         "net_income": 4805.69,
-        "diluted_eps": 2.49
+        "diluted_eps": 2.49,
+        "interest_expense": 901.37,
+        "tax_provision": 1551.58,
+        "depreciation": 1167.23,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -60.91
       },
       {
         "period": "2026-09-30",
@@ -953,7 +1003,15 @@
         "operating_income": 7040.07,
         "ebitda": 8740.18,
         "net_income": 6919.45,
-        "diluted_eps": 3.59
+        "diluted_eps": 3.59,
+        "interest_expense": 760.23,
+        "tax_provision": -230.6,
+        "depreciation": 1191.23,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -99.87
       }
     ]
   },
@@ -2770,7 +2828,7 @@
       "high": 191.31,
       "low": 181.1,
       "close": 187.09,
-      "volume": 115401040,
+      "volume": 115407810,
       "ma30w": 205.19,
       "ma50d": 195.54,
       "ma200d": 203.19,
@@ -2787,53 +2845,5 @@
     "govt_pct": 0.0,
     "public_pct": 9.55,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 186.65,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 20.02
-      },
-      {
-        "year": 2019,
-        "pct": 26.37
-      },
-      {
-        "year": 2020,
-        "pct": -20.71
-      },
-      {
-        "year": 2021,
-        "pct": 98.8
-      },
-      {
-        "year": 2022,
-        "pct": 200.45
-      },
-      {
-        "year": 2023,
-        "pct": 75.31
-      },
-      {
-        "year": 2024,
-        "pct": -0.89
-      },
-      {
-        "year": 2025,
-        "pct": 42.35
-      },
-      {
-        "year": 2026,
-        "pct": 25.97
-      },
-      {
-        "year": 2027,
-        "pct": 0.24,
-        "ytd": true
-      }
-    ]
   }
 }

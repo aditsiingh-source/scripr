@@ -14,18 +14,17 @@
     "website": "https://www.kirloskarpumps.com",
     "employees": 2582,
     "business_summary": "Kirloskar Brothers Limited provides fluid management solutions worldwide. The company manufactures various pumps, including utility, solid handling, process, split-case, multi-stage, sump, vertical inline and turbine, non-clog submersible, special engineered, firefighting, and nuclear pumps; and sluice/gate, non-return/check, globe, air, ball, suction diffuser, triple duty, and butterfly valves. It also provides francis turbines, kaplan turbines, pelton wheel turbines, and micro hydro power generators, as well as pump as turbine; hydro pneumatic systems, HVAC, autoprime pumps, containerised fire pump sets, fire sprinkler pump sets, and watermist systems; automation and internet of thing products; and solutions. The company's products are used in building and construction, irrigation, marine and defense, oil and gas, power, process, retail pumps, valves, and water resource management industries. Kirloskar Brothers Limited was founded in 1888 and is headquartered in Pune, India.",
-    "fetched_at": "2027-01-01T18:27:31.821664+00:00",
+    "fetched_at": "2027-01-02T11:50:19.137734+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1617.6,
     "previous_close": 1666.4,
-    "market_cap_cr": 12843.74,
-    "enterprise_value_cr": 12246.84,
+    "market_cap_cr": 12845.19,
+    "enterprise_value_cr": 12262.97,
     "shares_outstanding_cr": 7.94,
     "fifty_two_week_high": 2189.2,
     "fifty_two_week_low": 1335.0,
@@ -36,9 +35,9 @@
     "forward_pe": null,
     "price_to_book": 5.0,
     "price_to_sales": 2.61,
-    "ev_to_ebitda": 22.65,
-    "ev_to_revenue": 2.49,
-    "dividend_yield_pct": 0.44,
+    "ev_to_ebitda": 22.68,
+    "ev_to_revenue": 2.5,
+    "dividend_yield_pct": 0.43,
     "payout_ratio_pct": 14.78,
     "trailing_eps": 47.36,
     "forward_eps": null,
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 3.8,
         "operating_margin_pct": 9.27,
         "profit_margin_pct": 7.66,
-        "dividend_yield_pct": 0.44,
+        "dividend_yield_pct": 0.43,
         "payout_ratio_pct": 14.78,
         "is_financial": false,
         "positive_fcf": true,
@@ -178,18 +177,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 2.61,
-      "denominator": 618.75,
+      "denominator": 618.73,
       "zone": "Fair",
       "q10": 0.52,
       "q30": 1.02,
       "q50": 2.55,
       "q70": 2.8,
       "q90": 3.22,
-      "price_at_q10": 321.75,
-      "price_at_q30": 631.13,
-      "price_at_q50": 1577.82,
-      "price_at_q70": 1732.51,
-      "price_at_q90": 1992.39
+      "price_at_q10": 321.74,
+      "price_at_q30": 631.1,
+      "price_at_q50": 1577.76,
+      "price_at_q70": 1732.44,
+      "price_at_q90": 1992.31
     },
     "series": [
       {
@@ -720,7 +719,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.44,
+    "current_yield_pct": 0.43,
     "payout_ratio_pct": 14.78,
     "streak_years": 10,
     "cagr_3y_pct": 15.9,
@@ -784,19 +783,19 @@
     {
       "name": "Mr. Sanjay Chandrakant Kirloskar",
       "title": "Chairman & MD",
-      "age": 68,
+      "age": 69,
       "total_pay_cr": 6.9
     },
     {
       "name": "Ms. Rama Sanjay Kirloskar",
       "title": "Joint MD & Executive Non-Independent Director",
-      "age": 36,
+      "age": 37,
       "total_pay_cr": 6.51
     },
     {
       "name": "Mr. Bhavesh  Chheda",
       "title": "CFO, VP and Head of Corporate Finance & Accounts",
-      "age": 49,
+      "age": 50,
       "total_pay_cr": 0.91
     },
     {
@@ -808,13 +807,13 @@
     {
       "name": "Anil R. Nerlekar",
       "title": "General Manager of Corporate Finance & Accounts",
-      "age": 70,
+      "age": 71,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Amit  Oswal",
       "title": "GM & Head of Legal",
-      "age": 48,
+      "age": 49,
       "total_pay_cr": null
     },
     {
@@ -977,7 +976,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 8.94
+        "diluted_eps": 8.94,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -986,7 +993,15 @@
         "operating_income": 116.6,
         "ebitda": 160.9,
         "net_income": 124.3,
-        "diluted_eps": 15.65
+        "diluted_eps": 15.65,
+        "interest_expense": 8.6,
+        "tax_provision": -7.5,
+        "depreciation": 25.2,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.1
       },
       {
         "period": "2026-03-31",
@@ -995,7 +1010,15 @@
         "operating_income": 154.0,
         "ebitda": 209.3,
         "net_income": 111.5,
-        "diluted_eps": 14.04
+        "diluted_eps": 14.04,
+        "interest_expense": 8.8,
+        "tax_provision": 42.2,
+        "depreciation": 28.2,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.6
       },
       {
         "period": "2026-06-30",
@@ -1004,7 +1027,15 @@
         "operating_income": 88.4,
         "ebitda": 130.6,
         "net_income": 66.6,
-        "diluted_eps": 8.39
+        "diluted_eps": 8.39,
+        "interest_expense": 8.1,
+        "tax_provision": 28.4,
+        "depreciation": 27.4,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.0
       },
       {
         "period": "2026-09-30",
@@ -1013,7 +1044,15 @@
         "operating_income": 95.4,
         "ebitda": 143.2,
         "net_income": 73.7,
-        "diluted_eps": 9.28
+        "diluted_eps": 9.28,
+        "interest_expense": 9.8,
+        "tax_provision": 29.3,
+        "depreciation": 28.9,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -1.0
       }
     ]
   },
@@ -2847,53 +2886,5 @@
     "govt_pct": 0.0,
     "public_pct": 17.09,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1666.4,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -55.02
-      },
-      {
-        "year": 2019,
-        "pct": 2.92
-      },
-      {
-        "year": 2020,
-        "pct": -13.9
-      },
-      {
-        "year": 2021,
-        "pct": 165.24
-      },
-      {
-        "year": 2022,
-        "pct": -2.14
-      },
-      {
-        "year": 2023,
-        "pct": 175.76
-      },
-      {
-        "year": 2024,
-        "pct": 134.02
-      },
-      {
-        "year": 2025,
-        "pct": -20.35
-      },
-      {
-        "year": 2026,
-        "pct": 1.68
-      },
-      {
-        "year": 2027,
-        "pct": -2.93,
-        "ytd": true
-      }
-    ]
   }
 }

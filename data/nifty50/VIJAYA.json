@@ -14,18 +14,17 @@
     "website": "https://www.vijayadiagnostic.com",
     "employees": 2507,
     "business_summary": "Vijaya Diagnostic Centre Limited provides diagnostic services for patients in India. The company offers laboratory services, including clinical pathology, microbiology, haematology, serology, histopathology, cytogenetics, biochemistry, and molecular diagnostics; radiology services, such as CT scan, magnetic resonance imaging (MRI) scan, ultrasound, X-ray, cardiology, and gastroenterology; and advance radiology service comprising nuclear medicine, positron emission tomography CT, and MRI-3T services. It also provides health checkups and home sample collection services, as well as test services. Vijaya Diagnostic Centre Limited was founded in 1981 and is based in Hyderabad, India.",
-    "fetched_at": "2027-01-01T18:27:36.932825+00:00",
+    "fetched_at": "2027-01-02T11:54:12.373034+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1579.1,
     "previous_close": 1595.1,
-    "market_cap_cr": 16264.73,
-    "enterprise_value_cr": 16356.84,
+    "market_cap_cr": 16265.77,
+    "enterprise_value_cr": 16340.32,
     "shares_outstanding_cr": 10.3,
     "fifty_two_week_high": 1663.2,
     "fifty_two_week_low": 848.0,
@@ -35,10 +34,10 @@
     "trailing_pe": 79.95,
     "forward_pe": 56.14,
     "price_to_book": 15.37,
-    "price_to_sales": 17.85,
-    "ev_to_ebitda": 46.33,
-    "ev_to_revenue": 17.96,
-    "dividend_yield_pct": 0.12,
+    "price_to_sales": 17.86,
+    "ev_to_ebitda": 46.29,
+    "ev_to_revenue": 17.94,
+    "dividend_yield_pct": 0.13,
     "payout_ratio_pct": 10.13,
     "trailing_eps": 19.75,
     "forward_eps": 28.13,
@@ -82,15 +81,14 @@
         "earnings_growth_yoy_pct": 37.1,
         "operating_margin_pct": 32.07,
         "profit_margin_pct": 22.36,
-        "dividend_yield_pct": 0.12,
+        "dividend_yield_pct": 0.13,
         "payout_ratio_pct": 10.13,
         "is_financial": false,
         "positive_fcf": true,
-        "margin_expanding": true
+        "margin_expanding": false
       },
       "reasoning": [
         "Healthy compounding growth (+21.0%) with positive profitability.",
-        "Net margins expanded across the multi-year filing window.",
         "Generating positive free cash flow."
       ]
     },
@@ -176,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 17.85,
-      "denominator": 88.44,
+      "current": 17.84,
+      "denominator": 88.53,
       "zone": "Expensive",
-      "q10": 4.41,
-      "q30": 5.35,
-      "q50": 8.97,
-      "q70": 11.36,
-      "q90": 15.28,
-      "price_at_q10": 390.03,
-      "price_at_q30": 473.17,
-      "price_at_q50": 793.33,
-      "price_at_q70": 1004.71,
-      "price_at_q90": 1351.4
+      "q10": 4.4,
+      "q30": 5.34,
+      "q50": 8.96,
+      "q70": 11.35,
+      "q90": 15.26,
+      "price_at_q10": 389.53,
+      "price_at_q30": 472.75,
+      "price_at_q50": 793.23,
+      "price_at_q70": 1004.82,
+      "price_at_q90": 1350.97
     },
     "series": [
       {
@@ -719,7 +717,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.12,
+    "current_yield_pct": 0.13,
     "payout_ratio_pct": 10.13,
     "streak_years": 5,
     "cagr_3y_pct": 26.0,
@@ -758,13 +756,13 @@
     {
       "name": "Dr. Sura Surendranath Reddy M.D., MBBS",
       "title": "Founder & Executive Chairman",
-      "age": 77,
+      "age": 78,
       "total_pay_cr": null
     },
     {
       "name": "Ms. Sura Suprita Reddy",
       "title": "MD, CEO & Director",
-      "age": 44,
+      "age": 45,
       "total_pay_cr": null
     },
     {
@@ -776,7 +774,7 @@
     {
       "name": "Mr. Sunil Chandra Kondapally",
       "title": "Whole Time Director",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": null
     },
     {
@@ -806,6 +804,23 @@
   ],
   "financials": {
     "annual_income_cr": [
+      {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.99
+      },
       {
         "period": "2023-03-31",
         "revenue": 459.22,
@@ -951,7 +966,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 4.2
+        "diluted_eps": 4.2,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -960,7 +983,15 @@
         "operating_income": 61.72,
         "ebitda": 91.16,
         "net_income": 43.18,
-        "diluted_eps": 4.19
+        "diluted_eps": 4.19,
+        "interest_expense": 8.59,
+        "tax_provision": 15.05,
+        "depreciation": 24.34,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -969,7 +1000,15 @@
         "operating_income": 71.19,
         "ebitda": 97.92,
         "net_income": 47.93,
-        "diluted_eps": 4.65
+        "diluted_eps": 4.65,
+        "interest_expense": 9.32,
+        "tax_provision": 16.34,
+        "depreciation": 24.33,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -978,7 +1017,15 @@
         "operating_income": 73.42,
         "ebitda": 107.07,
         "net_income": 53.1,
-        "diluted_eps": 5.15
+        "diluted_eps": 5.15,
+        "interest_expense": 11.0,
+        "tax_provision": 17.84,
+        "depreciation": 25.12,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -987,7 +1034,15 @@
         "operating_income": 85.84,
         "ebitda": 117.7,
         "net_income": 59.47,
-        "diluted_eps": 5.76
+        "diluted_eps": 5.76,
+        "interest_expense": 11.38,
+        "tax_provision": 19.94,
+        "depreciation": 26.9,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2804,7 +2859,7 @@
       "high": 1610.0,
       "low": 1521.2,
       "close": 1579.1,
-      "volume": 530619,
+      "volume": 530620,
       "ma30w": 1457.08,
       "ma50d": 1524.32,
       "ma200d": 1350.56,
@@ -2821,41 +2876,5 @@
     "govt_pct": 0.0,
     "public_pct": 4.38,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 1595.1,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2021,
-        "pct": -7.1
-      },
-      {
-        "year": 2022,
-        "pct": -24.76
-      },
-      {
-        "year": 2023,
-        "pct": 54.9
-      },
-      {
-        "year": 2024,
-        "pct": 64.92
-      },
-      {
-        "year": 2025,
-        "pct": -4.65
-      },
-      {
-        "year": 2026,
-        "pct": 50.8
-      },
-      {
-        "year": 2027,
-        "pct": -1.0,
-        "ytd": true
-      }
-    ]
   }
 }

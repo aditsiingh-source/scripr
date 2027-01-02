@@ -14,18 +14,17 @@
     "website": "https://www.ifciltd.com",
     "employees": 114,
     "business_summary": "IFCI Limited provides non-banking financial services to the public sector in India. The company offers project finance for the Electricity and renewable energy, telecommunications, roads, oil and gas, ports, airports, basic metals, chemicals, pharmaceuticals, electronics, textiles, real estate, smart cities, urban infrastructure, etc. It also provides corporate finance, such as balance sheet funding, loan against shares, lease rental discounting, promoter funding, long-term working capital requirement, capital expenditure, and regular maintenance capex services, as well as short term loans, including bridge financing and short-term working capital to small, mid, and large corporates. In addition, the company offers syndication and counselling services; structured products, such as assistance in sponsor and acquisition financing, pre-subscription financing, off-balance sheet structured solutions, and others. Additionally, the company offers stock broking, depository participant services, merchant banking, insurance corporate agency, mutual fund products distribution, and corporate advisory services. It also provides financial support services for airports, roads, telecom, power, real estate, manufacturing, and services sectors, as well as other allied industries. The company was formerly known as Industrial Finance Corporation of India and changed its name to IFCI Limited in October 1999. IFCI Limited was founded in 1948 and is headquartered in New Delhi, India.",
-    "fetched_at": "2027-01-01T18:27:30.098319+00:00",
+    "fetched_at": "2027-01-02T11:49:01.829505+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 49.02,
     "previous_close": 47.09,
-    "market_cap_cr": 13207.46,
-    "enterprise_value_cr": 20708.76,
+    "market_cap_cr": 13207.53,
+    "enterprise_value_cr": 20437.59,
     "shares_outstanding_cr": 269.43,
     "fifty_two_week_high": 107.5,
     "fifty_two_week_low": 45.85,
@@ -37,7 +36,7 @@
     "price_to_book": 1.17,
     "price_to_sales": 6.65,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 10.43,
+    "ev_to_revenue": 12.19,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 0.67,
@@ -69,12 +68,12 @@
   },
   "stage_analysis": {
     "lifecycle": {
-      "stage": "Operating Leverage",
-      "phase_number": 3,
+      "stage": "Capital Return",
+      "phase_number": 4,
       "recommended_focus": [
-        "Operating/net margin expansion",
-        "FCF conversion",
-        "ROIC / ROE"
+        "FCF yield",
+        "Dividend & buyback durability",
+        "P/E or P/B vs. ROE"
       ],
       "metrics_used": {
         "revenue_cagr_pct": 6.88,
@@ -86,11 +85,10 @@
         "payout_ratio_pct": 0.0,
         "is_financial": true,
         "positive_fcf": null,
-        "margin_expanding": true
+        "margin_expanding": false
       },
       "reasoning": [
-        "Healthy compounding growth (+6.9%) with positive profitability.",
-        "Net margins expanded across the multi-year filing window."
+        "Mature, profitable franchise (growth 6.88%, net margin 10.77%)."
       ]
     },
     "weinstein": {
@@ -129,7 +127,7 @@
   },
   "pros_and_cons": {
     "pros": [
-      "Established Nifty 500 constituent currently in Operating Leverage lifecycle stage."
+      "Established Nifty 500 constituent currently in Capital Return lifecycle stage."
     ],
     "cons": [
       "Muted capital efficiency (ROE 2.4%).",
@@ -175,19 +173,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 6.65,
-      "denominator": 7.37,
+      "current": 7.64,
+      "denominator": 6.42,
       "zone": "Fair",
-      "q10": 1.46,
-      "q30": 1.98,
-      "q50": 6.5,
-      "q70": 7.89,
-      "q90": 9.44,
-      "price_at_q10": 10.76,
-      "price_at_q30": 14.6,
-      "price_at_q50": 47.92,
+      "q10": 1.67,
+      "q30": 2.27,
+      "q50": 7.46,
+      "q70": 9.06,
+      "q90": 10.84,
+      "price_at_q10": 10.72,
+      "price_at_q30": 14.57,
+      "price_at_q50": 47.89,
       "price_at_q70": 58.17,
-      "price_at_q90": 69.6
+      "price_at_q90": 69.59
     },
     "series": [
       {
@@ -772,7 +770,7 @@
     {
       "name": "Mr. Rahul  Bhave",
       "title": "CEO, MD & Director",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": 0.71
     },
     {
@@ -796,7 +794,7 @@
     {
       "name": "Mr. Suneet  Shukla",
       "title": "Chief General Manager",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": null
     },
     {
@@ -808,7 +806,7 @@
     {
       "name": "Ms. Pooja S. Mahajan",
       "title": "Chief General Manager",
-      "age": 46,
+      "age": 47,
       "total_pay_cr": null
     },
     {
@@ -820,6 +818,23 @@
   ],
   "financials": {
     "annual_income_cr": [
+      {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": 7.02,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
+      },
       {
         "period": "2023-03-31",
         "revenue": 1694.64,
@@ -973,7 +988,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 142.96,
-        "diluted_eps": 0.53
+        "diluted_eps": 0.53,
+        "interest_expense": 107.01,
+        "tax_provision": 64.07,
+        "depreciation": 20.92,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -174.47
       },
       {
         "period": "2025-12-31",
@@ -982,7 +1005,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": -15.24,
-        "diluted_eps": -0.06
+        "diluted_eps": -0.06,
+        "interest_expense": 102.75,
+        "tax_provision": -8.27,
+        "depreciation": 20.74,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -36.06
       },
       {
         "period": "2026-03-31",
@@ -991,7 +1022,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 13.22,
-        "diluted_eps": 0.05
+        "diluted_eps": 0.05,
+        "interest_expense": 102.15,
+        "tax_provision": -6.7,
+        "depreciation": 22.63,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -20.84
       },
       {
         "period": "2026-06-30",
@@ -1000,7 +1039,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 33.52,
-        "diluted_eps": 0.12
+        "diluted_eps": 0.12,
+        "interest_expense": 103.75,
+        "tax_provision": 35.66,
+        "depreciation": 20.22,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -26.75
       },
       {
         "period": "2026-09-30",
@@ -1009,7 +1056,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 149.14,
-        "diluted_eps": 0.55
+        "diluted_eps": 0.55,
+        "interest_expense": 96.46,
+        "tax_provision": 91.07,
+        "depreciation": 19.59,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -174.12
       }
     ]
   },
@@ -2826,7 +2881,7 @@
       "high": 50.42,
       "low": 45.85,
       "close": 49.02,
-      "volume": 48773406,
+      "volume": 48787537,
       "ma30w": 69.76,
       "ma50d": 56.42,
       "ma200d": 67.21,
@@ -2843,53 +2898,5 @@
     "govt_pct": 2.08,
     "public_pct": 20.26,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 47.09,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -52.27
-      },
-      {
-        "year": 2019,
-        "pct": -54.08
-      },
-      {
-        "year": 2020,
-        "pct": 39.26
-      },
-      {
-        "year": 2021,
-        "pct": 72.87
-      },
-      {
-        "year": 2022,
-        "pct": -15.08
-      },
-      {
-        "year": 2023,
-        "pct": 111.23
-      },
-      {
-        "year": 2024,
-        "pct": 110.53
-      },
-      {
-        "year": 2025,
-        "pct": -12.63
-      },
-      {
-        "year": 2026,
-        "pct": -12.18
-      },
-      {
-        "year": 2027,
-        "pct": 4.1,
-        "ytd": true
-      }
-    ]
   }
 }

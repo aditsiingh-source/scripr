@@ -14,18 +14,17 @@
     "website": "https://affle.com",
     "employees": 616,
     "business_summary": "Affle 3i Limited, together with its subsidiaries, provides mobile advertisement services through information technology and software development services for mobiles in India. It offers various solutions, such as appnext; Jampp; mDSP; MEDIASMART; newton; RevX; ultra; YouAppi; and AdColony. The company was formerly known as Affle (India) Limited and changed its name to Affle 3i Limited in April 2025. Affle 3i Limited was incorporated in 1994 and is based in Gurugram, India.",
-    "fetched_at": "2027-01-01T18:27:24.996396+00:00",
+    "fetched_at": "2027-01-02T11:45:06.734500+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 1681.1,
     "previous_close": 1536.8,
-    "market_cap_cr": 24157.41,
-    "enterprise_value_cr": 22163.08,
+    "market_cap_cr": 24152.63,
+    "enterprise_value_cr": 21644.71,
     "shares_outstanding_cr": 14.37,
     "fifty_two_week_high": 1829.1,
     "fifty_two_week_low": 1251.3,
@@ -36,8 +35,8 @@
     "forward_pe": 34.18,
     "price_to_book": 5.59,
     "price_to_sales": 8.13,
-    "ev_to_ebitda": 39.43,
-    "ev_to_revenue": 7.46,
+    "ev_to_ebitda": 38.5,
+    "ev_to_revenue": 7.28,
     "dividend_yield_pct": 0.0,
     "payout_ratio_pct": 0.0,
     "trailing_eps": 35.05,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 1973.5,
     "analyst_target_high": 2165.0,
     "analyst_target_low": 1790.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 12
   },
   "health": {
@@ -174,19 +173,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 8.13,
-      "denominator": 206.86,
+      "current": 7.95,
+      "denominator": 211.33,
       "zone": "Rich",
-      "q10": 4.96,
-      "q30": 5.5,
-      "q50": 6.47,
-      "q70": 7.53,
-      "q90": 8.61,
-      "price_at_q10": 1026.03,
-      "price_at_q30": 1137.74,
-      "price_at_q50": 1338.39,
-      "price_at_q70": 1557.67,
-      "price_at_q90": 1781.08
+      "q10": 4.85,
+      "q30": 5.38,
+      "q50": 6.34,
+      "q70": 7.37,
+      "q90": 8.43,
+      "price_at_q10": 1024.95,
+      "price_at_q30": 1136.96,
+      "price_at_q50": 1339.83,
+      "price_at_q70": 1557.5,
+      "price_at_q90": 1781.51
     },
     "series": [
       {
@@ -730,19 +729,19 @@
     {
       "name": "Mr. Anuj Khanna Sohum",
       "title": "Founder, CEO, MD & Chairman of the Board",
-      "age": 47,
+      "age": 48,
       "total_pay_cr": 0.03
     },
     {
       "name": "Mr. Kapil Mohan Bhutani",
       "title": "Chief Financial & Operations Officer",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": 1.97
     },
     {
       "name": "Mr. Jien Foong Yong",
       "title": "Chief Architect and Technology Officer & Director",
-      "age": 51,
+      "age": 52,
       "total_pay_cr": null
     },
     {
@@ -754,13 +753,13 @@
     {
       "name": "Mr. Vipul  Kedia",
       "title": "Chief Operating Officer of India & Emerging Markets",
-      "age": 44,
+      "age": 45,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Viraj  Sinh",
       "title": "Co-founder & Chief Strategic Initiatives Officer",
-      "age": 45,
+      "age": 46,
       "total_pay_cr": null
     },
     {
@@ -772,12 +771,29 @@
     {
       "name": "Mr. Pankaj  Lad",
       "title": "Director of Sales",
-      "age": 40,
+      "age": 41,
       "total_pay_cr": null
     }
   ],
   "financials": {
     "annual_income_cr": [
+      {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.81
+      },
       {
         "period": "2023-03-31",
         "revenue": 1433.96,
@@ -923,7 +939,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 7.86
+        "diluted_eps": 7.86,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -932,7 +956,15 @@
         "operating_income": 129.85,
         "ebitda": 180.58,
         "net_income": 119.32,
-        "diluted_eps": 8.49
+        "diluted_eps": 8.49,
+        "interest_expense": 1.26,
+        "tax_provision": 26.8,
+        "depreciation": 33.19,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -941,7 +973,15 @@
         "operating_income": 127.75,
         "ebitda": 182.45,
         "net_income": 119.51,
-        "diluted_eps": 8.49
+        "diluted_eps": 8.49,
+        "interest_expense": 1.01,
+        "tax_provision": 28.5,
+        "depreciation": 33.43,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -950,7 +990,15 @@
         "operating_income": 133.42,
         "ebitda": 192.66,
         "net_income": 128.44,
-        "diluted_eps": 9.02
+        "diluted_eps": 9.02,
+        "interest_expense": 0.67,
+        "tax_provision": 29.35,
+        "depreciation": 34.21,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -959,7 +1007,15 @@
         "operating_income": 140.23,
         "ebitda": 201.49,
         "net_income": 129.8,
-        "diluted_eps": 9.08
+        "diluted_eps": 9.08,
+        "interest_expense": 0.82,
+        "tax_provision": 29.67,
+        "depreciation": 41.21,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2776,7 +2832,7 @@
       "high": 1700.0,
       "low": 1495.1,
       "close": 1681.1,
-      "volume": 4616154,
+      "volume": 4616468,
       "ma30w": 1537.01,
       "ma50d": 1544.54,
       "ma200d": 1511.38,
@@ -2793,49 +2849,5 @@
     "govt_pct": 0.0,
     "public_pct": 11.08,
     "others_pct": 0.16
-  },
-  "annual_returns": {
-    "prev_year_close": 1536.8,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2019,
-        "pct": 85.33
-      },
-      {
-        "year": 2020,
-        "pct": 147.51
-      },
-      {
-        "year": 2021,
-        "pct": 45.77
-      },
-      {
-        "year": 2022,
-        "pct": -3.96
-      },
-      {
-        "year": 2023,
-        "pct": 20.63
-      },
-      {
-        "year": 2024,
-        "pct": 36.38
-      },
-      {
-        "year": 2025,
-        "pct": 0.08
-      },
-      {
-        "year": 2026,
-        "pct": -13.79
-      },
-      {
-        "year": 2027,
-        "pct": 9.39,
-        "ytd": true
-      }
-    ]
   }
 }

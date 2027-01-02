@@ -14,18 +14,17 @@
     "website": "https://www.icicilife.com",
     "employees": 18963,
     "business_summary": "ICICI Life Insurance Limited provides life insurance, annuity, pension, and health insurance products to individuals and groups in India. The company offers term, savings, unit linked, guaranteed return, child education, and retirement insurance plans; and pension fund management services. It distributes its products through individual and corporate agents, banks, and brokers, as well as through proprietary sales force (PSF) and online channels. The company was formerly known as ICICI Prudential Life Insurance Company Limited and change its name to ICICI Life Insurance Limited in September 2026. The company was incorporated in 2000 and is based in Mumbai, India. ICICI Life Insurance Limited is a subsidiary of ICICI Bank Limited.",
-    "fetched_at": "2027-01-01T18:27:29.942024+00:00",
+    "fetched_at": "2027-01-02T11:48:54.425275+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 434.6,
     "previous_close": 435.0,
-    "market_cap_cr": 63069.15,
-    "enterprise_value_cr": 63880.79,
+    "market_cap_cr": 63070.49,
+    "enterprise_value_cr": 62047.45,
     "shares_outstanding_cr": 145.12,
     "fifty_two_week_high": 706.8,
     "fifty_two_week_low": 401.65,
@@ -36,8 +35,8 @@
     "forward_pe": 30.78,
     "price_to_book": 4.62,
     "price_to_sales": 0.95,
-    "ev_to_ebitda": 34.69,
-    "ev_to_revenue": 0.96,
+    "ev_to_ebitda": 33.7,
+    "ev_to_revenue": 0.98,
     "dividend_yield_pct": 0.38,
     "payout_ratio_pct": 13.58,
     "trailing_eps": 12.11,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 628.94,
     "analyst_target_high": 760.0,
     "analyst_target_low": 510.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 32
   },
   "health": {
@@ -175,19 +174,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 0.95,
-      "denominator": 458.3,
+      "current": 1.0,
+      "denominator": 435.59,
       "zone": "Cheap",
-      "q10": 0.98,
-      "q30": 1.12,
-      "q50": 1.21,
-      "q70": 1.3,
-      "q90": 1.44,
-      "price_at_q10": 449.13,
-      "price_at_q30": 513.3,
-      "price_at_q50": 554.54,
-      "price_at_q70": 595.79,
-      "price_at_q90": 659.95
+      "q10": 1.04,
+      "q30": 1.18,
+      "q50": 1.27,
+      "q70": 1.37,
+      "q90": 1.52,
+      "price_at_q10": 453.01,
+      "price_at_q30": 514.0,
+      "price_at_q50": 553.2,
+      "price_at_q70": 596.76,
+      "price_at_q90": 662.1
     },
     "series": [
       {
@@ -794,7 +793,7 @@
     {
       "name": "Mr. Manish  Kumar",
       "title": "Chief Investment Officer",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": null
     },
     {
@@ -824,7 +823,7 @@
     {
       "name": "Mr. Judhajit  Das",
       "title": "Chief Service Delivery",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": null
     }
   ],
@@ -983,7 +982,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 299.26,
-        "diluted_eps": 2.06
+        "diluted_eps": 2.06,
+        "interest_expense": null,
+        "tax_provision": 47.75,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -992,7 +999,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 387.15,
-        "diluted_eps": 2.68
+        "diluted_eps": 2.68,
+        "interest_expense": null,
+        "tax_provision": 56.1,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -1001,7 +1016,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 623.91,
-        "diluted_eps": 4.24
+        "diluted_eps": 4.24,
+        "interest_expense": null,
+        "tax_provision": 58.87,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1010,7 +1033,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 386.18,
-        "diluted_eps": 2.66
+        "diluted_eps": 2.66,
+        "interest_expense": null,
+        "tax_provision": 45.04,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1019,7 +1050,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 374.22,
-        "diluted_eps": 2.57
+        "diluted_eps": 2.57,
+        "interest_expense": null,
+        "tax_provision": 61.1,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2836,7 +2875,7 @@
       "high": 453.3,
       "low": 430.25,
       "close": 434.6,
-      "volume": 2699699,
+      "volume": 2700350,
       "ma30w": 473.18,
       "ma50d": 448.94,
       "ma200d": 492.05,
@@ -2853,53 +2892,5 @@
     "govt_pct": 0.0,
     "public_pct": 5.26,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 435.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -14.24
-      },
-      {
-        "year": 2019,
-        "pct": 49.65
-      },
-      {
-        "year": 2020,
-        "pct": 3.21
-      },
-      {
-        "year": 2021,
-        "pct": 12.84
-      },
-      {
-        "year": 2022,
-        "pct": -19.44
-      },
-      {
-        "year": 2023,
-        "pct": 18.63
-      },
-      {
-        "year": 2024,
-        "pct": 26.07
-      },
-      {
-        "year": 2025,
-        "pct": 0.83
-      },
-      {
-        "year": 2026,
-        "pct": -35.65
-      },
-      {
-        "year": 2027,
-        "pct": -0.09,
-        "ytd": true
-      }
-    ]
   }
 }

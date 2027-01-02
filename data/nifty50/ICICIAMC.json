@@ -14,18 +14,17 @@
     "website": "https://www.icicipruamc.com",
     "employees": 3585,
     "business_summary": "ICICI Prudential Asset Management Company Limited, an asset management company, provides a range of investment solutions. The company manages mutual and alternative funds; and offers portfolio management and advisory services to offshore clients. It provides savings and investment products across various financial asset classes structured to a range of its clients' objectives and risk appetites. The company serves individual investors and institutional investors comprising banks, insurance companies, corporates, and government entities. ICICI Prudential Asset Management Company Limited was incorporated in 1993 and is based in Mumbai, India. ICICI Prudential Asset Management Company Limited operates as a subsidiary of ICICI Bank Limited.",
-    "fetched_at": "2027-01-01T18:27:29.998264+00:00",
+    "fetched_at": "2027-01-02T11:48:57.327099+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2971.8,
     "previous_close": 2967.5,
-    "market_cap_cr": 146896.07,
-    "enterprise_value_cr": 141050.51,
+    "market_cap_cr": 146883.75,
+    "enterprise_value_cr": 141633.6,
     "shares_outstanding_cr": 49.43,
     "fifty_two_week_high": 3611.0,
     "fifty_two_week_low": 2587.0,
@@ -36,8 +35,8 @@
     "forward_pe": 31.21,
     "price_to_book": 27.5,
     "price_to_sales": 23.43,
-    "ev_to_ebitda": 29.45,
-    "ev_to_revenue": 22.5,
+    "ev_to_ebitda": 29.57,
+    "ev_to_revenue": 21.96,
     "dividend_yield_pct": 1.93,
     "payout_ratio_pct": 38.13,
     "trailing_eps": 71.5,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 3553.53,
     "analyst_target_high": 3900.0,
     "analyst_target_low": 3172.0,
-    "analyst_recommendation": "buy",
+    "analyst_recommendation": "none",
     "analyst_count": 19
   },
   "health": {
@@ -82,7 +81,7 @@
         "earnings_growth_yoy_pct": 6.1,
         "operating_margin_pct": 73.65,
         "profit_margin_pct": 54.75,
-        "dividend_yield_pct": 1.93,
+        "dividend_yield_pct": 1.43,
         "payout_ratio_pct": 38.13,
         "is_financial": true,
         "positive_fcf": null,
@@ -178,19 +177,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 23.43,
-      "denominator": 126.84,
+      "current": 22.78,
+      "denominator": 130.45,
       "zone": "Fair",
-      "q10": 21.56,
-      "q30": 23.18,
-      "q50": 23.97,
-      "q70": 25.06,
-      "q90": 26.12,
-      "price_at_q10": 2734.67,
-      "price_at_q30": 2940.15,
-      "price_at_q50": 3040.35,
-      "price_at_q70": 3178.6,
-      "price_at_q90": 3313.05
+      "q10": 20.97,
+      "q30": 22.54,
+      "q50": 23.31,
+      "q70": 24.36,
+      "q90": 25.4,
+      "price_at_q10": 2735.54,
+      "price_at_q30": 2940.34,
+      "price_at_q50": 3040.79,
+      "price_at_q70": 3177.76,
+      "price_at_q90": 3313.43
     },
     "series": [
       {
@@ -328,7 +327,7 @@
     {
       "name": "Mr. Nimesh Vipinbabu Shah",
       "title": "CEO, MD & Director",
-      "age": 55,
+      "age": 56,
       "total_pay_cr": 9.75
     },
     {
@@ -346,7 +345,7 @@
     {
       "name": "Mr. Sankaran  Naren",
       "title": "Chief Investment Officer & Executive Director",
-      "age": 59,
+      "age": 60,
       "total_pay_cr": null
     },
     {
@@ -370,7 +369,7 @@
     {
       "name": "Mr. Manish  Banthia",
       "title": "Chief Investment Officer of Fixed Income",
-      "age": 45,
+      "age": 46,
       "total_pay_cr": null
     }
   ],
@@ -521,7 +520,15 @@
         "operating_income": 1024.32,
         "ebitda": 1122.78,
         "net_income": 837.99,
-        "diluted_eps": 16.95
+        "diluted_eps": 16.95,
+        "interest_expense": 3.57,
+        "tax_provision": 254.62,
+        "depreciation": 26.6,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -530,7 +537,15 @@
         "operating_income": 1114.35,
         "ebitda": 1249.24,
         "net_income": 917.09,
-        "diluted_eps": 18.55
+        "diluted_eps": 18.55,
+        "interest_expense": 4.46,
+        "tax_provision": 301.71,
+        "depreciation": 25.98,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -539,7 +554,15 @@
         "operating_income": 1132.44,
         "ebitda": 1070.79,
         "net_income": 763.42,
-        "diluted_eps": 15.45
+        "diluted_eps": 15.45,
+        "interest_expense": 4.59,
+        "tax_provision": 275.15,
+        "depreciation": 27.63,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -548,7 +571,15 @@
         "operating_income": 1104.59,
         "ebitda": 1313.45,
         "net_income": 964.63,
-        "diluted_eps": 19.51
+        "diluted_eps": 19.51,
+        "interest_expense": 4.74,
+        "tax_provision": 316.02,
+        "depreciation": 28.06,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -557,7 +588,15 @@
         "operating_income": 1185.54,
         "ebitda": 1231.88,
         "net_income": 888.96,
-        "diluted_eps": 17.98
+        "diluted_eps": 17.98,
+        "interest_expense": 4.75,
+        "tax_provision": 308.74,
+        "depreciation": 29.43,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -1324,7 +1363,7 @@
       "high": 2994.6,
       "low": 2929.4,
       "close": 2971.8,
-      "volume": 1036447,
+      "volume": 1036467,
       "ma30w": 3055.69,
       "ma50d": 2904.9,
       "ma200d": 3090.93,
@@ -1341,25 +1380,5 @@
     "govt_pct": 0.0,
     "public_pct": 2.72,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2967.5,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2025,
-        "pct": 2.95
-      },
-      {
-        "year": 2026,
-        "pct": 13.72
-      },
-      {
-        "year": 2027,
-        "pct": 0.14,
-        "ytd": true
-      }
-    ]
   }
 }

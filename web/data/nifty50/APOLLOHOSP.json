@@ -14,41 +14,42 @@
     "website": "https://www.apollohospitals.com",
     "employees": 44008,
     "business_summary": "Apollo Hospitals Enterprise Limited, together with its subsidiaries, provides healthcare services in India. It operates through Healthcare Services, Retail Health & Diagnostics, Digital Health & Pharmacy Distribution, and Others segments. The company's healthcare facilities comprise primary, secondary, and tertiary care, as well as specialty facilities. It offers services in cardiac sciences, oncology, neurosciences, gastroenterology, orthopedics, urology, organ transplantation, pulmonology, obstetrics and gynecology, internal medicine, vascular surgery, pediatrics, cosmetology, emergency medicine, bariatric surgery, general surgery, colorectal surgery, dentistry, nephrology, dermatology, endocrinology, preventive medicine, interventional radiology, ophthalmology, and integrative medicine, as well as robotic surgery and genomics. The company also provides project consultancy, medical educational institutes, Medvarsity for e-learning, and research services, as well as acts as an agent for life, general, and health insurance. In addition, it operates hospitals, pharmacies, primary care clinics, and diagnostic centers; short stay facilities, boutique birthing centers, multi-specialty clinics, dental and dialysis facilities, and preventive care; day surgery, diabetes management, and cradle and fertility centers; and Apollo 24/7, a digital health mobile platform that provides teleconsultations, online pharmacy deliveries, home diagnostics, and insurance services. Further, the company engages in the business of bio-banking of tissues. It serves patients, corporate clients, and the government and public sectors. Apollo Hospitals Enterprise Limited was incorporated in 1979 and is based in Chennai, India.",
-    "fetched_at": "2027-01-01T18:27:20.974134+00:00",
+    "fetched_at": "2027-01-02T11:42:03.178334+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 9628.5,
     "previous_close": 9618.0,
-    "market_cap_cr": 138457.83,
-    "enterprise_value_cr": 144226.03,
+    "market_cap_cr": 138443.06,
+    "enterprise_value_cr": 144739.05,
     "shares_outstanding_cr": 14.38,
     "fifty_two_week_high": 9720.0,
     "fifty_two_week_low": 6696.5,
     "pct_from_52w_high": -0.94,
     "pct_from_52w_low": 43.78,
     "beta": 0.23,
-    "trailing_pe": 61.57,
+    "trailing_pe": 61.41,
     "forward_pe": 44.01,
     "price_to_book": 13.05,
-    "price_to_sales": 4.97,
-    "ev_to_ebitda": 36.53,
-    "ev_to_revenue": 5.18,
-    "dividend_yield_pct": 0.2,
+    "price_to_sales": 4.99,
+    "ev_to_ebitda": 36.66,
+    "ev_to_revenue": 5.2,
+    "dividend_yield_pct": 0.21,
     "payout_ratio_pct": 12.79,
-    "trailing_eps": 156.39,
+    "trailing_eps": 156.78,
     "forward_eps": 218.79,
     "book_value_per_share": 737.64,
     "analyst_target_mean": 10115.69,
     "analyst_target_high": 11700.0,
     "analyst_target_low": 7570.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 29
   },
   "health": {
-    "revenue_ttm_cr": 27851.7,
+    "revenue_ttm_cr": 27741.3,
     "revenue_growth_yoy_pct": 15.8,
     "earnings_growth_yoy_pct": 34.3,
     "gross_margin_pct": 35.49,
@@ -80,7 +81,7 @@
         "earnings_growth_yoy_pct": 31.9,
         "operating_margin_pct": 12.09,
         "profit_margin_pct": 8.05,
-        "dividend_yield_pct": 0.2,
+        "dividend_yield_pct": 0.21,
         "payout_ratio_pct": 12.79,
         "is_financial": false,
         "positive_fcf": true,
@@ -135,7 +136,7 @@
       "Outperforming Nifty 500 over 6M (+7.8% relative)."
     ],
     "cons": [
-      "Rich trailing valuation (61.6x P/E) leaves less margin of safety.",
+      "Rich trailing valuation (61.4x P/E) leaves less margin of safety.",
       "Negative trailing free cash flow (₹-487 Cr)."
     ]
   },
@@ -143,19 +144,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 61.57,
-      "denominator": 156.39,
+      "current": 61.41,
+      "denominator": 156.78,
       "zone": "Expensive",
-      "q10": 27.72,
-      "q30": 31.81,
-      "q50": 40.65,
-      "q70": 45.97,
-      "q90": 53.47,
-      "price_at_q10": 4335.13,
-      "price_at_q30": 4974.77,
-      "price_at_q50": 6357.25,
-      "price_at_q70": 7189.25,
-      "price_at_q90": 8362.17
+      "q10": 27.65,
+      "q30": 31.73,
+      "q50": 40.55,
+      "q70": 45.86,
+      "q90": 53.34,
+      "price_at_q10": 4334.97,
+      "price_at_q30": 4974.63,
+      "price_at_q50": 6357.43,
+      "price_at_q70": 7189.93,
+      "price_at_q90": 8362.65
     },
     "pb": {
       "label": "Price / Book",
@@ -175,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 4.97,
-      "denominator": 1936.84,
+      "current": 4.96,
+      "denominator": 1941.12,
       "zone": "Expensive",
-      "q10": 2.24,
-      "q30": 2.57,
-      "q50": 3.28,
-      "q70": 3.71,
-      "q90": 4.32,
-      "price_at_q10": 4338.51,
-      "price_at_q30": 4977.67,
-      "price_at_q50": 6352.82,
-      "price_at_q70": 7185.66,
-      "price_at_q90": 8367.13
+      "q10": 2.23,
+      "q30": 2.56,
+      "q50": 3.27,
+      "q70": 3.7,
+      "q90": 4.31,
+      "price_at_q10": 4328.7,
+      "price_at_q30": 4969.27,
+      "price_at_q50": 6347.46,
+      "price_at_q70": 7182.14,
+      "price_at_q90": 8366.23
     },
     "series": [
       {
@@ -718,7 +719,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 0.2,
+    "current_yield_pct": 0.21,
     "payout_ratio_pct": 12.79,
     "streak_years": 10,
     "cagr_3y_pct": 10.1,
@@ -782,49 +783,49 @@
     {
       "name": "Dr. Prathap Chandra Reddy FCCP, FICA, FRCS, M.D., MBBS",
       "title": "Founder & Executive Chairman",
-      "age": 93,
+      "age": 94,
       "total_pay_cr": 20.25
     },
     {
       "name": "Dr. Suneeta  Reddy",
       "title": "Joint MD & Executive Director",
-      "age": 66,
+      "age": 67,
       "total_pay_cr": 9.53
     },
     {
       "name": "Dr. Konda Sangita Reddy M.D.",
       "title": "Joint MD & Executive Director",
-      "age": 63,
+      "age": 64,
       "total_pay_cr": 9.4
     },
     {
       "name": "Dr. P. Preetha Reddy B.Sc., M.D.",
       "title": "Executive Vice-Chairperson",
-      "age": 68,
+      "age": 69,
       "total_pay_cr": 9.42
     },
     {
       "name": "Mr. Krishnan  Akhileswaran",
       "title": "Chief Financial Officer",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": 5.0
     },
     {
       "name": "Mr. Sankaranarayanan Muthu Krishnan",
       "title": "Senior VP of Finance, Compliance Officer & Company Secretary",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 1.3
     },
     {
       "name": "Mr. Krishnaswami  Padmanabhan",
       "title": "Group President",
-      "age": 73,
+      "age": 74,
       "total_pay_cr": null
     },
     {
       "name": "Ms. Sindoori  Reddy",
       "title": "Vice President of Operations",
-      "age": 43,
+      "age": 44,
       "total_pay_cr": null
     }
   ],
@@ -983,7 +984,15 @@
         "operating_income": 719.1,
         "ebitda": 985.2,
         "net_income": null,
-        "diluted_eps": 33.19
+        "diluted_eps": 33.19,
+        "interest_expense": 98.6,
+        "tax_provision": null,
+        "depreciation": 205.3,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -992,7 +1001,15 @@
         "operating_income": 746.1,
         "ebitda": 1033.0,
         "net_income": 502.3,
-        "diluted_eps": 34.94
+        "diluted_eps": 34.94,
+        "interest_expense": 112.6,
+        "tax_provision": 165.7,
+        "depreciation": 219.2,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -14.0
       },
       {
         "period": "2026-03-31",
@@ -1001,7 +1018,15 @@
         "operating_income": 786.6,
         "ebitda": 1065.0,
         "net_income": 529.3,
-        "diluted_eps": 36.76
+        "diluted_eps": 36.76,
+        "interest_expense": 119.1,
+        "tax_provision": 170.2,
+        "depreciation": 224.4,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -22.0
       },
       {
         "period": "2026-06-30",
@@ -1010,7 +1035,15 @@
         "operating_income": 857.0,
         "ebitda": 1154.3,
         "net_income": 580.7,
-        "diluted_eps": 40.37
+        "diluted_eps": 40.37,
+        "interest_expense": 120.4,
+        "tax_provision": 188.4,
+        "depreciation": 235.1,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -29.7
       },
       {
         "period": "2026-09-30",
@@ -1019,7 +1052,15 @@
         "operating_income": 960.6,
         "ebitda": 1247.5,
         "net_income": 629.9,
-        "diluted_eps": 43.79
+        "diluted_eps": 43.79,
+        "interest_expense": 114.0,
+        "tax_provision": 244.9,
+        "depreciation": 230.2,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -29.6
       }
     ]
   },
@@ -2836,7 +2877,7 @@
       "high": 9629.0,
       "low": 9373.5,
       "close": 9628.5,
-      "volume": 851495,
+      "volume": 851507,
       "ma30w": 8783.43,
       "ma50d": 8943.68,
       "ma200d": 8471.75,
@@ -2853,53 +2894,5 @@
     "govt_pct": 0.23,
     "public_pct": 6.49,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 9618.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 7.81
-      },
-      {
-        "year": 2019,
-        "pct": 15.4
-      },
-      {
-        "year": 2020,
-        "pct": 63.06
-      },
-      {
-        "year": 2021,
-        "pct": 107.73
-      },
-      {
-        "year": 2022,
-        "pct": -10.44
-      },
-      {
-        "year": 2023,
-        "pct": 27.8
-      },
-      {
-        "year": 2024,
-        "pct": 28.26
-      },
-      {
-        "year": 2025,
-        "pct": -2.05
-      },
-      {
-        "year": 2026,
-        "pct": 35.24
-      },
-      {
-        "year": 2027,
-        "pct": 0.11,
-        "ytd": true
-      }
-    ]
   }
 }

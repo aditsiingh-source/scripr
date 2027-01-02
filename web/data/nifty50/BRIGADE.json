@@ -14,18 +14,17 @@
     "website": "https://www.brigadegroup.com",
     "employees": 3408,
     "business_summary": "Brigade Enterprises Limited engages in the provision of real estate development, leasing, and related services in India. It operates through Real Estate, Hospitality, and Leasing segments. The company develops and sells various residential and commercial, and retail properties. It also manages star-rated hotels, clubs, and convention centres, as well as the Baking Company. Brigade Enterprises Limited was founded in 1986 and is based in Bengaluru, India.",
-    "fetched_at": "2027-01-01T18:27:26.491631+00:00",
+    "fetched_at": "2027-01-02T11:46:18.445132+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 545.3,
     "previous_close": 546.9,
-    "market_cap_cr": 17787.69,
-    "enterprise_value_cr": 21969.18,
+    "market_cap_cr": 17785.63,
+    "enterprise_value_cr": 22711.4,
     "shares_outstanding_cr": 32.62,
     "fifty_two_week_high": 735.0,
     "fifty_two_week_low": 450.75,
@@ -36,8 +35,8 @@
     "forward_pe": 14.92,
     "price_to_book": 2.48,
     "price_to_sales": 3.33,
-    "ev_to_ebitda": 14.0,
-    "ev_to_revenue": 4.11,
+    "ev_to_ebitda": 14.48,
+    "ev_to_revenue": 4.25,
     "dividend_yield_pct": 0.37,
     "payout_ratio_pct": 8.99,
     "trailing_eps": 22.24,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 779.36,
     "analyst_target_high": 940.0,
     "analyst_target_low": 500.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 14
   },
   "health": {
@@ -177,18 +176,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 3.33,
-      "denominator": 163.84,
+      "denominator": 163.77,
       "zone": "Fair",
       "q10": 2.17,
-      "q30": 2.62,
+      "q30": 2.63,
       "q50": 3.49,
       "q70": 4.37,
       "q90": 5.49,
-      "price_at_q10": 355.54,
-      "price_at_q30": 429.27,
-      "price_at_q50": 571.82,
-      "price_at_q70": 716.0,
-      "price_at_q90": 899.51
+      "price_at_q10": 355.38,
+      "price_at_q30": 430.72,
+      "price_at_q50": 571.56,
+      "price_at_q70": 715.67,
+      "price_at_q90": 899.1
     },
     "series": [
       {
@@ -783,37 +782,37 @@
     {
       "name": "Mr. Mysore Ramachandrasetty Jaishankar",
       "title": "Whole-time Director & Executive Chairman",
-      "age": 71,
+      "age": 72,
       "total_pay_cr": 6.2
     },
     {
       "name": "Ms. Nirupa  Shankar",
       "title": "Joint MD & Director",
-      "age": 43,
+      "age": 44,
       "total_pay_cr": 3.57
     },
     {
       "name": "Ms. Pavitra  Shankar",
       "title": "MD & Executive Director",
-      "age": 45,
+      "age": 46,
       "total_pay_cr": 4.5
     },
     {
       "name": "Mr. Roshin  Mathew",
       "title": "President of Engineering & Executive Director",
-      "age": 63,
+      "age": 64,
       "total_pay_cr": 4.38
     },
     {
       "name": "Mr. Amar Shivaram Mysore",
       "title": "Executive Director",
-      "age": 46,
+      "age": 47,
       "total_pay_cr": 4.18
     },
     {
       "name": "Mr. Pradyumna Krishna Kumar",
       "title": "Executive Director",
-      "age": 42,
+      "age": 43,
       "total_pay_cr": 3.6
     },
     {
@@ -984,7 +983,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 4.98
+        "diluted_eps": 4.98,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -993,7 +1000,15 @@
         "operating_income": 330.81,
         "ebitda": 458.69,
         "net_income": 186.52,
-        "diluted_eps": 5.71
+        "diluted_eps": 5.71,
+        "interest_expense": 89.86,
+        "tax_provision": 63.8,
+        "depreciation": 80.1,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -19.31
       },
       {
         "period": "2026-03-31",
@@ -1002,7 +1017,15 @@
         "operating_income": 284.54,
         "ebitda": 431.46,
         "net_income": 145.49,
-        "diluted_eps": 4.46
+        "diluted_eps": 4.46,
+        "interest_expense": 111.69,
+        "tax_provision": 54.19,
+        "depreciation": 80.18,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -45.21
       },
       {
         "period": "2026-06-30",
@@ -1011,7 +1034,15 @@
         "operating_income": 288.19,
         "ebitda": 424.37,
         "net_income": 200.41,
-        "diluted_eps": 6.14
+        "diluted_eps": 6.14,
+        "interest_expense": 109.15,
+        "tax_provision": 67.93,
+        "depreciation": 73.23,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -16.53
       },
       {
         "period": "2026-09-30",
@@ -1020,7 +1051,15 @@
         "operating_income": 344.58,
         "ebitda": 478.06,
         "net_income": 193.6,
-        "diluted_eps": 5.93
+        "diluted_eps": 5.93,
+        "interest_expense": 110.53,
+        "tax_provision": 68.78,
+        "depreciation": 79.93,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -25.22
       }
     ]
   },
@@ -2837,7 +2876,7 @@
       "high": 554.85,
       "low": 525.2,
       "close": 545.3,
-      "volume": 932842,
+      "volume": 932948,
       "ma30w": 576.17,
       "ma50d": 570.65,
       "ma200d": 562.53,
@@ -2854,53 +2893,5 @@
     "govt_pct": 0.0,
     "public_pct": 17.57,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 546.9,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -31.76
-      },
-      {
-        "year": 2019,
-        "pct": 53.07
-      },
-      {
-        "year": 2020,
-        "pct": 16.42
-      },
-      {
-        "year": 2021,
-        "pct": 97.32
-      },
-      {
-        "year": 2022,
-        "pct": -4.85
-      },
-      {
-        "year": 2023,
-        "pct": 93.49
-      },
-      {
-        "year": 2024,
-        "pct": 44.65
-      },
-      {
-        "year": 2025,
-        "pct": -31.07
-      },
-      {
-        "year": 2026,
-        "pct": -17.83
-      },
-      {
-        "year": 2027,
-        "pct": -0.29,
-        "ytd": true
-      }
-    ]
   }
 }

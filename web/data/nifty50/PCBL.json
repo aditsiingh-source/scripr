@@ -14,18 +14,17 @@
     "website": "https://www.pcblltd.com",
     "employees": 1350,
     "business_summary": "PCBL Chemical Limited, together with subsidiaries, produces, sells, and exports carbon black in India and internationally. The company operates through Carbon Black, Power, Chemicals, and Battery Chemical segments. It offers carbon black for tires, performance chemicals, specialty chemicals, and other materials under the CarboNext, ECOZEN, Royale Black, Bluemina, NuTone, VEDABLACK, and Energia brands. In addition, it engages in the manufacture, market, and sale of water treatment chemicals and oil and gas chemicals, including phosphonates, low molecular weight polymers, tetrasodium glutamate diacetate, methylglycinediacetic acid, imidazoline, triazine, quaternary ammonium chlorides, biocides, and other downstream chemicals. Further, the company generates and distributes electricity from the tail gas recovered from carbon black production. Additionally, it develops nano-silicon additives used in the anode of lithium-ion batteries. The company was formerly known as PCBL Limited and changed its name to PCBL Chemical Limited in October 2024. PCBL Chemical Limited was incorporated in 1960 and is based in Kolkata, India.",
-    "fetched_at": "2027-01-01T18:27:33.706142+00:00",
+    "fetched_at": "2027-01-02T11:51:44.255750+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 225.37,
     "previous_close": 223.85,
-    "market_cap_cr": 8868.31,
-    "enterprise_value_cr": 13714.79,
+    "market_cap_cr": 8867.47,
+    "enterprise_value_cr": 14195.42,
     "shares_outstanding_cr": 39.35,
     "fifty_two_week_high": 374.0,
     "fifty_two_week_low": 219.8,
@@ -36,8 +35,8 @@
     "forward_pe": 16.0,
     "price_to_book": 2.3,
     "price_to_sales": 1.0,
-    "ev_to_ebitda": 13.26,
-    "ev_to_revenue": 1.55,
+    "ev_to_ebitda": 13.72,
+    "ev_to_revenue": 1.6,
     "dividend_yield_pct": 2.0,
     "payout_ratio_pct": 152.62,
     "trailing_eps": 6.89,
@@ -89,7 +88,7 @@
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~1.84% yield) with steady growth (12.35%).",
+        "Mature dividend profile (~2.00% yield) with steady growth (12.35%).",
         "Payout ratio sits near ~152.6% of earnings."
       ]
     },
@@ -177,19 +176,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 1.0,
-      "denominator": 225.15,
+      "current": 1.05,
+      "denominator": 215.23,
       "zone": "Fair",
-      "q10": 0.51,
-      "q30": 0.69,
-      "q50": 1.19,
-      "q70": 1.43,
-      "q90": 1.84,
-      "price_at_q10": 114.82,
-      "price_at_q30": 155.35,
-      "price_at_q50": 267.92,
-      "price_at_q70": 321.96,
-      "price_at_q90": 414.27
+      "q10": 0.54,
+      "q30": 0.72,
+      "q50": 1.24,
+      "q70": 1.49,
+      "q90": 1.93,
+      "price_at_q10": 116.22,
+      "price_at_q30": 154.97,
+      "price_at_q50": 266.89,
+      "price_at_q70": 320.69,
+      "price_at_q90": 415.39
     },
     "series": [
       {
@@ -977,7 +976,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 1.62
+        "diluted_eps": 1.62,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -986,7 +993,15 @@
         "operating_income": 121.02,
         "ebitda": 230.73,
         "net_income": 2.03,
-        "diluted_eps": 0.05
+        "diluted_eps": 0.05,
+        "interest_expense": 106.29,
+        "tax_provision": 7.94,
+        "depreciation": 93.63,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.01
       },
       {
         "period": "2026-03-31",
@@ -995,7 +1010,15 @@
         "operating_income": 149.11,
         "ebitda": 247.77,
         "net_income": 40.25,
-        "diluted_eps": 1.02
+        "diluted_eps": 1.02,
+        "interest_expense": 97.19,
+        "tax_provision": 12.17,
+        "depreciation": 94.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.03
       },
       {
         "period": "2026-06-30",
@@ -1004,7 +1027,15 @@
         "operating_income": 292.36,
         "ebitda": 399.93,
         "net_income": 154.97,
-        "diluted_eps": 3.94
+        "diluted_eps": 3.94,
+        "interest_expense": 92.51,
+        "tax_provision": 49.32,
+        "depreciation": 103.17,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.04
       },
       {
         "period": "2026-09-30",
@@ -1013,7 +1044,15 @@
         "operating_income": 188.68,
         "ebitda": 310.21,
         "net_income": 74.17,
-        "diluted_eps": 1.88
+        "diluted_eps": 1.88,
+        "interest_expense": 103.88,
+        "tax_provision": 26.39,
+        "depreciation": 105.8,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.03
       }
     ]
   },
@@ -2830,7 +2869,7 @@
       "high": 245.25,
       "low": 219.8,
       "close": 225.37,
-      "volume": 3600877,
+      "volume": 3601743,
       "ma30w": 297.97,
       "ma50d": 266.11,
       "ma200d": 294.12,
@@ -2847,53 +2886,5 @@
     "govt_pct": 0.0,
     "public_pct": 26.57,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 223.85,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": 5.1
-      },
-      {
-        "year": 2019,
-        "pct": -35.45
-      },
-      {
-        "year": 2020,
-        "pct": 44.87
-      },
-      {
-        "year": 2021,
-        "pct": 42.69
-      },
-      {
-        "year": 2022,
-        "pct": 11.6
-      },
-      {
-        "year": 2023,
-        "pct": 103.2
-      },
-      {
-        "year": 2024,
-        "pct": 87.13
-      },
-      {
-        "year": 2025,
-        "pct": -32.99
-      },
-      {
-        "year": 2026,
-        "pct": -24.43
-      },
-      {
-        "year": 2027,
-        "pct": 0.68,
-        "ytd": true
-      }
-    ]
   }
 }

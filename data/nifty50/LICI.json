@@ -14,19 +14,18 @@
     "website": "https://www.licindia.in",
     "employees": 84565,
     "business_summary": "Life Insurance Corporation of India provides life insurance products in India, Fiji, Mauritius, and the United Kingdom. The company offers insurance plans, including endowment, whole life, term insurance, money back, and term assurance plans, as well as riders comprising accidental death and disability benefit, critical illness benefit, and premium waiver benefit riders. It also provides pension, unit linked, micro insurance, withdrawn, and health plans, as well as various group schemes. The company was incorporated in 1956 and is based in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:32.173748+00:00",
+    "fetched_at": "2027-01-02T11:50:35.313945+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 390.9,
     "previous_close": 390.25,
-    "market_cap_cr": 247244.25,
-    "enterprise_value_cr": 506514.27,
-    "shares_outstanding_cr": 632.5,
+    "market_cap_cr": 494488.31,
+    "enterprise_value_cr": 491435.75,
+    "shares_outstanding_cr": 1265.0,
     "fifty_two_week_high": 454.0,
     "fifty_two_week_low": 360.75,
     "pct_from_52w_high": -13.9,
@@ -35,10 +34,10 @@
     "trailing_pe": 7.96,
     "forward_pe": 6.65,
     "price_to_book": 2.93,
-    "price_to_sales": 0.24,
-    "ev_to_ebitda": 7.3,
-    "ev_to_revenue": 0.5,
-    "dividend_yield_pct": 2.57,
+    "price_to_sales": 0.49,
+    "ev_to_ebitda": 7.08,
+    "ev_to_revenue": 0.48,
+    "dividend_yield_pct": 2.56,
     "payout_ratio_pct": 20.37,
     "trailing_eps": 49.09,
     "forward_eps": 58.76,
@@ -46,7 +45,7 @@
     "analyst_target_mean": 522.26,
     "analyst_target_high": 690.0,
     "analyst_target_low": 388.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 23
   },
   "health": {
@@ -82,14 +81,14 @@
         "earnings_growth_yoy_pct": 758.3,
         "operating_margin_pct": 6.72,
         "profit_margin_pct": 6.6,
-        "dividend_yield_pct": 2.57,
+        "dividend_yield_pct": 2.56,
         "payout_ratio_pct": 20.37,
         "is_financial": true,
         "positive_fcf": null,
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~2.49% yield) with steady growth (7.26%).",
+        "Mature dividend profile (~2.56% yield) with steady growth (7.26%).",
         "Payout ratio sits near ~20.4% of earnings."
       ]
     },
@@ -131,7 +130,7 @@
     "pros": [
       "Strong return on equity (ROE 40.6%).",
       "Strong earnings growth (+18.9% YoY).",
-      "Meaningful dividend yield (2.57%).",
+      "Meaningful dividend yield (2.56%).",
       "Analyst consensus mean target implies +33.6% upside."
     ],
     "cons": [
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 0.24,
-      "denominator": 1609.85,
+      "current": 0.49,
+      "denominator": 804.64,
       "zone": "Fair",
-      "q10": 0.19,
-      "q30": 0.22,
-      "q50": 0.25,
-      "q70": 0.28,
-      "q90": 0.31,
-      "price_at_q10": 305.87,
-      "price_at_q30": 354.17,
-      "price_at_q50": 402.46,
-      "price_at_q70": 450.76,
-      "price_at_q90": 499.05
+      "q10": 0.38,
+      "q30": 0.44,
+      "q50": 0.51,
+      "q70": 0.55,
+      "q90": 0.61,
+      "price_at_q10": 305.76,
+      "price_at_q30": 354.04,
+      "price_at_q50": 410.37,
+      "price_at_q70": 442.55,
+      "price_at_q90": 490.83
     },
     "series": [
       {
@@ -683,13 +682,13 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 2.57,
+    "current_yield_pct": 2.56,
     "payout_ratio_pct": 20.37,
     "streak_years": 5,
     "cagr_3y_pct": 88.2,
     "cagr_5y_pct": null,
     "latest_hike_pct": 66.7,
-    "status_label": "Consistent Payer",
+    "status_label": "Income Payer",
     "annual_dps": [
       {
         "year": 2022,
@@ -722,13 +721,13 @@
     {
       "name": "Mr. Doraiswamy  Ramchandran",
       "title": "MD, CEO & Director",
-      "age": 59,
+      "age": 60,
       "total_pay_cr": 1.23
     },
     {
       "name": "Mr. Ratnakar  Patnaik",
       "title": "MD & Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 0.58
     },
     {
@@ -923,7 +922,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 7.98
+        "diluted_eps": 7.98,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -932,7 +939,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 12930.44,
-        "diluted_eps": 10.22
+        "diluted_eps": 10.22,
+        "interest_expense": null,
+        "tax_provision": -50.7,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -941,7 +956,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 23467.18,
-        "diluted_eps": 18.55
+        "diluted_eps": 18.55,
+        "interest_expense": null,
+        "tax_provision": -10.49,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -950,7 +973,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 13584.25,
-        "diluted_eps": 10.74
+        "diluted_eps": 10.74,
+        "interest_expense": null,
+        "tax_provision": 102.14,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -959,7 +990,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 12114.78,
-        "diluted_eps": 9.58
+        "diluted_eps": 9.58,
+        "interest_expense": null,
+        "tax_provision": 59.78,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2776,7 +2815,7 @@
       "high": 405.35,
       "low": 386.5,
       "close": 390.9,
-      "volume": 16545537,
+      "volume": 16546245,
       "ma30w": 409.33,
       "ma50d": 401.79,
       "ma200d": 406.13,
@@ -2793,37 +2832,5 @@
     "govt_pct": 0.0,
     "public_pct": 2.28,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 390.25,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2022,
-        "pct": -16.95
-      },
-      {
-        "year": 2023,
-        "pct": 22.19
-      },
-      {
-        "year": 2024,
-        "pct": 10.13
-      },
-      {
-        "year": 2025,
-        "pct": -3.98
-      },
-      {
-        "year": 2026,
-        "pct": -7.21
-      },
-      {
-        "year": 2027,
-        "pct": 0.17,
-        "ytd": true
-      }
-    ]
   }
 }

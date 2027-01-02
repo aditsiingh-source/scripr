@@ -14,16 +14,17 @@
     "website": "https://www.unionbankofindia.bank.in",
     "employees": 73885,
     "business_summary": "Union Bank of India provides banking products and services in India. It operates in four segments: Treasury Operations, Retail Banking Operations, Corporate and Wholesale Banking, and Other Banking Operations. The company provides its products and services to individuals, commercial enterprises, large corporates, public bodies, and institutional customers. Union Bank of India was incorporated in 1919 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:24.062735+00:00",
+    "fetched_at": "2027-01-02T11:44:24.603440+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 195.2,
     "previous_close": 197.15,
-    "market_cap_cr": 149007.87,
-    "enterprise_value_cr": 199114.57,
+    "market_cap_cr": 149007.98,
+    "enterprise_value_cr": 198158.77,
     "shares_outstanding_cr": 763.36,
     "fifty_two_week_high": 219.72,
     "fifty_two_week_low": 148.12,
@@ -33,22 +34,22 @@
     "trailing_pe": 6.77,
     "forward_pe": 6.75,
     "price_to_book": 1.04,
-    "price_to_sales": 2.81,
+    "price_to_sales": 2.42,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 3.75,
-    "dividend_yield_pct": 2.58,
+    "ev_to_revenue": 3.73,
+    "dividend_yield_pct": 2.56,
     "payout_ratio_pct": 17.35,
     "trailing_eps": 28.82,
     "forward_eps": 28.92,
     "book_value_per_share": 186.92,
-    "analyst_target_mean": 207.71,
+    "analyst_target_mean": 208.29,
     "analyst_target_high": 260.0,
     "analyst_target_low": 175.0,
-    "analyst_recommendation": "none",
+    "analyst_recommendation": "buy",
     "analyst_count": 17
   },
   "health": {
-    "revenue_ttm_cr": 53062.7,
+    "revenue_ttm_cr": 61614.55,
     "revenue_growth_yoy_pct": -0.9,
     "earnings_growth_yoy_pct": 7.8,
     "gross_margin_pct": null,
@@ -80,14 +81,14 @@
         "earnings_growth_yoy_pct": 29.3,
         "operating_margin_pct": 42.54,
         "profit_margin_pct": 41.46,
-        "dividend_yield_pct": 2.58,
+        "dividend_yield_pct": 2.56,
         "payout_ratio_pct": 17.35,
         "is_financial": true,
         "positive_fcf": null,
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~2.54% yield) with steady growth (7.64%).",
+        "Mature dividend profile (~2.56% yield) with steady growth (7.64%).",
         "Payout ratio sits near ~17.4% of earnings."
       ]
     },
@@ -129,7 +130,7 @@
     "pros": [
       "Strong return on equity (ROE 16.3%).",
       "High net profitability (41.5% TTM net margin).",
-      "Meaningful dividend yield (2.58%).",
+      "Meaningful dividend yield (2.56%).",
       "Constructive technical trend (Stage 2: Advancing; +5.7% vs. 30-wk MA).",
       "Outperforming Nifty 500 over 6M (+17.5% relative)."
     ],
@@ -174,18 +175,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 2.81,
-      "denominator": 69.51,
+      "denominator": 69.5,
       "zone": "Expensive",
       "q10": 0.61,
       "q30": 1.2,
       "q50": 1.76,
       "q70": 2.11,
       "q90": 2.56,
-      "price_at_q10": 42.4,
-      "price_at_q30": 83.41,
-      "price_at_q50": 122.34,
-      "price_at_q70": 146.67,
-      "price_at_q90": 177.95
+      "price_at_q10": 42.39,
+      "price_at_q30": 83.4,
+      "price_at_q50": 122.32,
+      "price_at_q70": 146.64,
+      "price_at_q90": 177.92
     },
     "series": [
       {
@@ -716,7 +717,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 2.58,
+    "current_yield_pct": 2.56,
     "payout_ratio_pct": 17.35,
     "streak_years": 5,
     "cagr_3y_pct": 18.6,
@@ -780,7 +781,7 @@
     {
       "name": "Mr. Asheesh  Pandey",
       "title": "MD, CEO & Director",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": null
     },
     {
@@ -798,13 +799,13 @@
     {
       "name": "Mr. Nitesh  Ranjan",
       "title": "Executive Director of Tech, Innovation, Strategy, Accounts & Compliance and Executive Director",
-      "age": 48,
+      "age": 49,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Dhirendra  Jain C.A.",
       "title": "Chief General Manager of Finance & Accounts",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": null
     },
     {
@@ -973,7 +974,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 5.8
+        "diluted_eps": 5.8,
+        "interest_expense": 17247.22,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -982,7 +991,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 5072.69,
-        "diluted_eps": 6.65
+        "diluted_eps": 6.65,
+        "interest_expense": 17369.93,
+        "tax_provision": 1608.94,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-03-31",
@@ -991,7 +1008,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 5503.61,
-        "diluted_eps": 7.21
+        "diluted_eps": 7.21,
+        "interest_expense": 17005.41,
+        "tax_provision": 1591.59,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-06-30",
@@ -1000,7 +1025,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 5641.52,
-        "diluted_eps": 7.39
+        "diluted_eps": 7.39,
+        "interest_expense": 17205.68,
+        "tax_provision": 1698.69,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       },
       {
         "period": "2026-09-30",
@@ -1009,7 +1042,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 5781.0,
-        "diluted_eps": 7.57
+        "diluted_eps": 7.57,
+        "interest_expense": 17612.41,
+        "tax_provision": 1878.37,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.0
       }
     ]
   },
@@ -2826,7 +2867,7 @@
       "high": 200.27,
       "low": 191.52,
       "close": 195.2,
-      "volume": 50712558,
+      "volume": 50716819,
       "ma30w": 184.62,
       "ma50d": 199.78,
       "ma200d": 180.71,
@@ -2843,53 +2884,5 @@
     "govt_pct": 0.0,
     "public_pct": 4.19,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 197.15,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -36.07
-      },
-      {
-        "year": 2019,
-        "pct": -40.65
-      },
-      {
-        "year": 2020,
-        "pct": -41.37
-      },
-      {
-        "year": 2021,
-        "pct": 35.2
-      },
-      {
-        "year": 2022,
-        "pct": 95.55
-      },
-      {
-        "year": 2023,
-        "pct": 53.12
-      },
-      {
-        "year": 2024,
-        "pct": 6.92
-      },
-      {
-        "year": 2025,
-        "pct": 30.59
-      },
-      {
-        "year": 2026,
-        "pct": 29.53
-      },
-      {
-        "year": 2027,
-        "pct": -0.99,
-        "ytd": true
-      }
-    ]
   }
 }

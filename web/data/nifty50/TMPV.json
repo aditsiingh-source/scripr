@@ -11,19 +11,20 @@
     "is_financial": false,
     "currency": "INR",
     "units": "INR Crore (except per-share ratios & prices)",
-    "website": "https://www.tatamotors.com",
+    "website": "https://tata.cars",
     "employees": 60332,
-    "business_summary": "Tata Motors Passenger Vehicles Limited designs, develops, manufactures, and sells various automotive vehicles. The company offers passenger and electric vehicles, as well as related spare parts and accessories. It also manufactures engines for industrial applications. In addition, the company provides information technology and vehicle financing services. Further, it engages in the design, production, marketing, sale, servicing, and financing of trucks, commercial vehicles, buses, specialty vehicles, combustion engines, alternative propulsion systems, transmissions, axles, and engines. It operates in India, China, the United States, the United Kingdom, rest of Europe, and internationally. The company was formerly known as Tata Motors Limited and changed its name to Tata Motors Passenger Vehicles Limited in October 2025. Tata Motors Passenger Vehicles Limited was incorporated in 1945 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:22.405580+00:00",
+    "business_summary": "Tata Motors Passenger Vehicles Limited designs, develops, manufactures, and sells various automotive vehicles. The company offers passenger and electric vehicles, as well as related spare parts and accessories. It also manufactures engines for industrial applications. In addition, the company provides information technology services. It operates in India, China, the United States, the United Kingdom, rest of Europe, China, the Middle East, North Africa and internationally. The company was formerly known as Tata Motors Limited and changed its name to Tata Motors Passenger Vehicles Limited in October 2025. Tata Motors Passenger Vehicles Limited was incorporated in 1945 and is based in Mumbai, India.",
+    "fetched_at": "2027-01-02T11:43:08.983653+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 247.75,
     "previous_close": 246.4,
-    "market_cap_cr": 91246.32,
-    "enterprise_value_cr": 142123.32,
+    "market_cap_cr": 91247.44,
+    "enterprise_value_cr": 151172.04,
     "shares_outstanding_cr": 368.3,
     "fifty_two_week_high": 408.0,
     "fifty_two_week_low": 240.95,
@@ -34,9 +35,9 @@
     "forward_pe": 6.65,
     "price_to_book": 0.87,
     "price_to_sales": 0.25,
-    "ev_to_ebitda": 8.22,
-    "ev_to_revenue": 0.38,
-    "dividend_yield_pct": 1.2,
+    "ev_to_ebitda": 8.72,
+    "ev_to_revenue": 0.41,
+    "dividend_yield_pct": 1.21,
     "payout_ratio_pct": 30.23,
     "trailing_eps": -6.68,
     "forward_eps": 37.24,
@@ -48,7 +49,7 @@
     "analyst_count": 26
   },
   "health": {
-    "revenue_ttm_cr": 371910.01,
+    "revenue_ttm_cr": 368274.0,
     "revenue_growth_yoy_pct": -8.3,
     "earnings_growth_yoy_pct": 196.0,
     "gross_margin_pct": 45.68,
@@ -80,14 +81,14 @@
         "earnings_growth_yoy_pct": null,
         "operating_margin_pct": 2.21,
         "profit_margin_pct": -0.66,
-        "dividend_yield_pct": 1.2,
+        "dividend_yield_pct": 1.21,
         "payout_ratio_pct": 30.23,
         "is_financial": false,
         "positive_fcf": false,
-        "margin_expanding": true
+        "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~1.19% yield) with steady growth (-1.01%).",
+        "Mature dividend profile (~1.21% yield) with steady growth (-1.01%).",
         "Payout ratio sits near ~30.2% of earnings."
       ]
     },
@@ -160,18 +161,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 0.25,
-      "denominator": 1009.8,
+      "denominator": 1009.72,
       "zone": "Cheap",
       "q10": 0.33,
       "q30": 0.41,
       "q50": 0.49,
       "q70": 0.67,
       "q90": 0.95,
-      "price_at_q10": 333.23,
-      "price_at_q30": 414.02,
-      "price_at_q50": 494.8,
-      "price_at_q70": 676.57,
-      "price_at_q90": 959.31
+      "price_at_q10": 333.21,
+      "price_at_q30": 413.99,
+      "price_at_q50": 494.76,
+      "price_at_q70": 676.51,
+      "price_at_q90": 959.23
     },
     "series": [
       {
@@ -702,7 +703,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 1.2,
+    "current_yield_pct": 1.21,
     "payout_ratio_pct": 30.23,
     "streak_years": 4,
     "cagr_3y_pct": 14.5,
@@ -766,7 +767,7 @@
     {
       "name": "Mr. Shailesh  Chandra",
       "title": "MD, CEO & Director",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": 6.64
     },
     {
@@ -778,19 +779,19 @@
     {
       "name": "Mr. Maloy Kumar Gupta",
       "title": "Chief Legal Officer, Compliance Officer & Company Secretary",
-      "age": 54,
+      "age": 55,
       "total_pay_cr": 2.3
     },
     {
       "name": "Mr. Gopal Venkata Ramanan",
       "title": "CFO & Compliance Officer of Tata Motors Limited",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 3.24
     },
     {
       "name": "Mr. Petkar M. Rajendra Be, M Tech",
       "title": "President",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": null
     },
     {
@@ -814,6 +815,23 @@
   ],
   "financials": {
     "annual_income_cr": [
+      {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": 30818.31,
+        "insurance_claims": 415.77,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
+      },
       {
         "period": "2023-03-31",
         "revenue": 345966.97,
@@ -967,7 +985,15 @@
         "operating_income": -13598.0,
         "ebitda": 101.0,
         "net_income": 76170.0,
-        "diluted_eps": -17.5
+        "diluted_eps": -17.5,
+        "interest_expense": 686.0,
+        "tax_provision": -1702.0,
+        "depreciation": 4871.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -78.0
       },
       {
         "period": "2025-12-31",
@@ -976,7 +1002,15 @@
         "operating_income": -11869.0,
         "ebitda": 1048.0,
         "net_income": -3486.0,
-        "diluted_eps": -9.47
+        "diluted_eps": -9.47,
+        "interest_expense": 682.0,
+        "tax_provision": -1250.0,
+        "depreciation": 4969.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -3.0
       },
       {
         "period": "2026-03-31",
@@ -985,7 +1019,15 @@
         "operating_income": -1375.0,
         "ebitda": 12842.0,
         "net_income": 5783.0,
-        "diluted_eps": 15.7
+        "diluted_eps": 15.7,
+        "interest_expense": 767.0,
+        "tax_provision": 1399.0,
+        "depreciation": 5092.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -95.0
       },
       {
         "period": "2026-06-30",
@@ -994,7 +1036,15 @@
         "operating_income": -7150.0,
         "ebitda": 7471.0,
         "net_income": 775.0,
-        "diluted_eps": 2.1
+        "diluted_eps": 2.1,
+        "interest_expense": 835.0,
+        "tax_provision": 715.0,
+        "depreciation": 4880.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -84.0
       },
       {
         "period": "2026-09-30",
@@ -1003,7 +1053,15 @@
         "operating_income": -8603.0,
         "ebitda": 6217.0,
         "net_income": -5531.0,
-        "diluted_eps": -15.02
+        "diluted_eps": -15.02,
+        "interest_expense": 801.0,
+        "tax_provision": -884.0,
+        "depreciation": 4972.0,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -80.0
       }
     ]
   },
@@ -2820,7 +2878,7 @@
       "high": 250.65,
       "low": 240.95,
       "close": 247.75,
-      "volume": 41037151,
+      "volume": 41040708,
       "ma30w": 302.32,
       "ma50d": 264.53,
       "ma200d": 316.19,
@@ -2837,53 +2895,5 @@
     "govt_pct": 0.05,
     "public_pct": 24.2,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 246.4,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -60.41
-      },
-      {
-        "year": 2019,
-        "pct": 11.79
-      },
-      {
-        "year": 2020,
-        "pct": -2.41
-      },
-      {
-        "year": 2021,
-        "pct": 158.66
-      },
-      {
-        "year": 2022,
-        "pct": -19.58
-      },
-      {
-        "year": 2023,
-        "pct": 101.67
-      },
-      {
-        "year": 2024,
-        "pct": 1.97
-      },
-      {
-        "year": 2025,
-        "pct": -52.74
-      },
-      {
-        "year": 2026,
-        "pct": -32.92
-      },
-      {
-        "year": 2027,
-        "pct": 0.55,
-        "ytd": true
-      }
-    ]
   }
 }

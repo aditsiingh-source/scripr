@@ -14,18 +14,17 @@
     "website": "https://www.bemlindia.in",
     "employees": 4151,
     "business_summary": "BEML Limited provides products and services to the mining and construction, rail and metro, power, and defense and aerospace sectors in India. The company offers high mobility vehicles, combat mobility vehicles, 1500 horsepower engines, aggregates for combat vehicles, aircraft towing tractors, aircraft weapon loaders, ground support and handling equipment, tank transportation trailers, milrail wagons, rocket motor casings for missiles, airborne structures and assemblies, and construction equipment for the defense and aerospace industries. It also provides bulldozers, dump trucks, excavators, shovels/walking dragline, water sprinklers, motor graders, loaders, pipe layers, wheeled dozers, and tyre handlers to the mining and construction industries. In addition, the company offers metro cars, electrical multiple units, maintenance vehicles, passenger trains, steel and aluminum wagons, and treasury vans to the rail and metro industries. Further, it exports its products. The company was formerly known as Bharat Earth Movers Limited. BEML Limited was incorporated in 1964 and is based in Bengaluru, India.",
-    "fetched_at": "2027-01-01T18:27:25.782819+00:00",
+    "fetched_at": "2027-01-02T11:45:42.193225+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 2528.5,
     "previous_close": 2382.0,
-    "market_cap_cr": 21062.4,
-    "enterprise_value_cr": 21656.17,
+    "market_cap_cr": 21059.62,
+    "enterprise_value_cr": 21661.82,
     "shares_outstanding_cr": 8.33,
     "fifty_two_week_high": 2607.0,
     "fifty_two_week_low": 1355.0,
@@ -36,7 +35,7 @@
     "forward_pe": 35.17,
     "price_to_book": 7.33,
     "price_to_sales": 4.31,
-    "ev_to_ebitda": 62.22,
+    "ev_to_ebitda": 62.24,
     "ev_to_revenue": 4.43,
     "dividend_yield_pct": 0.68,
     "payout_ratio_pct": 86.76,
@@ -89,7 +88,7 @@
         "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~0.72% yield) with steady growth (3.72%).",
+        "Mature dividend profile (~0.68% yield) with steady growth (3.72%).",
         "Payout ratio sits near ~86.8% of earnings."
       ]
     },
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 4.31,
-      "denominator": 586.88,
+      "current": 4.33,
+      "denominator": 584.25,
       "zone": "Expensive",
       "q10": 1.12,
-      "q30": 1.38,
-      "q50": 2.73,
-      "q70": 3.19,
-      "q90": 3.74,
-      "price_at_q10": 657.3,
-      "price_at_q30": 809.89,
-      "price_at_q50": 1602.17,
-      "price_at_q70": 1872.13,
-      "price_at_q90": 2194.91
+      "q30": 1.39,
+      "q50": 2.75,
+      "q70": 3.21,
+      "q90": 3.76,
+      "price_at_q10": 654.36,
+      "price_at_q30": 812.11,
+      "price_at_q50": 1606.69,
+      "price_at_q70": 1875.44,
+      "price_at_q90": 2196.78
     },
     "series": [
       {
@@ -976,7 +975,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 48.26,
-        "diluted_eps": 5.77
+        "diluted_eps": 5.77,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": 0.23
       },
       {
         "period": "2025-12-31",
@@ -985,7 +992,15 @@
         "operating_income": -17.65,
         "ebitda": 7.44,
         "net_income": -22.38,
-        "diluted_eps": -2.69
+        "diluted_eps": -2.69,
+        "interest_expense": 11.61,
+        "tax_provision": -3.03,
+        "depreciation": 21.24,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -994,7 +1009,15 @@
         "operating_income": 249.04,
         "ebitda": 281.49,
         "net_income": 179.82,
-        "diluted_eps": 71.59
+        "diluted_eps": 71.59,
+        "interest_expense": 14.07,
+        "tax_provision": 65.13,
+        "depreciation": 22.47,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -1003,7 +1026,15 @@
         "operating_income": -21.43,
         "ebitda": 3.55,
         "net_income": -27.01,
-        "diluted_eps": -3.24
+        "diluted_eps": -3.24,
+        "interest_expense": 13.87,
+        "tax_provision": -6.7,
+        "depreciation": 23.39,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -1012,7 +1043,15 @@
         "operating_income": 56.09,
         "ebitda": 85.92,
         "net_income": 33.33,
-        "diluted_eps": 4.0
+        "diluted_eps": 4.0,
+        "interest_expense": 14.88,
+        "tax_provision": 14.37,
+        "depreciation": 23.34,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -0.01
       }
     ]
   },
@@ -2829,7 +2868,7 @@
       "high": 2558.8,
       "low": 2304.4,
       "close": 2528.5,
-      "volume": 2984028,
+      "volume": 2984828,
       "ma30w": 2008.89,
       "ma50d": 2201.39,
       "ma200d": 1913.6,
@@ -2846,53 +2885,5 @@
     "govt_pct": 0.0,
     "public_pct": 19.2,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 2382.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -44.88
-      },
-      {
-        "year": 2019,
-        "pct": 11.73
-      },
-      {
-        "year": 2020,
-        "pct": 1.33
-      },
-      {
-        "year": 2021,
-        "pct": 69.64
-      },
-      {
-        "year": 2022,
-        "pct": 6.86
-      },
-      {
-        "year": 2023,
-        "pct": 93.8
-      },
-      {
-        "year": 2024,
-        "pct": 47.23
-      },
-      {
-        "year": 2025,
-        "pct": -9.73
-      },
-      {
-        "year": 2026,
-        "pct": 29.33
-      },
-      {
-        "year": 2027,
-        "pct": 6.15,
-        "ytd": true
-      }
-    ]
   }
 }

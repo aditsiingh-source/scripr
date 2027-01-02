@@ -14,41 +14,42 @@
     "website": "https://www.ntpc.co.in",
     "employees": 16785,
     "business_summary": "NTPC Limited operates as an integrated power company in India and Mauritius. It operates through two segments: Generation and Others. The company generates power from fossil fuels, hydro, solar, wind, nuclear, and renewable energy sources. It also engages in the coal mining and energy trading business. NTPC Limited was incorporated in 1975 and is based in New Delhi, India.",
-    "fetched_at": "2027-01-01T18:27:22.030322+00:00",
+    "fetched_at": "2027-01-02T11:42:52.319349+00:00",
     "universe": "NIFTY50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 315.9,
     "previous_close": 316.0,
-    "market_cap_cr": 306318.75,
-    "enterprise_value_cr": 578031.77,
+    "market_cap_cr": 306317.7,
+    "enterprise_value_cr": 586383.46,
     "shares_outstanding_cr": 969.67,
     "fifty_two_week_high": 414.4,
     "fifty_two_week_low": 292.05,
     "pct_from_52w_high": -23.77,
     "pct_from_52w_low": 8.17,
     "beta": 0.34,
-    "trailing_pe": 10.31,
+    "trailing_pe": 10.6,
     "forward_pe": 11.17,
     "price_to_book": 1.43,
     "price_to_sales": 1.53,
-    "ev_to_ebitda": 8.9,
-    "ev_to_revenue": 2.88,
+    "ev_to_ebitda": 9.02,
+    "ev_to_revenue": 2.92,
     "dividend_yield_pct": 2.93,
     "payout_ratio_pct": 29.35,
-    "trailing_eps": 30.65,
+    "trailing_eps": 29.8,
     "forward_eps": 28.28,
     "book_value_per_share": 220.17,
     "analyst_target_mean": 418.0,
     "analyst_target_high": 485.0,
     "analyst_target_low": 355.0,
-    "analyst_recommendation": "strong_buy",
+    "analyst_recommendation": "none",
     "analyst_count": 28
   },
   "health": {
-    "revenue_ttm_cr": 200547.15,
+    "revenue_ttm_cr": 200544.36,
     "revenue_growth_yoy_pct": -0.4,
     "earnings_growth_yoy_pct": 15.5,
     "gross_margin_pct": 48.04,
@@ -87,7 +88,7 @@
         "margin_expanding": true
       },
       "reasoning": [
-        "Mature dividend profile (~2.90% yield) with steady growth (2.07%).",
+        "Mature dividend profile (~2.93% yield) with steady growth (2.07%).",
         "Payout ratio sits near ~29.4% of earnings."
       ]
     },
@@ -143,19 +144,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 10.31,
-      "denominator": 30.65,
+      "current": 10.6,
+      "denominator": 29.8,
       "zone": "Fair",
-      "q10": 5.07,
-      "q30": 6.17,
-      "q50": 10.56,
-      "q70": 11.16,
-      "q90": 12.42,
-      "price_at_q10": 155.4,
-      "price_at_q30": 189.11,
-      "price_at_q50": 323.66,
-      "price_at_q70": 342.05,
-      "price_at_q90": 380.67
+      "q10": 5.21,
+      "q30": 6.35,
+      "q50": 10.86,
+      "q70": 11.48,
+      "q90": 12.77,
+      "price_at_q10": 155.26,
+      "price_at_q30": 189.23,
+      "price_at_q50": 323.63,
+      "price_at_q70": 342.1,
+      "price_at_q90": 380.55
     },
     "pb": {
       "label": "Price / Book",
@@ -176,18 +177,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 1.53,
-      "denominator": 206.82,
+      "denominator": 206.85,
       "zone": "Fair",
       "q10": 0.75,
       "q30": 0.91,
       "q50": 1.56,
       "q70": 1.65,
       "q90": 1.84,
-      "price_at_q10": 155.12,
-      "price_at_q30": 188.21,
-      "price_at_q50": 322.64,
-      "price_at_q70": 341.25,
-      "price_at_q90": 380.55
+      "price_at_q10": 155.14,
+      "price_at_q30": 188.23,
+      "price_at_q50": 322.69,
+      "price_at_q70": 341.3,
+      "price_at_q90": 380.6
     },
     "series": [
       {
@@ -782,19 +783,13 @@
     {
       "name": "Mr. Gurdeep  Singh",
       "title": "Chairman of the Board & MD",
-      "age": 60,
+      "age": 61,
       "total_pay_cr": 2.75
-    },
-    {
-      "name": "Mr. Jaikumar  Srinivasan",
-      "title": "CFO, Director of Finance & Director",
-      "age": 59,
-      "total_pay_cr": 3.42
     },
     {
       "name": "Mr. Ravindra  Kumar",
       "title": "Director of Operations & Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 1.19
     },
     {
@@ -806,19 +801,25 @@
     {
       "name": "Mr. Shivam  Srivastava",
       "title": "Fuel Director & Director",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": 1.14
     },
     {
       "name": "Mr. Kothandpani Shanmugha Sundaram",
       "title": "Director of Projects & Executive Director",
-      "age": 58,
+      "age": 59,
       "total_pay_cr": 1.18
+    },
+    {
+      "name": "Mr. Virendra  Malik",
+      "title": "Chief Financial Officer",
+      "age": 59,
+      "total_pay_cr": null
     },
     {
       "name": "Ms. Ritu  Arora",
       "title": "GM, Company Secretary & Compliance Officer",
-      "age": 49,
+      "age": 50,
       "total_pay_cr": null
     },
     {
@@ -983,7 +984,15 @@
         "operating_income": 7998.48,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 5.23
+        "diluted_eps": 5.23,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -992,7 +1001,15 @@
         "operating_income": 9476.54,
         "ebitda": 15642.4,
         "net_income": 5488.67,
-        "diluted_eps": 5.66
+        "diluted_eps": 5.66,
+        "interest_expense": 3164.09,
+        "tax_provision": 2453.07,
+        "depreciation": 5093.04,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -108.38
       },
       {
         "period": "2026-03-31",
@@ -1001,7 +1018,15 @@
         "operating_income": 10186.69,
         "ebitda": 17236.99,
         "net_income": 10486.47,
-        "diluted_eps": 10.81
+        "diluted_eps": 10.81,
+        "interest_expense": 3736.82,
+        "tax_provision": -9062.11,
+        "depreciation": 5133.79,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -128.48
       },
       {
         "period": "2026-06-30",
@@ -1010,7 +1035,15 @@
         "operating_income": 10996.89,
         "ebitda": 17259.37,
         "net_income": 6721.05,
-        "diluted_eps": 6.93
+        "diluted_eps": 6.93,
+        "interest_expense": 3386.04,
+        "tax_provision": 2263.25,
+        "depreciation": 5233.7,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -175.39
       },
       {
         "period": "2026-09-30",
@@ -1019,7 +1052,15 @@
         "operating_income": 10297.08,
         "ebitda": 16697.64,
         "net_income": 7029.56,
-        "diluted_eps": 7.25
+        "diluted_eps": 7.25,
+        "interest_expense": 4086.43,
+        "tax_provision": 1866.64,
+        "depreciation": 5329.78,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -321.23
       }
     ]
   },
@@ -2836,7 +2877,7 @@
       "high": 320.6,
       "low": 310.0,
       "close": 315.9,
-      "volume": 35363715,
+      "volume": 35364416,
       "ma30w": 330.43,
       "ma50d": 318.21,
       "ma200d": 347.3,
@@ -2853,53 +2894,5 @@
     "govt_pct": 0.0,
     "public_pct": 3.23,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 316.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -15.06
-      },
-      {
-        "year": 2019,
-        "pct": 2.96
-      },
-      {
-        "year": 2020,
-        "pct": -13.91
-      },
-      {
-        "year": 2021,
-        "pct": 33.1
-      },
-      {
-        "year": 2022,
-        "pct": 40.35
-      },
-      {
-        "year": 2023,
-        "pct": 96.38
-      },
-      {
-        "year": 2024,
-        "pct": 11.85
-      },
-      {
-        "year": 2025,
-        "pct": 6.37
-      },
-      {
-        "year": 2026,
-        "pct": -7.72
-      },
-      {
-        "year": 2027,
-        "pct": -0.03,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,18 +14,17 @@
     "website": "https://www.sbicard.com",
     "employees": 4218,
     "business_summary": "SBI Cards and Payment Services Limited, a non-banking financial company, provides credit cards to individual and corporate customers in India. The company offers corporate, central travel, utility, and corporate purchase and virtual cards. It also acts as a corporate insurance agent for selling insurance policies to credit card customers. The company was incorporated in 1998 and is headquartered in Gurugram, India. SBI Cards and Payment Services Limited operates as a subsidiary of State Bank of India.",
-    "fetched_at": "2027-01-01T18:27:34.846418+00:00",
+    "fetched_at": "2027-01-02T11:52:35.543823+00:00",
     "universe": "NIFTY500",
     "financial_currency": "INR",
     "fx_to_inr_applied": null,
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 519.0,
     "previous_close": 522.0,
-    "market_cap_cr": 49393.23,
-    "enterprise_value_cr": 95286.57,
+    "market_cap_cr": 49394.96,
+    "enterprise_value_cr": 93487.71,
     "shares_outstanding_cr": 95.17,
     "fifty_two_week_high": 906.4,
     "fifty_two_week_low": 516.2,
@@ -33,17 +32,17 @@
     "pct_from_52w_low": 0.54,
     "beta": 0.22,
     "trailing_pe": 18.94,
-    "forward_pe": 14.38,
+    "forward_pe": 14.47,
     "price_to_book": 2.88,
     "price_to_sales": 2.44,
     "ev_to_ebitda": null,
-    "ev_to_revenue": 4.71,
+    "ev_to_revenue": 7.12,
     "dividend_yield_pct": 0.48,
     "payout_ratio_pct": 9.12,
     "trailing_eps": 27.4,
-    "forward_eps": 36.1,
+    "forward_eps": 35.86,
     "book_value_per_share": 180.42,
-    "analyst_target_mean": 648.18,
+    "analyst_target_mean": 645.45,
     "analyst_target_high": 900.0,
     "analyst_target_low": 500.0,
     "analyst_recommendation": "hold",
@@ -131,7 +130,7 @@
       "Strong return on equity (ROE 16.3%).",
       "Healthy top-line momentum (+10.1% YoY total income growth).",
       "High net profitability (19.9% TTM net margin).",
-      "Analyst consensus mean target implies +24.9% upside."
+      "Analyst consensus mean target implies +24.4% upside."
     ],
     "cons": [
       "Weak technical structure (Stage 4: Declining; -13.2% vs. 30-wk MA).",
@@ -176,19 +175,19 @@
     },
     "ps": {
       "label": "Price / Sales",
-      "current": 2.44,
-      "denominator": 212.7,
+      "current": 3.76,
+      "denominator": 137.95,
       "zone": "Cheap",
-      "q10": 3.0,
-      "q30": 3.4,
-      "q50": 3.63,
-      "q70": 3.95,
-      "q90": 4.24,
-      "price_at_q10": 638.11,
-      "price_at_q30": 723.19,
-      "price_at_q50": 772.11,
-      "price_at_q70": 840.17,
-      "price_at_q90": 901.86
+      "q10": 4.63,
+      "q30": 5.25,
+      "q50": 5.6,
+      "q70": 6.09,
+      "q90": 6.53,
+      "price_at_q10": 638.71,
+      "price_at_q30": 724.24,
+      "price_at_q50": 772.52,
+      "price_at_q70": 840.12,
+      "price_at_q90": 900.81
     },
     "series": [
       {
@@ -763,43 +762,43 @@
     {
       "name": "Ms. Rashmi  Mohanty",
       "title": "Executive VP & CFO",
-      "age": 53,
+      "age": 54,
       "total_pay_cr": 2.54
     },
     {
       "name": "Mr. Pradeep K. Singh Khurana",
       "title": "Chief Information & Digital Officer and Executive VP",
-      "age": 45,
+      "age": 46,
       "total_pay_cr": 2.48
     },
     {
       "name": "Mr. Girish  Budhiraja",
       "title": "Executive VP and Chief Sales & Marketing Officer",
-      "age": 52,
+      "age": 53,
       "total_pay_cr": 2.66
     },
     {
       "name": "Mr. Manish  Dewan",
       "title": "Executive VP & Head of Customer Services",
-      "age": 56,
+      "age": 57,
       "total_pay_cr": 2.01
     },
     {
       "name": "Mr. Vishal  Singh",
       "title": "Executive VP & Head of Consumer Sales",
-      "age": 47,
+      "age": 48,
       "total_pay_cr": 1.8
     },
     {
       "name": "Ms. Anu Choudhary Gupta",
       "title": "Executive Vice President & Head of Operations",
-      "age": 49,
+      "age": 50,
       "total_pay_cr": 1.8
     },
     {
       "name": "Ms. Nandini  Malhotra",
       "title": "Executive VP & Chief Credit Officer",
-      "age": 45,
+      "age": 46,
       "total_pay_cr": 2.44
     },
     {
@@ -956,7 +955,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": null,
-        "diluted_eps": 4.67
+        "diluted_eps": 4.67,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -965,7 +972,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 556.64,
-        "diluted_eps": 5.85
+        "diluted_eps": 5.85,
+        "interest_expense": 785.07,
+        "tax_provision": 192.47,
+        "depreciation": 33.88,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-03-31",
@@ -974,7 +989,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 609.3,
-        "diluted_eps": 6.4
+        "diluted_eps": 6.4,
+        "interest_expense": 713.62,
+        "tax_provision": 206.61,
+        "depreciation": 32.32,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-06-30",
@@ -983,7 +1006,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 664.44,
-        "diluted_eps": 6.98
+        "diluted_eps": 6.98,
+        "interest_expense": 744.53,
+        "tax_provision": 228.69,
+        "depreciation": 30.51,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2026-09-30",
@@ -992,7 +1023,15 @@
         "operating_income": null,
         "ebitda": null,
         "net_income": 777.6,
-        "diluted_eps": 8.17
+        "diluted_eps": 8.17,
+        "interest_expense": 787.27,
+        "tax_provision": 268.12,
+        "depreciation": 32.54,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       }
     ]
   },
@@ -2809,7 +2848,7 @@
       "high": 540.0,
       "low": 516.2,
       "close": 519.0,
-      "volume": 6290633,
+      "volume": 6290685,
       "ma30w": 598.03,
       "ma50d": 557.65,
       "ma200d": 614.75,
@@ -2826,45 +2865,5 @@
     "govt_pct": 0.0,
     "public_pct": 3.82,
     "others_pct": 0.0
-  },
-  "annual_returns": {
-    "prev_year_close": 522.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2020,
-        "pct": 17.93
-      },
-      {
-        "year": 2021,
-        "pct": 8.83
-      },
-      {
-        "year": 2022,
-        "pct": -14.04
-      },
-      {
-        "year": 2023,
-        "pct": -4.17
-      },
-      {
-        "year": 2024,
-        "pct": -4.41
-      },
-      {
-        "year": 2025,
-        "pct": 21.42
-      },
-      {
-        "year": 2026,
-        "pct": -40.2
-      },
-      {
-        "year": 2027,
-        "pct": -0.57,
-        "ytd": true
-      }
-    ]
   }
 }

@@ -14,41 +14,42 @@
     "website": "https://www.vedantalimited.com",
     "employees": 16090,
     "business_summary": "Vedanta Limited, a diversified natural resources company, explores, extracts, and processes minerals, and oil and gas in India, Europe, China, the United States, Mexico, and internationally. The company explores, produces, and sells oil and gas, zinc, lead, silver, copper, aluminum, iron ores, and metallurgical coke. It also operates a thermal coal-based commercial power facility of 600 megawatts (MW) at Jharsuguda in Odisha; a 1,200 MW thermal coal-based power plants in the Chhattisgarh; 1,980 MW thermal coal- based commercial power facilities in Punjab; wind power plants; and a 1,000 MW coal-based power plant at Nellore, Andhra Pradesh. In addition, it manufactures and supplies billets, TMT bars, wire rods, and ductile iron pipes; mechanizes coal handling facilities and upgrades general cargo berth for handling coal at the outer harbor of Visakhapatnam Port on the east coast of India; offers port/berth services; and manufactures glass substrates, semiconductor, displays, ferro alloys, and slag cements. The company was formerly known as Sesa Sterlite Limited and changed its name to Vedanta Limited in March 2015. The company was founded in 1954 and is headquartered in Mumbai, India.",
-    "fetched_at": "2027-01-01T18:27:24.146165+00:00",
+    "fetched_at": "2027-01-02T11:44:28.903988+00:00",
     "universe": "NIFTYNEXT50",
-    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists",
-    "price_as_of": "2027-01-01"
+    "financial_currency": "INR",
+    "fx_to_inr_applied": null,
+    "source": "Yahoo Finance (yfinance) + NSE Indices official Nifty 50 / Nifty Next 50 lists"
   },
   "market": {
     "current_price": 225.06,
     "previous_close": 229.0,
-    "market_cap_cr": 87881.43,
-    "enterprise_value_cr": 96194.43,
+    "market_cap_cr": 87881.47,
+    "enterprise_value_cr": 109711.65,
     "shares_outstanding_cr": 390.48,
     "fifty_two_week_high": 795.0,
     "fifty_two_week_low": 216.39,
     "pct_from_52w_high": -71.69,
     "pct_from_52w_low": 4.01,
     "beta": 0.42,
-    "trailing_pe": 7.89,
+    "trailing_pe": 7.74,
     "forward_pe": 5.88,
     "price_to_book": 6.88,
-    "price_to_sales": 0.93,
-    "ev_to_ebitda": 2.84,
-    "ev_to_revenue": 1.02,
-    "dividend_yield_pct": 7.12,
+    "price_to_sales": 0.9,
+    "ev_to_ebitda": 3.25,
+    "ev_to_revenue": 1.17,
+    "dividend_yield_pct": 7.11,
     "payout_ratio_pct": 38.58,
-    "trailing_eps": 28.51,
+    "trailing_eps": 29.06,
     "forward_eps": 38.3,
     "book_value_per_share": 32.69,
     "analyst_target_mean": 302.22,
     "analyst_target_high": 350.0,
     "analyst_target_low": 210.0,
-    "analyst_recommendation": "none",
+    "analyst_recommendation": "buy",
     "analyst_count": 9
   },
   "health": {
-    "revenue_ttm_cr": 94173.0,
+    "revenue_ttm_cr": 98149.0,
     "revenue_growth_yoy_pct": 25.1,
     "earnings_growth_yoy_pct": 16.0,
     "gross_margin_pct": 55.85,
@@ -80,14 +81,14 @@
         "earnings_growth_yoy_pct": 103.9,
         "operating_margin_pct": 29.24,
         "profit_margin_pct": 22.86,
-        "dividend_yield_pct": 7.12,
+        "dividend_yield_pct": 7.11,
         "payout_ratio_pct": 38.58,
         "is_financial": false,
         "positive_fcf": true,
-        "margin_expanding": true
+        "margin_expanding": false
       },
       "reasoning": [
-        "Mature dividend profile (~7.18% yield) with steady growth (-18.6%).",
+        "Mature dividend profile (~7.11% yield) with steady growth (-18.6%).",
         "Payout ratio sits near ~38.6% of earnings."
       ]
     },
@@ -145,19 +146,19 @@
     "note": "Historical price bands anchored to current trailing EPS / BVPS / Revenue-per-share.",
     "pe": {
       "label": "Trailing P/E",
-      "current": 7.89,
-      "denominator": 28.51,
+      "current": 7.74,
+      "denominator": 29.06,
       "zone": "Cheap",
-      "q10": 8.4,
-      "q30": 9.67,
-      "q50": 11.22,
-      "q70": 15.5,
-      "q90": 17.84,
-      "price_at_q10": 239.48,
-      "price_at_q30": 275.69,
-      "price_at_q50": 319.88,
-      "price_at_q70": 441.91,
-      "price_at_q90": 508.62
+      "q10": 8.24,
+      "q30": 9.49,
+      "q50": 11.0,
+      "q70": 15.21,
+      "q90": 17.51,
+      "price_at_q10": 239.45,
+      "price_at_q30": 275.78,
+      "price_at_q50": 319.66,
+      "price_at_q70": 442.0,
+      "price_at_q90": 508.84
     },
     "pb": {
       "label": "Price / Book",
@@ -178,18 +179,18 @@
     "ps": {
       "label": "Price / Sales",
       "current": 0.93,
-      "denominator": 241.17,
+      "denominator": 241.44,
       "zone": "Cheap",
       "q10": 0.99,
       "q30": 1.14,
-      "q50": 1.33,
+      "q50": 1.32,
       "q70": 1.83,
       "q90": 2.11,
-      "price_at_q10": 238.76,
-      "price_at_q30": 274.94,
-      "price_at_q50": 320.76,
-      "price_at_q70": 441.35,
-      "price_at_q90": 508.87
+      "price_at_q10": 239.03,
+      "price_at_q30": 275.24,
+      "price_at_q50": 318.7,
+      "price_at_q70": 441.84,
+      "price_at_q90": 509.44
     },
     "series": [
       {
@@ -720,7 +721,7 @@
   },
   "dividends": {
     "has_dividends": true,
-    "current_yield_pct": 7.12,
+    "current_yield_pct": 7.11,
     "payout_ratio_pct": 38.58,
     "streak_years": 10,
     "cagr_3y_pct": -36.5,
@@ -784,19 +785,19 @@
     {
       "name": "Mr. Arun  Misra",
       "title": "CEO, CEO of Zinc Business & Executive Director",
-      "age": 60,
+      "age": 61,
       "total_pay_cr": null
     },
     {
       "name": "Mr. Navin Kumar Agarwal",
       "title": "Executive Vice Chairman",
-      "age": 64,
+      "age": 65,
       "total_pay_cr": 13.06
     },
     {
       "name": "Mr. Ajay Kumar Goel",
       "title": "Chief Financial Officer",
-      "age": 50,
+      "age": 51,
       "total_pay_cr": 0.3
     },
     {
@@ -808,7 +809,7 @@
     {
       "name": "Ms. Sonal  Choithani",
       "title": "Group Chief Brand & Communications Officer",
-      "age": 49,
+      "age": 50,
       "total_pay_cr": null
     },
     {
@@ -826,12 +827,29 @@
     {
       "name": "Mr. Manish  Gupta",
       "title": "Head of Ports",
-      "age": 57,
+      "age": 58,
       "total_pay_cr": null
     }
   ],
   "financials": {
     "annual_income_cr": [
+      {
+        "period": "2022-03-31",
+        "revenue": null,
+        "gross_profit": null,
+        "operating_income": null,
+        "ebitda": null,
+        "net_income": null,
+        "diluted_eps": null,
+        "interest_expense": null,
+        "tax_provision": null,
+        "depreciation": null,
+        "salaries_wages": 2811.0,
+        "insurance_claims": null,
+        "other_ga": 5020.4,
+        "occupancy_equip": null,
+        "minority_interests": null
+      },
       {
         "period": "2023-03-31",
         "revenue": 145404.0,
@@ -977,7 +995,15 @@
         "operating_income": 3704.0,
         "ebitda": 3968.0,
         "net_income": null,
-        "diluted_eps": 4.56
+        "diluted_eps": 4.56,
+        "interest_expense": 761.0,
+        "tax_provision": 736.0,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": null
       },
       {
         "period": "2025-12-31",
@@ -986,7 +1012,15 @@
         "operating_income": 5442.0,
         "ebitda": 5934.0,
         "net_income": 5710.0,
-        "diluted_eps": 14.51
+        "diluted_eps": 14.51,
+        "interest_expense": 989.0,
+        "tax_provision": 1074.0,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -2097.0
       },
       {
         "period": "2026-03-31",
@@ -995,7 +1029,15 @@
         "operating_income": 6227.0,
         "ebitda": 6645.0,
         "net_income": 6698.0,
-        "diluted_eps": 17.01
+        "diluted_eps": 17.01,
+        "interest_expense": 737.0,
+        "tax_provision": 1658.0,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -2654.0
       },
       {
         "period": "2026-06-30",
@@ -1004,7 +1046,15 @@
         "operating_income": 7309.0,
         "ebitda": 7851.0,
         "net_income": 5473.0,
-        "diluted_eps": 13.93
+        "diluted_eps": 13.93,
+        "interest_expense": 662.0,
+        "tax_provision": 1895.0,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -2445.0
       },
       {
         "period": "2026-09-30",
@@ -1013,7 +1063,15 @@
         "operating_income": 8576.0,
         "ebitda": 9086.0,
         "net_income": 3650.0,
-        "diluted_eps": 9.3
+        "diluted_eps": 9.3,
+        "interest_expense": 696.0,
+        "tax_provision": 2188.0,
+        "depreciation": null,
+        "salaries_wages": null,
+        "insurance_claims": null,
+        "other_ga": null,
+        "occupancy_equip": null,
+        "minority_interests": -2552.0
       }
     ]
   },
@@ -2830,7 +2888,7 @@
       "high": 231.3,
       "low": 216.39,
       "close": 225.06,
-      "volume": 61461093,
+      "volume": 61468229,
       "ma30w": 259.43,
       "ma50d": 238.59,
       "ma200d": 340.88,
@@ -2847,53 +2905,5 @@
     "govt_pct": 0.06,
     "public_pct": 18.58,
     "others_pct": 0.16
-  },
-  "annual_returns": {
-    "prev_year_close": 229.0,
-    "cur_year": 2027,
-    "as_of": "2027-01-01",
-    "years": [
-      {
-        "year": 2018,
-        "pct": -32.0
-      },
-      {
-        "year": 2019,
-        "pct": -17.37
-      },
-      {
-        "year": 2020,
-        "pct": 15.85
-      },
-      {
-        "year": 2021,
-        "pct": 135.0
-      },
-      {
-        "year": 2022,
-        "pct": 16.32
-      },
-      {
-        "year": 2023,
-        "pct": 4.44
-      },
-      {
-        "year": 2024,
-        "pct": 94.91
-      },
-      {
-        "year": 2025,
-        "pct": 41.8
-      },
-      {
-        "year": 2026,
-        "pct": -61.51
-      },
-      {
-        "year": 2027,
-        "pct": -1.72,
-        "ytd": true
-      }
-    ]
   }
 }
